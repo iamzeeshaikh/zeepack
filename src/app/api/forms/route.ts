@@ -4,6 +4,7 @@ import { NextResponse } from "next/server";
 import {
   buildFormEmailHtml,
   buildFormEmailText,
+  FORM_RECIPIENTS,
   getFormSubject,
   type FormType,
 } from "@/lib/form-mail";
@@ -95,18 +96,31 @@ export async function POST(request: Request) {
     }
 
     const from = `${process.env.SMTP_FROM_NAME || "ZEE Pack"} <${process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER}>`;
-    const to = process.env.SMTP_TO || process.env.SMTP_USER;
     const replyTo = payload.email?.trim() || undefined;
+
+    const SITE = "https://zeepack.co";
+    const referer = request.headers.get("referer") || "";
+    const pageUrl = referer.startsWith(SITE) ? referer : `${SITE}/`;
 
     const transporter = createTransporter();
 
     await transporter.sendMail({
       from,
-      to,
+      to: [...FORM_RECIPIENTS],
       replyTo,
       subject: getFormSubject(formType, payload),
       html: buildFormEmailHtml(formType, payload),
-      text: buildFormEmailText(formType, payload),
+      // Where this enquiry came from, written by the SITE.
+      //
+      // The ZeeOps Gmail intake files a lead either by a label somebody put on
+      // the thread or by finding one of our own domains in the mail. This mail
+      // named neither, so the label was the only thing holding it up — and an
+      // enquiry with that same gap sat unfiled for four hours on 8 Sep 2026 and
+      // had to be entered by hand. "Page URL:" is the marker it matches.
+      //
+      // Taken from the Referer the browser sends with this POST, never from the
+      // form body, so a cached copy of an older script cannot leave it out.
+      text: `${buildFormEmailText(formType, payload)}\n\n--- where this came from ---\nPage URL: ${pageUrl}`,
       attachments,
     });
 
