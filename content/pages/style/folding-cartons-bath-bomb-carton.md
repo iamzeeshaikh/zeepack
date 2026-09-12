@@ -88,7 +88,7 @@ Bath bomb cartons start at $0.75 per piece. A cradle insert, a window, foil and 
 
 Sets cost more per bomb than singles, mainly from the extra cavities and card stock. Quantity brings the per-piece cost down the same way it does for any carton. Design support and USA shipping are both free.
 
-## Questions about bath bomb cartons {faq}
+## What buyers want to know before a bath bomb order {faq}
 
 ### Can a window carton keep the scent from fading?
 

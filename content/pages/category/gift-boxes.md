@@ -166,6 +166,6 @@ Place each gift box in an outer shipper with light padding. The outer box takes 
 
 Send the product sizes, a photo of any set layout, the quantity, the closure you prefer and any finishes. Most quote requests get a reply within 24 hours.
 
-### Is there a minimum order for custom gift boxes?
+### Do gift boxes require a large minimum quantity?
 
-Low minimums are available. The exact number depends on size, closure and finishes, so it is confirmed in your quote.
+No. Low minimums are available across the range. The exact number depends on size, closure and finishes, confirmed in your quote.
