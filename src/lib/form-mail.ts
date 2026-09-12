@@ -2,7 +2,10 @@ import { siteConfig } from "@/data/site";
 
 export type FormType = "contact" | "lead" | "quote";
 
-export const FORM_RECIPIENT = siteConfig.email;
+export const FORM_RECIPIENTS = [
+  "shanimazhar82@gmail.com",
+  "dev@zeecustomboxes.com",
+] as const;
 
 type FormPayload = Record<string, string>;
 

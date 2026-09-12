@@ -2,6 +2,7 @@ import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 
 import { siteConfig } from "@/data/site";
+import { FORM_RECIPIENTS } from "@/lib/form-mail";
 
 type OrderItem = {
   name: string;
@@ -105,7 +106,7 @@ export async function POST(request: Request) {
     const transporter = createTransporter();
     await transporter.sendMail({
       from: process.env.SMTP_FROM || process.env.SMTP_USER,
-      to: process.env.ORDER_TO || siteConfig.email,
+      to: [...FORM_RECIPIENTS],
       replyTo: customer.email || undefined,
       subject: `New COD order ${orderRef} — ${customer.name}`,
       html,
