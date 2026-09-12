@@ -95,8 +95,9 @@ const ALLOWED_PRICES = new Set(["$0.75", "$1", "$1.00", "$5", "$5.00"]);
 const BRITISH = new RegExp(
   "\\b(colour\\w*|favour\\w*|jewellery|centre[sd]?|fibre[s]?|mould\\w*|labour|catalogue[sd]?|programme[s]?|whilst|" +
     "organis\\w*|recognis\\w*|metre[s]?|millimetre[s]?|grey\\w*|labell\\w*|travell\\w*|fulfilment|kerbside|analys(?:e|ed|ing)|aluminium|" +
-    "licence|defence|behaviour\\w*|flavour\\w*|optimis\\w*|customis\\w*|minimis\\w*|prioritis\\w*|finalis\\w*|specialis\\w*|realis\\w*|" +
-    "utilis\\w*|tonne[s]?|storey|manoeuvre|artefact[s]?|enquir\\w*|cosy|sceptical|ageing|standardis\\w*|summaris\\w*|visualis\\w*|emphasis(?:e|ed|es|ing))\\b",
+    // -ise verbs only: "specialist", "realistic" and "emphasis" are US spellings too.
+    "licence|defence|behaviour\\w*|flavour\\w*|(?:optimi|customi|minimi|prioriti|finali|speciali|reali|utili|standardi|summari|visuali|emphasi)s(?:e|ed|es|ing|ation)|" +
+    "tonne[s]?|storey|manoeuvre|artefact[s]?|enquir\\w*|cosy|sceptical|ageing)\\b",
   "i",
 );
 
@@ -344,7 +345,10 @@ for (const page of pages) {
     .map((text) => plainText(text!))
     .join("\n");
   const lower = visible.toLowerCase();
-  for (const phrase of BANNED_PHRASES) if (lower.includes(phrase)) err(`filler phrase "${phrase}"`);
+  // Whole words only: "unlock" is filler, "unlocked" describes a lid.
+  for (const phrase of BANNED_PHRASES) {
+    if (new RegExp(`\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(lower)) err(`filler phrase "${phrase}"`);
+  }
   for (const [pattern, reason] of FABRICATION_PATTERNS) {
     const match = visible.match(pattern);
     if (match) err(`${reason}: "${match[0]}"`);

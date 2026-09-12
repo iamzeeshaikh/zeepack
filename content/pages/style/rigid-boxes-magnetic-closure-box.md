@@ -100,7 +100,7 @@ The magnets are small and sealed inside the board. If your product is sensitive 
 
 A well-matched magnet pair keeps the flap closed through normal handling. For direct shipping we still suggest an outer mailer. The wrap paper can scuff on sorting belts.
 
-### Can the inside of the lid be printed?
+### Can you print a message under the magnetic flap?
 
 Yes. The inner lid is a popular spot for a short note or a pattern. It is printed on a separate liner paper before the box is assembled.
 
