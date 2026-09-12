@@ -18,10 +18,15 @@ import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { sustainabilityFaqs } from "@/data/faqs";
 import { buildFaqSchema, createMetadata } from "@/lib/seo";
+import { WrittenPage } from "@/components/content/content-sections";
+import { getPageContent } from "@/lib/content/parse";
+
+const content = getPageContent("page", "sustainability");
 
 export const metadata = createMetadata({
-  title: "Sustainable Packaging Options | ZEEPACK",
+  title: content?.meta.title ?? "Sustainable Packaging Options | ZEEPACK",
   description:
+    content?.meta.description ??
     "Explore sustainable packaging approaches from ZEEPACK, including recyclable materials, reduced plastic use, efficient inserts, and premium packaging that still feels elevated.",
   path: "/sustainability",
   keywords: [
@@ -33,6 +38,8 @@ export const metadata = createMetadata({
 });
 
 export default function SustainabilityPage() {
+  if (content) return <WrittenPage content={content} image="/images/zee/sustainable-kraft-box.jpg" />;
+
   const faqSchema = buildFaqSchema(sustainabilityFaqs);
 
   return (

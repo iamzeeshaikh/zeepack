@@ -2,13 +2,20 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+import { ContentBody } from "@/components/content/content-body";
+import { ContentFaq, ContentFaqSchema } from "@/components/content/content-sections";
 import { Container } from "@/components/ui/container";
+import { CTASection } from "@/components/ui/cta-section";
 import { blogPosts } from "@/data/blog-posts";
+import { getPageContent } from "@/lib/content/parse";
 import { buildBreadcrumbSchema, createMetadata } from "@/lib/seo";
 
+const content = getPageContent("page", "blog");
+
 export const metadata: Metadata = createMetadata({
-  title: "Packaging Guides & Insights | ZEEPACK",
+  title: content?.meta.title ?? "Packaging Guides & Insights | ZEEPACK",
   description:
+    content?.meta.description ??
     "Practical custom packaging guides — rigid boxes vs folding cartons, e-commerce mailers, sustainable materials, cosmetic packaging, and premium finishes.",
   path: "/blog",
   keywords: [
@@ -44,19 +51,23 @@ export default function BlogIndexPage() {
       <Container>
         <div className="py-16">
           <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[var(--color-taupe)]">
-            ZEEPACK Journal
+            {content?.meta.eyebrow ?? "ZEEPACK Journal"}
           </p>
           <h1 className="mt-3 text-3xl font-bold text-[var(--color-primary)] sm:text-4xl">
-            Custom packaging guides &amp; insights
+            {content?.meta.h1 ?? "Custom packaging guides & insights"}
           </h1>
-          <p className="mt-3 max-w-2xl text-[var(--color-muted)]">
-            No-fluff guidance on choosing structures, materials, and finishes that
-            protect your product and lift your brand. Prefer to talk specifics?{" "}
-            <Link href="/quote" className="font-semibold text-[var(--color-cta)] hover:underline">
-              Get a quote
-            </Link>
-            .
-          </p>
+          {content ? (
+            <p className="mt-3 max-w-2xl text-[var(--color-muted)]">{content.meta.intro}</p>
+          ) : (
+            <p className="mt-3 max-w-2xl text-[var(--color-muted)]">
+              No-fluff guidance on choosing structures, materials, and finishes that
+              protect your product and lift your brand. Prefer to talk specifics?{" "}
+              <Link href="/quote" className="font-semibold text-[var(--color-cta)] hover:underline">
+                Get a quote
+              </Link>
+              .
+            </p>
+          )}
 
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {posts.map((post) => (
@@ -79,10 +90,10 @@ export default function BlogIndexPage() {
                     {post.category}
                   </span>
                   <h2 className="mt-3 text-lg font-bold leading-snug text-[var(--color-primary)]">
-                    {post.title}
+                    {getPageContent("blog", post.slug)?.meta.h1 ?? post.title}
                   </h2>
                   <p className="mt-3 flex-1 text-sm leading-6 text-[var(--color-muted)]">
-                    {post.excerpt}
+                    {getPageContent("blog", post.slug)?.meta.intro ?? post.excerpt}
                   </p>
                   <div className="mt-5 flex items-center gap-2 text-xs text-[rgba(17,17,17,0.5)]">
                     <span>{dateFormatter.format(new Date(post.publishedAt))}</span>
@@ -95,6 +106,22 @@ export default function BlogIndexPage() {
           </div>
         </div>
       </Container>
+
+      {content ? (
+        <>
+          <ContentBody content={content} className="pt-0" />
+          <ContentFaq content={content} />
+          <CTASection
+            title={content.meta.ctaTitle}
+            description={content.meta.ctaText}
+            primaryLabel="Get a Quote"
+            primaryHref="/quote"
+            secondaryLabel="Browse Products"
+            secondaryHref="/products"
+          />
+          <ContentFaqSchema content={content} />
+        </>
+      ) : null}
     </>
   );
 }

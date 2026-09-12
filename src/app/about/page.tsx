@@ -19,10 +19,15 @@ import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { aboutFaqs } from "@/data/faqs";
 import { buildFaqSchema, createMetadata } from "@/lib/seo";
+import { WrittenPage } from "@/components/content/content-sections";
+import { getPageContent } from "@/lib/content/parse";
+
+const content = getPageContent("page", "about");
 
 export const metadata = createMetadata({
-  title: "About ZEEPACK | Premium Packaging Makers",
+  title: content?.meta.title ?? "About ZEEPACK | Premium Packaging Makers",
   description:
+    content?.meta.description ??
     "Learn how ZEEPACK approaches premium custom packaging through structure, materials, presentation, and a more considered project process.",
   path: "/about",
   keywords: [
@@ -61,6 +66,8 @@ const focusItems = [
 ];
 
 export default function AboutPage() {
+  if (content) return <WrittenPage content={content} image="/images/zee/rigid-lid-box.jpg" />;
+
   const faqSchema = buildFaqSchema(aboutFaqs);
 
   return (

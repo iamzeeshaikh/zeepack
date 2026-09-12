@@ -17,6 +17,9 @@ import { ProductTrustStrip } from "@/components/ui/product-trust-strip";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { CategoryCard } from "@/components/ui/category-card";
+import { ContentBody } from "@/components/content/content-body";
+import { ContentFaq, ContentFaqSchema, ContentGallery, RelatedCards } from "@/components/content/content-sections";
+import { getPageContent } from "@/lib/content/parse";
 import {
   getCategoryForStyle,
   getProductStyleBySlug,
@@ -44,22 +47,126 @@ export async function generateMetadata({
   const style = getProductStyleBySlug(slug);
 
   if (!style) return {};
+  const content = getPageContent("style", slug);
 
   return createMetadata({
-    title: `${style.title} | ZEEPACK`,
-    description: style.overview,
+    title: content?.meta.title ?? `${style.title} | ZEEPACK`,
+    description: content?.meta.description ?? style.overview,
     path: `/products/styles/${style.slug}`,
     keywords: [style.title.toLowerCase(), ...style.useCases.map((item) => item.toLowerCase())],
     image: style.image,
     imageAlt: `${style.title} by ZEEPACK`,
-    // 375 style pages sit at 55-87% phrase overlap with their siblings and
-    // compete with the parent category page, which covers the same intent in
-    // ~2,400 words. They stay crawlable and keep passing link equity.
-    noindex: true,
   });
 }
 
 export default async function ProductStylePage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const content = getPageContent("style", slug);
+  if (!content) return <LegacyProductStylePage params={params} />;
+
+  const style = getProductStyleBySlug(slug);
+  if (!style) notFound();
+  const category = getCategoryForStyle(style);
+  if (!category) notFound();
+
+  const { meta } = content;
+  const path = `/products/styles/${style.slug}`;
+  const unitPrice = getUnitPrice({ slug: style.slug, title: style.title, materials: style.materialOptions });
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Products", path: "/products" },
+    { name: category.name, path: `/products/${category.slug}` },
+    { name: style.title, path },
+  ]);
+  const serviceSchema = buildServiceSchema({ name: style.title, description: meta.description, path });
+  const productSchema = buildProductSchema({
+    name: style.title,
+    description: meta.description,
+    path,
+    image: style.image,
+    category: `${category.name} style`,
+    offers: {
+      price: unitPrice.toFixed(2),
+      priceCurrency: "USD",
+      availability: "https://schema.org/InStock",
+    },
+    additionalProperty: [
+      { name: "Pricing Note", value: `Starting from $${unitPrice.toFixed(2)} per piece` },
+      { name: "Use Cases", value: style.useCases.join(", ") },
+      { name: "Materials", value: style.materialOptions.join(", ") },
+      { name: "Finishes", value: style.finishOptions.join(", ") },
+    ],
+  });
+
+  return (
+    <>
+      <EditorialHero
+        eyebrow={meta.eyebrow}
+        title={meta.h1}
+        description={meta.intro}
+        image={{ src: style.image, alt: meta.h1 }}
+        primaryLabel="Customize Your Box"
+        primaryHref={`/customize?type=${category.slug}`}
+        secondaryLabel="Get a Quote"
+        secondaryHref="/quote"
+      />
+
+      {/* Buyable price + cart — matches the Merchant Center feed price */}
+      <div className="border-b border-[var(--color-border)] bg-[var(--color-shell)]">
+        <Container>
+          <div className="py-8">
+            <AddToCart
+              id={`style-${style.slug}`}
+              name={style.title}
+              slug={style.slug}
+              href={path}
+              image={style.image}
+              price={unitPrice}
+            />
+          </div>
+        </Container>
+      </div>
+
+      <ProductTrustStrip fromPrice={formatPrice(unitPrice)} />
+
+      <ContentBody content={content} />
+
+      <ContentGallery images={[style.image, style.fallbackImage, ...style.galleryImages]} name={style.title} />
+
+      <RelatedCards
+        title={meta.relatedTitle}
+        items={getRelatedProductStyles(style).map((item) => ({
+          name: item.title,
+          href: `/products/styles/${item.slug}`,
+          image: item.image,
+        }))}
+      />
+
+      <ContentFaq content={content} />
+
+      <CTASection
+        title={meta.ctaTitle}
+        description={meta.ctaText}
+        primaryLabel="Get a Quote"
+        primaryHref="/quote"
+        secondaryLabel="Customize Your Box"
+        secondaryHref={`/customize?type=${category.slug}`}
+      />
+
+      <ContentFaqSchema content={content} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    </>
+  );
+}
+
+/** The template layout, kept only until this page's content file is written. */
+async function LegacyProductStylePage({
   params,
 }: {
   params: Promise<{ slug: string }>;

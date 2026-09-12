@@ -14,6 +14,9 @@ import { FAQAccordion } from "@/components/ui/faq-accordion";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { CategoryCard } from "@/components/ui/category-card";
+import { ContentBody } from "@/components/content/content-body";
+import { ContentFaq, ContentFaqSchema, RelatedCards } from "@/components/content/content-sections";
+import { getPageContent } from "@/lib/content/parse";
 import { getCategoryBySlug } from "@/data/categories";
 import { getIndustryBySlug, industries } from "@/data/industries";
 import { industryPageContent } from "@/data/industry-page-content";
@@ -38,15 +41,18 @@ export async function generateMetadata({
   const content = industryPageContent[slug];
 
   if (!industry || !content) return {};
+  const written = getPageContent("industry", slug);
 
   const title =
-    industry.slug === "cosmetics"
+    written?.meta.title ??
+    (industry.slug === "cosmetics"
       ? "Custom Cosmetic Packaging Boxes | ZEEPACK"
-      : `${industry.name} Packaging | ZEEPACK`;
+      : `${industry.name} Packaging | ZEEPACK`);
   const description =
-    industry.slug === "cosmetics"
+    written?.meta.description ??
+    (industry.slug === "cosmetics"
       ? "Explore custom cosmetic packaging boxes for beauty brands, including skincare packaging, beauty packaging, inserts, cartons, and cosmetic boxes USA support."
-      : content.heroDescription;
+      : content.heroDescription);
 
   return createMetadata({
     title,
@@ -59,6 +65,72 @@ export async function generateMetadata({
 }
 
 export default async function IndustryDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const written = getPageContent("industry", slug);
+  if (!written) return <LegacyIndustryDetailPage params={params} />;
+
+  const industry = getIndustryBySlug(slug);
+  if (!industry) notFound();
+
+  const { meta } = written;
+  const path = `/industries/${industry.slug}`;
+  const recommended = (industryPageContent[slug]?.relatedCategorySlugs ?? [])
+    .map((categorySlug) => getCategoryBySlug(categorySlug))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item));
+
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Industries", path: "/industries" },
+    { name: industry.name, path },
+  ]);
+  const serviceSchema = buildServiceSchema({ name: `${industry.name} Packaging`, description: meta.description, path });
+
+  return (
+    <>
+      <EditorialHero
+        eyebrow={meta.eyebrow}
+        title={meta.h1}
+        description={meta.intro}
+        image={{ src: industry.image, alt: meta.h1 }}
+      />
+
+      <ContentBody content={written} />
+
+      <PageLeadForm context={`${industry.name} Packaging`} title={meta.formTitle} description={meta.formText || undefined} />
+
+      <RelatedCards
+        title={meta.relatedTitle}
+        items={recommended.map((category) => ({
+          name: category.name,
+          href: `/products/${category.slug}`,
+          image: category.image,
+        }))}
+      />
+
+      <ContentFaq content={written} />
+
+      <CTASection
+        title={meta.ctaTitle}
+        description={meta.ctaText}
+        primaryLabel="Get a Quote"
+        primaryHref="/quote"
+        secondaryLabel="View Products"
+        secondaryHref="/products"
+      />
+
+      <ContentFaqSchema content={written} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    </>
+  );
+}
+
+/** The template layout, kept only until this page's content file is written. */
+async function LegacyIndustryDetailPage({
   params,
 }: {
   params: Promise<{ slug: string }>;

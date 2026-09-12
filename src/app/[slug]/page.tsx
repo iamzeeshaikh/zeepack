@@ -16,7 +16,10 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { industries } from "@/data/industries";
 import { getLocalContent } from "@/data/local-content";
 import { LocalProse } from "@/components/ui/local-prose";
-import { getLocationBySlug, isIndexableLocation, locationSlugs, type LocationData } from "@/data/locations";
+import { ContentBody } from "@/components/content/content-body";
+import { ContentFaq, ContentFaqSchema, RelatedChips } from "@/components/content/content-sections";
+import { getLocationBySlug, locationSlugs, type LocationData } from "@/data/locations";
+import { getPageContent } from "@/lib/content/parse";
 import {
   buildBreadcrumbSchema,
   buildFaqSchema,
@@ -226,10 +229,11 @@ export async function generateMetadata({
     : location.name;
 
   const prefixWord = slug.startsWith("custom-boxes-") ? "Custom Boxes" : "Custom Packaging";
+  const content = getPageContent("location", slug);
 
   return createMetadata({
-    title: `${prefixWord} in ${locLabel} | ZEEPACK`,
-    description: location.blurb.slice(0, 155),
+    title: content?.meta.title ?? `${prefixWord} in ${locLabel} | ZEEPACK`,
+    description: content?.meta.description ?? location.blurb.slice(0, 155),
     path: `/${slug}`,
     keywords: [
       `custom packaging ${location.name.toLowerCase()}`,
@@ -239,11 +243,74 @@ export async function generateMetadata({
     ],
     image: location.heroImage,
     imageAlt: `Custom packaging in ${location.name} by ZEEPACK`,
-    noindex: !isIndexableLocation(location),
   });
 }
 
 export default async function LocationPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const content = getPageContent("location", slug);
+  if (!content) return <LegacyLocationPage params={params} />;
+
+  const location = getLocationBySlug(slug);
+  if (!location) notFound();
+
+  const { meta } = content;
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    ...(location.type === "city"
+      ? [
+          { name: `${location.stateName} Packaging`, path: `/${location.stateSlug}` },
+          { name: location.name, path: `/${slug}` },
+        ]
+      : [{ name: `${location.name} Packaging`, path: `/${slug}` }]),
+  ]);
+  const serviceSchema = buildServiceSchema({ name: meta.h1, description: meta.description, path: `/${slug}` });
+
+  const nearby =
+    location.type === "city"
+      ? [
+          { name: location.stateName, href: `/${location.stateSlug}` },
+          ...location.topCities.filter((city) => city.slug !== slug).map((city) => ({ name: city.name, href: `/${city.slug}` })),
+        ]
+      : location.topCities.map((city) => ({ name: city.name, href: `/${city.slug}` }));
+
+  return (
+    <>
+      <EditorialHero
+        eyebrow={meta.eyebrow}
+        title={meta.h1}
+        description={meta.intro}
+        image={{ src: location.heroImage, alt: meta.h1 }}
+      />
+
+      <ContentBody content={content} />
+
+      <RelatedChips title={meta.relatedTitle} items={[...nearby, { name: "All US locations", href: "/custom-packaging-usa" }]} />
+
+      <ContentFaq content={content} />
+
+      <CTASection
+        title={meta.ctaTitle}
+        description={meta.ctaText}
+        primaryLabel="Get a Quote"
+        primaryHref="/quote"
+        secondaryLabel="Customize Your Box"
+        secondaryHref="/customize"
+      />
+
+      <ContentFaqSchema content={content} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    </>
+  );
+}
+
+/** The template layout, kept only until this page's content file is written. */
+async function LegacyLocationPage({
   params,
 }: {
   params: Promise<{ slug: string }>;

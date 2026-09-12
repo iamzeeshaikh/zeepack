@@ -19,6 +19,8 @@ import { Hero } from "@/components/ui/hero";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { homeFaqs } from "@/data/faqs";
+import { ContentBody } from "@/components/content/content-body";
+import { getPageContent } from "@/lib/content/parse";
 import {
   buildFaqSchema,
   buildOrganizationSchema,
@@ -26,9 +28,12 @@ import {
   createMetadata,
 } from "@/lib/seo";
 
+const content = getPageContent("page", "home");
+
 export const metadata = createMetadata({
-  title: "Premium Custom Packaging Boxes | ZEEPACK",
+  title: content?.meta.title ?? "Premium Custom Packaging Boxes | ZEEPACK",
   description:
+    content?.meta.description ??
     "Create premium custom packaging boxes with ZEEPACK. Explore luxury boxes, mailers, cartons, tissue paper, labels, and packaging for modern brands.",
   keywords: [
     "premium custom packaging boxes",
@@ -202,13 +207,14 @@ const offerCards = [
 ];
 
 export default function HomePage() {
-  const faqSchema = buildFaqSchema(homeFaqs);
+  const faqs = content?.faq?.items.length ? content.faq.items : homeFaqs;
+  const faqSchema = buildFaqSchema(faqs);
   const organizationSchema = buildOrganizationSchema();
   const websiteSchema = buildWebsiteSchema();
 
   return (
     <>
-      <Hero />
+      <Hero title={content?.meta.h1} description={content?.meta.intro} />
 
       {/* ── Industries served strip ── */}
       <section className="py-14">
@@ -322,6 +328,8 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      {content ? <ContentBody content={content} className="pt-0" /> : null}
 
       {/* ── Configurator Promo ── */}
       <section className="section-space pt-0">
@@ -524,19 +532,26 @@ export default function HomePage() {
           <Reveal>
             <SectionHeading
               eyebrow="FAQs"
-              title="Common Questions About Custom Packaging"
-              description="These are the questions that usually come up first when a brand is comparing formats, refining a launch, or preparing a quote request."
+              title={content?.faq?.heading ?? "Common Questions About Custom Packaging"}
+              description={
+                content
+                  ? undefined
+                  : "These are the questions that usually come up first when a brand is comparing formats, refining a launch, or preparing a quote request."
+              }
             />
           </Reveal>
           <div className="mt-10 max-w-4xl">
-            <FAQAccordion items={homeFaqs} />
+            <FAQAccordion items={faqs} />
           </div>
         </Container>
       </section>
 
       <CTASection
-        title="Build packaging that reflects your brand from the first impression."
-        description="Tell us what you are launching, shipping, or refining. We will help shape a packaging direction that feels premium, practical, and brand-aligned."
+        title={content?.meta.ctaTitle ?? "Build packaging that reflects your brand from the first impression."}
+        description={
+          content?.meta.ctaText ??
+          "Tell us what you are launching, shipping, or refining. We will help shape a packaging direction that feels premium, practical, and brand-aligned."
+        }
         primaryLabel="Get a Custom Quote"
         primaryHref="/quote"
         secondaryLabel="Customize Your Box"

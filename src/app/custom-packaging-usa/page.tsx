@@ -18,10 +18,15 @@ import {
   buildServiceSchema,
   createMetadata,
 } from "@/lib/seo";
+import { RelatedChips, WrittenPage } from "@/components/content/content-sections";
+import { getPageContent } from "@/lib/content/parse";
+
+const content = getPageContent("page", "custom-packaging-usa");
 
 export const metadata = createMetadata({
-  title: "Custom Packaging USA | ZEEPACK",
+  title: content?.meta.title ?? "Custom Packaging USA | ZEEPACK",
   description:
+    content?.meta.description ??
     "ZEEPACK creates premium custom packaging for brands across the United States — rigid boxes, mailer boxes, folding cartons, and specialty packaging shipped nationwide with low minimum orders.",
   path: "/custom-packaging-usa",
   keywords: [
@@ -120,6 +125,28 @@ const serviceSchema = buildServiceSchema({
 });
 
 export default function CustomPackagingUSAPage() {
+  if (content) {
+    return (
+      <>
+        <WrittenPage content={content} image="/images/zee/rigid-lid-box.jpg">
+          <RelatedChips
+            title={content.meta.relatedTitle || "Pick your state for local packaging notes"}
+            items={stateLocations.map((state) => ({ name: state.name, href: `/${state.slug}` }))}
+          />
+        </WrittenPage>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              buildServiceSchema({ name: "Custom Packaging USA", description: content.meta.description, path: "/custom-packaging-usa" }),
+            ),
+          }}
+        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      </>
+    );
+  }
+
   return (
     <>
       <EditorialHero

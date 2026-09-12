@@ -30,7 +30,11 @@ const trustBadges = [
   "Low MOQ available",
 ];
 
-export function Hero() {
+/**
+ * Homepage hero. `title` and `description` come from content/pages/page/home.md
+ * once it exists; until then the original headline renders.
+ */
+export function Hero({ title, description }: { title?: string; description?: string } = {}) {
   return (
     <section className="relative overflow-hidden pb-0 pt-6 sm:pt-10">
       {/* Ambient gradients */}
@@ -54,10 +58,16 @@ export function Hero() {
             className="hero-in-headline mt-6 font-display leading-[0.88] tracking-[-0.05em] text-[var(--color-primary)]"
             style={{ fontSize: "clamp(2.8rem, 6vw, 5rem)", animationDelay: "0.08s" }}
           >
-            <span className="block">Premium</span>
-            <span className="block italic text-[var(--color-gold)]">Packaging</span>
-            <span className="block">That Defines</span>
-            <span className="block">Your Brand.</span>
+            {title ? (
+              <span className="block">{title}</span>
+            ) : (
+              <>
+                <span className="block">Premium</span>
+                <span className="block italic text-[var(--color-gold)]">Packaging</span>
+                <span className="block">That Defines</span>
+                <span className="block">Your Brand.</span>
+              </>
+            )}
           </h1>
 
           {/* Description */}
@@ -65,7 +75,8 @@ export function Hero() {
             className="hero-in mt-7 max-w-[44ch] text-[1.05rem] leading-[1.8] text-[var(--color-muted)]"
             style={{ animationDelay: "0.16s" }}
           >
-            Rigid boxes, mailers, and cartons cut to your exact size and spec — foil, emboss, and soft-touch finishing, low minimums, and a quote back within 24 hours.
+            {description ??
+              "Rigid boxes, mailers, and cartons cut to your exact size and spec — foil, emboss, and soft-touch finishing, low minimums, and a quote back within 24 hours."}
           </p>
 
           {/* CTAs */}
