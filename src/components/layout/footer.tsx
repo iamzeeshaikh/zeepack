@@ -35,9 +35,10 @@ export function Footer() {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/50">
                   Start Your Packaging Brief
                 </p>
-                <h2 className="mt-3 max-w-2xl font-display text-[2rem] leading-[0.94] tracking-[-0.04em] text-white sm:text-[2.6rem] lg:text-[3rem]">
+                {/* A paragraph, not a heading: this banner repeats on every page, and each page's headings are its own. */}
+                <p className="mt-3 max-w-2xl font-display text-[2rem] leading-[0.94] tracking-[-0.04em] text-white sm:text-[2.6rem] lg:text-[3rem]">
                   Build packaging that feels considered, premium, and aligned with the brand you are growing.
-                </h2>
+                </p>
               </div>
 
               <div className="flex shrink-0 flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
