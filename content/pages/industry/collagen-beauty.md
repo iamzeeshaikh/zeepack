@@ -7,7 +7,7 @@ intro: A collagen or beauty-from-within brand sells a health product with a beau
 ctaTitle: Tell us the format and we will size the box around it
 ctaText: Share the tub, pouch or bottle dimensions and your quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Packaging other beauty supplement brands weigh
-formTitle: Get a beauty supplement packaging quote
+formTitle: Describe your tub, bottle or sachet format
 ---
 
 Collagen peptides, biotin blends and beauty capsules sit in an odd spot. They are dietary supplements by category, but beauty products by audience.

@@ -7,7 +7,7 @@ intro: Roasted coffee and loose tea both lose flavor the moment air and light re
 ctaTitle: Tell us the roast, the leaf and how you sell it
 ctaText: Share the bag or box size, the fill weight and your quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Formats other roasters and tea brands compare
-formTitle: Get a coffee and tea packaging quote
+formTitle: Send your bag size and fill weight
 ---
 
 Coffee and tea share a shelf, but they age in different ways. Roasted beans release gas for days after roasting. Dried leaf just wants to stay dry and dark.

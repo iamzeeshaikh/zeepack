@@ -7,7 +7,7 @@ intro: A corporate gift is judged on arrival, before anyone opens it. The box ha
 ctaTitle: Tell us the gift list and how often you send it
 ctaText: Share the items, quantity and any recurring schedule. Most quote requests get a reply within 24 hours.
 relatedTitle: Formats other corporate gifting programs compare
-formTitle: Get a corporate gift packaging quote
+formTitle: Share your gift list and reorder schedule
 ---
 
 Corporate gifting is a recurring habit for most companies, not a one-time purchase. Client appreciation, holiday sends and executive gifts often repeat every quarter or every year.

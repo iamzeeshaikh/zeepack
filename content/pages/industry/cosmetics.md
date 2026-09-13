@@ -7,7 +7,7 @@ intro: A cosmetic box rarely holds the product directly. It wraps a jar, tube or
 ctaTitle: Tell us the container and we will size the box
 ctaText: Share the jar, tube or bottle dimensions and your quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Secondary packaging structures worth a look
-formTitle: Get a cosmetics packaging quote
+formTitle: Send your container dimensions for a quote
 ---
 
 Most cosmetics ship inside two layers. The jar, tube or bottle is the primary container, holding the product itself. The printed box around it is secondary packaging.

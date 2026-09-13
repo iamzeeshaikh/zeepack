@@ -23,7 +23,7 @@ Both events pull in visitors from outside Texas. That means packaging often has 
 
 | Austin Event or Season | What It Creates | Timing Note |
 | --- | --- | --- |
-| South by Southwest (March) | Short-run sampling and swag packaging | Order six to eight weeks ahead |
+| South by Southwest (March) | Short-run sampling and swag packaging | Order well ahead and leave room for a proof |
 | Austin City Limits (October) | Merchandise and gift packaging spikes | Overlaps with early holiday prep |
 | Product launch season (year-round) | Tech hardware unboxing runs | Tied to a funding or release date, not a season |
 | Holiday e-commerce (November-December) | Mailer volume spikes | Competes with festival lead times |
@@ -77,7 +77,7 @@ Austin's calendar looks nothing like a coastal city's storm season or a border c
 
 ### How far ahead should I order packaging for South by Southwest?
 
-Six to eight weeks is a safe window for most short-run festival orders, since March is a busy season across the industry.
+Order well before March and build in time for a proof round. It is a busy season across the industry, so later requests compete for the same production slots.
 
 ### Is it legal to sell hemp-derived CBD packaging from an Austin address?
 

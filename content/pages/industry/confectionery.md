@@ -7,7 +7,7 @@ intro: Chocolate softens in warm rooms. Hard candy chips if it slides. A confect
 ctaTitle: Tell us the treat and how it travels
 ctaText: Share the piece count, size and quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Formats other confectionery brands compare
-formTitle: Get a confectionery packaging quote
+formTitle: Tell us your piece count and box size
 ---
 
 A chocolate bar and a hard candy do not fail the same way. Heat softens chocolate long before it melts outright. Hard candy stays solid but chips at sharp corners if it moves too freely.

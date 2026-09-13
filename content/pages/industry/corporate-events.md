@@ -7,7 +7,7 @@ intro: A conference kit or launch box has one job on one day. Unlike a shelf pro
 ctaTitle: Tell us the event date and the attendee count
 ctaText: Share your item list, quantity and ship dates. Most quote requests get a reply within 24 hours.
 relatedTitle: Formats other event teams compare
-formTitle: Get a corporate event packaging quote
+formTitle: Outline your kit list and attendee count
 ---
 
 A corporate event box is not a shelf product. It exists for one date, one audience and often one message.

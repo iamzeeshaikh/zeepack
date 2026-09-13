@@ -7,7 +7,7 @@ intro: A luxury gift is opened once. The box carries that whole moment, from the
 ctaTitle: Tell us what the gift is and who it is for
 ctaText: Share the items, the quantity and any gifting program details. Most quote requests get a reply within 24 hours.
 relatedTitle: Structures that support a luxury gifting program
-formTitle: Get a luxury gifting quote
+formTitle: Tell us who is on the gifting list
 ---
 
 Most retail boxes exist to survive a shelf. A luxury gift box exists to survive one moment: the recipient lifting the lid.
@@ -105,7 +105,7 @@ Mixing the two within one gifting program is common. A hero item gets the rigid 
 
 That mix keeps a large program on budget without making the gift feel split into tiers. The recipient only sees one box on arrival, opened one layer at a time.
 
-## Luxury gift packaging questions we hear most {faq}
+## Answers for brands planning a gifting program {faq}
 
 ### Can one box design work for several different gift sets?
 

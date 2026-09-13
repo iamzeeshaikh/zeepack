@@ -52,7 +52,7 @@ A case that seals cleanly in a warm shipping room can loosen after a week on an 
 
 Massachusetts has an unusually large student population relative to its size, spread across dozens of colleges and universities. That population moves twice a year, each August and May, and so does the demand tied to it.
 
-Campus bookstores, dorm supply brands and food delivery services tied to student life all see volume spikes around those dates. Ordering packaging six to eight weeks ahead of a move-in date avoids a rush order later.
+Campus bookstores, dorm supply brands and food delivery services tied to student life all see volume spikes around those dates. Ordering well ahead of a move-in date, with room for a proof round, avoids a scramble later.
 
 Worcester carries an especially large share of this pattern, given how many campuses sit inside one mid-size city. The [Worcester packaging notes for a college-heavy market](/custom-boxes-worcester) look at that in more detail.
 
@@ -72,7 +72,7 @@ A small skincare or candle line often starts with a folding carton, then adds a 
 
 Massachusetts runs its own container deposit program for beverage bottles and cans, separate from any packaging a brand designs. That program applies to the beverage container itself, not to the outer carton or shipper around it.
 
-Food packaging sold in the state still has to meet the same federal food-contact standards as anywhere else. A supplement or snack brand shipping into Massachusetts does not face extra state-specific labeling beyond that baseline, as far as we are aware.
+Food packaging sold in the state still has to meet the same federal food-contact standards as anywhere else. Check any state-specific labeling question with your regulatory adviser before the artwork is final.
 
 ## Small runs matter as much as big ones
 
@@ -100,4 +100,4 @@ Yes, starting at $5.00 per piece. Rigid boxes suit boutique and gift retail, wit
 
 ### How far ahead should a campus brand order before August move-in?
 
-Ordering six to eight weeks ahead is a safer window for that rush. It leaves time for a proof round before the peak week arrives.
+Order well before August and leave room for a proof round. The shipping policy estimates 6 to 10 business days from order to delivery.
