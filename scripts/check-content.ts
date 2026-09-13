@@ -86,6 +86,8 @@ const FABRICATION_PATTERNS: Array<[RegExp, string]> = [
   [/\btestimonial/i, "testimonial claim"],
   [/\bcarbon[- ]neutral\b/i, "carbon claim"],
   [/\b(?:compostable|biodegradable)\b/i, "compostability claim (regulated green claim)"],
+  // The same claim in other words: a writer dodging the banned term still makes the claim.
+  [/\bcompost[- ]ready\b|\bbreaks? down (?:through|by|via|in) compost/i, "compostability claim in other words (regulated green claim)"],
   [/\bour (?:factory|warehouse|facility|plant|team) in\b/i, "facility claim"],
 ];
 
