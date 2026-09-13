@@ -104,7 +104,7 @@ A well-matched magnet pair keeps the flap closed through normal handling. For di
 
 Yes. The inner lid is a popular spot for a short note or a pattern. It is printed on a separate liner paper before the box is assembled.
 
-### Is a magnetic closure box recyclable?
+### Do the magnets have to come out before the box is recycled?
 
 The board and paper are recyclable in many curbside programs once the magnets come out. The magnets can be pried free and recycled with metal. Local rules vary, so check your city's program.
 
