@@ -45,18 +45,12 @@ A fully sealed panel, without a window or a vent, limits how much ambient moistu
 
 If your bombs ship somewhere humid, ask about a tighter-sealing structure with minimal gaps at the closure. A loosely tucked flap lets more air move through than a glued or interlocking seam.
 
-Storage conditions on your own end matter too. A stockroom near a sink, a kettle or an un-vented bathroom can shorten how long a boxed bomb stays firm before it ships.
+A few storage habits matter as much as the box itself:
 
-## Sizing around the roundest point, then adding a small margin
-
-Bath bombs are rarely perfect spheres. Most are slightly flattened or dome-shaped, so a single diameter measurement is not quite enough.
-
-1. Measure the widest point of the bomb, across its equator.
-2. Measure the height separately, since domes and spheres differ here.
-3. Add a small, even margin on all sides for a snug cavity fit.
-4. Confirm whether bombs ship loose, wrapped, or bagged before boxing.
-
-Skipping the height measurement is the most common reason a first sample fits sideways but not upright. A bomb pressed to fit width-first often bulges the lid instead of sitting flat.
+- Keep boxed stock away from a sink, kettle or un-vented bathroom
+- Store in a cool, dry room rather than a humid back stockroom
+- Avoid stacking boxes directly against an exterior wall in summer
+- Check stock rotation, so older boxes do not sit for months before sale
 
 ## Presentation choices that still protect the bomb
 
@@ -71,6 +65,17 @@ A window is possible on a bath bomb box. Keep it small and away from any seam, s
 
 Brands selling a bomb next to a bar of soap often want a matching look across both. A [kraft soap box](/products/styles/soap-boxes-kraft-soap-box) in the same finish keeps a shelf display consistent without forcing identical structures.
 
+## Sizing around the roundest point, then adding a small margin
+
+Bath bombs are rarely perfect spheres. Most are slightly flattened or dome-shaped, so a single diameter measurement is not quite enough.
+
+1. Measure the widest point of the bomb, across its equator.
+2. Measure the height separately, since domes and spheres differ here.
+3. Add a small, even margin on all sides for a snug cavity fit.
+4. Confirm whether bombs ship loose, wrapped, or bagged before boxing.
+
+Skipping the height measurement is the most common reason a first sample fits sideways but not upright. A bomb pressed to fit width-first often bulges the lid instead of sitting flat.
+
 ## What drives the price on a bath bomb order
 
 Bath bomb boxes start at $5.00 per piece. A molded cavity insert adds more to the price than a simple divided tray, since it takes more tooling to build.
@@ -79,7 +84,7 @@ Multi-bomb sets cost more per box than single-bomb cartons, but often less per b
 
 Larger orders lower the unit price, since setup work is shared across more boxes. Custom sizing is included at every quantity, and design support carries no separate charge.
 
-## Bath bomb box questions we hear most {faq}
+## What bath bomb sellers ask before their first order {faq}
 
 ### Why does a snug fit matter more than extra padding?
 
