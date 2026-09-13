@@ -54,7 +54,7 @@ A thank you sticker is usually small, so the message has to earn its place in a 
 4. Pick a finish that matches the unboxing moment, not just the logo elsewhere.
 5. Confirm placement so it does not conflict with tissue paper or an insert card.
 
-Personalizing with a customer's name is possible but changes how the sticker is produced, since each piece becomes unique rather than one repeated design.
+Printing a customer's name on each piece is a different job from one repeated design. Ask about it in your quote before you plan around it.
 
 ## Finishes that suit a quiet, personal moment
 
@@ -86,7 +86,7 @@ Brands sometimes use a seal to close the tissue. A thank you sticker then sits o
 
 ## What a small, simple sticker costs to add
 
-Thank you stickers start at $0.75 per piece for a standard shape and a single finish. A personalized version, with a name printed per piece, costs more than one repeated design.
+Thank you stickers start at $0.75 per piece for a standard shape and a single finish. A different name on every piece is a separate job, so it is quoted on its own.
 
 Most brands find the cost small relative to what it adds to the unboxing experience. Ordering it alongside your regular box or mailer order keeps everything on one shipment.
 
@@ -100,7 +100,7 @@ It helps but is not required. Many brands use a simpler palette here than on the
 
 ### Can you print a different name on each sticker?
 
-Yes, for a personalized run. This changes the production process, since each piece is unique, so tell us at the quote stage if you want this.
+Ask at the quote stage. Each piece would be unique, which is a different job from printing one repeated design.
 
 ### Where should it go if I already use tissue paper?
 

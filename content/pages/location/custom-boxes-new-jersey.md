@@ -6,7 +6,7 @@ eyebrow: New Jersey packaging
 intro: New Jersey moves freight for two major cities, fills pharmacy shelves and stocks boardwalk shops all at once. The right box depends on which of those jobs yours is doing.
 ctaTitle: Tell us what ships out of New Jersey and where it lands
 ctaText: Send the product, the quantity and the ship-to state. Quote requests usually get a reply within 24 hours.
-relatedTitle: New Jersey cities with their own packaging notes
+relatedTitle: Four New Jersey cities compared
 ---
 
 New Jersey is small on a map and large in freight volume. Goods bound for two of the country's biggest metro areas often pass through it first.
@@ -101,6 +101,6 @@ Yes. A facts panel, lot code and dosage line all need dedicated space. Send your
 
 Many gift shops use a rigid box or a printed gift box for keepsakes and local food items. Both hold up to repeated handling on a sales floor.
 
-### Is there a minimum order for a small New Jersey brand?
+### What is the lowest quantity a new Jersey Shore shop can order?
 
 Low minimums are available. The exact number depends on the box style and finish, and it is confirmed with your quote.

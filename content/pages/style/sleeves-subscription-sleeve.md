@@ -79,7 +79,7 @@ A short buffer of a few extra days between the sleeve's arrival and the pack dat
 
 ### Can a subscription sleeve include a personalized member name?
 
-That is possible on a smaller program, though it changes the proof process significantly. Most monthly programs use one shared design per cycle instead.
+Ask about it in your quote, since a unique name on each sleeve is a different job from one shared design. Most monthly programs use one shared design per cycle.
 
 ### What happens if the theme changes after the sleeve is already ordered?
 

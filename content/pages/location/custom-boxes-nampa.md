@@ -80,7 +80,7 @@ Nampa's own mix stays closer to farming and manufacturing. [Idaho's statewide pa
 
 A brand that starts as a Canyon County farm operation often grows into a Boise storefront later. It usually ends up needing both a farm-facing case and a retail-facing carton.
 
-## Questions Nampa buyers ask before ordering {faq}
+## What a Canyon County packaging order needs to answer {faq}
 
 ### Can you supply multi-pack carriers for a local craft brewery?
 

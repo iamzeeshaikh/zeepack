@@ -108,7 +108,7 @@ No, it is an optional addition. Tell us if your formula is prone to caking or ha
 
 ### Can I print a lot number and expiration date on every pouch?
 
-Yes. Variable data like lot numbers and expiration dates print alongside the fixed artwork, usually in a dedicated spot near the seal.
+Most brands add the lot number and expiration date at filling, with a coder on their own line. The pouch artwork leaves a clear panel near the seal for that print.
 
 ### What is the minimum order for supplement pouches?
 

@@ -82,22 +82,22 @@ That matters most for a brand testing a new product line before committing to a 
 
 ## Before you place a Massachusetts order {faq}
 
-### Do you have an office or warehouse in Massachusetts?
+### Does the Massachusetts bottle law apply to a shipping case?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Massachusetts address, and shipping within the USA is free.
+No. The state's container deposit program covers the beverage bottle or can itself. The outer carton or corrugated case around it sits outside that program.
 
 ### Can you package products that need to stay cold in transit?
 
 We build the box, not the cold chain. Tell us your insulation or gel pack setup and we can size a case around it, including any ice pack cavity.
 
-### What is the cheapest option for a small Massachusetts food brand?
+### Can a box be sized for an exact vial or bottle count?
 
-Folding cartons and kraft boxes start at $0.75 per piece. Corrugated shippers start at $1.00. Final price depends on size, quantity and print.
+Yes. Send the product dimensions and the count per box, and the dieline can be built around that fit for a supplement or diagnostics line.
 
 ### Do you offer rigid boxes for retail gift sets?
 
 Yes, starting at $5.00 per piece. Rigid boxes suit boutique and gift retail, with custom inserts for multi-item sets.
 
-### How soon can I get pricing for a Massachusetts order?
+### How far ahead should a campus brand order before August move-in?
 
-Most quote requests get a response within 24 hours. Include your product size, quantity and ship-to address to speed it up.
+Ordering six to eight weeks ahead is a safer window for that rush. It leaves time for a proof round before the peak week arrives.

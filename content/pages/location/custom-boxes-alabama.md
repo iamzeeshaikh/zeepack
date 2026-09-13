@@ -19,7 +19,7 @@ Each of those regions ships something different, in a different kind of box.
 
 Mobile is Alabama's only saltwater port, sitting on Mobile Bay where the Gulf of Mexico meets the Alabama River delta. Container ships, bulk carriers and barge traffic all move through it.
 
-An aircraft final-assembly line also sits right in Mobile, building narrow-body jetliners for a major aerospace manufacturer. That plant depends on components arriving on schedule, often from suppliers well outside the state.
+Airbus also runs an aircraft final-assembly line right in Mobile, building narrow-body jetliners for airlines around the world. That plant depends on components arriving on schedule, often from suppliers well outside the state.
 
 Coastal warehousing near Mobile Bay runs hot and humid most of the year, which changes what a shipment can sit in without trouble.
 

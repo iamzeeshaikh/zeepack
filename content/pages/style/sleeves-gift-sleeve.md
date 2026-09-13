@@ -79,7 +79,7 @@ It also matters for storage. A gift program can hold a supply of plain boxes yea
 
 ### Can a gift sleeve carry a different name on every box in one order?
 
-Yes. Personalized runs are possible, though each name usually needs a check against a master list before the batch prints.
+A different name on every sleeve is a separate job from one shared design, so ask about it in your quote. Many gift programs pair one sleeve design with a printed or handwritten tag instead.
 
 ### Does the sleeve need to match the box's color exactly?
 

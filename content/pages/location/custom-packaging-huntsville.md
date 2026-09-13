@@ -69,6 +69,18 @@ The plant's location next to a research and defense corridor is a little unusual
 
 [Corrugated shippers built for daily plant deliveries](/products/corrugated-boxes) hold their shape through repeated loading and unloading, which matters more here than decorative finishing.
 
+## North Alabama summers work against a case, not for it
+
+Huntsville sits inland, away from any coastal breeze, and its summers run hot and humid for months at a time. That combination is hard on both board and adhesive.
+
+| Season in Huntsville | Typical condition | What it does to a case |
+| --- | --- | --- |
+| Summer | Heat and high humidity | Softens fluting, slows glue curing |
+| Winter | Cold, occasional ice | Glue sets slower, board stays brittle |
+| Spring and fall | Mild, drier air | Standard board performs closer to spec |
+
+A case built for a climate-controlled lab may behave differently once it sits in an outdoor storage yard through a Huntsville August. Mentioning storage conditions in a quote request lets the board grade account for that.
+
 ## Huntsville sits apart from the rest of Alabama
 
 Manufacturing and technology dominate Huntsville in a way that looks nothing like Birmingham's banks and hospitals or Montgomery's mix of government and agriculture. [Alabama's other packaging markets](/custom-boxes-alabama) cover those differences directly.
