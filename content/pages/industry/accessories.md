@@ -7,7 +7,7 @@ intro: An accessory is small, often rigid and usually carries a clasp, hinge or 
 ctaTitle: Tell us the accessory and the hardware it carries
 ctaText: Share the piece's dimensions and any metal, clasp or hinge. Quote requests usually get a reply within 24 hours.
 relatedTitle: Formats other accessories brands compare first
-formTitle: Get an accessories packaging quote
+formTitle: Send your accessory measurements and quantity
 ---
 
 Sunglasses, belts, wallets and hats do not behave like one category. A folded belt rolls inside its box. A sunglasses frame cannot fold at all.

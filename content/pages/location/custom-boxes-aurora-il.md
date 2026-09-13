@@ -83,7 +83,7 @@ Fulfillment operations along I-88 often run on tight per-order margins, where a 
 
 ### Is Aurora close enough to Chicago for next-day regional shipping?
 
-Yes, for most regional shipping across the Midwest. That shorter distance can let a business specify a lighter case than one built for cross-country transit.
+For a business moving its own goods around the Midwest, usually yes. That shorter haul can let it specify a lighter case than one built for cross-country transit.
 
 ### Can corrugated boxes handle heavy manufactured parts?
 

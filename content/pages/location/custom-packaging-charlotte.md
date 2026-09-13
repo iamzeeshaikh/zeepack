@@ -91,7 +91,7 @@ A closing gift usually ships in modest quantities, spread out across the year ra
 
 ### Can you guarantee delivery by a fixed event date?
 
-We plan production around your required date once the order is confirmed. Share the date and quantity early, since a complex finish needs more lead time than a simple one.
+No firm date guarantee is offered. The shipping policy estimates 6 to 10 business days from order to delivery, so share the event date and quantity early. Leaving some slack before the event is a sensible habit.
 
 ### Do you have an office in Charlotte?
 

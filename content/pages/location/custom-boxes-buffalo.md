@@ -3,7 +3,7 @@ title: Custom Boxes for Buffalo, NY Businesses | ZEEPACK
 description: Custom corrugated boxes, cartons and food-grade packaging for Buffalo, NY. Sized for cross-border shipping, healthcare and manufacturing. Free US shipping.
 h1: Custom Boxes for Buffalo Manufacturers and Shippers
 eyebrow: Buffalo packaging
-intro: Buffalo sits at the western end of the Thruway, a few miles from the Canadian border. That location shapes what a box needs to do here more than almost anything else.
+intro: Buffalo sits at the western end of the Thruway, a few miles from the Canadian border. Few Western New York buyers realize how much that border changes a packaging brief.
 ctaTitle: Tell us what ships out of Buffalo and where it lands
 ctaText: Share the product, the quantity and whether the order crosses into Canada. Quotes usually come back within 24 hours.
 relatedTitle: Other Western and Central New York markets
@@ -43,13 +43,13 @@ A kit box for a medical device usually holds more than one component. The box an
 
 Manufacturing has run through Buffalo for over a century, and the plants that remain still ship heavy parts. A dense product needs a case chosen for weight, not for size alone.
 
-A small case of steel fittings can outweigh a much larger case of light goods. Matching the board grade to that weight matters more than matching it to the box dimensions.
+A compact case of steel fittings can weigh more than a much bulkier case of light goods sitting right next to it. The board grade should follow that weight, not the outer size.
 
 - Ask for a heavier board grade when the product is dense for its size.
 - Consider double wall corrugated for parts that travel by the pallet.
 - Add dividers when parts can shift, rub or nick each other in transit.
 
-[Corrugated boxes built for weight](/products/corrugated-boxes) come in single and double wall, for cases that need to survive more than a light drop.
+[Corrugated boxes built for weight](/products/corrugated-boxes) span single wall through double wall grades, chosen by how rough the trip ahead actually is.
 
 ## What lake-effect winters do to a loading dock
 
@@ -61,7 +61,7 @@ Cold and damp are hard on a box in two different ways.
 2. Damp air softens the board itself and cuts its stacking strength.
 3. Repeated freeze and thaw on an outdoor dock weakens both faster than either alone.
 
-If cases wait outside before a pickup, mention it in your quote request. It changes which board grade makes sense.
+Note it on your quote request if cases wait outside before a pickup. That detail changes which board grade fits the job.
 
 ## A growing food and beverage scene adds a third need
 
@@ -91,7 +91,7 @@ Often yes. Retail packaging sold in Canada generally needs English and French te
 
 ### Can you build cases for heavy manufactured parts?
 
-Yes. Corrugated shippers come in single and double wall, and the board grade is matched to weight, not just box size. Send the product weight with your quote request.
+Yes. Corrugated shippers range from single wall to double wall, with the grade matched to weight rather than box size. Send the product weight along with your quote request.
 
 ### Do you have a facility in Buffalo?
 
