@@ -7,7 +7,7 @@ intro: A printed photograph bends, scuffs and creases faster than most products 
 ctaTitle: Tell us what you print and we will size the box around it
 ctaText: Share the print, album or frame size and your quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Presentation formats other studios compare
-formTitle: Get a photography packaging quote
+formTitle: Send your print sizes for a quote
 ---
 
 A loose print has one job before it reaches a client: stay flat. Nothing else about the box matters if a corner arrives bent.
