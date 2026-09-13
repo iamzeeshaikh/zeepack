@@ -6,7 +6,7 @@ eyebrow: Atlantic City packaging
 intro: Atlantic City runs on visitors, not local shoppers. Its boardwalk shops and casino resorts both need packaging that works for someone passing through for a weekend.
 ctaTitle: Tell us about your Atlantic City shop and its season
 ctaText: Share the product, the busy months and the quantity you need. Quote requests usually get a reply within 24 hours.
-relatedTitle: More New Jersey packaging pages
+relatedTitle: See the rest of New Jersey
 ---
 
 Atlantic City's economy runs on people who do not live there. Casino resorts, boardwalk shops and beachfront restaurants all sell mostly to visitors passing through.

@@ -106,6 +106,6 @@ It can. Corrugated stored in an unheated warehouse near the water can soften fas
 
 Yes. Send the pallet or container dimensions you are working with. The case can then be sized to use the available freight space efficiently.
 
-### Is there a minimum order for a small Newark business?
+### Does Newark offer low-minimum runs for a small first-time order?
 
 Low minimums are available. The number depends on the box style and finish, and it is confirmed with your quote.
