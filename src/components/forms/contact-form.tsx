@@ -256,7 +256,7 @@ export function ContactForm() {
         className="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--color-primary)] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_34px_rgba(17,17,17,0.18)] transition hover:-translate-y-0.5 hover:bg-[#05070a] disabled:cursor-not-allowed disabled:opacity-70"
       >
         <Send className="size-4" />
-        {isSubmitting ? "Sending..." : "Send Enquiry"}
+        {isSubmitting ? "Sending..." : "Send Inquiry"}
       </button>
     </form>
   );

@@ -7,22 +7,26 @@ import {
   TimerReset,
 } from "lucide-react";
 
+import { ContentBody } from "@/components/content/content-body";
 import { ContactForm } from "@/components/forms/contact-form";
 import {
   EditorialHero,
 } from "@/components/sections/editorial-page-sections";
 import { Container } from "@/components/ui/container";
+import { CTASection } from "@/components/ui/cta-section";
 import { FAQAccordion } from "@/components/ui/faq-accordion";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { contactFaqs } from "@/data/faqs";
 import { contactCards, siteConfig } from "@/data/site";
+import { requirePageContent } from "@/lib/content/parse";
 import { buildFaqSchema, createMetadata } from "@/lib/seo";
 
+const content = requirePageContent("page", "contact");
+
 export const metadata = createMetadata({
-  title: "Contact ZEEPACK | Packaging Enquiries",
-  description:
-    "Contact ZEEPACK to discuss custom packaging sizes, materials, finishes, inserts, launch packaging, and ongoing supply needs.",
+  title: content.meta.title,
+  description: content.meta.description,
   path: "/contact",
   keywords: [
     "contact zeepack",
@@ -34,8 +38,12 @@ export const metadata = createMetadata({
 
 const trustedMarks = ["Beauty Launch Teams", "Retail Packaging Buyers", "Fragrance Brands", "Growing Ecommerce Labels"];
 
+// The page's written questions come first, then the long-standing contact questions.
+const faqItems = [...(content.faq?.items ?? []), ...contactFaqs];
+
 export default function ContactPage() {
-  const faqSchema = buildFaqSchema(contactFaqs);
+  const { meta } = content;
+  const faqSchema = buildFaqSchema(faqItems);
   const contactPageSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
@@ -53,9 +61,9 @@ export default function ContactPage() {
   return (
     <>
       <EditorialHero
-        eyebrow="Contact ZEEPACK"
-        title="Let's Talk About Your Packaging Project"
-        description="Whether you are launching something new or refining an existing product, we are here to help shape the packaging direction with clearer structure, material guidance, and presentation logic. We respond within 24 hours on most working days."
+        eyebrow={meta.eyebrow}
+        title={meta.h1}
+        description={meta.intro}
         image={{
           src: "/images/zee/cosmetic-serum-box.jpg",
           alt: "ZEEPACK contact page premium packaging visual.",
@@ -130,7 +138,7 @@ export default function ContactPage() {
                 <div className="rounded-[22px] border border-[rgba(17,17,17,0.08)] bg-[var(--color-surface)] px-5 py-5">
                   <TimerReset className="size-5 text-[var(--color-gold)]" />
                   <p className="mt-3 text-sm font-semibold text-[var(--color-primary)]">We respond within 24 hours</p>
-                  <p className="mt-2 text-sm leading-6 text-[var(--color-muted)]">Most enquiries receive a first reply within one working day.</p>
+                  <p className="mt-2 text-sm leading-6 text-[var(--color-muted)]">Most inquiries receive a first reply within one working day.</p>
                 </div>
                 <div className="rounded-[22px] border border-[rgba(17,17,17,0.08)] bg-white/86 px-5 py-5">
                   <ShieldCheck className="size-5 text-[var(--color-gold)]" />
@@ -191,6 +199,8 @@ export default function ContactPage() {
         </Container>
       </section>
 
+      <ContentBody content={content} className="pt-0" />
+
       <section className="section-space pt-0">
         <Container>
           <Reveal>
@@ -217,15 +227,24 @@ export default function ContactPage() {
           <Reveal>
             <SectionHeading
               eyebrow="FAQs"
-              title="Common questions before getting in touch."
+              title={content.faq?.heading ?? "Common questions before getting in touch."}
               description="If you are still shaping the project, these answers cover the most common things brands ask before starting the conversation."
             />
           </Reveal>
           <div className="mt-10 max-w-4xl">
-            <FAQAccordion items={contactFaqs} />
+            <FAQAccordion items={faqItems} />
           </div>
         </Container>
       </section>
+
+      <CTASection
+        title={meta.ctaTitle}
+        description={meta.ctaText}
+        primaryLabel="Get a Quote"
+        primaryHref="/quote"
+        secondaryLabel="Customize Your Box"
+        secondaryHref="/customize"
+      />
 
       <script
         type="application/ld+json"

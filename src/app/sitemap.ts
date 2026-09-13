@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.path === "/" ? 1 : priority[route.type],
   }));
 
-  const utility = ["/contact", "/quote", "/customize", "/html-sitemap", ...footerLegalLinks.map((item) => item.href)].map(
+  const utility = ["/html-sitemap", ...footerLegalLinks.map((item) => item.href)].map(
     (path) => ({
       url: `${siteConfig.siteUrl}${path}`,
       lastModified,

@@ -77,7 +77,7 @@ export default function ShippingPolicyPage() {
               <li><strong className="text-[var(--color-ink)]">Australia</strong></li>
             </ul>
             <p className="mt-2">
-              For shipping enquiries to other countries, please contact us directly.
+              For shipping inquiries to other countries, please contact us directly.
             </p>
           </div>
 
@@ -114,7 +114,7 @@ export default function ShippingPolicyPage() {
           <div>
             <h2 className="text-xl font-semibold text-[var(--color-ink)]">Contact</h2>
             <p className="mt-2">
-              For shipping questions or rush order enquiries, reach us at{" "}
+              For shipping questions or rush order inquiries, reach us at{" "}
               <a href="mailto:Info@zeepack.co" className="text-[var(--color-primary)] underline underline-offset-4">
                 Info@zeepack.co
               </a>{" "}

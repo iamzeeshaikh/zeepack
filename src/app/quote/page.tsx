@@ -5,6 +5,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { ContentBody } from "@/components/content/content-body";
 import { QuoteForm } from "@/components/forms/quote-form";
 import {
   EditorialHero,
@@ -18,12 +19,14 @@ import { FAQAccordion } from "@/components/ui/faq-accordion";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { quoteFaqs } from "@/data/faqs";
+import { requirePageContent } from "@/lib/content/parse";
 import { buildFaqSchema, createMetadata } from "@/lib/seo";
 
+const content = requirePageContent("page", "quote");
+
 export const metadata = createMetadata({
-  title: "Get a Packaging Quote | ZEEPACK",
-  description:
-    "Request a premium packaging quote for rigid boxes, mailers, cartons, inserts, paper bags, tissue paper, and other custom packaging formats.",
+  title: content.meta.title,
+  description: content.meta.description,
   path: "/quote",
   keywords: [
     "custom packaging quote",
@@ -33,15 +36,19 @@ export const metadata = createMetadata({
   ],
 });
 
+// The page's written questions come first, then the long-standing quote questions.
+const faqItems = [...(content.faq?.items ?? []), ...quoteFaqs];
+
 export default function QuotePage() {
-  const faqSchema = buildFaqSchema(quoteFaqs);
+  const { meta } = content;
+  const faqSchema = buildFaqSchema(faqItems);
 
   return (
     <>
       <EditorialHero
-        eyebrow="Custom Quote"
-        title="Tell us what you need and let's shape the right packaging direction."
-        description="The strongest quote requests do more than ask for a price. They define the kind of packaging experience your brand needs so structure, materials, and finishing can be evaluated more clearly."
+        eyebrow={meta.eyebrow}
+        title={meta.h1}
+        description={meta.intro}
         image={{
           src: "/images/zee/rigid-lid-box.jpg",
           alt: "Premium packaging quote page visual.",
@@ -105,6 +112,8 @@ export default function QuotePage() {
         ]}
       />
 
+      <ContentBody content={content} className="pt-0" />
+
       <VisualSpotlight
         eyebrow="Quote Perspective"
         title="Tell us the product, quantity, and finish level — we quote the rest."
@@ -141,19 +150,19 @@ export default function QuotePage() {
           <Reveal>
             <SectionHeading
               eyebrow="FAQs"
-              title="Questions that usually come up before submitting a quote."
+              title={content.faq?.heading ?? "Questions that usually come up before submitting a quote."}
               description="These answers help clarify what information matters most and how we use it to shape a better quote conversation."
             />
           </Reveal>
           <div className="mt-10 max-w-4xl">
-            <FAQAccordion items={quoteFaqs} />
+            <FAQAccordion items={faqItems} />
           </div>
         </Container>
       </section>
 
       <CTASection
-        title="Start the quote with the details that matter most."
-        description="Once the product, structure, quantity, and presentation goals are clearer, the packaging conversation becomes much more useful."
+        title={meta.ctaTitle}
+        description={meta.ctaText}
         primaryLabel="Submit Your Brief"
         primaryHref="/quote"
         secondaryLabel="Customize Your Box"
