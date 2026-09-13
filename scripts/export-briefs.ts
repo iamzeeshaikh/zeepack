@@ -15,7 +15,6 @@ import { blogPosts } from "@/data/blog-posts";
 import { categories, getCategoryBySlug } from "@/data/categories";
 import { industries } from "@/data/industries";
 import { industryPageContent } from "@/data/industry-page-content";
-import { localContentBySlug } from "@/data/local-content";
 import { allLocations } from "@/data/locations";
 import { getUnitPrice } from "@/data/pricing";
 import { getCategoryForStyle, getProductStylesByCategory, productStyles } from "@/data/product-styles";
@@ -144,7 +143,6 @@ for (const location of allLocations) {
     citiesInState: (location.type === "state" ? location.topCities : state?.topCities ?? [])
       .filter((city) => city.slug !== location.slug)
       .map((city) => ({ name: city.name, path: `/${city.slug}` })),
-    existingLocalNotes: localContentBySlug[location.slug] ?? null,
     gscQueries: topQueries(pagePath),
     suggestedLinks: described([
       ...location.products.map(categoryPath),

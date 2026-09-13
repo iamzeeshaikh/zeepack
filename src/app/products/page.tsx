@@ -1,23 +1,21 @@
-import { categories } from "@/data/categories";
-import { createMetadata } from "@/lib/seo";
-import { getPageContent } from "@/lib/content/parse";
 import { ContentBody } from "@/components/content/content-body";
 import { ContentFaq, ContentFaqSchema } from "@/components/content/content-sections";
+import { PageLeadForm } from "@/components/forms/page-lead-form";
 import { EditorialHero } from "@/components/sections/editorial-page-sections";
 import { ProductsExplorer } from "@/components/sections/products-explorer";
-import { CTASection } from "@/components/ui/cta-section";
-import { PageLeadForm } from "@/components/forms/page-lead-form";
 import { Container } from "@/components/ui/container";
+import { CTASection } from "@/components/ui/cta-section";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { categories } from "@/data/categories";
+import { requirePageContent } from "@/lib/content/parse";
+import { createMetadata } from "@/lib/seo";
 
-const content = getPageContent("page", "products");
+const content = requirePageContent("page", "products");
 
 export const metadata = createMetadata({
-  title: content?.meta.title ?? "Packaging Products & Formats | ZEEPACK",
-  description:
-    content?.meta.description ??
-    "Explore premium packaging formats from ZEEPACK including rigid boxes, mailers, cartons, cosmetic packaging, perfume boxes, jewelry boxes, tissue paper, sleeves, inserts, and paper bags.",
+  title: content.meta.title,
+  description: content.meta.description,
   path: "/products",
   keywords: [
     "premium packaging products",
@@ -32,17 +30,13 @@ export default function ProductsPage() {
   return (
     <>
       <EditorialHero
-        eyebrow={content?.meta.eyebrow ?? "Product Collection"}
-        title={content?.meta.h1 ?? "Every Format, From Rigid Boxes to Tissue Paper"}
-        description={
-          content?.meta.intro ??
-          "Boxes, supporting layers, and sustainable stocks — each category lists its sizes, materials, finishes, and starting price, so you can compare formats before you ask for a quote."
-        }
+        eyebrow={content.meta.eyebrow}
+        title={content.meta.h1}
+        description={content.meta.intro}
         image={{
           src: "/images/zee/product-rigid-box.jpg",
           alt: "Premium packaging collection by ZEEPACK.",
         }}
-        highlights={content ? [] : ["Boxes", "Accessories", "Sustainable options", "Low minimums"]}
       />
 
       <section className="section-space">
@@ -60,28 +54,25 @@ export default function ProductsPage() {
         </Container>
       </section>
 
-      {content ? <ContentBody content={content} className="pt-0" /> : null}
+      <ContentBody content={content} className="pt-0" />
 
       <PageLeadForm
         title="Get a Custom Packaging Quote"
         description="Tell us your product, quantity, and finish direction — we'll respond within 24 hours with options and pricing."
       />
 
-      {content ? <ContentFaq content={content} /> : null}
+      <ContentFaq content={content} />
 
       <CTASection
-        title={content?.meta.ctaTitle ?? "Need help choosing the right packaging format?"}
-        description={
-          content?.meta.ctaText ??
-          "If you are deciding between rigid boxes, cartons, mailers, or supporting layers, we can help shape the most suitable route before production details are finalized."
-        }
+        title={content.meta.ctaTitle}
+        description={content.meta.ctaText}
         primaryLabel="Get a Quote"
         primaryHref="/quote"
         secondaryLabel="Customize Your Box"
         secondaryHref="/customize"
       />
 
-      {content ? <ContentFaqSchema content={content} /> : null}
+      <ContentFaqSchema content={content} />
     </>
   );
 }

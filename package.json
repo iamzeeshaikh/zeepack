@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/check-content.ts",
+    "prebuild": "tsx scripts/check-content.ts --strict",
     "build": "next build",
     "content:check": "tsx scripts/check-content.ts",
     "content:briefs": "tsx scripts/export-briefs.ts",

@@ -220,6 +220,13 @@ export function getPageContent(type: string, slug: string): PageContent | null {
   return content;
 }
 
+/** For pages that cannot render without their copy: a missing file fails the build. */
+export function requirePageContent(type: string, slug: string): PageContent {
+  const content = getPageContent(type, slug);
+  if (!content) throw new Error(`content/pages/${type}/${slug}.md is missing`);
+  return content;
+}
+
 /** Header field that the page cannot render without. */
 export function requireMeta(content: PageContent, key: string): string {
   const value = content.meta[key];

@@ -6,7 +6,7 @@ eyebrow: Supplement pouch
 intro: A supplement label carries more required text than almost any other packaged product. This pouch starts from that constraint, then adds the moisture control capsules and powders both need.
 ctaTitle: Send your facts panel draft and we will size the bag around it
 ctaText: Share the product form, fill count and label draft. Most quote requests get a reply within 24 hours.
-relatedTitle: Formats worth pairing with a supplement line
+relatedTitle: Other pouches a supplement shelf tends to carry
 ---
 
 A vitamin bottle earns its shelf space partly through its label. A pouch has to do the same job with less structure to work with.

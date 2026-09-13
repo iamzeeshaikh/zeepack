@@ -1,23 +1,21 @@
-import { industries } from "@/data/industries";
-import { createMetadata } from "@/lib/seo";
-import { getPageContent } from "@/lib/content/parse";
 import { ContentBody } from "@/components/content/content-body";
 import { ContentFaq, ContentFaqSchema } from "@/components/content/content-sections";
-import { EditorialHero } from "@/components/sections/editorial-page-sections";
-import { CTASection } from "@/components/ui/cta-section";
 import { PageLeadForm } from "@/components/forms/page-lead-form";
+import { EditorialHero } from "@/components/sections/editorial-page-sections";
 import { Container } from "@/components/ui/container";
+import { CTASection } from "@/components/ui/cta-section";
 import { IndustryCard } from "@/components/ui/industry-card";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { industries } from "@/data/industries";
+import { requirePageContent } from "@/lib/content/parse";
+import { createMetadata } from "@/lib/seo";
 
-const content = getPageContent("page", "industries");
+const content = requirePageContent("page", "industries");
 
 export const metadata = createMetadata({
-  title: content?.meta.title ?? "Packaging by Industry | ZEEPACK",
-  description:
-    content?.meta.description ??
-    "See how ZEEPACK approaches premium packaging for cosmetics, candles, fashion, jewelry, food, and e-commerce brands.",
+  title: content.meta.title,
+  description: content.meta.description,
   path: "/industries",
   keywords: [
     "cosmetic packaging",
@@ -32,17 +30,13 @@ export default function IndustriesPage() {
   return (
     <>
       <EditorialHero
-        eyebrow={content?.meta.eyebrow ?? "Industries"}
-        title={content?.meta.h1 ?? "Packaging That Fits How Your Category Sells"}
-        description={
-          content?.meta.intro ??
-          "A candle jar ships differently than a serum bottle. Each industry page covers the formats, board choices, and finishes that hold up for that shelf, that courier journey, and that customer."
-        }
+        eyebrow={content.meta.eyebrow}
+        title={content.meta.h1}
+        description={content.meta.intro}
         image={{
           src: "/images/zee/cosmetic-serum-box.jpg",
           alt: "Industry-focused premium packaging by ZEEPACK.",
         }}
-        highlights={content ? [] : ["Cosmetics", "Candles", "Jewelry", "E-commerce"]}
       />
 
       <section className="section-space">
@@ -69,28 +63,25 @@ export default function IndustriesPage() {
         </Container>
       </section>
 
-      {content ? <ContentBody content={content} className="pt-0" /> : null}
+      <ContentBody content={content} className="pt-0" />
 
       <PageLeadForm
         title="Get a Quote for Your Industry"
         description="Tell us your product category, quantity, and packaging goals — we'll respond within 24 hours."
       />
 
-      {content ? <ContentFaq content={content} /> : null}
+      <ContentFaq content={content} />
 
       <CTASection
-        title={content?.meta.ctaTitle ?? "Need packaging designed around your exact industry context?"}
-        description={
-          content?.meta.ctaText ??
-          "If the product category, launch channel, or retail environment is shaping the packaging decision, we can help narrow the right route."
-        }
+        title={content.meta.ctaTitle}
+        description={content.meta.ctaText}
         primaryLabel="Start a Quote"
         primaryHref="/quote"
         secondaryLabel="Customize Your Box"
         secondaryHref="/customize"
       />
 
-      {content ? <ContentFaqSchema content={content} /> : null}
+      <ContentFaqSchema content={content} />
     </>
   );
 }

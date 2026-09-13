@@ -1,5 +1,3 @@
-import { hasEnoughLocalContent } from "./local-content";
-
 export type LocationType = "state" | "city";
 
 export interface LocationData {
@@ -1942,58 +1940,6 @@ function buildLocations(): LocationData[] {
   return result;
 }
 
-
-/**
- * Cities that stay in the index.
- *
- * A city page earns its place by carrying real local detail (see
- * src/data/local-content.ts) — not by existing. Without that, every city page
- * is the same template with a name swapped in, which is thin however the
- * sentences are arranged.
- *
- * Write the content, and the page indexes itself: this rule, the sitemap and
- * the on-page local section all read from the same source.
- *
- * The 25 metros below are grandfathered in while their content is written.
- * Once a city has its own entry in local-content.ts it no longer needs to be
- * listed here, and this set can shrink to nothing.
- */
-const GRANDFATHERED_CITY_SLUGS = new Set([
-  "custom-packaging-new-york-city",
-  "custom-packaging-los-angeles",
-  "custom-packaging-chicago",
-  "custom-packaging-houston",
-  "custom-packaging-phoenix",
-  "custom-packaging-philadelphia",
-  "custom-boxes-san-antonio",
-  "custom-packaging-san-diego",
-  "custom-boxes-dallas",
-  "custom-packaging-austin",
-  "custom-packaging-san-jose",
-  "custom-boxes-jacksonville",
-  "custom-packaging-fort-worth",
-  "custom-packaging-columbus",
-  "custom-packaging-charlotte",
-  "custom-boxes-san-francisco",
-  "custom-packaging-indianapolis",
-  "custom-packaging-seattle",
-  "custom-packaging-denver",
-  "custom-packaging-boston",
-  "custom-packaging-nashville",
-  "custom-packaging-atlanta",
-  "custom-packaging-miami",
-  "custom-packaging-las-vegas",
-  "custom-packaging-portland",
-]);
-
-/** State pages are one-per-state and far more distinct, so they all stay indexed. */
-export function isIndexableLocation(location: LocationData): boolean {
-  if (location.type === "state") return true;
-  return (
-    hasEnoughLocalContent(location.slug) || GRANDFATHERED_CITY_SLUGS.has(location.slug)
-  );
-}
-
 export const allLocations: LocationData[] = buildLocations();
 
 export const locationsBySlug: Record<string, LocationData> = Object.fromEntries(
@@ -2005,8 +1951,3 @@ export function getLocationBySlug(slug: string): LocationData | undefined {
 }
 
 export const locationSlugs: string[] = allLocations.map((loc) => loc.slug);
-
-/** Only these belong in the sitemap — a sitemap should list indexable URLs. */
-export const indexableLocationSlugs: string[] = allLocations
-  .filter(isIndexableLocation)
-  .map((loc) => loc.slug);
