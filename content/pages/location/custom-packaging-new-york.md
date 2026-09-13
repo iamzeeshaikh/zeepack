@@ -50,11 +50,11 @@ Government and healthcare buyers around Albany tend to order cartons in steady, 
 
 Buffalo, Rochester and Syracuse all sit close enough to Lake Erie or Lake Ontario to get lake-effect snow most winters. Cold, damp loading docks are normal from November through March.
 
-Cold air slows adhesive from setting fully. A carton assembled and loaded on a frozen dock can flex more than the same carton assembled in a heated warehouse.
+A carton glued and loaded in freezing weather can flex more than the same carton built in a warm space. Low temperatures keep the glue from curing fully.
 
-- Mention an unheated dock or trailer when you request a quote.
-- Ask about board caliper if cases sit outdoors before a pickup.
-- Expect corrugated to lose some stacking strength in a humid spring thaw.
+- Note it up front if a case will spend time on an outdoor trailer.
+- Ask about caliper for board that has to hold shape in the cold.
+- Watch for lost stacking strength once a humid spring thaw sets in.
 
 ## What a New York order needs before it starts
 
@@ -63,7 +63,7 @@ A quote moves fastest when the basics arrive together. Whether the ship-to is a 
 1. The product's size, weight and any fragile points.
 2. The quantity needed for this run.
 3. The ship-to address, since a Manhattan walk-up and a suburban dock load differently.
-4. A structure preference, or a request to [build a quote in the online configurator](/customize).
+4. A structure preference, or you can [price the job in the configurator](/customize) directly.
 5. Any print or finish already chosen for the artwork.
 
 Orders placed before 2:00 PM Central Time begin processing the same day.

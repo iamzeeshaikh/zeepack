@@ -78,7 +78,7 @@ None of this changes what a box needs to do. It just moves the ordering calendar
 
 Brands shipping to other Texas cities too can check the [statewide overview of Texas packaging](/custom-packaging-texas). Climate and freight patterns shift fast once you move a few hundred miles inland.
 
-## What Houston buyers ask about custom packaging {faq}
+## Common questions from Houston packaging buyers {faq}
 
 ### Does humidity really affect boxes stored inland from the coast?
 

@@ -31,6 +31,18 @@ That changes what a buyer needs from a box supplier. Consistency across repeat o
 
 A [protective branded product box](/products/styles/product-boxes-protective-branded-box) suits many of these smaller, recurring shipments. It keeps a consistent look across every order, which matters for a supplier shipping the same item on a schedule.
 
+## Freeze-thaw winters near the three rivers
+
+Fort Wayne sits far enough north to see hard winter freezes, followed by a spring thaw near its rivers. That swing between cold and damp affects stored packaging more than most buyers expect.
+
+A few seasonal factors are worth planning around before a shipment sits in storage.
+
+- Cold slows adhesive from setting fully in an unheated warehouse or trailer.
+- Spring thaw raises humidity near the rivers, which can soften board left in storage.
+- Road salt and slush on winter loading docks can stain uncoated kraft cases.
+
+Mentioning storage conditions in a quote request lets the board caliper account for them upfront. It is a small detail that saves a reprint later.
+
 ## What a Fort Wayne manufacturer should know about board grades
 
 Choosing the right board grade before a first order saves a round of sample testing later. This table lines up common Fort Wayne freight against a starting point.
@@ -43,18 +55,6 @@ Choosing the right board grade before a first order saves a round of sample test
 | Medical supplies and devices | Light to moderate | Protective product box |
 
 These are starting points, not fixed rules. The final board grade also depends on how the case travels, whether by pallet, parcel or hand delivery to a nearby customer.
-
-## Freeze-thaw winters near the three rivers
-
-Fort Wayne sits far enough north to see hard winter freezes, followed by a spring thaw near its rivers. That swing between cold and damp affects stored packaging more than most buyers expect.
-
-A few seasonal factors are worth planning around before a shipment sits in storage.
-
-- Cold slows adhesive from setting fully in an unheated warehouse or trailer.
-- Spring thaw raises humidity near the rivers, which can soften board left in storage.
-- Road salt and slush on winter loading docks can stain uncoated kraft cases.
-
-Mentioning storage conditions in a quote request lets the board caliper account for them upfront. It is a small detail that saves a reprint later.
 
 ## Retailers along the city's commercial corridors
 
@@ -81,6 +81,8 @@ A few extra details help a first quote come back accurate. Work through this ord
 3. Decide whether the box needs to be food-grade rated.
 4. Confirm the ship-to location, since local delivery and long-haul freight have different needs.
 5. Flag any branding requirements for retail-facing boxes.
+
+Sharing these details upfront usually means the first sample is the last one needed.
 
 ## Fort Wayne's place in Indiana's wider packaging picture
 

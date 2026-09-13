@@ -21,7 +21,7 @@ Buyers across the state now expect a certain weight and finish from anything mar
 
 - A rigid box signals a premium product before the lid is even lifted.
 - A fitted insert cradles a bottle's neck and base, not just the body.
-- A finish like foil stamping or soft-touch lamination adds to that first impression.
+- Foil stamping or a soft-touch coating can lift that impression even further.
 
 [Rigid presentation boxes](/products/rigid-boxes) suit bourbon, wine and other bottled products that depend on a strong unboxing moment.
 
@@ -29,7 +29,7 @@ Buyers across the state now expect a certain weight and finish from anything mar
 
 Glass is heavy, awkwardly shaped and expensive to replace once it breaks. Packaging a bottle is mostly a structural problem, even when the finished box looks decorative.
 
-A cradle that supports both the neck and the base of a bottle survives a drop far better than one that only holds the body. That detail matters more for a heavy bottle than any finish choice does.
+A cradle that supports both the neck and the base of a bottle survives a drop far better than one that only holds the body. Getting this right counts for more on a heavy bottle than any finish decision does.
 
 Distillers and other bottled-goods brands should settle on the insert before finalizing the outer box. The insert decides the internal dimensions, and the box is built around it. Changing the insert late in the process usually means resizing the whole structure.
 
@@ -41,32 +41,32 @@ A [custom gift box](/products/gift-boxes) suits keepsakes, apparel and specialty
 
 ## What drives packaging demand across Kentucky's economy
 
-Kentucky's industries do not all want the same thing from a box. This table lines up the state's major sectors against what usually drives their packaging choice.
+Kentucky's industries pull toward different packaging priorities entirely. The table below breaks down each sector and what typically steers its box choice.
 
 | Kentucky sector | What shapes the packaging choice | Common format |
 | --- | --- | --- |
-| Bourbon and spirits | Bottle protection and gift presentation | Rigid box with fitted insert |
+| Bourbon and spirits | Bottle protection and gift presentation | Rigid bottle box with cradle |
 | Equine and racing | Seasonal, event-driven gifting | Rigid or specialty gift box |
 | Manufacturing | Case weight and durability | Corrugated shipper |
 | Food producers | Shelf appeal and food safety | Folding carton |
 
-A single Kentucky company can span more than one row. A distillery gift shop, for example, may need both a bottle box and a lighter carton for apparel or food items. Planning both at once keeps the branding consistent across the product line.
+One Kentucky business can easily fall into more than one of these rows. A distillery gift shop might need a bottle box for spirits and a lighter carton for apparel or snacks. Ordering both together keeps the branding matched across the line.
 
 ## Manufacturing's growing share of the state economy
 
 Kentucky's manufacturing base has grown well beyond its traditional industries, adding automotive and other production lines across the state. That growth brings a different packaging need than bourbon or gifting does.
 
-Manufactured parts are often dense for their size, which means the board grade should be set by weight rather than by the size of the case. [Corrugated shippers built for heavy parts](/products/corrugated-boxes) come in single and double wall.
+Manufactured parts are often dense for their size, which means the board grade should be set by weight rather than by the size of the case. [Corrugated shippers built for heavy parts](/products/corrugated-boxes) are available in single-wall and double-wall grades.
 
 ## Food producers and Kentucky's shelf-stable goods
 
 Kentucky's food producers range from specialty sauces to baked goods, many sold alongside bourbon-adjacent gift items in the same stores. A folding carton usually suits these shelf-stable products well.
 
-[Printed folding cartons](/products/folding-cartons) start at $0.75 per piece and print in full color on smooth paperboard, which works for most dry or packaged foods.
+[Printed folding cartons](/products/folding-cartons) price from $0.75 each and print in full color on smooth paperboard, a good match for most dry or packaged foods.
 
 ## Preparing a Kentucky quote request
 
-A short list of details keeps a first sample close to the final box. Send these along with a quote request.
+A handful of details will keep the first sample close to the final box. Include these when requesting a quote.
 
 1. Note whether the product is a bottle, a solid item or a food product.
 2. Decide on the insert before the outer box size, since the insert sets the internal dimensions.
@@ -96,11 +96,11 @@ Bowling Green's economy centers on automotive manufacturing rather than bourbon 
 
 ### What box suits a bourbon or wine bottle?
 
-A rigid box with a fitted insert works best. The insert should support both the neck and the base of the bottle.
+A rigid box built around a fitted cradle works best. The cradle should support both the neck and the base of the bottle.
 
 ### Can you time an order around Derby season or another event?
 
-Yes. Share the event date with your quote request. Handling takes 3 to 5 business days and transit another 3 to 5, so order early.
+Yes. Include the event date when you request a quote. Handling takes 3 to 5 business days and transit another 3 to 5, so order early.
 
 ### Do you make boxes for Kentucky food producers?
 
@@ -108,7 +108,7 @@ Yes. Folding cartons and food-grade boxes suit most shelf-stable Kentucky food p
 
 ### What board suits heavy manufactured parts?
 
-Corrugated shippers specified by case weight usually work best. Double-wall board suits denser parts.
+Corrugated shippers sized by case weight typically work best. A double-wall grade suits the denser items.
 
 ### Is there a minimum order for a small Kentucky distillery or gift shop?
 

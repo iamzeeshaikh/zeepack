@@ -52,7 +52,7 @@ Oklahoma sits within Tornado Alley, and severe spring weather is a normal planni
 
 None of this is unique to packaging. It is simply part of doing business in a state where severe weather arrives on a predictable seasonal schedule.
 
-Businesses that plan storage and shipping around that schedule tend to see fewer disruptions than those that treat each storm as a surprise.
+Businesses that plan storage and outbound shipping around that seasonal schedule tend to see fewer disruptions than those that treat each spring storm as a surprise.
 
 ## Wheat harvest sets its own calendar
 
@@ -69,7 +69,7 @@ Oklahoma's wheat harvest typically runs through early summer, and it drives a sh
 
 Away from energy sites and farm operations, most Oklahoma manufacturers order fairly standard packaging. [Corrugated boxes sized for parts and equipment](/products/corrugated-boxes) cover most industrial shipping needs across the state.
 
-Interstates 35, 40 and 44 all pass through central Oklahoma, which keeps freight moving efficiently between the state's major cities and beyond. A manufacturer near that junction can reach several regional markets without a long haul.
+Interstates 35, 40 and 44 all pass through central Oklahoma. That keeps freight moving between the state's major cities and beyond. A manufacturer near that junction can reach several regional markets without a long haul.
 
 ## Retail and consumer brands in Oklahoma's cities
 

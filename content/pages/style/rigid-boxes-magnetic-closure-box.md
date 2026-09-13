@@ -3,7 +3,7 @@ title: Magnetic Closure Rigid Boxes, Custom Sized | ZEEPACK
 description: Custom magnetic closure rigid boxes with hidden magnets, a hinged lid and a fitted tray. Sized to your product, from $5.00 per piece.
 h1: Magnetic Closure Boxes That Shut With a Quiet Click
 eyebrow: Rigid box style
-intro: A magnetic closure box is a rigid box with a hinged flap lid. Two thin magnets hide under the wrap and pull the lid shut. It is the box people keep after the product is gone.
+intro: Picture a rigid box whose lid folds over like a book cover and snaps shut on two hidden magnets. That quiet click is why people keep it after the product is gone.
 ctaTitle: Send us the product and we will size the magnet flap around it
 ctaText: Share the item's dimensions, weight and quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Other rigid structures to weigh before you decide
@@ -43,7 +43,7 @@ The hinge is a strip of the same wrap paper running along the back. It is the pa
 
 ## Where a magnetic lid earns its extra cost
 
-A magnetic closure box costs more than a plain lid and base. The magnet pockets and the hinge add hand work. That cost pays back when the box is part of the product.
+Expect to pay more here than for a plain lid and base. Cutting the magnet pockets and wrapping the hinge both add hand work. The premium pays back when the box becomes part of the product.
 
 A beauty launch box often sits open on a counter or in a photo. The hinge keeps the lid attached, so it never gets set down on a wet sink or lost in a drawer.
 
@@ -63,9 +63,9 @@ If you want the product to slide out rather than lift out, a drawer box gives th
 
 ## Specifying one without a second round of samples
 
-Most sample changes come from missing details at the start. Work through this list before you ask for a quote.
+Most second samples trace back to one missing measurement. These six checks catch it early.
 
-1. Measure the product at its widest points, including any cap, clasp or pump.
+1. Find the product's widest dimension, counting any cap, clasp or pump.
 2. Decide how it should sit: lying flat, standing in a cavity or nested in a set.
 3. Choose the insert before the box size, because the insert adds depth.
 4. Pick the wrap paper and the finish together, since they behave differently at the hinge.
@@ -78,13 +78,13 @@ The hinge flexes every time the box opens. Some finishes handle that better than
 
 Foil stamping looks sharp on the lid face. Keep it clear of the hinge crease, where repeated bending can crack it. Embossing reads best in the middle of the lid, because the flap is too narrow for deep relief.
 
-Soft-touch lamination gives the wrap a velvet feel. It can show scuffs on very dark colors, so a mid-tone wrap is safer for boxes that get handled often.
+A soft-touch laminate makes the wrap feel like suede. On very dark colors it can show scuffs, so a mid-tone wrap suits boxes that get handled often.
 
-Spot UV adds a gloss accent on a matte wrap and works well for a logo on the flap. The [full range of luxury rigid boxes](/products/rigid-boxes) uses the same wrap papers and finishes.
+A spot UV logo on the flap catches light against a matte wrap. Every style in our [luxury rigid box collection](/products/rigid-boxes) shares these wrap papers and finishes.
 
 ## What the $5.00 starting price covers
 
-Magnetic closure boxes start at $5.00 per piece. The final price moves with size, quantity, wrap paper, insert and finish. Larger runs lower the unit price, because setup is shared across more boxes.
+Pricing for this style begins at $5.00 a piece. Size, quantity, wrap paper, insert and finish then move the number. Larger runs lower the unit price, because setup is shared across more boxes.
 
 A second finish, a printed inner lid or a foam insert each add to the price. So does a very large or very deep box, because it needs more board and more wrap.
 
