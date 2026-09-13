@@ -1,6 +1,6 @@
 ---
 title: Coffee Bags in Plant-Based Film | ZEEPACK
-description: Custom coffee bags made with plant-based PLA film for roasters moving away from standard plastic barrier layers. Sized to your roast, from $0.75 per piece.
+description: Custom coffee bags made with a plant-based film for roasters moving away from standard plastic barrier layers. Sized to your roast, from $0.75 per piece.
 h1: A Coffee Bag Built From Plant-Based Film
 eyebrow: Coffee bag style
 intro: Some roasters want their bag's end of life to match their sourcing values. This bag swaps the standard plastic barrier layer for a plant-based film instead.
@@ -11,11 +11,11 @@ relatedTitle: More coffee bag styles to weigh against film
 
 Most coffee bags rely on a multi-layer plastic film to block oxygen and moisture. It works well, but it is not the only option now.
 
-A plant-based film, built from PLA rather than standard petroleum plastic, can do the same barrier job in many of the same bag styles.
+A plant-based film, such as one made from PLA, can do the same barrier job in many of the same bag styles.
 
 ## What Changes When the Film Is Plant-Based
 
-| Property | Standard barrier film | Plant-based PLA film |
+| Property | Standard barrier film | Plant-based film |
 | --- | --- | --- |
 | Source material | Petroleum-based layers | Plant-derived base layer |
 | Oxygen and moisture barrier | Strong, well established | Adequate for most roast timelines |
@@ -23,9 +23,9 @@ A plant-based film, built from PLA rather than standard petroleum plastic, can d
 | Print and seal process | Standard bag maker settings | May need adjusted seal temperature |
 | Feel and look | Many finish options | Slightly different hand feel on some stocks |
 
-The barrier performance gap has narrowed as PLA film has improved. It still runs a step behind the best standard films on very long shelf timelines. The [sustainable packaging materials](/sustainability) page covers this trade-off across the wider product line.
+The barrier performance gap has narrowed as plant-based film has improved. It still runs a step behind the best standard films on very long shelf timelines. The [sustainable packaging materials](/sustainability) page covers this trade-off across the wider product line.
 
-Seal settings differ between the two films as well. A bag maker tuned for standard plastic film often needs a cooler, slower seal cycle for PLA. A first-run check on your own equipment, or ours, is worth the time.
+Seal settings differ between the two films as well. A bag maker tuned for standard plastic film often needs a cooler, slower seal cycle for plant-based film. A first-run check on your own equipment, or ours, is worth the time.
 
 ## Where the Film Goes at the End of Its Use
 

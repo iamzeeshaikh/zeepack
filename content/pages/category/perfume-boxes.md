@@ -119,7 +119,7 @@ Larger quantities lower the per-piece cost, since setup work is spread across mo
 
 A second finish or a printed inner lid each add a little to the piece price. So does a deeper insert cavity, since it uses more foam or paperboard per box.
 
-## Perfume box questions buyers ask before ordering {faq}
+## Sorting out common perfume packaging questions {faq}
 
 ### What is the difference between a perfume box and a cosmetic box?
 
