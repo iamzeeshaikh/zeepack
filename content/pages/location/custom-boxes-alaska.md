@@ -80,7 +80,7 @@ Anchorage handles more freight than any other Alaska city, since it hosts the st
 
 Most goods entering or leaving the state pass through Anchorage at some point. That holds true even when the final destination sits hundreds of miles away.
 
-## Alaska shipping and packaging questions {faq}
+## How Alaska shippers plan their packaging orders {faq}
 
 ### Does shipping to Alaska cost more or take longer than other states?
 
