@@ -6,7 +6,7 @@ eyebrow: Indiana packaging
 intro: Indiana sits where four interstates meet, and its factories make everything from diesel engines to recreational vehicles. That mix means no single box style fits the whole state.
 ctaTitle: Tell us what moves through your Indiana facility
 ctaText: Share the product, the quantity and where it ships next. Quotes usually come back within 24 hours.
-relatedTitle: Indiana cities with their own packaging notes
+relatedTitle: A closer look at three Indiana cities
 ---
 
 Indiana calls itself the Crossroads of America, and the nickname holds up on a map.

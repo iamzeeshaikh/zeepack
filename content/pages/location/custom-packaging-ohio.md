@@ -6,7 +6,7 @@ eyebrow: Ohio packaging
 intro: Ohio builds car parts, fills store shelves and moves freight in every direction. Each of those trades needs a different box. This page sorts out which one fits your product.
 ctaTitle: Tell us what your Ohio product is and where it goes next
 ctaText: Share the item, the quantity and the ship-to address. Quotes usually come back within 24 hours, and shipping in the USA is free.
-relatedTitle: Ohio cities with their own packaging notes
+relatedTitle: Packaging notes for Columbus, Cleveland, Cincinnati and Toledo
 ---
 
 Ohio is not one packaging market. It is at least three.
@@ -15,7 +15,7 @@ Heavy manufacturing needs corrugated that survives a pallet. Consumer brands nee
 
 ## Three Ohio economies, three kinds of box
 
-The fastest way to narrow a box is to start with who buys it. This table matches common Ohio buyers with the structure that usually fits.
+Start with who buys the box, not with the box itself. The table pairs common Ohio buyers with the structure most of them end up choosing.
 
 | Ohio buyer | Typical product | Box that usually fits |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ The fastest way to narrow a box is to start with who buys it. This table matches
 
 Many Ohio companies buy two or three of these at once. A food maker may need a retail carton and a shipping case. It pays to size them together, so the carton fits the case with no dead space.
 
-Gift shops and grocers want different things from the same jar. A window box can serve both, because it shows the product and still protects it.
+A gift shop and a grocery aisle judge the same jar by different rules. A window box can serve both, because it shows the product and still protects it.
 
 ## Corrugated for the manufacturing belt
 
@@ -40,7 +40,7 @@ That changes the box brief. A small case of steel fittings can outweigh a large 
 - Size the case so a full layer fits the pallet without overhang.
 - Mark the case with part number and count on two sides for faster picking.
 
-For parts that ship by the pallet, [custom corrugated boxes for heavy parts](/products/corrugated-boxes) come in single and double wall.
+For parts that ship by the pallet, [custom corrugated boxes for heavy parts](/products/corrugated-boxes) use one or two layers of fluting, depending on the load.
 
 ## Winters, lake effect and board strength
 
@@ -50,7 +50,7 @@ Cold slows glue from setting. Damp air softens board. A case that passed a drop 
 
 Summer brings the opposite problem. Humid warehouses let corrugated take on moisture, which cuts its stacking strength.
 
-If your cases sit in an unheated or humid space, say so in your quote request. It changes the board we suggest.
+Tell us if the cases will wait in an unheated or humid building. That one detail changes the board we suggest.
 
 ## Shelf-ready cartons for Ohio's consumer brands
 
@@ -58,9 +58,9 @@ Cincinnati is home to Procter & Gamble and Kroger. That puts big-retail packagin
 
 Those standards are simple to list and easy to miss. The barcode must scan on the first try. The carton must stand upright without leaning.
 
-The front panel also has to read clearly from a few feet away. A clean folding carton handles all three. It prints in full color on smooth paperboard and ships flat until you fill it.
+Its front panel has to work across an aisle, not only in a shopper's hand. A clean folding carton handles all three. Paperboard holds sharp color print and ships flat until you fill it.
 
-Paperboard takes foil, embossing and spot UV too, for brands that sit higher on the shelf. Many Ohio food and home care brands start with [printed folding cartons for retail shelves](/products/folding-cartons) before adding a shipping case.
+Paperboard takes foil, embossing and spot UV too, for brands that sit higher on the shelf. Many Ohio food and home care brands start with [folding cartons printed for store shelves](/products/folding-cartons) before adding a shipping case.
 
 ## Is ZEEPACK a contract packager? Not quite
 
@@ -78,38 +78,35 @@ Most Ohio orders follow the same short path. The details you send at the start d
 
 1. Send the product size, weight and the quantity you need.
 2. Tell us where the boxes will ship, such as your plant, a 3PL or a retailer's warehouse.
-3. Pick a structure, or [build a quote in the online configurator](/customize).
-4. Approve a digital proof of the dieline and the artwork.
+3. Pick a structure yourself, or [price your box in the ZEEPACK configurator](/customize).
+4. Sign off on a digital proof that shows the flat layout and your art.
 5. Receive the boxes at your dock, with free shipping anywhere in Ohio.
-
-Orders placed before 2:00 PM Central Time start processing the same day.
-
 ## Mailers for central Ohio's online sellers
 
 Central Ohio is a distribution region. Rickenbacker International Airport near Columbus is built around air cargo, and warehouses line the outer belt. Plenty of online brands ship from there.
 
 A printed mailer box suits that trade. It folds from one piece, closes without tape and shows your brand when the parcel opens.
 
-Subscription brands add one more need. The inside of the lid is the first thing a subscriber sees each month, and printing it costs little next to the outside. The [packaging notes for Columbus businesses](/custom-packaging-columbus) cover the city in more detail.
+Subscription brands add one more need. Each month the underside of the lid greets the subscriber first, and printing there adds little to the cost. The [packaging notes for Columbus businesses](/custom-packaging-columbus) cover the city in more detail.
 
 ## What Ohio buyers ask before ordering custom boxes {faq}
 
-### Do you have a plant in Ohio?
+### Will cases hold up on a January dock in northeast Ohio?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Ohio address, and shipping is free.
+They can, if the board and closure are chosen for it. Say in your request that stock waits somewhere unheated, and the suggestion changes to suit.
 
 ### Can you match the case sizes my co-packer needs?
 
 Yes. Send the co-packer's case and flap specifications with your quote request. The dieline is then drawn to match their line.
 
-### What is the most affordable box for an Ohio food brand?
+### Should an Ohio food brand start with a carton or a shipping case?
 
-Folding cartons start at $0.75 per piece and suit most dry foods. Corrugated shippers start at $1.00 per piece. The final price depends on size, quantity and print.
+Most start with the retail carton, because it carries the brand. The shipping case is then sized around a set count of those cartons.
 
 ### Can you print on brown kraft corrugated?
 
 Yes. Kraft board prints well in one or more colors. Brown kraft makes inks look slightly darker, so pale shades need a white base or white board.
 
-### How fast do quotes come back?
+### Is kraft or white board better for an Ohio farm-market brand?
 
-Most quote requests get a reply within 24 hours. Sending the size, quantity and ship-to address up front speeds it up.
+Kraft suits a rustic look and hides scuffs from market handling. White board makes colors brighter, which helps on a crowded grocery shelf.
