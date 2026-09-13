@@ -79,7 +79,7 @@ The [custom cosmetic packaging line](/products/cosmetic-boxes) uses the same fin
 
 Matching the finish across both pieces takes little extra effort. It is worth asking for at the quote stage, well before either piece goes to print and ships.
 
-## Bottle label questions we hear most {faq}
+## What to check before your bottle label goes to print {faq}
 
 ### Can you print a label that wraps all the way around a bottle?
 
