@@ -78,6 +78,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${lora.variable} ${mulish.variable}`}>
       <head>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-WKL648YPML"
+          strategy="afterInteractive"
+        />
+        <Script id="ga4" strategy="afterInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WKL648YPML');`}
+        </Script>
         {/* ZeeOps live chat — replaced Zendesk/Zopim. Conversations land in the
             dashboard at chat.zeeops.dev under the `zeepack` site. */}
         <Script
