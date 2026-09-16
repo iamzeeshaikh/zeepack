@@ -85,6 +85,7 @@ export default function RootLayout({
         <Script id="ga4" strategy="afterInteractive">
           {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WKL648YPML');`}
         </Script>
+        <Script src="/ga4-events.js" strategy="afterInteractive" />
         {/* ZeeOps live chat — replaced Zendesk/Zopim. Conversations land in the
             dashboard at chat.zeeops.dev under the `zeepack` site. */}
         <Script
