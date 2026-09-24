@@ -96,7 +96,7 @@ Yes. Send the product's dimensions and weight. Tell us how it travels too, loose
 
 ### Do you supply packaging to businesses near the Port of Savannah?
 
-Yes. ZEEPACK ships to any Georgia address from its facility in Bensalem, Pennsylvania. Shipping within the USA is free regardless of where in the state you are.
+Yes. ZEEPACK ships to any Georgia address. Shipping within the USA is free regardless of where in the state you are.
 
 ### Is a mailer box or a shipping carton better for holiday e-commerce?
 

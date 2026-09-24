@@ -155,7 +155,7 @@ Shipping is free to the USA, Canada, the UK and Australia. Orders to other count
 
 ### Who is behind the ZEEPACK name?
 
-ZEEPACK is a brand of ZEE Custom Boxes, based at 1121 Neshaminy Valley Drive in Bensalem, Pennsylvania. The phone number is (503) 461-4788.
+ZEEPACK is a brand of ZEE Custom Boxes. The phone number is (503) 461-4788.
 
 ### Is free design support really free?
 

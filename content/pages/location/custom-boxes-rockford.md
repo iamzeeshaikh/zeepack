@@ -84,7 +84,7 @@ Yes. Both foam and EVA are available, cut to the exact shape of the part you sen
 
 ### Does shipping through Rockford's airport change my own transit time?
 
-That depends on your own carrier and route, not on ZEEPACK's shipping, which ships free within the USA from Bensalem, Pennsylvania to your Rockford address.
+That depends on your own carrier and route, not on ZEEPACK's shipping, which ships free within the USA to your Rockford address.
 
 ### Can corrugated boxes handle heavy manufactured or industrial parts?
 

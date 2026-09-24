@@ -3,7 +3,7 @@ title: Custom Packaging in the USA, State by State | ZEEPACK
 description: ZEEPACK ships custom boxes, cartons and mailers to all 50 US states. See what climate, industry and state rules mean for packaging near you.
 h1: Custom Packaging Across the United States
 eyebrow: Nationwide packaging
-intro: ZEEPACK ships custom packaging to every US state from Bensalem, Pennsylvania. What a box needs to do still depends on where it is going.
+intro: ZEEPACK ships custom packaging to every US state. What a box needs to do still depends on where it is going.
 ctaTitle: Tell us your state and what you are shipping
 ctaText: Share the product, the destination and the quantity. Most quote requests get a reply within 24 hours.
 relatedTitle: Browse packaging notes by state
@@ -62,7 +62,7 @@ College towns and creative small cities often order smaller, more frequent retai
 
 ## Shipping is national, presence is not
 
-ZEEPACK has one location, in Bensalem, Pennsylvania. There is no local warehouse, sales office or production site in any other state.
+ZEEPACK has no local warehouse, sales office or production site in any state. Every order is shipped to you directly.
 
 That does not change the shipping terms. Every US state, including Alaska and Hawaii, gets free shipping and the same processing schedule.
 
@@ -106,7 +106,7 @@ The packaging itself does not need to change for this. A realistic buffer is wha
 
 ### Does ZEEPACK have a warehouse in my state?
 
-No. ZEEPACK ships from one location in Bensalem, Pennsylvania, to every US state. Shipping inside the USA is free.
+No. ZEEPACK ships to every US state on the same terms. Shipping inside the USA is free.
 
 ### Do shipping times change by state?
 

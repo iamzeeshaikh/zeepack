@@ -1,9 +1,9 @@
 ---
 title: About ZEEPACK | A Brand of ZEE Custom Boxes
-description: How ZEEPACK works: the custom packaging brand of ZEE Custom Boxes in Bensalem, PA. What a project involves, what you decide and what to expect.
+description: How ZEEPACK works: the custom packaging brand of ZEE Custom Boxes. What a project involves, what you decide and what to expect.
 h1: How a ZEEPACK Packaging Project Actually Runs
 eyebrow: About ZEEPACK
-intro: ZEEPACK is the custom packaging brand of ZEE Custom Boxes in Bensalem, Pennsylvania. This page skips the brochure talk. It covers who you deal with, what you decide and what happens after you ask for a price.
+intro: ZEEPACK is the custom packaging brand of ZEE Custom Boxes. This page skips the brochure talk. It covers who you deal with, what you decide and what happens after you ask for a price.
 ctaTitle: Ask the question you would ask on a first call
 ctaText: Call (503) 461-4788 or email Info@zeepack.co. A quote request usually gets a reply within 24 hours.
 ---
@@ -14,7 +14,7 @@ You will find the contact details, the stages of a project and the points where 
 
 ## The business behind zeepack.co
 
-ZEEPACK is a brand of ZEE Custom Boxes. The address is 1121 Neshaminy Valley Drive, Bensalem, PA 19020. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
+ZEEPACK is a brand of ZEE Custom Boxes. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
 
 We ship custom packaging to all 50 states, Alaska and Hawaii included. Shipping is free to the USA, Canada, the UK and Australia.
 
@@ -112,7 +112,7 @@ Keep the packing slip until the order is confirmed correct. It carries the refer
 
 ### Where is ZEEPACK based?
 
-ZEEPACK is a brand of ZEE Custom Boxes at 1121 Neshaminy Valley Drive, Bensalem, PA 19020. Orders ship from there to every US state, and shipping is free.
+ZEEPACK is a brand of ZEE Custom Boxes. Orders ship to every US state, and shipping is free.
 
 ### Does ZEEPACK pack my products into the boxes?
 

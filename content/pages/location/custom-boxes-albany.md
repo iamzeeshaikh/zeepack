@@ -91,7 +91,7 @@ Yes. Share your budget approval timeline and required ship date up front. Produc
 
 ### Do you have an office or facility in Albany?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. We ship to any Albany address, and shipping in the USA is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Albany address, and shipping in the USA is free.
 
 ### Can a lab kit include a fitted insert for multiple parts?
 

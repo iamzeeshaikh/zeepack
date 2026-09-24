@@ -86,7 +86,7 @@ Placing both kinds of orders with one vendor keeps specifications, artwork and a
 
 ### Do you have a facility in Charleston or the Kanawha Valley?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Charleston address, and shipping within West Virginia is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Charleston address, and shipping within West Virginia is free.
 
 ### Can you size a box for an industrial drum or container?
 

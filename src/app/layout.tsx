@@ -10,7 +10,6 @@ import { industries } from "@/data/industries";
 import { allLocations } from "@/data/locations";
 import { CartProvider } from "@/lib/cart/cart-context";
 import {
-  buildLocalBusinessSchema,
   buildOrganizationSchema,
   buildWebsiteSchema,
   createMetadata,
@@ -65,7 +64,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const organizationSchema = buildOrganizationSchema();
-  const localBusinessSchema = buildLocalBusinessSchema();
   const websiteSchema = buildWebsiteSchema();
 
   // Derived here, in a server component, so @/data/locations (120KB) and
@@ -137,10 +135,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
         />
         <script
           type="application/ld+json"

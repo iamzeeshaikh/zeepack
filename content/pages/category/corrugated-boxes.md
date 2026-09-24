@@ -118,9 +118,9 @@ Z-fold, or fanfold, corrugated is a long continuous sheet folded back and forth.
 
 At the lighter end, paperboard cartons handle a retail job without any flute. [Folding cartons made from paperboard](/products/folding-cartons) suit light items that travel inside an outer case.
 
-## From Bensalem, Pennsylvania to any US address
+## Corrugated boxes shipped to any US address
 
-ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania, just outside Philadelphia. Boxes ship to all 50 states, Alaska and Hawaii included. Shipping within the USA is free.
+ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to all 50 states, Alaska and Hawaii included. Shipping within the USA is free.
 
 Orders placed before 2:00 PM Central Time begin processing that day. Handling takes 3 to 5 business days and transit takes 3 to 5 more. The shipping policy estimates 6 to 10 business days in total.
 

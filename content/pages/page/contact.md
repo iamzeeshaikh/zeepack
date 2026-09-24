@@ -118,9 +118,9 @@ Photos from two or three angles tell us more than a long description. A picture 
 
 No artwork yet? Design support is free, so a rough idea is enough to start. You can also build a spec yourself in the [online box configurator tool](/customize).
 
-## Where ZEEPACK is based
+## How to reach ZEEPACK
 
-ZEEPACK is a brand of ZEE Custom Boxes. Our address is 1121 Neshaminy Valley Drive, Bensalem, PA 19020.
+ZEEPACK is a brand of ZEE Custom Boxes. Reach us by phone on (503) 461-4788 or by email at Info@zeepack.co.
 
 We ship custom packaging to all 50 states, including Alaska and Hawaii. Delivery is free to the USA, Canada, the UK and Australia.
 

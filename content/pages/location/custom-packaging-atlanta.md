@@ -96,7 +96,7 @@ Yes. Share your show dates when you request a quote so production and shipping c
 
 ### Does shipping from Atlanta regionally change the box I should order?
 
-Not for ZEEPACK's own shipping, which comes from Bensalem, Pennsylvania. It can change what you specify for your own regional distribution, since a shorter transit needs less board.
+Not for ZEEPACK's own shipping, which is free within the USA. It can change what you specify for your own regional distribution, since a shorter transit needs less board.
 
 ### What is the starting price for a folding carton or mailer box?
 

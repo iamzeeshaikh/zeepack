@@ -104,7 +104,7 @@ Yes. Ordering before fall helps a shop avoid running short during Tucson's stron
 
 ### Is there a ZEEPACK facility near the border?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Tucson address, and shipping is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Tucson address, and shipping is free.
 
 ### Can a small produce packer order a modest batch first?
 

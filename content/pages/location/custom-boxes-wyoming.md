@@ -100,7 +100,7 @@ It can help. Dry air generally keeps corrugated stronger for longer, though wint
 
 ### Is there a Wyoming location I can visit for a quote?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Quotes are handled remotely, and shipping to Wyoming is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Quotes are handled remotely, and shipping to Wyoming is free.
 
 ### Can I get help designing a box if I have never ordered one?
 

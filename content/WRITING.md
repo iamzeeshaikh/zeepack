@@ -100,8 +100,9 @@ The checker also rejects filler ("elevate your", "seamless", "wide range of", "w
 
 ## Facts sheet — the only claims about ZEEPACK you may make
 
-- ZEEPACK is a brand of ZEE Custom Boxes, 1121 Neshaminy Valley Drive, Bensalem, PA 19020.
-  Phone (503) 461-4788, email Info@zeepack.co.
+- ZEEPACK is a brand of ZEE Custom Boxes. Phone (503) 461-4788, email Info@zeepack.co.
+  Do NOT state a street address, city or state for ZEEPACK, and do not say where orders ship from.
+  Contact details on the site are the phone number and the email address only.
 - Ships custom packaging to all 50 states, including Alaska and Hawaii. Shipping is free to the USA,
   Canada, the UK and Australia.
 - Orders placed before 2:00 PM Central Time start processing that day. Handling takes 3 to 5 business

@@ -95,7 +95,7 @@ A rigid box suits a premium client gift. A folding carton suits a larger program
 
 ### How does Chicago's rail hub status affect my shipping costs?
 
-It does not change ZEEPACK's own shipping, which ships free within the USA from Bensalem, Pennsylvania. It can lower your own distribution costs if your carton is sized to fit a full pallet layer.
+It does not change ZEEPACK's own shipping, which ships free within the USA. It can lower your own distribution costs if your carton is sized to fit a full pallet layer.
 
 ### Can folding cartons handle both retail shelf display and shipping?
 

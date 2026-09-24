@@ -95,7 +95,7 @@ Yes. Corrugated shippers range from single wall to double wall, with the grade m
 
 ### Do you have a facility in Buffalo?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. We ship to any Buffalo address, and US shipping is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Buffalo address, and US shipping is free.
 
 ### What is the most affordable box for a Buffalo food brand?
 

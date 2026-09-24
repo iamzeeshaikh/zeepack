@@ -14,9 +14,9 @@ It explains who ZEEPACK is and what each box family costs to start. It also walk
 
 ## Who you reach when you search for ZEEPACK
 
-ZEEPACK is a brand of ZEE Custom Boxes. The business sits at 1121 Neshaminy Valley Drive, Bensalem, PA 19020. You can call (503) 461-4788 or write to Info@zeepack.co.
+ZEEPACK is a brand of ZEE Custom Boxes. You can call (503) 461-4788 or write to Info@zeepack.co.
 
-Some people search for us as Zee Pack or Zee Packaging. Both names lead to this site and the Bensalem address above.
+Some people search for us as Zee Pack or Zee Packaging. Both names lead to this site.
 
 We make the packaging itself. That means boxes, cartons, mailers, bags, sleeves, inserts, labels and tissue paper. You or your fulfillment partner pack the product into it.
 
@@ -102,7 +102,7 @@ New, unopened orders can be returned within 15 days. The [full shipping policy a
 
 ### Is ZEEPACK the same business as ZEE Custom Boxes?
 
-Yes. ZEEPACK is a brand of ZEE Custom Boxes, based at 1121 Neshaminy Valley Drive in Bensalem, Pennsylvania. Orders placed on zeepack.co are handled by that business.
+Yes. ZEEPACK is a brand of ZEE Custom Boxes. Orders placed on zeepack.co are handled by that business.
 
 ### What is the lowest starting price on the site?
 

@@ -119,7 +119,7 @@ Heat itself rarely harms paperboard, but dry heat often carries dust that settle
 
 ### Does ZEEPACK have a warehouse in California?
 
-No. ZEEPACK is based in Bensalem, Pennsylvania, and ships to every California address with free shipping in the USA.
+No. ZEEPACK ships to every California address with free shipping in the USA.
 
 ### Can a case be shipped into California from out of state?
 

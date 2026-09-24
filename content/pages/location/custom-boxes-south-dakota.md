@@ -84,7 +84,7 @@ Rapid City's economy leans on Black Hills tourism and a large regional Air Force
 
 ### Does ZEEPACK have an office or warehouse in South Dakota?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any South Dakota address, and shipping is free within the USA.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any South Dakota address, and shipping is free within the USA.
 
 ### What box suits a Black Hills gift shop's tourist inventory?
 

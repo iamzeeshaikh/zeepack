@@ -3,7 +3,6 @@ import {
   CircleGauge,
   Layers3,
   Mail,
-  MapPin,
   Palette,
   PhoneCall,
   ShieldCheck,
@@ -20,12 +19,6 @@ export const siteConfig = {
   email: "Info@zeepack.co",
   phone: "(503) 461-4788",
   phoneHref: "tel:+15034614788",
-  address: "1121 Neshaminy Valley Drive, Bensalem, PA 19020, United States",
-  streetAddress: "1121 Neshaminy Valley Drive",
-  city: "Bensalem",
-  state: "PA",
-  postalCode: "19020",
-  country: "US",
   parentCompany: "ZEE Custom Boxes",
   parentCompanyUrl: "https://zeecustomboxes.com",
   description:
@@ -281,11 +274,5 @@ export const contactCards = [
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
     icon: Mail,
-  },
-  {
-    title: "Address",
-    value: siteConfig.address,
-    href: "https://maps.google.com/?q=1121+Neshaminy+Valley+Drive+Bensalem+PA+19020",
-    icon: MapPin,
   },
 ];

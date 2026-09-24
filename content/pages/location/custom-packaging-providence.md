@@ -85,7 +85,7 @@ A brand based in Providence but selling into Newport's summer market sometimes n
 
 ### Does ZEEPACK have a studio or workshop in Providence?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Providence address, and shipping is free within the USA.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Providence address, and shipping is free within the USA.
 
 ### Can a jewelry insert be cut for one specific piece?
 

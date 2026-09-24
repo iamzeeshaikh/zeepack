@@ -90,7 +90,7 @@ That changes how a case should be sized. A tall pallet-height case makes sense i
 
 ### Do you have a location in New York?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. We ship to any New York address, and shipping is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any New York address, and shipping is free.
 
 ### Can one box work for both a Manhattan store and an upstate warehouse?
 

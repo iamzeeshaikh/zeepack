@@ -102,7 +102,7 @@ No. Hilo's visitors mostly come for the volcano and Mauna Kea, and tend to buy l
 
 ### Does ZEEPACK ship packaging to the Big Island directly?
 
-Yes. ZEEPACK ships to any Hawaii address, including Hilo, from its facility in Bensalem, Pennsylvania. Ordering ahead of your season helps offset the longer transit to the islands.
+Yes. ZEEPACK ships to any Hawaii address, including Hilo. Ordering ahead of your season helps offset the longer transit to the islands.
 
 ### Can a carton be shipped without absorbing moisture on arrival?
 

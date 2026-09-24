@@ -86,7 +86,7 @@ Providence anchors most of Rhode Island's jewelry trade and a growing share of i
 
 ### Does Rhode Island's small size make shipping different?
 
-No. ZEEPACK ships from Bensalem, Pennsylvania, using standard carriers, and shipping within the USA is free regardless of a state's size.
+No. ZEEPACK ships using standard carriers, and shipping within the USA is free regardless of a state's size.
 
 ### What box suits a Newport gift shop's summer inventory?
 

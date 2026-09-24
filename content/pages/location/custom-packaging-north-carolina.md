@@ -93,7 +93,7 @@ It can, if freight routes through a coastal port during a storm. Tell us your sh
 
 ### Is ZEEPACK based in North Carolina?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. We ship to any North Carolina address, and shipping in the USA is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any North Carolina address, and shipping in the USA is free.
 
 ### Can supplement packaging fit a bottle size that is already set?
 

@@ -81,7 +81,7 @@ University towns often have an active recycling culture, and Morgantown is no ex
 
 ### Do you have a warehouse or office near WVU?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Morgantown address, and shipping across the country is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Morgantown address, and shipping across the country is free.
 
 ### Should I order ahead of the August move-in rush?
 

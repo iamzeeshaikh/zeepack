@@ -80,7 +80,7 @@ A brand that sells into both cities sometimes runs two different packaging strat
 
 ### Does ZEEPACK have a store or warehouse near Mount Rushmore?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Boxes ship to any Rapid City address, and shipping is free within the USA.
+No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Rapid City address, and shipping is free within the USA.
 
 ### When should a shop order stock for the summer tourist season?
 

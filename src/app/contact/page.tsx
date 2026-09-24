@@ -70,7 +70,7 @@ export default function ContactPage() {
         }}
         highlights={["Custom sizes", "Materials", "Finishes", "Launch packaging"]}
         aside={
-          <div className="grid gap-4 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2">
             {contactCards.map((card) => (
               <a
                 key={card.title}
@@ -151,8 +151,7 @@ export default function ContactPage() {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[var(--color-taupe)]">
                   Contact Information
                 </p>
-                <p className="mt-3 text-sm leading-7 text-[var(--color-primary)]">{siteConfig.address}</p>
-                <p className="mt-2 text-sm leading-7 text-[var(--color-primary)]">{siteConfig.phone}</p>
+                <p className="mt-3 text-sm leading-7 text-[var(--color-primary)]">{siteConfig.phone}</p>
                 <p className="mt-2 text-sm leading-7 text-[var(--color-primary)]">{siteConfig.email}</p>
               </div>
 
@@ -200,27 +199,6 @@ export default function ContactPage() {
       </section>
 
       <ContentBody content={content} className="pt-0" />
-
-      <section className="section-space pt-0">
-        <Container>
-          <Reveal>
-            <SectionHeading
-              eyebrow="Location"
-              title="Visit or locate the ZEEPACK office."
-              description="The address is available for reference, planning, and shipment coordination."
-            />
-          </Reveal>
-          <div className="mt-8 overflow-hidden rounded-[30px] border border-[rgba(17,17,17,0.08)] bg-white shadow-[0_18px_44px_rgba(17,17,17,0.06)]">
-            <iframe
-              title="ZEEPACK office map"
-              src="https://www.google.com/maps?q=1121%20Neshaminy%20Valley%20Drive%20Bensalem%2C%20PA%2019020%20United%20States&z=14&output=embed"
-              className="h-[360px] w-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </div>
-        </Container>
-      </section>
 
       <section className="section-space">
         <Container>

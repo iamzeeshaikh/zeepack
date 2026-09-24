@@ -86,14 +86,6 @@ export function buildOrganizationSchema() {
     foundingDate: "2020",
     legalName: "ZEEPACK LLC",
     description: siteConfig.description,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: siteConfig.streetAddress,
-      addressLocality: siteConfig.city,
-      addressRegion: siteConfig.state,
-      postalCode: siteConfig.postalCode,
-      addressCountry: siteConfig.country,
-    },
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -122,14 +114,6 @@ export function buildOrganizationSchema() {
       name: siteConfig.parentCompany,
       url: siteConfig.parentCompanyUrl,
       telephone: siteConfig.phone,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: siteConfig.streetAddress,
-        addressLocality: siteConfig.city,
-        addressRegion: siteConfig.state,
-        postalCode: siteConfig.postalCode,
-        addressCountry: siteConfig.country,
-      },
       sameAs: [
         "https://www.facebook.com/zeecustomboxes/",
         "https://www.instagram.com/zeecustomboxes/",
@@ -146,32 +130,6 @@ export function buildWebsiteSchema() {
     name: siteConfig.name,
     url: siteConfig.siteUrl,
     inLanguage: "en-US",
-  };
-}
-
-export function buildLocalBusinessSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": `${siteConfig.siteUrl}/#localbusiness`,
-    name: siteConfig.name,
-    url: siteConfig.siteUrl,
-    image: `${siteConfig.siteUrl}/og-default.jpg`,
-    email: siteConfig.email,
-    telephone: siteConfig.phone,
-    priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: siteConfig.streetAddress,
-      addressLocality: siteConfig.city,
-      addressRegion: siteConfig.state,
-      postalCode: siteConfig.postalCode,
-      addressCountry: siteConfig.country,
-    },
-    areaServed: {
-      "@type": "Country",
-      name: "United States",
-    },
   };
 }
 

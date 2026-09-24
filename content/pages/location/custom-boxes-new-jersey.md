@@ -87,7 +87,7 @@ Reading the city page closest to your business is a faster way to narrow a struc
 
 ### Does the Port of New York and New Jersey affect how my packaging ships?
 
-No. ZEEPACK ships from Bensalem, Pennsylvania, using standard carriers, not the port. Boxes reach any New Jersey address the same way they reach the rest of the country.
+No. ZEEPACK ships using standard carriers, not the port. Boxes reach any New Jersey address the same way they reach the rest of the country.
 
 ### Can folding cartons handle a humid shore-town stockroom?
 

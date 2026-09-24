@@ -102,7 +102,7 @@ Yes. Tell us the destination and typical handling conditions. The board grade an
 
 ### Does ZEEPACK have a facility in Colorado?
 
-No. ZEEPACK is based in Bensalem, Pennsylvania, and ships to every Colorado address with free shipping in the USA.
+No. ZEEPACK ships to every Colorado address with free shipping in the USA.
 
 ### Can a pouch be filled at altitude without swelling?
 

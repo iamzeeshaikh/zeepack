@@ -95,7 +95,7 @@ No firm date guarantee is offered. The shipping policy estimates 6 to 10 busines
 
 ### Do you have an office in Charlotte?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. We ship to any Charlotte address, and shipping in the USA is free.
+No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Charlotte address, and shipping in the USA is free.
 
 ### Can a large gifting order ship in smaller batches?
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Mail, MapPin, PhoneCall } from "lucide-react";
+import { ArrowRight, Mail, PhoneCall } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -117,10 +117,6 @@ export function Footer() {
                 <PhoneCall className="mt-0.5 size-4 shrink-0 text-[var(--color-gold)]" />
                 <span>{siteConfig.phone}</span>
               </Link>
-              <div className="flex items-start gap-3 text-[0.88rem] text-white/60">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-[var(--color-gold)]" />
-                <span>{siteConfig.address}</span>
-              </div>
               <p className="text-[12px] text-white/45">
                 {siteConfig.name} is a brand of{" "}
                 <a
