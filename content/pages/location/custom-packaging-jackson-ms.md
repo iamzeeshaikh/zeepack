@@ -110,3 +110,23 @@ Yes. Send the store count and typical order size. Cartons and shipping cases can
 ### Are small production runs available for a local Jackson retailer?
 
 Yes. Low minimum order quantities are available. That suits a smaller local business testing a new product before committing to a larger print run.
+
+### Does fiscal year buying change when I should quote?
+
+It does. Agency orders cluster at the same point each year, so quoting early in that window avoids competing with every other department for the same dates.
+
+### What suits a statewide hospital supply line?
+
+One case size repeated across products, marked clearly and sized to the store room shelf. Consistency saves more staff time than any printed detail would.
+
+### Can a case carry two different agency references?
+
+Yes, if both are supplied at artwork stage. Adding a second reference afterwards means a new proof, so gather every required marking before sign off.
+
+### How does valley humidity affect a stored case?
+
+It softens the base first, where the weight sits. Pallets off the floor and an intact wrap hold the stock far longer than a heavier board would.
+
+### Is a crossroads location an advantage for delivery?
+
+Somewhat, in carrier terms. It does not change production, which still takes 3 to 5 business days of handling before an order leaves.

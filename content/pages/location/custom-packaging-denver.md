@@ -104,3 +104,23 @@ It can affect adhesives more than the board itself. Bringing cold stock to room 
 ### Is a low minimum order available for a new Denver brand?
 
 Yes. Low minimum quantities are available for a first order. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Why does a sealed bag puff up on the shelf here?
+
+Air sealed at a lower elevation expands as the pack rises. Nothing is wrong with the product, but shoppers read a swollen bag as spoiled. Seal with less air in it.
+
+### How much room does compliance text really take?
+
+More than a first layout allows. Symbols carry minimum sizes, and warning copy is fixed wording. Block that area out before anything creative goes near the panel.
+
+### Can one exit package cover several product types?
+
+A single bag size often stretches across a category, provided each item still sits securely. Where weights differ widely, a half empty pack looks like short measure.
+
+### Will a carton printed last year still comply?
+
+Only if the rule has not moved. That is the argument for keeping regulated copy inside one block, so an update redraws a panel instead of the whole file.
+
+### Does thin mountain air affect stored board?
+
+Dryness is the real factor. Board that loses moisture creases sharply and can split on the fold. Keep pallets sealed so the stock holds its condition.

@@ -98,3 +98,23 @@ Yes. Kraft and recycled-content board both print well, and sustainability langua
 ### What board suits a food brand that wants a natural look?
 
 Uncoated kraft board gives a natural, unpolished look that many Missoula food and gift brands prefer over glossy coated stock and heavier laminated finishes.
+
+### Can a box be delivered during a winter storm window?
+
+Deliveries over a pass can slow in bad weather, and that is the part nobody controls. Ordering with a buffer rather than to a tight date is the practical answer for winter arrivals here.
+
+### Does a roaster need a valve bag or a carton?
+
+The valve bag is what keeps the coffee fresh, since beans release gas for days after roasting. A carton adds shelf presence and gift appeal but does nothing for freshness on its own.
+
+### What packaging suits a trail or river outfitter item?
+
+A kraft carton or a printed band on plain stock, with a hang tab if it sells from a rack. Restraint suits the category, and lighter packs are easier for a small shop to display.
+
+### Can a campus shop order a short seasonal run?
+
+Yes. Low minimums suit a shop selling a few hundred pieces around term dates. Keep the artwork undated so leftover stock carries into the next academic year.
+
+### Should a box avoid a laminate for a natural look?
+
+A matte laminate keeps a natural tone while adding protection, so it is not a straight choice. A gloss film on kraft reads as a contradiction, and that is what customers notice.

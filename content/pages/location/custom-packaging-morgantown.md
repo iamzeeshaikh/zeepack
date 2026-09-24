@@ -106,3 +106,15 @@ Most quote requests get a reply within 24 hours. Sharing the product, quantity a
 ### Does a smaller Morgantown order still get the same finishes?
 
 Yes. Foil stamping, embossing and spot UV are all available regardless of order size. Design support is also free, so a first-time buyer can start from a rough idea.
+
+### When is the quietest window to place an order?
+
+The weeks between terms. Campus deliveries slow to a crawl during move in and finals, so anything landing in those stretches tends to sit before it is signed for.
+
+### What suits a shop selling to students and visitors?
+
+One design at two price points. Students buy the smaller pack, visitors buy the larger, and a single artwork scaled across both keeps the range coherent.
+
+### Can a hospital and a campus order share a run?
+
+They can share a print setup if the structures match, though the marking usually differs. Quote them together and the saving shows in the setup rather than the tooling.

@@ -103,3 +103,23 @@ Often, yes. A souvenir usually travels home in a suitcase, not a delivery truck.
 ### Can you size a box around a bundled set of local foods?
 
 Yes. Send the dimensions of each item in the set. The box can then be built with a fitted cavity for each one, rather than a single generic slot.
+
+### Can a pantry set share one box across products?
+
+Yes, if the items are close in height. One tray with shaped positions costs less than separate boxes and reads as a set rather than a bundle.
+
+### Does a jar need a divider in a gift box?
+
+Glass breaks where jars touch each other, so a board wall between them matters more than padding around the outside. A divider is also cheaper than the fill it replaces.
+
+### What packaging suits a shop in a historic building?
+
+A compact pack that stacks. Historic storefronts here have shallow shelves and almost no back storage, so footprint matters more than presentation.
+
+### Can a souvenir box double as a shipping box?
+
+Only with a sturdier board and an outer. A printed presentation box sent bare arrives scuffed, and most shops send purchases home rather than having visitors carry them.
+
+### Should stock be ordered before the season opens?
+
+Yes, with margin. Deliveries into the peninsula get harder as the season builds, and a missed window can mean weeks rather than days.

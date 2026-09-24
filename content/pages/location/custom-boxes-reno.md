@@ -103,3 +103,23 @@ Yes. Fewer sizes usually mean a lower per-unit cost and a simpler pack line. Sha
 ### Does a casino gift shop need a different order size than a warehouse?
 
 Yes. Gift shop orders tend to be smaller and print-focused, while warehouse orders favor volume and consistent sizing over decoration. Low minimum quantities are available for either kind of order.
+
+### Can a warehouse standardize on two case sizes?
+
+Two sizes cover a surprising share of orders if they are chosen around the actual order profile rather than the extremes. The gain is in packing speed and buying power, both of which beat a perfect fit.
+
+### Does a dispensary carton need a state warning panel?
+
+Nevada sets the symbol and text requirements including size and placement. Because those are fixed, we place them first and build the design around them. Send the current requirement with your artwork.
+
+### What packaging suits a fulfillment operation picking singles?
+
+A mailer sized to the most common single item, with a second size for the rest. Picking singles rewards speed, so a box that closes in one movement beats one that needs tape.
+
+### Can a case be sized for a conveyor width?
+
+Yes. Give us the conveyor and the sorter limits and the case is built inside them. Cases that jam a sorter cost far more in downtime than any saving on board.
+
+### Should a case be built to survive a Sierra crossing?
+
+The crossing adds vibration and occasional weather delays rather than impact. A tighter fit and a stronger closure address vibration better than a heavier board does.

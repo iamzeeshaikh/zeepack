@@ -99,3 +99,19 @@ For student-facing retail, generally yes. Many shops see a lull once the univers
 ### Do Provo brands need different packaging for local sales versus shipping out of state?
 
 Sometimes. A shop selling to students walking in has different needs than a brand shipping subscription boxes nationwide. Distance and handling both change what the box has to survive along the way.
+
+### Can a carton be built around a filler's stock bottle?
+
+Yes, and that is the usual route. Send the exact bottle and cap dimensions from the filler, not from a catalog. Stock containers vary between suppliers, and the fit depends on the real part.
+
+### Does a student market need a lower price pack?
+
+Generally yes. A smaller pack at a lower price point moves faster near campus. Running the same artwork at two sizes lets one design serve both a student shop and a regular retail shelf.
+
+### What packaging suits a startup shipping in small runs?
+
+One carton size with a fitted insert and a printed label for variants. Low volumes cannot carry several dielines, so a single flexible structure is the sensible starting point.
+
+### Can a box design carry across two academic years?
+
+It can if nothing on it is dated. Keep the year and any class reference on a sticker or a band, and the printed shell stays usable when the calendar turns over.

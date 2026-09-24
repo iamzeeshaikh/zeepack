@@ -101,3 +101,23 @@ No fixed minimum applies. Low minimum order quantities are available, so a small
 ### Can printing show a farm-to-table look on kraft board?
 
 Yes. Kraft board takes simple one or two color printing well, which suits a farm-sourced or locally grown message without added lamination.
+
+### Can a hop or malt bag be printed for retail?
+
+Yes, though most of this trade ships in plain sacks with a printed label. A printed bag is worth it only where the product sells to homebrewers rather than to a brewery.
+
+### Does a dairy case need a cold rated adhesive?
+
+Anything held in cold storage does. Standard hot melt goes brittle at low temperature and a seam can open under a stacked load. Tell us the storage temperature before the case is specified.
+
+### What packaging suits a seed or nursery product?
+
+A carton with a clear panel for a lot reference, plus an inner bag where the contents can escape through a seam. Seed in plain board leaks and the count goes wrong.
+
+### Can a carrier be sized for a growler or a crowler?
+
+Yes, and they need different carriers. A growler is heavy glass and needs a base that carries the weight. A crowler is lighter and packs more like a can, so the two rarely share a design.
+
+### Should a farm brand order before the short harvest?
+
+Yes. A short harvest window means packaging arriving late misses the season rather than delaying it. Order well ahead and store the stock dry and wrapped.

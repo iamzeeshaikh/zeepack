@@ -106,3 +106,23 @@ Sharing your event date as early as possible helps. A simpler carton format gene
 ### Do you offer small first orders for a new Las Cruces food brand?
 
 Yes. Low minimum quantities are available, with the exact number confirmed once the box style and finish are set. Design support is free on a first order.
+
+### How hard is the chile season deadline?
+
+Absolute. The crop does not wait, so packaging has to be on site before picking rather than arriving during it. Order with real margin.
+
+### What suits a pecan brand selling year round?
+
+A sealed inner bag inside a printed carton. Nuts release oil that marks plain board and go stale in it, so the barrier does the real work.
+
+### Can kraft carry a farm identity without looking plain?
+
+Yes, with one dark ink and a deep emboss or a die cut. Restraint reads as authentic here, while full color on brown often reads as muddy.
+
+### Does a university nearby change retail sizing?
+
+It does. A smaller pack at a student price point moves faster, so many local brands run the same artwork at two sizes.
+
+### Is desert dryness kind to stored cartons?
+
+Kinder than humidity, though very dry board creases sharply and can split. Keep stock wrapped so it holds its moisture until it is folded.

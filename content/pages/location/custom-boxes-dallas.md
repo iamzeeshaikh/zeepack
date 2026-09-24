@@ -104,3 +104,19 @@ That is the usual pattern. A small finished sample supports the buyer appointmen
 ### Do I need a different box for a retail store versus an online order?
 
 Sometimes. A store shelf rewards a carton built to stand and display well. A direct-to-consumer parcel needs a structure built to survive a courier network instead.
+
+### Can a sample box be made in a very small quantity?
+
+Yes. Market samples are routinely made in very short runs, because the point is to show a buyer the structure and the print. The unit cost is higher, but the quantity is small enough that it rarely matters.
+
+### Does a market sample need the final board?
+
+It should, if the buyer is judging quality. A sample on a lighter stock feels different in the hand and sets the wrong expectation. Where only the structure is being reviewed, a plain version is enough.
+
+### What packaging suits a showroom order taken at market?
+
+Something you can produce quickly once the order lands. Keeping the dieline approved before market means a written order turns into production without a new proof round, which is where most market deadlines slip.
+
+### Can a corporate program run across several offices?
+
+Yes. Give us the split and the receiving addresses before the job is packed, since cartons are made up per destination. Running one design across sites keeps the program recognizable and the reorder simple.

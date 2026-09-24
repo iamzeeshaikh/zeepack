@@ -102,3 +102,23 @@ Yes. List every accessory that ships with the unit, and the insert can be sized 
 ### Is a low minimum order available for a first hardware batch?
 
 Yes. Low minimum quantities are available for a first order. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Does static do more harm than a drop?
+
+For bare electronics, often yes. A dissipative bag or liner costs little and prevents damage that will not show until the product is powered up.
+
+### What belongs in a hardware packaging brief?
+
+The device dimensions with cables attached, the accessory list, the launch date and whether the box is opened on camera. Those four shape every decision.
+
+### Can a launch box and a retail box be the same?
+
+Sometimes, though a launch box usually carries more interior treatment. Many brands run one shell and add a printed inner for the launch version.
+
+### How early should a launch pack be started?
+
+Before the enclosure is final, so structure and artwork run in parallel. Final sizing waits for a real unit, since millimeters change the fit.
+
+### Is a thermoformed tray necessary for a gadget?
+
+Not usually. A cut board insert holds most small devices and keeps the pack in one material. Thermoform earns its place on awkward profiles.

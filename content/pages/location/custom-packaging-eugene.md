@@ -94,3 +94,23 @@ Yes. Ordering ahead of a major event weekend avoids competing with every other l
 ### Can a small bakery or beverage producer get a custom-sized box?
 
 Yes. Every box is sized to the product. An unusual bottle or bakery item shape can be built around directly, without a loose-fitting stock size.
+
+### Does being near the mills change kraft pricing?
+
+Not meaningfully for you. Board is bought on grade and volume, and shipping within the USA is free, so proximity to a mill is not a lever on your quote.
+
+### How do I plan stock around a track meet?
+
+Work back from the first day of the meet and land stock a fortnight early. Deliveries tighten as the event nears, and a late box misses the whole window.
+
+### What makes a dispensary shelf pack work here?
+
+Legibility first. Buyers compare strain and potency on shelf, so those read before any decorative element. Required symbols sit at their fixed sizes around that.
+
+### Can one carton serve flower and edibles?
+
+Rarely. The two have different required panels and very different internal shapes. Brands generally keep one dieline per format and hold the look constant.
+
+### Is uncoated board risky for a damp winter?
+
+Held indoors it is fine. The trouble starts in an unheated shed, where board draws moisture and the stack loses its squareness over a season.

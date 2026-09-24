@@ -102,3 +102,23 @@ Clear external labeling that survives an inspection helps most. If your product 
 ### Can the same corrugated case handle both a Houston plant and a Dallas warehouse?
 
 Usually yes, if the case is built to the heavier of the two climate conditions. It costs little extra to size board for the more demanding location.
+
+### Why is Texas described as three supply chains?
+
+Because the Gulf, the border and the interior each move goods differently. Humidity, customs and long road hauls pull the specification in three directions.
+
+### What board suits the Gulf versus the panhandle?
+
+The Gulf needs a coated grade against constant damp. The panhandle is dry, so the risk there is brittle creasing rather than absorption.
+
+### Can one case serve a border and a coastal route?
+
+Yes, if it is specified for the coast and closes so it can be resealed after inspection. Those two changes cover both conditions.
+
+### Does a long interior haul need a tighter fit?
+
+It does. Hundreds of miles of vibration loosen contents long before any impact threatens the box, so the cavity matters more than the caliper.
+
+### Is statewide stock better held in one place?
+
+It depends on climate more than distance. Holding stock inland and shipping to the coast usually beats storing it in Gulf humidity.

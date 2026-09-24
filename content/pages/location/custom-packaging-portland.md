@@ -95,3 +95,23 @@ Mailer boxes start at $1.00 per piece for direct shipping. Folding cartons and o
 ### Can packaging match a brand's uncoated, minimal aesthetic and still protect the product?
 
 Yes. A plain protective outer shipper can carry a more delicate uncoated presentation box safely, keeping the customer-facing design intact.
+
+### Why does restraint work so well for craft brands here?
+
+Because the audience reads it as confidence. A single ink on an uncoated stock with a deep emboss outperforms a fully printed carton in this market.
+
+### What protects a mailer from persistent rain?
+
+A coated outer and a poly inner for anything that must stay dry. No paper mailer is waterproof, so the inner layer does the real work.
+
+### Can a seasonal collection reuse one box?
+
+Yes, with a printed band carrying the season. The shell then runs all year and only a small printed part changes.
+
+### Is a peg hook slot worth adding to a gear pack?
+
+Only if it sells from a rack. Where it does, the slot needs reinforcement, since single board tears under a heavier item.
+
+### Is a matte finish better for a wet climate?
+
+It hides water marks far better than gloss and resists the haze that damp can leave on a high gloss film.

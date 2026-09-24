@@ -94,3 +94,23 @@ Yes. Kraft and food-grade board options suit products that sit directly against 
 ### Does Grand Rapids' snowy winter affect the boxes you recommend?
 
 It can. Cold, damp storage softens board over time, so telling us the storage conditions helps match the right grade.
+
+### Can a box be designed to sit open on a shelf?
+
+Yes. A lid that lifts clear and a tray that presents the product works well for design led retail. The tray needs a slightly heavier board, since an open box gets handled far more than a closed one.
+
+### Does a furniture part need a corner protector?
+
+Anything with a finished edge does. Corners take the first impact in every shipment, and a board or foam protector at each one prevents the damage that fill cannot. It also keeps the case square under a stack.
+
+### What packaging suits a design fair sample?
+
+A small run of the finished box rather than a mock up. Buyers at a fair judge the real thing, and a rough sample undersells the work. Low minimums make a short run practical.
+
+### Can a brewery carrier hold cans and bottles?
+
+Not well in one carrier, since the diameters and heights differ. Most producers run two carriers on one design. A shared carrier sized for bottles leaves cans loose enough to rattle.
+
+### Should a box be sized for a gallery counter?
+
+Counter space is usually shallow, so a narrow footprint with a strong front face performs better than a wide box seen at an angle. Height is cheaper than width in that setting.

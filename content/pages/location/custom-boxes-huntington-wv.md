@@ -99,3 +99,15 @@ No. Shipping across the country is free, so a customer just across the river cos
 ### Can a pharmacy or small clinic order packaging in small batches?
 
 Yes. Low minimum order quantities suit a pharmacy or independent clinic that does not need hospital-scale volume.
+
+### Can a case be delivered to a riverfront plant?
+
+Yes. Tell us the receiving hours and whether a large truck can reach the address. Older industrial sites often have tight approaches, and knowing in advance avoids a failed delivery.
+
+### Does a clinic pack need a plain outer?
+
+For anything sensitive, a plain outer is standard practice and costs less than a printed one. The product detail then sits on a label. Printed cartons are worth it only where a patient sees the pack.
+
+### What packaging suits a campus bookstore item?
+
+A light carton or a printed band on plain stock, at a price point students will pay. Bookstores turn stock quickly around term dates, so cost and reorder speed matter more than finish.

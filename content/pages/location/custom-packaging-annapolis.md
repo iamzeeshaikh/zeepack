@@ -101,3 +101,23 @@ Yes. Mention the storage environment with your quote request, and a sturdier boa
 ### Can a new Annapolis storefront place a small first order?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Can a display be sized for a shallow storefront shelf?
+
+Yes. Give us the shelf depth and height and the display is built inside them. Downtown storefronts here have very little depth, and a display that overhangs gets pulled.
+
+### Does a marine themed gift need a sturdier box?
+
+Not for the theme, but for the journey. Visitors pack purchases into luggage, so a box that resists crushing matters more than the design printed on it.
+
+### What packaging suits an association gift program?
+
+One outer box with a changeable insert and a card. Associations reorder for different events, and a fixed shell keeps the program affordable across the year.
+
+### Can stock be stored in a harbor front shop?
+
+Only for a short period. Waterfront buildings here run damp, and board stored on a floor takes moisture from below. Keep it wrapped, raised and used within a season.
+
+### Should a first order be small while a shop settles?
+
+It is the sensible route. Low minimums let a new storefront test what sells before committing to a larger run, and the reorder needs no new setup.

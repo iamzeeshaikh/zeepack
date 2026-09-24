@@ -95,3 +95,23 @@ It can. Nearby military families buy on a schedule tied to relocations and deplo
 ### Is there a minimum order for a small Tacoma processor?
 
 Low minimum order quantities are available, even for a bulk-oriented product line. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Does processing need different packaging from retail?
+
+Yes. Processing wants bulk formats and clear lot marking; retail wants a compliant printed panel at a shelf size. They are separate parts.
+
+### What suits a tideflats industrial supplier?
+
+A plain case with an internal liner where edges or oil sit. Those two issues cause more failures here than any impact does.
+
+### Can a port case be reused inbound and outbound?
+
+Corrugated is not built for repeated cycles. Where reuse matters, returnable containers handle it and corrugated stays on the inbound leg.
+
+### Does constant damp change the board choice?
+
+It does. A coated grade resists absorption, while extra caliper on an uncoated stock only delays the same outcome.
+
+### Is a small processor's first order practical?
+
+Yes, at low minimums. The specification is the same at any quantity; only the unit price moves with volume.

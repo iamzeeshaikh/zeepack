@@ -105,3 +105,23 @@ Yes. The same dieline and artwork can be reordered at a larger quantity as sales
 ### Does game weekend or a busy campus season change how fast an order should go in?
 
 It can. Campus-tied sales can rise sharply in a short window. Ordering ahead of a known busy season helps avoid a late delivery during that spike.
+
+### Do vendor guides really dictate the carton?
+
+They dictate enough of it to matter. Barcode placement, case marking and pallet patterns are usually fixed, and a first delivery ignoring them gets held at receiving.
+
+### How small can a student focused pack go?
+
+Small enough to hit a price a student will pay without thinking. That usually means a lighter board and a single ink rather than a shrunken version of the main pack.
+
+### What suits a startup with one product and no budget?
+
+A stock shell with a printed sticker. It proves the market without tooling. The economics flip once volume rises, since stickers are applied by hand every time.
+
+### Can a carton grow with a product line?
+
+Plan for it. Keep the panel structure fixed so a new variant drops into the same layout, and you will avoid rebuilding artwork for every addition.
+
+### Is a rigid box ever right for a first run?
+
+Only where the box is part of what is being bought, such as a gift edition. For ordinary retail a well made carton reads premium for a fraction of the cost.

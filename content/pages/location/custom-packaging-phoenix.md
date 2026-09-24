@@ -99,3 +99,15 @@ Most quote requests get a reply within 24 hours. Sending the exact product, quan
 ### Can a new Phoenix brand start with a smaller run?
 
 Yes. Low minimum order quantities suit a new brand still confirming its production volume. Design support is also free of charge.
+
+### How hot can a stored pallet safely get?
+
+Hot enough that adhesive softens well before the board fails. Keep stacks within the rated height, off direct concrete and out of the sun.
+
+### Do dispensary rules decide the carton size?
+
+They decide the panel, which then decides the carton. Required symbols and warning copy occupy a set area, so the box has to be drawn around them.
+
+### What suits a fast growing health care brand?
+
+One structure that scales across products, with variants on an applied label. Tooling a dieline per product before the range settles wastes money.

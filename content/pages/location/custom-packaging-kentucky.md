@@ -113,3 +113,23 @@ Corrugated shippers sized by case weight typically work best. A double-wall grad
 ### Is there a minimum order for a small Kentucky distillery or gift shop?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Why does a bottle need a cradle rather than a tray?
+
+A tray stops sideways movement only. A tall bottle standing loose will topple against the lid, and glass that strikes board repeatedly eventually chips at the shoulder.
+
+### Can a gift box hold a bottle and two glasses?
+
+Yes, with a stepped tray. The glasses need separate wells with board between them, since glass touching glass is where breakage starts.
+
+### What suits an equine gift program?
+
+A restrained rigid box with a card slot. These are given individually and often kept, so the interior deserves as much attention as the lid.
+
+### Does a presentation box need an outer for shipping?
+
+Yes. A wrapped box sent bare arrives scuffed, which undoes the gesture entirely. A plain shipper around it costs little against the box it protects.
+
+### Can a distillery reorder between releases?
+
+Yes. Approved files carry forward, so a repeat run skips setup and proofing. Only a change of board or finish requires a new proof.

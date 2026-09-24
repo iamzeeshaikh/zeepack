@@ -102,3 +102,19 @@ Low minimum order quantities make a first order accessible for a new brand. Shar
 ### Can boxes be returned if a batch size changes?
 
 New, unopened orders can be returned within 15 days. See the refund and returns policy for the full terms before placing a large seasonal order.
+
+### Can a carton be sized for a syrup bottle and a jar?
+
+Only if their heights are close. Syrup bottles and preserve jars rarely share a footprint, so most producers run one dieline per format and keep the artwork consistent across both.
+
+### Does a creamery product need a coated carton?
+
+Anything chilled does. Condensation forms as product moves between a cold room and a shop, and uncoated board softens at the base. A coated inner face is the standard answer.
+
+### What packaging suits a maker selling at a country store?
+
+A small carton or a printed band on plain stock. Country stores have shallow shelves and buy in modest quantities, so a compact pack at a low minimum fits the trade.
+
+### Can a short run cover a single sugaring season?
+
+Yes. Low minimums suit a producer working one season at a time, and keeping the design undated means leftover stock carries into the following year.

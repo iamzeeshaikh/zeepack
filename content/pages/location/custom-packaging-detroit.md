@@ -94,3 +94,23 @@ Yes, especially with a secure, tape-free closure. Tell us the typical shipping d
 ### Can board grade be adjusted for Detroit's humid summers?
 
 Yes. Tell us the storage conditions at both ends of a shipment, and the board can be matched to the season.
+
+### How do I work out an acceptable damage rate?
+
+Count what arrives broken over a real run, then price the fix against it. Brands usually over specify because one bad delivery felt worse than the arithmetic warranted.
+
+### Does a part crossing into Canada need extra marking?
+
+Customs marking follows the goods rather than the carton, and the rules sit with the product. Tell us what your broker requires and the panel is laid out for it.
+
+### What box fits a downtown design studio's product?
+
+Something restrained on a textured stock, with one tactile detail. In that market a busy full color pack reads as generic next to a single deep emboss.
+
+### Can a returnable pattern be matched in corrugated?
+
+Yes. Give us the footprint and the layer count the plant already runs. The case is then drawn to drop into that pattern without a repack.
+
+### Should a case be rated for outdoor yard storage?
+
+Assume it will sit outside at some point. A coated outer and intact wrap survive that. Bare board on a wet yard is beyond saving within a day.

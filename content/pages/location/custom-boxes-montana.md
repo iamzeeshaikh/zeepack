@@ -107,3 +107,23 @@ Yes. Standard handling and transit run six to ten business days combined, so ord
 ### Does Montana's lack of a sales tax change your pricing?
 
 No. Starting prices are quoted per piece before any tax. Montana simply has no state sales tax to add on top of that price.
+
+### Can a case be delivered to a ranch address?
+
+Yes, though rural routes can add a day or two and some addresses need a contact number for the driver. Send any gate or access detail with the order rather than relying on the address alone.
+
+### Does a cannabis carton need a specific warning size?
+
+Montana sets the symbol and text requirements, including size and placement. Because those are fixed, we place them first and build the design around them. Send the current requirement with your artwork.
+
+### What packaging suits a leather or hide product?
+
+A kraft carton with a soft liner between the product and the board. Leather marks against bare board and takes on its smell, so a tissue layer is worth the small cost.
+
+### Can a small town shop order without a big minimum?
+
+Yes. Low minimums are available across most structures, which is what makes a first run practical for a shop selling a few hundred pieces a season.
+
+### Should stock be ordered ahead of a mountain winter?
+
+Yes. Winter delays on northern routes are unpredictable rather than long, so holding a buffer is easier than trying to expedite a delivery in January.

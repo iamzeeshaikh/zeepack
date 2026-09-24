@@ -99,3 +99,19 @@ Often yes. Components crossing multiple times need durable, reusable-feeling sec
 ### Can the same box work at both a busy crossing and a quiet inland warehouse?
 
 Usually, if it is built to handle repeated inspection and a long border wait. A sturdier design at the crossing rarely causes any problems once it reaches a calmer inland stop.
+
+### Can a case be opened and resealed at a crossing?
+
+Design for it. A case that has to be cut open cannot be closed again, and inspected loads often are. A tuck or a tape closure that reseals keeps the shipment presentable after an inspection.
+
+### Does desert dust affect a printed surface?
+
+Fine dust dulls an uncoated print over time and scratches a gloss one. A matte laminate handles both better than either extreme. Sealed pallet wrap during storage does more than any surface finish.
+
+### What packaging suits a part that crosses twice?
+
+A case built for several handlings rather than one. Parts moving south and returning north see four or more transfers. Stepping the board up and tightening the fit costs less than the damage that accumulates.
+
+### Can a carton carry a bilingual panel?
+
+Yes, and the layout should allow for it from the start. Spanish text usually runs longer than English, so a panel sized for one language forces the type down when the second is added.

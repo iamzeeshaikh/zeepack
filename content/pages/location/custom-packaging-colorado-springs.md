@@ -106,3 +106,23 @@ It can stiffen glue on a cold delivery truck. Bringing stock indoors before asse
 ### Is a low minimum order available for a small Colorado Springs shop?
 
 Yes. Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can a ceremony gift arrive assembled?
+
+Yes, though flat shipping costs far less. Most programs send the box flat with the tray fitted and assemble locally, which also avoids damage to a presentation box in transit.
+
+### Does an electronics insert need to be conductive?
+
+For bare boards, yes. For a finished product in a housing it is unnecessary. What those need instead is a liner that prevents surface marking during transit.
+
+### What packaging suits a park souvenir?
+
+Light, flat and hard to crush, since visitors carry purchases in a pack or a suitcase. A printed sleeve on a flat item often beats a box for this buyer.
+
+### Can a shop order once for a whole summer?
+
+Usually the best approach. One run prices better and removes the risk of running out at the peak, when a reorder would arrive after the season has turned.
+
+### Should altitude change a sealed pack?
+
+A pack sealed at lower elevation looks inflated up here, which customers read as a fault. Filling with slightly less headspace avoids the complaint.

@@ -93,3 +93,23 @@ Yes. Counter display boxes come sized for candles, small food gifts or accessori
 ### How fast can Fort Lauderdale brands get a quote?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and intended use speeds that up, and shipping within the USA is free either way.
+
+### What survives a boat cabin better than a shelf box?
+
+Something soft edged and flat. Cabins are cramped and damp, so a slim carton or a printed pouch outlasts a rigid box with corners that catch.
+
+### Does a cruise passenger item need to fold flat?
+
+It helps enormously. Anything that packs down travels home, and anything bulky gets left in the cabin. Design the pack around the suitcase, not the shelf.
+
+### How do I keep salt air off stored cartons?
+
+Seal the pallet and open it only as you need stock. Air exchange is what does the damage, so an intact wrap is worth more than a heavier board.
+
+### Can a marine brand use uncoated kraft?
+
+For dry goods sold quickly, yes. Where the item lives near water or gets handled with wet hands, a coated surface saves the pack from looking tired.
+
+### Is a short first run worth it before season?
+
+Very much so. Test what moves through one season at a low minimum, then reorder from approved files without a proof round for the next.

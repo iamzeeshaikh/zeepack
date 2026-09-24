@@ -103,3 +103,19 @@ Yes. Cold slows adhesive cure. Mentioning that boxes will sit in an unheated spa
 ### Can a small Iowa food or craft brand still get a quote?
 
 Yes. Low minimum order quantities are available, so a small farm brand or a first-time fair vendor can request a quote for a modest first run.
+
+### Can a case be built for a machinery part with a sharp edge?
+
+Yes, with a heavier board and a liner where the edge sits. Sharp components cut board from the inside, which is how most cases in this category fail rather than from outside impact.
+
+### Does cold weather change which adhesive is used?
+
+It does for anything stored unheated through winter. Standard hot melt goes brittle in deep cold and seams can open under load. A cold rated grade solves it and costs very little extra.
+
+### What packaging suits a fair vendor selling by the piece?
+
+Flat packed bags and a printed sticker, folded at the stall as needed. Pre packing fixed counts ties up stock you may not sell, and a fair crowd buys in unpredictable quantities.
+
+### Can a case be delivered to a grain terminal?
+
+Yes, with the receiving hours and a contact name. Terminals run to a schedule around harvest and a delivery outside the window usually waits. Tell us any dock restrictions before dispatch.

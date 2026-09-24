@@ -102,3 +102,23 @@ Yes. Government, university and insurance activity all continue through the year
 ### Does ZEEPACK ship directly to a university department or bookstore?
 
 Yes. Orders ship to any Lincoln address, including a campus department or bookstore, with free shipping across the USA and a fast reply to quote requests.
+
+### Can an order be delivered to a campus building?
+
+Yes, with a building name, a room or dock reference and a contact. University addresses often route through a central receiving point, so a department name alone can leave a delivery sitting for days.
+
+### Does an agency need a printed item number panel?
+
+Many storerooms require one, in a set position and size. Ask the buyer for the format before artwork is finalized, since adding it afterwards means a new proof and a delay.
+
+### What packaging suits an insurance client gift?
+
+A modest rigid box with a card slot, ordered in a small run. These are given to individuals rather than displayed, so the card and the fit matter more than a heavy finish.
+
+### Can a case be stored flat for a year without damage?
+
+Flat packed board stores well in a dry, heated space, which is exactly what an office store room offers. Keep it off a concrete floor and wrapped until use, and a year is not a problem.
+
+### Should a bookstore order two sizes for one product?
+
+Only if the product genuinely sells at two price points. Otherwise one size and a printed band covers it. Two sizes double the dieline cost and split your stock across a short selling window.

@@ -102,3 +102,23 @@ Yes. A printed mailer box folds flat until filled and holds up well through a st
 ### Do you offer small first orders for a new Kansas City brand?
 
 Yes. Low minimum quantities are available, with the exact number confirmed once the box style and finish are set. Design support is also free on a first order.
+
+### What does animal health packaging usually require?
+
+Clear dosing and species information, plus a lot panel. The text load is heavier than a general retail pack, so panel space should be planned before the design.
+
+### Can a food brand and a rail shipper share a case?
+
+Not usefully. Food cases want a coated inner face and a printed exterior; rail shippers want stacking strength and nothing else.
+
+### How does a rail hub affect my own freight cost?
+
+It widens the carrier options rather than changing your packaging. The relevant decision is whether your cases suit the mode you choose.
+
+### What suits a barbecue or sauce brand shipping direct?
+
+A divided shipper around the bottles, inside a printed outer if presentation matters. Glass fails where bottles meet, so separation is the priority.
+
+### Is a small first run worth it before a retail push?
+
+Very much. Proving the product at low minimums costs little, and the reorder runs from approved files without a proof round.

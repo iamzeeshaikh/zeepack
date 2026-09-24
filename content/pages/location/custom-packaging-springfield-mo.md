@@ -105,3 +105,23 @@ It can cause occasional weather delays on the road. Building in a small buffer d
 ### Can a Springfield food processor order both a shipping case and a retail carton?
 
 Yes. Sizing both together, with your quote request covering each format, keeps them consistent and avoids wasted space. Low minimum quantities are available for either format.
+
+### Does a truck first market change the case?
+
+It favors a case built for repeated lifts rather than long dwell. Road freight involves more individual handling than rail or water does.
+
+### What suits a regional retail brand?
+
+A printed carton on a mid weight board, plus a shipper sized to the chain's pallet pattern. Regional chains publish rules worth reading first.
+
+### Can an Ozarks maker order small quantities?
+
+Yes. Minimums are low enough that a few hundred pieces is ordinary, and the design work comes with the order.
+
+### Does hill country delivery add handling?
+
+It can on the final leg, where a smaller vehicle takes over. Each transfer is a lift, and lifts are where corners get crushed.
+
+### Is one run a year sensible for a steady line?
+
+It prices better, though it ties up cash and space. Most steady lines settle on two runs as a compromise.

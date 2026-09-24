@@ -105,3 +105,23 @@ Yes. A rigid gift box works well for client and executive gifts, and quantities 
 ### Is there a minimum order for a small Seattle roaster or shop?
 
 Low minimum order quantities are available for a first order. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### What makes a returns friendly mailer work?
+
+A second adhesive strip and a tear line placed so the box still holds shape afterwards. Without both, returns arrive in whatever the customer had at home.
+
+### Does a roaster need a valve and a carton?
+
+The valve does the freshness work; the carton adds shelf presence and gift appeal. For bagged retail the valve is the part you cannot skip.
+
+### What suits a waterfront gift shop?
+
+Small, flat and undated. Visitors carry purchases home, and stock free of a year sells again the following season.
+
+### Can a tech corridor buyer expect low minimums?
+
+Yes. The same board and finishes apply at any run size, so a first order of a few hundred uses exactly the same specification.
+
+### Is persistent damp a risk for stored stock?
+
+It is, particularly at ground level. Raised, wrapped pallets hold condition far longer than an extra layer of board would.

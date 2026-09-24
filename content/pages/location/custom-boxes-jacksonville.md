@@ -89,3 +89,23 @@ A single wall corrugated case suits most light goods. Heavier or denser products
 ### How fast do Jacksonville quote requests get a reply?
 
 Most quote requests get a response within 24 hours. Sending your case size, weight and fulfillment details up front speeds up the first proof. Shipping within the USA is free once the order is placed.
+
+### Can a case be built to a fulfillment center label spec?
+
+Yes, and it should be. Centers set the label size, position and content in a vendor guide, and a case printed to a general layout gets flagged at receiving. Send the guide with your request.
+
+### Does a case need a tear strip for a pick and pack line?
+
+It speeds up opening considerably where staff open hundreds a shift. The strip has to be placed so the case still holds its shape after opening, otherwise the remaining stock spills.
+
+### What packaging suits a product stored through hurricane season?
+
+Anything held here through the summer needs a moisture resistant grade and wrapped pallets. The greater risk is a warehouse losing power and climate control rather than the storm itself.
+
+### Can a case be reordered on a rolling forecast?
+
+Yes. Give us a forecast and the run sizes, and board can be planned ahead rather than ordered per release. That usually shortens the time between a call off and a delivery.
+
+### Should a case be sized to a 3PL tote?
+
+If your provider picks into totes, matching the footprint removes a repack step at receiving. Ask them for the tote dimensions before the dieline is drawn, since changing it later means new tooling.

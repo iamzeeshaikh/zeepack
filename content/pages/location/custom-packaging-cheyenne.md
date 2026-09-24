@@ -105,3 +105,15 @@ No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Box
 ### Can a Frontier Days vendor place a one-time order?
 
 Yes. Low minimum order quantities suit a single-event vendor as well as a permanent downtown shop with a standing reorder schedule.
+
+### Can a case be built for rack mounted equipment?
+
+Yes, usually with a plain outer and a shaped internal brace. Rack equipment is heavy and awkward, so the brace does the fitting work while the outer stays a simple rectangle.
+
+### Does a winter route need a longer lead time?
+
+Building in a few extra days through the winter months is sensible. Storms on the interstate corridors cause short unpredictable delays rather than long ones.
+
+### What packaging suits a one time event vendor?
+
+A short run of a plain box with a printed sticker. Event stock sells over a few days, so cost per unit and a quick handover matter more than finish.

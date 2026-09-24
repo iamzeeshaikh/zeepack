@@ -100,3 +100,19 @@ Sometimes, if the case is designed to the tighter of the two constraints. Air fr
 ### Should a gift shop in the Stockyards order differently than a warehouse client?
 
 Yes. A walk-in gift shop needs a smaller, display-ready structure, while a warehouse client is usually ordering pallet-level shipping cases with different priorities entirely.
+
+### Why does air freight punish an oversized box?
+
+Because you pay for the space, not the weight. An inch of unused height on every carton multiplies across a pallet position and lands on every single shipment.
+
+### Can one case suit rail and parcel both?
+
+Rarely at its best. Rail rewards stacking strength and tolerance of long dwell. Parcel rewards a small cube and a clean label face. Pick the dominant mode.
+
+### What holds a part still on a long road haul?
+
+A close fit. Vibration, not impact, is what loosens contents over hundreds of miles, so tightening the cavity beats thickening the board.
+
+### Does a rail served dock need advance notice?
+
+Yes. Those sites work to arrival schedules, and a delivery outside the window waits rather than being taken early. Send hours and a contact with the order.

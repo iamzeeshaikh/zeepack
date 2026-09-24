@@ -105,3 +105,23 @@ Yes. Recycled-content board is available alongside standard kraft and coated sto
 ### Are small production runs available for a seasonal Maine product?
 
 Yes. Low minimum order quantities are available. That suits a producer testing a new item ahead of a single harvest or tourist season, rather than a full year's stock.
+
+### Can a carton be kept to a single material?
+
+Often yes, and it simplifies disposal for your customer. A paperboard carton with a paperboard insert and no film window stays in one stream. The compromise is usually the window and the laminate.
+
+### Does a shellfish shipper need a drain design?
+
+Live and iced product needs somewhere for meltwater to go, or the base softens and fails. A coated case with a drainage arrangement is standard, and the outer carton has to tolerate the same moisture.
+
+### What packaging suits a blueberry product sold fresh?
+
+A vented container, since airflow matters more than protection for fresh fruit. Sealed packaging traps moisture and the fruit spoils. Processed and frozen product needs the opposite approach.
+
+### Can a producer report packaging material by weight?
+
+We can give you the board specification and the weight per unit, which is the figure most reporting is built on. What you do with it depends on the scheme you are registered under.
+
+### Should a seasonal brand order before the harvest window?
+
+Yes, and with margin. The harvest here is short and intense, so packaging arriving late misses the season entirely rather than delaying it. Order well ahead and store dry.

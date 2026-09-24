@@ -99,3 +99,23 @@ Low minimums are available for most box styles. The exact number depends on the 
 ### Can artwork be updated without changing the box's dimensions?
 
 Yes. A new print file can usually run on the same approved dieline, provided the panel layout and required copy still fit within the approved size.
+
+### Do contracts favor steady volume over a launch?
+
+They do, and that suits a standing specification. Once a dieline is approved, repeat releases run without setup or proofing.
+
+### What suits a manufacturer in the capital area?
+
+A plain case with clear part marking sized to the pallet in use. Print adds nothing where the case is opened at a dock.
+
+### Can a government and retail order share a setup?
+
+They can where the structures match, though the panels differ. Expect two print versions rather than one shared file.
+
+### Does a smaller retail corridor limit box choice?
+
+It limits shelf depth more than anything. A narrow footprint with a strong front face performs better than a wide box in those stores.
+
+### Is a short run realistic for a local brand?
+
+Yes. Minimums sit low enough for a few hundred pieces, and design support comes with the job.

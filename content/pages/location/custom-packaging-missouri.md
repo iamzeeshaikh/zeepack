@@ -109,3 +109,23 @@ Folding cartons start at $0.75 per piece and suit most dry or shelf-stable foods
 ### Can artwork be updated between seasonal harvest runs?
 
 Yes. A new proof can be prepared for each run, so packaging can change with the season without a full redesign.
+
+### How do I match board to a travel mode?
+
+Ask what the journey does to the box. Parcel networks lift it repeatedly, rail holds it still for days, barge keeps it damp. Each points to a different grade.
+
+### Can one order move by two different modes?
+
+Yes, with the split declared before packing. The two legs may need different case specifications, so plan both at quote stage rather than afterwards.
+
+### What suits a farm belt shipper handling weight?
+
+A case that carries load from the base and builds a complete pallet layer. Strength in the walls means little if the stack has gaps in it.
+
+### Does a gateway location shorten lead times?
+
+It affects carrier options rather than production. Handling still takes 3 to 5 business days before anything leaves.
+
+### Is a coated grade worth it for a dry warehouse?
+
+Not always. In a conditioned building an uncoated stock performs well and costs less. Save the coating for damp or unconditioned storage.

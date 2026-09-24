@@ -108,3 +108,23 @@ Often, yes. A dense case of metal parts needs a heavier grade than its size alon
 ### Can dividers be added inside a corrugated case?
 
 Yes. Dividers can be built into the dieline to separate parts that might rub, nick or scratch each other in transit.
+
+### Can a case be built with a suspension insert for glass?
+
+Yes. A suspension pack holds the piece away from every face so an impact on the case never reaches it. For glass this works better than a cradle in the base, which transmits shock.
+
+### Does an assembly line case need a fixed open direction?
+
+It usually should. Lines run faster when every case opens the same way at the same station. Mark the open face clearly and keep the orientation constant across sizes.
+
+### What packaging suits a small bakery shipping regionally?
+
+A coated carton for the product and an outer case for transit. Baked goods stale fast, so a sealed inner bag matters more than the strength of the outer box.
+
+### Can dividers be added without changing the outer case?
+
+Yes, as long as the divider is designed to the inside dimensions. Adding a divider later reduces the usable space, so the contents count has to be checked against the new fit.
+
+### Should a case be sized to a full pallet layer?
+
+Yes where possible. A case that builds a complete layer with no gap keeps the stack square, and a square stack is what survives a dock. Partial layers are where damage starts.

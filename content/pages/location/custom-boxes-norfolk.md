@@ -101,3 +101,23 @@ Usually yes. Seafood needs board that tolerates cold and condensation, while dry
 ### Is there a minimum order for a small Norfolk waterfront shop?
 
 Low minimum order quantities are available. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Can a care package box handle a long postal route?
+
+It needs to. Military mail routes involve several transfers and long storage, so a sturdier board and a tight fit both matter. Loose contents shift and the box arrives soft at the corners.
+
+### Does a case stored near the docks need a coating?
+
+Yes. Salt air and dockside humidity soften uncoated board within weeks, starting at the base where the weight sits. A coated grade and wrapped pallets together solve most of it.
+
+### What packaging suits a military exchange retail item?
+
+A carton meeting the exchange's own vendor requirements, which usually cover the barcode format and the case marking. Ask the buyer for the guide before artwork is finalized.
+
+### Can a case be sized for a ship stores pallet?
+
+Yes, working from the pallet dimensions in use. Cases that overhang get damaged during transfer to a vessel, where loads are moved quickly and often by equipment rather than by hand.
+
+### Should a seafood shipper carry a drain design?
+
+Iced product needs somewhere for meltwater to go, or the base softens and fails. A coated case with drainage is the standard build, and the outer carton has to tolerate the same moisture.

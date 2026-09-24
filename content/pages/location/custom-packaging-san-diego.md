@@ -108,3 +108,19 @@ Yes. Low minimum quantities are available for a first order. The exact number de
 ### Do you keep production records private for early-stage biotech spinouts?
 
 We do not discuss one customer's order with another. Share any confidentiality requirement with your quote request, and it can be noted before production starts.
+
+### What does a border crossing add to planning?
+
+Documentation and marking, both of which follow the goods. Ask your broker what applies before artwork is signed, since the positions are usually fixed.
+
+### Can a lab habit help a consumer product?
+
+It usually does. Fixed specifications, defined seals and clear lot panels all transfer well, and they remove the vagueness that slows a first retail run.
+
+### What suits a product crossing and returning?
+
+A case built for several handlings and a closure that reseals after inspection. Cutting a case open once means it cannot be closed again.
+
+### Does coastal air affect stored packaging?
+
+It does, slowly. Board near the water stays slightly damp and loses stiffness over months, so sealed pallets and quicker turnover both help.

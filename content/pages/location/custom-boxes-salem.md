@@ -95,3 +95,23 @@ Requirements vary by agency and contract type. Share your specific process and t
 ### Can a box handle both fresh and frozen produce shipments?
 
 Share your cold chain requirements in a quote request. Material and coating choices differ between refrigerated, frozen and room-temperature shipping conditions.
+
+### Can a hazelnut carton carry a sealed inner bag?
+
+It should. Nuts release oil that marks plain board and go stale in it. A sealed inner bag holds the barrier while the carton carries the panels and the shelf presence.
+
+### Does a frozen produce case need a different adhesive?
+
+Yes. Standard glue goes brittle below freezing and seams can open in a freezer store. A cold rated grade is specified once we know the storage temperature and the stack height.
+
+### What packaging suits a small farm selling at a stand?
+
+Plain bags or trays with a printed sticker. Pre printed weights tie you to fixed sizes, while a sticker applied at the stand covers whatever the day's picking produces.
+
+### Can a case match a processing line's case pack count?
+
+Yes, and it should. Tell us the count per case and the pallet pattern, and the case is built to fill exactly without a partial layer. Partial layers are where pallet damage starts.
+
+### Should a state order include a contract reference?
+
+Many require it on the case, in a set position. Ask the buyer for the format before artwork is approved, since adding it later means a new proof and a delay.

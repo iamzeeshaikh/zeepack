@@ -94,3 +94,23 @@ Yes, alongside board choice. Lower ink coverage uses less material per box, whic
 ### Can a farmers market vendor start with a small order?
 
 Yes. Low minimum quantities suit a producer testing a product before a larger retail run.
+
+### Can a carton be built around a fixed fill weight?
+
+Yes, working from the filled container rather than the empty one. A filled pouch or tub gains dimensions, so a carton cut from the empty spec will not close properly.
+
+### Does a hardware accessory need a hang tab?
+
+If it sells from a rack, it is essential, and it needs a reinforced strip behind the slot. For online only sales the tab adds cost and nothing else.
+
+### What packaging suits a game day food vendor?
+
+Something carried one handed and eaten standing. A coated carton or a lined tray handles grease and survives being held. Keep the footprint small, since buyers already have their hands full.
+
+### Can a lighter print job reduce material use?
+
+Ink coverage affects recyclability more than weight, since heavy coverage is harder to de-ink at the mill. A lighter design also dries faster and scuffs less on an uncoated stock.
+
+### Should a market vendor order for the whole season?
+
+Usually yes. One run prices better than several small ones and removes the risk of running out mid season. Keep the design undated so leftovers carry over.

@@ -105,3 +105,23 @@ Low minimum order quantities are available. The exact number depends on size, ma
 ### Do you ship to Virginia's rural counties as well as its cities?
 
 Yes. Shipping covers all 50 states, including rural counties in the Shenandoah Valley and Southside Virginia, and it is free within the USA.
+
+### How fast does the climate change across the state?
+
+Quickly. The bay is humid, the mountains are dry and cold, and the corridor between sits in between. Specify for the bay and one stock covers all three.
+
+### What suits a contracting deliverable?
+
+A plain case with required markings in their specified positions. Contract marking is rarely negotiable, so collect the format before artwork begins.
+
+### Can a corridor brand use one case statewide?
+
+Yes, built for the humid end. A coated grade that survives the bay is comfortable in the mountains, while the reverse is not true.
+
+### Does mountain delivery add handling?
+
+It adds transfers on the final leg, where a smaller vehicle takes over. Each transfer is another lift and another chance for a corner.
+
+### Is a small first run practical here?
+
+Yes. Low minimums apply across structures, and a first run proves the product before any larger commitment.

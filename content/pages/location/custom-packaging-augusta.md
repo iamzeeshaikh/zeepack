@@ -105,3 +105,23 @@ Low minimum order quantities are available for most box styles. The exact number
 ### Is Augusta's healthcare and manufacturing demand seasonal like tournament retail?
 
 No. It stays fairly steady across the year, unlike the sharp spike around the Masters each April.
+
+### Can a tournament week order be split into two deliveries?
+
+Yes. Tell us the split before packing, since cartons are made up per destination. Many retailers take a first delivery early and hold a second for the week itself, which eases storage.
+
+### Does golf merchandise need a box that survives a flight?
+
+Visitors fly home with purchases, so a flat, crush resistant pack matters more than a large presentation box. Keeping the footprint within a carry-on depth solves most of it.
+
+### What packaging suits a hospital retail item?
+
+A folding carton with room for any required panel, plus a plain outer for transit. Hospital retail buys in modest quantities and reorders steadily, so a simple repeatable pack suits it.
+
+### Can a design be reused across several seasons?
+
+Yes, if nothing on it is dated. Keeping the year off the printed shell means unsold stock carries forward, which matters when demand concentrates into one week.
+
+### Should research supply cases stay unprinted?
+
+For laboratory supply, a plain case with a clear label is usually preferred and costs less. Print budget is better spent on legibility than on finish where the case is opened once.

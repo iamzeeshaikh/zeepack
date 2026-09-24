@@ -101,3 +101,23 @@ Yes, starting at $5.00 per piece. Rigid boxes suit boutique and gift retail, wit
 ### How far ahead should a campus brand order before August move-in?
 
 Order well before August and leave room for a proof round. The shipping policy estimates 6 to 10 business days from order to delivery.
+
+### What does research money change about a box?
+
+It raises the burden of proof. Buyers ask what the board is and what happens to it, so vague claims cost more credibility than they buy.
+
+### Can a fishing port case be printed?
+
+It can, though most of that trade runs plain with a label. Print earns its place only where the box reaches a consumer rather than a processor.
+
+### What suits a brand selling coast and inland?
+
+Specify for the coast and use one dieline. A stock that copes with salt air will be comfortable in a drier inland warehouse.
+
+### Does a harbor warehouse need a coated grade?
+
+Yes. Salt air keeps board slightly damp year round, and stiffness drains over months rather than failing in one event.
+
+### Is a small run practical for a first retail push?
+
+Yes, and sensible. Low minimums let you test a shelf before committing, and the reorder needs neither setup nor a proof.

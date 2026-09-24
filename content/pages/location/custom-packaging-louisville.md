@@ -107,3 +107,23 @@ Yes. A protective product box keeps a uniform look across repeat orders.
 ### Is there a minimum order for a small Louisville distillery or shop?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### How is a bottle cradle different from an insert?
+
+A cradle contours to the bottle and carries its mass at the base and shoulder. A generic insert simply fills space and lets the weight find its own path.
+
+### Does the air hub change what a box should weigh?
+
+If you ship by air, weight is charged directly, so every gram in the packaging is paid for on every parcel. Light but tight is the target.
+
+### What suits a small batch bottler's first run?
+
+One cradle design inside a plain shipper, with the presentation box added later. Proving demand costs less without the wrapped outer.
+
+### Can a wax sealed bottle sit under a tight lid?
+
+No. Wax chips under pressure and the fragments rattle loose in the box. Give the top real clearance or recess the lid panel.
+
+### Is a rigid box worth it for a standard bottle?
+
+Only where the box is part of the purchase. For everyday stock a printed carton with a good cradle protects just as well for far less.

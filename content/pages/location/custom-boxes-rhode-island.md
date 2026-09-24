@@ -107,3 +107,19 @@ Yes. Share your target date with your quote request. Production can be planned t
 ### How small can a Rhode Island jewelry brand's first order be?
 
 Low minimums are available across most styles. The exact number depends on the box and finish, and it is confirmed with your quote.
+
+### Can a jewelry box be made to a tight lid tolerance?
+
+Yes, and it is worth specifying. A lid that is loose reads as cheap and one that binds feels broken. Tell us the fit you want and we hold it through the run rather than leaving it to chance.
+
+### Does a summer shop need a bag as well as a box?
+
+Most do. Visitors buy several small items and want one thing to carry them in. A handled bag plus boxes for the fragile pieces covers almost every summer shop here.
+
+### What packaging suits a shellfish or seafood product?
+
+A coated case that tolerates meltwater, with drainage where the product ships on ice. The base takes the moisture and the weight together, so that is where an uncoated board fails first.
+
+### Can a small brand order two box sizes at once?
+
+Yes, and it usually prices better than two separate orders. Each size needs its own dieline, but the print setup and the delivery are shared across both.

@@ -105,3 +105,23 @@ Low minimum order quantities are available regardless of order size, so a small 
 ### Can you print on kraft board for a trucking or industrial-heritage brand?
 
 Yes. Kraft board takes one or more ink colors well and suits a rugged, heritage-style look that fits the region's manufacturing history.
+
+### Can a case be built to a fulfillment center's own spec?
+
+Yes, and it should be. Centers publish the case size, label position and pallet pattern they accept. Printing to a general layout is the usual reason a first delivery gets flagged.
+
+### Does a confectionery carton need a lined tray?
+
+Anything with butter, oil or chocolate does. Plain board takes the oil and shows a stain within days. A lined tray keeps the printed face clean through the shelf life.
+
+### What packaging suits a warehouse tenant shipping singles?
+
+A mailer sized to the most common item, with a second size for the rest. Picking singles rewards speed, so a box that closes in one movement beats one that needs tape.
+
+### Can a small maker get the same board as a large tenant?
+
+Yes. The stock is the same, and low minimums mean the difference is in the quantity rather than the material. Unit price falls with volume, but the specification does not change.
+
+### Should a holiday changeover be ordered in spring?
+
+For anything seasonal, earlier is safer. Board and freight both tighten in the autumn, and a changeover ordered late arrives after the selling window has started.

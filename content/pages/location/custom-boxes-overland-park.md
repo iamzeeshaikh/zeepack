@@ -103,3 +103,23 @@ No large minimum applies. Low minimum order quantities are available, so a small
 ### Can a corporate client gift box be reordered every year?
 
 Yes. The dieline and artwork stay on file, so a yearly holiday or onboarding gift can be reordered without a redesign.
+
+### Can a gift program hold a fixed insert layout?
+
+Yes, and that is what keeps a program affordable. Fix the shell and the insert footprint, then change only the contents between rounds. Reorders then run from approved files with no new proof.
+
+### Does a mailer need a plain outer for a home address?
+
+For gifts sent to employees at home, a plain outer is usually preferred. It avoids a parcel advertising its contents on a doorstep, and the branded box sits inside untouched.
+
+### What packaging suits a training or onboarding kit?
+
+One carton with a fitted tray and a printed card listing the contents. Kits arrive incomplete in the recipient's mind when parts sit loose, so a defined position for each item matters.
+
+### Can boxes be stored at an office between rounds?
+
+Flat packed board stores well in a dry, heated office space. Keep it off a concrete floor and wrapped until use. Assembled rigid boxes take far more room, which is worth planning for.
+
+### Should a gift box avoid a dated design?
+
+Yes, unless the box is meant as a keepsake. A dated box is worthless once the year turns, so most programs keep the shell neutral and carry the year on a card or a sticker.

@@ -104,3 +104,23 @@ Yes. Low minimum quantities are available, which suits a shop that ships smaller
 ### What box suits a gift shop item sold near downtown Springfield?
 
 A printed product box or a retail carton usually fits best. Either can be sized to the item and finished to match a brand.
+
+### Can a case be delivered to a campus mailroom?
+
+Yes, with a building name and a contact. College mailrooms handle volume around term dates, so a delivery arriving in the first week can sit for days before it is signed for.
+
+### Does a health product carton need a fixed panel area?
+
+Any required facts panel takes a set amount of room, and it is usually more than brands expect. Plan it before the design rather than shrinking the logo later to make it fit.
+
+### What packaging suits a small metal parts shop?
+
+A plain case with a liner where any edge sits, sized to the pallet pattern. Metal parts cut board from the inside, which is how these cases usually fail.
+
+### Can a short run of shipping cases be ordered?
+
+Yes. Low minimums apply to plain corrugated as well as printed work, so a small shop can order a few hundred cases without committing to a pallet.
+
+### Should a winter order allow for delivery delays?
+
+Building in a few extra days through January and February is sensible. Storms here cause short unpredictable delays rather than long ones, so a small buffer usually covers it.

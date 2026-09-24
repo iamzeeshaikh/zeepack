@@ -101,3 +101,23 @@ Yes. A divided insert keeps components separated inside one box, which suits a d
 ### Does cold weather change what board you recommend?
 
 If cases sit on an unheated dock or an outdoor trailer, mention it in your quote request. We can suggest a board suited to cold, damp handling through the winter.
+
+### How precise can an internal dimension be held?
+
+Tighter than general retail, if you tell us the tolerance you work to. Precision buyers usually specify the internal measurement rather than the outside of the box.
+
+### Does a diagnostic product need a lot panel?
+
+Almost always, left free of varnish so a stamp or label holds. Coating resists both ink and adhesive, and a code applied over it smears.
+
+### What suits a campus retailer's steady reorder?
+
+One carton reordered from approved files. There is no setup or proof on a repeat, so a standing specification is the cheapest way to run that account.
+
+### Can an optical or lens product avoid contact marks?
+
+Yes, with a cavity that bears on the housing rather than any coated surface. Marks in this category come from packaging contact, not from impact.
+
+### Is a suspension pack worth it for an instrument?
+
+Where shock is the risk, yes. It keeps the item clear of every wall, so a knock on the case never reaches the mechanism inside.

@@ -109,3 +109,23 @@ A printed folding carton works well for a jar sold on a shelf. Pair it with a kr
 ### Can you print packaging that highlights local Savannah themes?
 
 Yes. Artwork is supplied by you and printed in full color using CMYK or Pantone inks. Design support is free if you need help preparing files.
+
+### Can a box be printed to suit a design led retail shelf?
+
+Yes, and this is a market where restraint usually wins. A single ink on a textured stock with a deep deboss reads better than full color, and it costs less to run.
+
+### Does a confectionery box need a lined tray?
+
+Anything with butter or oil in it does. Plain board takes the oil and shows a stain within days. A lined tray or a glassine sheet under the product keeps the printed face clean.
+
+### What packaging suits a product sold in a historic district shop?
+
+Small footprint and light weight. Downtown storefronts have shallow shelves and very little back storage, so a compact pack that stacks is worth more than a large presentation box.
+
+### Can stock be held through a humid summer here?
+
+With wrapped pallets and raised storage, for a season. Beyond that uncoated board softens. Ordering quantities you will sell within a few months is simpler than fighting the climate.
+
+### Should a gift box include a card slot?
+
+For anything bought as a present, a slot or a sleeve in the lid gets used. Visitors buy gifts to hand over later, and a card that sits loose under the product usually gets missed.

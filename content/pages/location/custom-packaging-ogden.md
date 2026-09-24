@@ -102,3 +102,19 @@ Usually, if it is sized for the bulkier of the two categories. Camping gear ofte
 ### Does a company near Hill Air Force Base need different packaging than a retailer?
 
 Often yes. Base-adjacent suppliers usually prioritize consistency and durability, while a retailer selling to visitors or locals cares more about how the box looks on a shelf.
+
+### Why does gear have to survive the warehouse first?
+
+Because that is where most damage happens. Racking, picking and restacking put more stress on a pack than the trail ever will.
+
+### What suits gear sold from a wall rack?
+
+A hang tab with a reinforced strip behind it. Single board tears under a heavier item, usually in the store rather than at home.
+
+### Can a rail junction shorten my transit time?
+
+It widens carrier choice rather than changing production. Handling still takes 3 to 5 business days before an order is dispatched.
+
+### Does dry mountain air affect folding?
+
+It can. Board that has lost moisture creases sharply and may split, so keep stock wrapped until the moment it is used.

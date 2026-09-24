@@ -111,3 +111,23 @@ Yes. Low minimum order quantities are available, so a small independent shop can
 ### Should I restock before football season or the holidays first?
 
 Both bring real spikes. Football weekends arrive first in the fall and holiday shopping follows soon after. Plan both restocks well ahead of each date, since they land close together on the calendar.
+
+### How does a weekend heavy calendar change stock?
+
+It concentrates sales into a few days. Hold more than a steady week would suggest, and keep the design undated so unsold stock survives to the next weekend.
+
+### What suits a group buying several matching items?
+
+A small pack that stacks and travels. Group purchases go into shared luggage, so a flat compact box beats a presentation piece almost every time.
+
+### Can a health care office and a shop share a supplier?
+
+Yes, though not a specification. Clinical buying wants plain and repeatable, retail wants printed and seasonal. The overlap is the board, not the box.
+
+### Does a visitor driven shop need a bag?
+
+Almost always. People buy several small items together and want one thing to carry, and a handled bag does more work than another box size.
+
+### Is print worth it on a low priced souvenir?
+
+A printed sleeve over plain stock usually is. A fully printed box rarely earns back its cost at that price point.

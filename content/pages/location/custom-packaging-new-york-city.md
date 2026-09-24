@@ -102,3 +102,23 @@ It often helps. Deliveries here get handled more than in many markets, and a glo
 ### How quickly does a New York City order ship once it is approved?
 
 Handling takes 3 to 5 business days after proof approval, and transit adds another 3 to 5. Most quote requests themselves get a reply within 24 hours.
+
+### How small are the stockrooms really?
+
+Small enough to decide the box. Many stores hold a day or two of stock, so a pack that folds flat and stacks tightly is worth more than a stronger one.
+
+### What suits a wholesale showroom sample?
+
+A finished piece on the final board. Buyers judge the real thing in the hand, and a rough sample undersells the work behind it.
+
+### Does a walk up delivery change the case size?
+
+It should. Where there is no elevator or dock, a case one person can carry up stairs beats a heavier one that needs two.
+
+### Can a mailer be sized for a lobby parcel room?
+
+Worth checking. Buildings refuse or hold oversized parcels, and a box that fits the room reaches the recipient days sooner.
+
+### Is a compact pack worth the lost shelf presence?
+
+In this market, yes. A pack that will not fit the shelf never gets stocked at all, which costs more than a slightly smaller face.

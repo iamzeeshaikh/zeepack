@@ -98,3 +98,23 @@ A rigid gift box with a matching finish usually fits best. It reads as part of t
 ### Do you handle time-sensitive shipments for lab samples?
 
 We build the case, not the shipping schedule. Tell us the timing and handling needs, and the structure can be built to close and seal quickly.
+
+### Can a mailer be sized for a dormitory parcel locker?
+
+It is worth checking the locker dimensions before the dieline is drawn. A parcel too large for a locker gets held at a desk, which delays delivery by days during term time.
+
+### Does a lab sample shipment need a specific outer?
+
+Anything regulated for transport follows the carrier and agency rules, and those set the outer and the marks. Tell us what applies and the case is built to that specification.
+
+### What packaging suits a Back Bay boutique?
+
+A small footprint with a strong front face. Boutique shelves here are shallow and crowded, so a compact pack that stacks beats a large presentation box.
+
+### Can a finance mailing hold one look across a large run?
+
+Yes, with a spot ink rather than a process build. Spot inks hold truer across separate runs, and an approved printed sample gives every reorder a reference.
+
+### Should a campus order avoid the first week of term?
+
+Yes. Mailrooms are at their busiest then and a delivery can sit for days. Aim to land stock a couple of weeks before term opens.

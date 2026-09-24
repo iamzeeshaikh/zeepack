@@ -100,3 +100,23 @@ It can be, since documentation slots and precision cushioning add design work. S
 ### Can a Bricktown restaurant order small quantities of custom cartons?
 
 Yes. Low minimum order quantities are available, which suits a smaller restaurant or retail business getting started in the district.
+
+### What does depot precision packaging involve?
+
+Fitted inserts, clear part marking and a case that opens predictably. Those three together matter more than the strength of the board itself.
+
+### Can a government office order plain mailers?
+
+Yes, and plain is usually preferred. A clear label carries the reference, and the saving over printed stock is real on a standing order.
+
+### What suits a western heritage retailer?
+
+Kraft or a textured stock with one dark ink. The category sells on character, and a glossy full color carton works against it.
+
+### Does a fixed agency budget change the spec?
+
+It sets it. Tell us the ceiling and we specify to it, since board, finish and quantity are the levers that move a quote.
+
+### Is a short run available for a first product?
+
+Yes. Minimums sit low enough for a few hundred pieces, and the design work is included in the job.

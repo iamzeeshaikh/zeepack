@@ -109,3 +109,23 @@ Yes. Foam or EVA inserts can be shaped around a part's exact dimensions rather t
 ### Is a small Kansas farm or food brand's order too small to quote?
 
 No. Low minimum order quantities are available, so a first small run from a farm brand can still get a quote.
+
+### Can a case be sized for a rail container load?
+
+Yes, working back from the container's internal dimensions. Cases sized without that reference leave gaps that still get paid for. Send the container type and the layers you want per position.
+
+### Does a feedlot supply case need a moisture liner?
+
+Anything stored in an open sided building does. Board picks up moisture from the air and from the ground, and the base fails first. A coated liner and pallets off the floor cover most of it.
+
+### What packaging suits a milled flour retail bag?
+
+A sealed paper bag with a barrier layer, inside a case for shipping. Flour absorbs odor and moisture through plain paper, and a sealed inner layer is what protects the shelf life.
+
+### Can an aircraft part case carry a serial panel?
+
+Yes, as a clear unvarnished area for a printed or stamped reference. Traceability labels are applied after the case is made, so the panel has to be left free of coating for the adhesive to hold.
+
+### Should a case be built for a long open road haul?
+
+Long hauls add vibration rather than impact, and vibration works contents loose. A tighter fit and a stronger closure do more than a heavier board on those routes.

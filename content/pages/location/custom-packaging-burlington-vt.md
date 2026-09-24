@@ -102,3 +102,19 @@ The same shipping policy applies statewide. Handling takes 3 to 5 business days 
 ### Can a small marketplace shop order fewer boxes than a big retailer?
 
 Yes. Low minimum order quantities apply to every order, so a single-location Church Street shop can order at the same scale as its own foot traffic.
+
+### Can a lakefront shop store stock through the summer?
+
+With wrapped pallets and raised storage, yes, though lakefront buildings run humid. Keeping stock sealed until use and ordering in seasonal quantities is the practical protection.
+
+### Does a brewery carrier need a coated base?
+
+Chilled cans and bottles sweat, and the base of the carrier takes it first. A coated base panel handles it, and full lamination is usually more than a carrier needs.
+
+### What packaging suits a marketplace storefront?
+
+A small footprint at a low minimum. Marketplace shops have very little back storage, so a compact pack that stacks and reorders quickly suits the trade.
+
+### Can a kraft box carry a full color photograph?
+
+Kraft softens photographic detail and shifts colors warmer. If a photograph is central to the design, print it on a white panel within the kraft box rather than directly on the brown.

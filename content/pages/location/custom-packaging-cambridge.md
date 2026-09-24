@@ -98,3 +98,23 @@ A compact folding carton usually fits best for a daily-purchase item like coffee
 ### Can a cosmetic box be sized around one exact jar or bottle?
 
 Yes. Send the jar or bottle dimensions, and the box can be built to hold it without extra padding.
+
+### Can a carton be drawn before the vial is chosen?
+
+The structure can be sketched, but sizing cannot be final. A few millimeters of difference changes the carton, so most founders settle the primary container first.
+
+### Does a spinout need a tamper seal from day one?
+
+If the product is applied to the body or consumed, plan the seal early. A sticker, a glued end and a shrink band each need different structures, so deciding late means a redraw.
+
+### What packaging suits a product tested in small batches?
+
+One carton size at a low minimum, with batch detail on an applied label. Printing batch information into the run locks the whole order to a single batch.
+
+### Can a recycled board hold a fine deboss?
+
+It can, though the relief softens slightly against virgin stock. A bolder shape with fewer fine details holds up best. Run a sample before committing to the run.
+
+### Should a launch date set the order date?
+
+Yes. Work backward from launch, allowing for artwork approval, handling of 3 to 5 business days and transit. Sign off is where most launch timelines slip.

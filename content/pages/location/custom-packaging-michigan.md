@@ -101,3 +101,23 @@ Yes, starting at $5.00 per piece. Rigid boxes suit premium or gift-forward produ
 ### Can a small Michigan brand order a short first run?
 
 Yes. Low minimum quantities are available, which suits a brand testing a new product before a larger commitment.
+
+### Does a bottle deposit affect the carton?
+
+It affects the label and the mark rather than the structure. Confirm the wording and placement with your own compliance source and we lay the panel out to it.
+
+### What suits a supplier shipping through a choke point?
+
+A case built for extra handling. Congested corridors mean more transfers and more lifts, and each one is a chance for a crushed corner.
+
+### Can border marking sit alongside retail artwork?
+
+Yes, if it is planned from the start. Retrofitting customs marking usually means shrinking something the design depended on.
+
+### How do I protect a painted part from board contact?
+
+Line the contact point. Paint marks against bare corrugated under vibration, and the mark is permanent even where the part still works.
+
+### Is a heavier grade needed for a winter route?
+
+Not for cold alone. The risk is condensation as loads warm, so a coated liner does more than extra caliper would.

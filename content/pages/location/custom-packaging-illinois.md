@@ -104,3 +104,19 @@ Yes. Share the date when you request a quote so production and shipping can be p
 ### Is winter shipping into the Chicago metro slower than the rest of the year?
 
 Standard shipping still estimates 6 to 10 business days. Cold weather can affect how packaging performs in transit, so mention it if your product is sensitive to that.
+
+### Does downstate demand peak at a different time?
+
+It does. Agricultural packaging clusters around planting and harvest, while metropolitan demand runs steadily. A brand serving both should plan two ordering cycles rather than one.
+
+### What packs a heritage site gift shop well?
+
+Something small, light and free of a year. Visitors carry purchases home, and undated stock sells again next season rather than being written off.
+
+### Can one case serve a farm and a retail account?
+
+Seldom. Field cases want venting and stacking strength; retail wants a printed face at a shelf size. Most producers run both and size one to nest in the other.
+
+### How far ahead should harvest packaging land?
+
+Before picking starts, not alongside it. A dieline cannot be redrawn mid season, so size with some tolerance and hold stock on site early.

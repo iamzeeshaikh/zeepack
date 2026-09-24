@@ -108,3 +108,23 @@ Folding cartons start at $0.75 per piece for a simpler presentation. Rigid boxes
 ### How much budget should I set aside per unit?
 
 Final price depends on size, material, finish and quantity, so there is no single number. Send your target budget with a quote request and we can suggest options that fit it.
+
+### Can a gifting run be scheduled to a fixed event?
+
+The run is scheduled backward from the date, allowing for artwork approval, handling of 3 to 5 business days and transit. Sign off is where most fixed dates slip.
+
+### Does a client gift need a card slot?
+
+A slot or a ribbon loop stops the card sliding under the contents. Recipients read the card first, so one lying loose at the bottom is often missed entirely.
+
+### What packaging suits a retail brand entering stores?
+
+A carton planned around the required panels and the retailer's barcode rule, plus a case sized to their pallet pattern. Retail entry usually fails on those details.
+
+### Can a large order be held and released in stages?
+
+Yes. Tell us the release schedule and the run is planned to it, which avoids a large delivery arriving before there is space to store it.
+
+### Should a program fix its unit budget first?
+
+It helps. Tell us the ceiling and we specify to it rather than quoting a design and negotiating down. Board, finish and quantity are the levers that move the number.

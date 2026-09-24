@@ -90,3 +90,23 @@ Not directly. The law affects reporting and cost obligations for businesses usin
 ### How does Minnesota's cold climate affect a shipment?
 
 Cold slows adhesive set time and can make board more brittle in transit. Telling us the storage and shipping conditions helps match the right board grade to a genuinely cold route.
+
+### How do bulk and retail formats differ here?
+
+Bulk wants stacking strength and a plain surface. Retail wants a printed face at a shelf footprint. Most processors run both and nest one inside the other.
+
+### What suits a processor supplying a chain?
+
+A case built to the chain's own guide, since those rules govern acceptance. Ask for the current version rather than working from an older copy.
+
+### Can a food case use recycled content?
+
+Yes for the outer, with a food contact liner or a sealed inner bag next to the product. The two are specified separately.
+
+### Does the freeze thaw cycle test a glued seam?
+
+It does. Standard adhesive goes brittle below freezing, so unheated winter storage calls for a cold tolerant grade from the start.
+
+### Is one run a year enough for a seasonal product?
+
+Usually, if storage is dry and the design carries no date. Undated stock sells again the following season rather than being written off.

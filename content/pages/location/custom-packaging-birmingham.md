@@ -101,3 +101,23 @@ Yes. The inner lid is a popular spot for a short message or a printed pattern, d
 ### Can a bank order the same welcome kit for branches in other cities?
 
 Yes. The dieline and print stay on file. The same kit can then be reordered and shipped to branches anywhere in the country, not just Birmingham.
+
+### Can a welcome kit be shipped flat to branches?
+
+Yes, and it is usually cheaper. The box ships flat with the tray fitted, and the branch adds the contents. Freight on assembled kits costs far more than on flat stock.
+
+### Does a medical supply case need a lot panel?
+
+A clear unvarnished area for a lot and expiry stamp is standard. Coating resists ink and adhesive, so a code applied over it smears or peels.
+
+### What packaging suits a short first retail run?
+
+One carton size at a low minimum, with any variant carried on a label. A first run is about proving the product, so flexibility beats a perfect fit for each version.
+
+### Can a subscription box keep one shell all year?
+
+Yes, and it is what keeps the per box cost stable. Fix the shell and the insert footprint, then change only the printed card or the tissue between months.
+
+### Should a gifting order be timed to a fixed date?
+
+Work backward from the date, allowing for artwork approval, handling of 3 to 5 business days and transit. Most missed dates come from sign off rather than production.

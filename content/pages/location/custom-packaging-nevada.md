@@ -102,3 +102,23 @@ Yes. Reserved label space can be built into the dieline from the first draft, so
 ### Is Nevada's logistics growth mostly in Las Vegas or Reno?
 
 Both cities have seen warehouse and distribution growth. Reno leans more toward technology and manufacturing distribution. Las Vegas leans toward hospitality and retail supply.
+
+### Does a desert warehouse need a different grade?
+
+Heat rather than damp is the issue. Board holds up, but adhesive softens and tall stacks lean, so keep within the rated height and off hot concrete.
+
+### What suits a brand serving two distant cities?
+
+One specification and two deliveries. Tell us the split before packing, since cases are made up per destination rather than sorted later.
+
+### Can compliance copy be updated without a redraw?
+
+If it sits in one block on one panel, yes. Scattering required text across several faces turns every rule change into a full rebuild.
+
+### How far ahead should resort stock be ordered?
+
+Earlier than a normal retail cycle. Program buying runs to fixed dates, and deliveries into resort properties tighten as events approach.
+
+### Is long term storage sensible in this climate?
+
+Dry storage is kind to board, so yes, provided the space is shaded and the stack stays within its rated height.

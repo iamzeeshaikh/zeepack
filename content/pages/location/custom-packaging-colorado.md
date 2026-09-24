@@ -103,3 +103,23 @@ Yes. Tell us the destination and typical handling conditions. The board grade an
 ### Does ZEEPACK have a facility in Colorado?
 
 No. ZEEPACK is based in Bensalem, Pennsylvania, and ships to every Colorado address with free shipping in the USA.
+
+### Can a pouch be filled at altitude without swelling?
+
+Filling with less headspace, or using a one way valve, solves it. A pouch sealed at low elevation and sold high will look inflated, and that reads as a fault on a shelf.
+
+### Does a mountain delivery need a stronger case?
+
+The extra handling matters more than the road. A load that transfers to a smaller vehicle for the final leg takes an extra lift, which is where corners get crushed.
+
+### What packaging suits a brand selling across the state?
+
+Specify for the harder condition and use one dieline. Front Range storage is mild, mountain routes add handling, so a case built for the mountain leg covers both.
+
+### Can a compliance carton be reused as rules change?
+
+Keeping the required text in one block on one panel means a rule change redraws that block only. Scattering mandated text across panels turns every change into a rebuild.
+
+### Should a dry climate change how board is stored?
+
+Very dry air lowers the moisture content of board and makes creases brittle. Keeping stock wrapped until use holds it steady until the moment it is folded.

@@ -96,3 +96,23 @@ Low minimum order quantities are available. The exact number depends on the box 
 ### How fast do Tampa quote requests get a reply?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and current packaging speeds that up. Shipping within the USA is free once the order ships.
+
+### Can a repack case be built from a supplier's carton?
+
+Yes, working from the existing carton dimensions rather than a drawing. Send a physical sample if you can, since imported cartons often differ slightly from their published specification.
+
+### Does a case need a tear strip for a repack line?
+
+It speeds up opening where staff handle hundreds a shift. Place the strip so the case still holds its shape afterwards, otherwise the remaining stock spills as soon as it is opened.
+
+### What packaging suits a product sold to cruise passengers?
+
+Light, flat and easy to pack. Passengers carry purchases back to a cabin and then home, so anything bulky gets refused at the point of sale.
+
+### Can stock be held through hurricane season safely?
+
+With wrapped pallets and raised storage, yes. The greater risk is a warehouse losing power and climate control rather than a direct hit, so storage conditions matter more than timing.
+
+### Should a case be sized to a port pallet?
+
+If goods move through the port, yes. Cases that overhang get damaged during transfer, where loads move quickly and by equipment. Send the pallet size and layer count.

@@ -105,3 +105,23 @@ Yes. Share your product dimensions and expected volume. We can help you settle o
 ### Is there a minimum order for a small Madison vendor?
 
 Low minimum order quantities are available for a first order. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Can a carton be printed without a plastic window?
+
+Yes, and for dry goods it costs nothing to leave out. Where the product must be seen, a cut opening with no film works if no barrier is needed. Otherwise a printed photograph does the job.
+
+### Does a market vendor need a bag as well as a box?
+
+Most do. Market shoppers buy several items and want one thing to carry them in. A simple handled bag plus a box for the fragile items covers almost every stall.
+
+### What packaging suits a lab sample kit?
+
+A carton with a fitted insert per component and a clear panel for a batch reference. Kits fail when a part arrives loose, so a defined position for each item matters more than the outer finish.
+
+### Can a brand state recycled content on the pack?
+
+You can state what the board actually is, and we will confirm the stock specification in writing. Anything naming a certification scheme needs that certification behind it before it goes on the pack.
+
+### Should a vendor order once for a whole market season?
+
+Usually yes. One run prices better than several small ones and removes the risk of running out mid season. Store the stock dry and wrapped, and keep the design undated so leftovers carry over.

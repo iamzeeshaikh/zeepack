@@ -104,3 +104,19 @@ Yes. Foil stamping, embossing and spot UV all work well on the kraft and paperbo
 ### Does a recycled-content board cost more for a small Boise brand?
 
 Recycled-content board is priced like any other material, based on size, quantity and finish. Send the details in a quote request for an exact comparison.
+
+### Can a specialty bakery order a short run of cartons?
+
+Yes. Low minimums suit a bakery selling a few hundred units a month. A coated inner face handles butter and oil, which is the main technical requirement here.
+
+### Does an outdoor brand need a hang tab?
+
+If it sells from a rack, it is essential and needs a reinforced strip behind the slot. For online only sales the tab adds cost with no benefit.
+
+### What packaging suits a tech accessory sold online only?
+
+A printed mailer with a fitted insert. It replaces a retail carton entirely, so one part carries the protection, the branding and the shipping surface.
+
+### Can a spot finish work on a specialty gift box?
+
+Yes, and the contrast is where the effect comes from. A matte laminate with a spot gloss or a foil detail reads well. Two similar finishes together look like an uneven coating.

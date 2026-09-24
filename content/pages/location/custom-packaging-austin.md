@@ -98,3 +98,19 @@ Usually yes. Hardware needs a fitted cavity to stop movement, while merchandise 
 ### Will a record warp if it ships during a Texas summer?
 
 It can, especially inside a hot mailbox or a parked delivery truck. Shipping outside the hottest weeks, or timing releases for spring and fall, lowers that risk.
+
+### Can a festival run be ordered alongside a retail run?
+
+Yes, and it prices better than two separate orders. Share the print setup and change only the quantity or the band, so the festival pack still reads as part of the same brand.
+
+### Does a vinyl record need a stiffened mailer?
+
+It needs a rigid board mailer with corner protection. Records warp from heat and bend from pressure, so the mailer has to resist both rather than simply wrap the sleeve.
+
+### What packaging suits a hardware startup shipping direct?
+
+A printed mailer with a fitted insert, which replaces a retail carton entirely for online only sales. One part then carries the protection and the branding.
+
+### Can recycled board hold a bold print?
+
+Recycled white board prints close to virgin stock for most work. Very saturated solids are where the difference shows, so judge a printed sample rather than a screen proof.

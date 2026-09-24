@@ -100,3 +100,23 @@ Yes, bilingual artwork can be printed on request. Share both languages and the d
 ### How fast can I get a quote for a Florida order?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and ship-to address up front speeds that up.
+
+### Should stock be bought differently before storm season?
+
+Hold less and turn it faster. The usual loss is not a direct hit but a warehouse without power, where board sits in heat and damp for a week.
+
+### Does a cruise or resort item need a sturdier pack?
+
+It needs a flatter one. Purchases go into a cabin and then a suitcase, so crush resistance in a slim footprint beats a large presentation box.
+
+### What board copes with year round humidity?
+
+A coated grade, and the coating matters more than the weight. Adding caliper to an uncoated stock buys a little time; a coated liner resists the absorption itself.
+
+### Can a case be built for an imported product?
+
+Yes, working from the actual carton rather than its published spec. Send a physical sample, since imported cartons often differ slightly from the drawing.
+
+### Is a single design workable across both coasts?
+
+Yes. Specify for the harder condition, which is coastal damp, and one dieline covers the state. A stock that survives the Gulf will hold up inland.

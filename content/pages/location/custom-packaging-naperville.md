@@ -104,3 +104,23 @@ Foam or EVA generally protects a fragile item better than paperboard. Share the 
 ### Can healthcare-related retail items use a product box with an insert?
 
 Yes, for retail and promotional items sold through a clinic or wellness center. ZEEPACK does not produce sterile or clinical medical device packaging.
+
+### What suits a riverside boutique's shelf?
+
+A narrow footprint with a strong front face. Those stores are long and shallow, so height is cheaper than width when the shelf is only a few inches deep.
+
+### Do corporate campuses order gifts twice a year?
+
+Many run a client program and an employee program on separate cycles. One shell with two insert versions covers both without a second box run.
+
+### How do I plan for a school calendar spike?
+
+Land stock before the term opens rather than during it. Demand here rises sharply in late summer, and a delivery arriving mid rush misses the peak.
+
+### Can a suburban retailer order at low volume?
+
+Yes. Minimums are low enough that a few hundred pieces is normal work, and design support comes with the order rather than as an extra.
+
+### Is a rigid box justified for a client gift?
+
+Where the recipient keeps it, yes. For a gift opened and discarded, a well made carton with a good finish reads the same at a fraction of the cost.

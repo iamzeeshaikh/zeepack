@@ -105,3 +105,15 @@ No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Quo
 ### Can I get help designing a box if I have never ordered one?
 
 Yes. Design support is free on every order. A rough idea of the product and its size is enough to start a quote.
+
+### Can a case be built for equipment with an irregular shape?
+
+Yes, usually with a plain outer case and a shaped internal brace. Cutting the outer case to an unusual silhouette wastes board, while the brace does the fitting work at far lower cost.
+
+### Does a long rural route change the closure?
+
+Long hauls add vibration, which works contents loose and opens weak closures. A tighter fit and a stronger closure do more on those routes than a heavier board would.
+
+### What packaging suits a gateway town shop?
+
+Light, flat and ordered once before the season. Park visitors carry purchases home in luggage, so a compact undated pack serves the trade better than a large presentation box.

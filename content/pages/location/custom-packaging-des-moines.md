@@ -104,3 +104,23 @@ Yes. Send the pallet dimensions and typical case count, and a box can be sized f
 ### Is a small Des Moines food brand's order too small to quote?
 
 No. Low minimum order quantities are available, so a small local food or craft brand can still request a first-run quote.
+
+### How early should fair vendors have stock in hand?
+
+Well before the gates open. Deliveries into the fairgrounds area slow as the dates approach, and a late arrival misses a run that only lasts a fortnight.
+
+### Do insurance offices want branding on the outside?
+
+Most prefer it understated. The box arrives at a desk in front of colleagues, and heavy branding reads as promotional. Put the identity inside the lid instead.
+
+### What holds a mixed gift set in position?
+
+A tray cut with a well per item and different depths. Uniform wells waste height and leave the shorter pieces sunk out of sight when the lid comes off.
+
+### Can a two week surge be covered by one order?
+
+Usually, and it costs less than splitting it. Order once, store dry, and keep the artwork free of a year so anything left sells the following summer.
+
+### Is plain corrugated enough for an office move?
+
+For records and equipment, yes, provided the base is rated for paper weight. Hand holes need a doubled panel, otherwise they tear on the first lift.

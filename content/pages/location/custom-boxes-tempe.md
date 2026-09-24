@@ -105,3 +105,15 @@ No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Box
 ### Should a summer shipment use a different adhesive?
 
 It can help. Heat can soften some adhesives and coatings in transit, so mentioning a summer ship date lets the right material get recommended.
+
+### Can a mailer be printed on the inside for a subscription?
+
+Yes, and it is where the impression lands, since the outside is scuffed by the time it arrives. An inside print costs a second pass and consistently outperforms a heavier outer print.
+
+### Does summer heat affect a stored mailer?
+
+Extreme heat softens adhesive and can warp a stack. Keep pallets off a hot concrete floor and out of direct sun. Dry heat is otherwise kinder to board than humidity.
+
+### What packaging suits a delivery kitchen?
+
+Vented containers for anything hot and a coated carton for anything with sauce. A tamper sticker across the closure is expected by most delivery platforms and costs very little.

@@ -102,3 +102,19 @@ Yes. Grand Forks leans on its university, sugar beet processing and regional hea
 ### Can an order be split between a Grand Forks address and one across the river?
 
 Yes. Share both ship-to addresses with your quote request, and the order can be split across them without changing the artwork or the dieline.
+
+### Should packaging be stored above ground level here?
+
+Yes. Spring water in the valley is common enough to plan around. Racking rather than floor stacking protects stock that would otherwise be written off.
+
+### How does the beet harvest affect freight?
+
+Trucks tighten and rates rise while the crop moves. Inbound packaging competes for the same capacity, so order ahead of the peak rather than during it.
+
+### What suits a campus shop's twice yearly cycle?
+
+Two runs timed to term, from one approved file. The second costs less per unit and needs no proof, so the cycle gets cheaper as it repeats.
+
+### Can a case survive a damp basement store?
+
+Not for long. Board on a cold floor draws moisture upward and the base softens. Pallets and an intact wrap extend it, but a dry room is the real answer.

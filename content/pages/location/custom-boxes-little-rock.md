@@ -107,3 +107,23 @@ Not directly. Standard corrugated and carton grades handle typical interstate tr
 ### Can a hospital supplier order consistent case sizes across several products?
 
 Yes. Sizing several related items to a shared case footprint speeds up intake and storage for a receiving department.
+
+### Can a medical case carry a plain white panel only?
+
+Yes, and for many clinical products that is preferred. A plain case with a printed label costs less and reads as clinical rather than retail. The label carries whatever detail receiving needs.
+
+### Does a state order need a fixed case count per pallet?
+
+Often it does, and the count appears in the contract rather than the artwork. Tell us the required layers and cases per layer, and the case is sized so the pallet builds to that pattern.
+
+### What packaging suits a small batch sauce brand?
+
+A printed carton around a sealed bottle for the shelf, and a divided shipper for direct orders. Glass breaks where bottles touch, so dividers matter more than fill. Cartons start at $0.75 a piece.
+
+### Can a case be sized for a hospital supply room shelf?
+
+Yes. Give us the shelf depth and height and the case is worked back from them. Cases that overhang a supply shelf get broken down by hand, which is exactly the handling a case should prevent.
+
+### Should a food brand order the shipper at the same time?
+
+It usually saves money. One setup, one approval round and one delivery covers both the retail carton and the outer case. Ordering the shipper later means paying a second setup and a second freight charge.

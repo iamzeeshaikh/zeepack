@@ -99,3 +99,23 @@ Often yes. Air freight is charged partly by size, so a lighter, tighter-fitting 
 ### Can one box design work for both the ship channel and the medical center customers?
 
 Rarely. Bulk chemical freight and finished medical device kits have almost nothing in common structurally, so most Houston brands end up with two different packaging lines.
+
+### Why does Gulf damp harm board faster than inland damp?
+
+The moisture never lets up. Inland stock dries between spells, while board here holds water continuously and the fibers stay soft. Stiffness leaves gradually rather than after one wet week.
+
+### Can a carton be sized to a container door opening?
+
+Yes. Give us the door height and width as well as the internal depth. A case that fits the box but not the opening still gets handled twice.
+
+### What protects a coated pipe fitting in a case?
+
+A sleeve between metal and board. Coatings scrape against bare corrugated under vibration, and a scraped fitting is usually rejected even when it still functions.
+
+### Does a chemical drum need a fitted tray?
+
+A tray or a collar keeps drums square on the pallet. Loose drums lean, and a leaning pallet is the usual cause of damage on this kind of freight.
+
+### Is stock better bought in smaller, frequent runs here?
+
+Generally yes. Long storage is the enemy in this climate, so several modest runs through the year beat one large delivery that sits for months.

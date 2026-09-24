@@ -107,3 +107,23 @@ Many do. Outdoor and gift buyers in this region often notice recycled content an
 ### Does Knoxville's location affect access to the Smoky Mountains?
 
 The park's main gateway towns sit about an hour east of the city. That is close enough for a day trip, yet far enough to keep Knoxville's own retail identity distinct.
+
+### How steady is research buying through the year?
+
+Unusually steady, which suits a standing specification. A case agreed once and reordered quarterly removes most of the friction from that kind of account.
+
+### What suits a shop at a trailhead?
+
+Flat, light and hard to crush. Purchases go into a pack, so a printed sleeve on a slim item outperforms a box for most of that trade.
+
+### Can campus stock be ordered twice a year?
+
+Yes, and two runs timed to term suit the calendar. The second costs less per unit, since the files and dieline already exist.
+
+### Does a lab case need a plain exterior?
+
+Usually. A clear label carries what receiving needs, and print adds cost where nobody is selling from the box.
+
+### Is a valley warehouse a risk for stored board?
+
+It can be in summer, when humidity stays high. Raised, wrapped pallets and a short holding period are the practical protections.

@@ -103,3 +103,19 @@ Often yes. A fitted insert keeps jars from shifting inside a bag, which lowers t
 ### Is a muted design really better for mission-themed souvenirs?
 
 For most heritage buyers, yes. A restrained color palette tends to read as more respectful of the site than a bright, promotional-style print.
+
+### Can a souvenir box fit inside a carry-on bag?
+
+It is worth designing for. Visitors fly home, and a gift that will not fit a cabin bag often gets left behind. Keeping the box flat and within a standard depth solves most of it.
+
+### Does a base exchange order need a specific label?
+
+Exchanges publish vendor requirements covering barcodes and case marking. Ask the buyer for the guide before artwork is finalized, since a first delivery printed to a general layout usually gets flagged.
+
+### What packaging suits a jarred salsa sold to visitors?
+
+A carton around the jar with a divider for multi packs. Glass bought by a traveler takes a hard journey home, so separation between jars matters more than padding around the outside.
+
+### Can a vendor reorder between festival dates?
+
+Yes. Repeat runs from approved files need no new setup, so a vendor can restock between events. Allow for handling of 3 to 5 business days plus transit when planning the date.

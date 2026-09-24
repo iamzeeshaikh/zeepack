@@ -98,3 +98,23 @@ Often, yes. Aerospace components are typically lighter and more precision-fitted
 ### Can Oklahoma orders ship to a rural address with no dock?
 
 Yes. Standard parcel and freight carriers handle rural Oklahoma addresses routinely. Note any access limitations, such as no loading dock, when placing your order.
+
+### How do I pack for a site with no loading dock?
+
+Keep each case liftable by one person. Equipment delivered to open ground is unloaded by hand, and a case needing machinery simply will not be accepted.
+
+### Does storm season change how much stock to hold?
+
+It argues for holding less and reordering more often. Long storage exposes inventory to a risk that a shorter cycle avoids entirely.
+
+### What suits an energy service company's parts?
+
+A plain case with an internal liner where edges sit. Hardened components cut board from inside, which is how these cases usually fail.
+
+### Can a farm brand and an energy supplier share a case?
+
+Only in the plainest form. Beyond a strong unprinted box their needs diverge quickly, since one is going to a shelf and the other to a site.
+
+### Is a coated grade worth it for indoor storage?
+
+In a conditioned building, usually not. Save it for unheated sheds and yards, where moisture rather than handling is the threat.

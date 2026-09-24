@@ -105,3 +105,19 @@ Low minimums are available across most box styles. The exact number depends on t
 ### Does South Dakota's winter weather affect packaging in transit?
 
 It can during a hard cold snap. Mention your ship-to location and storage conditions with your quote request so the board and adhesive can be matched to them.
+
+### Can a corporate gifting run ship to many addresses?
+
+Yes. Give us the address list and the split before the job is packed, since cartons are made up per destination. One design across every recipient keeps the program recognizable.
+
+### Does a ranch supply case need a moisture liner?
+
+Anything stored in an open sided building does. Board takes moisture from the air and the ground, and the base fails first. A coated liner plus pallets off the floor covers most of it.
+
+### What packaging suits a landmark gift shop item?
+
+Light, flat and undated. Visitors pack purchases into a bag, so bulk is the enemy. Keeping the year off the design lets unsold stock carry into the next season.
+
+### Can a box design serve both a bank and a gift shop?
+
+Rarely well. A client welcome kit and a souvenir have different price points and different structures. One design across both usually ends up too plain for one and too costly for the other.

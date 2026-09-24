@@ -102,3 +102,23 @@ Wide swings mostly affect materials stored outdoors rather than the product insi
 ### Do you offer small first orders for a new New Mexico brand?
 
 Yes. Low minimum quantities are available, with the exact number confirmed once the box style and finish are set. Design support is also free on a first order.
+
+### What does a wide daily temperature swing do to board?
+
+It cycles moisture in and out of the fibers. Over months the stock loses its crispness, which shows first as soft creases on a folded carton.
+
+### Can a gallery piece ship without a crate?
+
+Usually, with a braced or suspended insert inside a rigid outer. Crates are worth it only for weight or size beyond what corrugated can carry.
+
+### What suits an arts market seller?
+
+A small rigid box with a soft liner, ordered at a low minimum. That trade sells individual pieces, so presentation matters more than unit cost.
+
+### Does a young cannabis market change the panel?
+
+The requirements are set by the state and they do move. Keep the regulated copy in one block so an update redraws a panel rather than the file.
+
+### Is kraft the right look for a southwestern brand?
+
+Often, with one dark ink. Full color on brown reads muddy, while a single strong ink and a deep emboss suit the regional palette well.

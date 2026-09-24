@@ -96,3 +96,23 @@ Often, yes. Aviation components typically need more cushioning against scuffing 
 ### What is the starting price for a compliance-ready folding carton?
 
 Folding cartons start at $0.75 per piece. Final price depends on size, material, printing and any added compliance features.
+
+### Can a carton carry a state symbol at a set size?
+
+Yes. Oklahoma sets the symbol and text requirements including size and placement, so we place those first and build the design around them. Send the current requirement with your artwork.
+
+### Does an aviation part need a traceability panel?
+
+Most do, as a clear unvarnished area for a printed or stamped reference. The label is applied after the case is made, so the panel has to be free of coating for the adhesive to hold.
+
+### What packaging suits an Art Deco district retailer?
+
+A restrained design on a textured stock, with one strong detail such as a foil block. The district sells on character, and a busy full color pack reads as generic against it.
+
+### Can a compliance carton be reordered without a new proof?
+
+If nothing changes, yes. A rule change does need a new proof, which is why keeping the required text in one block makes updates cheap rather than a full redraw.
+
+### Should an energy sector case be built for repeated handling?
+
+Yes. Equipment cases in this trade get moved several times before use, and each transfer is a chance for a crushed corner. A tighter fit and a stronger closure both help.

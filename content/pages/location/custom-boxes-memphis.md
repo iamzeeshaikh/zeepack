@@ -108,3 +108,23 @@ Yes. Low minimum order quantities are available, so a small tourist-facing shop 
 ### Does Memphis's location on the Mississippi affect packaging for local food brands?
 
 It can. Humidity near the river can affect stored board over a longer period. Mention your own storage conditions so the right board and liner can be suggested for that environment.
+
+### Can a case be labeled for a late night sort?
+
+Yes, and the label panel matters more than usual. A sort running at volume relies on a clean, flat face for the barcode. A case with a curved or heavily printed label area causes scan failures.
+
+### Does a parcel need a flat face for an air label?
+
+It does. Air waybill labels need a smooth surface large enough to sit flat, and a label applied over a fold or a textured finish lifts. Leave one face clear of heavy print.
+
+### What packaging suits a sauce shipped in glass?
+
+A divided shipper with board between bottles, inside an outer case. Glass breaks where bottles touch rather than where they meet the box, so separation does more than padding.
+
+### Can a case be sized to a standard air container?
+
+Yes, working back from the container dimensions. Unused height in an air position is paid for on every shipment, so cases that stack cleanly to that height cut the cost noticeably.
+
+### Should a shipper be built to survive two sorts?
+
+If the parcel passes through more than one hub, assume extra handling. Each sort is a chance for a crushed corner. Stepping the board up on a multi hub route costs less than the replacements.

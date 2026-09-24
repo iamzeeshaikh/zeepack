@@ -102,3 +102,23 @@ No. Concord's downtown draws mostly on local office workers, hospital staff and 
 ### Do you ship directly to a state office or agency address?
 
 Yes. Orders ship to any Concord address, including a government office or hospital, with free shipping across the USA.
+
+### Can a state order be reordered to match an earlier print?
+
+Working from the same approved files and board, a reorder matches closely. Keep an approved printed sample as the reference, since that is what a new run is checked against.
+
+### Does a hospital gift shop need a small minimum?
+
+Low minimums suit this buyer, since a gift shop sells modest quantities and reorders steadily. The same board and finishes apply at any run size.
+
+### What packaging suits a clinical use item?
+
+A plain carton with a clear label and a panel for a lot stamp. Print budget goes to legibility, since the pack is handled by staff rather than displayed.
+
+### Can boxes be delivered to a state office directly?
+
+Yes, with the building name, receiving hours and a contact. Government addresses often route through central receiving, so a department name alone can delay a delivery.
+
+### Should a capital city retailer plan around a session?
+
+Retail here lifts while the legislature sits, so stock timed to the session start sells better than stock arriving mid way through it.

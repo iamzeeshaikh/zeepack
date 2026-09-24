@@ -100,3 +100,23 @@ Often yes. That crowd buys year-round rather than seasonally, which can help smo
 ### Is there a minimum order for a small boardwalk shop?
 
 Low minimum order quantities are available for a first seasonal order. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### How much of the year does the season carry?
+
+Enough that stock timing decides the year. Order to land before the season opens, since a delivery arriving mid summer misses most of the selling.
+
+### What survives boardwalk foot traffic on a shelf?
+
+A laminated surface. Packs handled repeatedly by browsing visitors scuff quickly, and a worn pack reads as old stock long before it is.
+
+### Does a base community buy differently?
+
+It buys more steadily through the year, which balances a seasonal shop. Those orders tend to favor practical packs over souvenir styling.
+
+### Can stock carry from one summer to the next?
+
+If it is undated and stored dry, yes. Salt air is the limiting factor, so keep pallets sealed through the winter.
+
+### Is a bag more useful than another box size?
+
+Usually. Visitors buy several small items and want one thing to carry, and a handled bag covers that better than a second carton.

@@ -109,3 +109,15 @@ No. ZEEPACK is a brand of ZEE Custom Boxes, based in Bensalem, Pennsylvania. Box
 ### Can a small produce packer order a modest batch first?
 
 Yes. Low minimum order quantities let a produce packer test a vent pattern and board grade before committing to a larger run.
+
+### Can an insert be cut for a component with a fragile connector?
+
+Yes. The insert should hold the body and leave the connector clear of every surface, since connectors bend from contact rather than impact. Send the part drawing with the connector dimensions.
+
+### Does a produce case need vents on every face?
+
+No, and vents placed badly weaken the case. The corners carry the stacking load, so vents belong in the panel faces away from them. A vented case also needs a slightly heavier board.
+
+### What packaging suits a shop selling through a cooler season?
+
+Stock ordered once before the season starts, in an undated design. The visitor season here runs through the cooler months, so a single run usually covers the whole period.

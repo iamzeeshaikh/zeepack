@@ -109,3 +109,23 @@ Yes. Low minimum order quantities are available. The exact number depends on siz
 ### Can the same product use both a carton and a mailer?
 
 Yes. Many brands use a printed carton for the product itself and a separate mailer box for direct shipping.
+
+### When should a tamper feature be decided?
+
+At the first dieline. A sticker, a glued end and a shrink band each imply different structures, so choosing after approval means drawing the carton again.
+
+### Can event merchandise reuse a retail carton?
+
+The carton can, if it carries no date. Event stock that goes unsold becomes ordinary inventory rather than waste, which is the whole argument for keeping it neutral.
+
+### What suits a brand borrowing pharma habits?
+
+Clear lot and expiry panels, a defined seal and a layout that treats required text as fixed. Those habits transfer well to food and supplements.
+
+### Does a seasonal spike justify a second box size?
+
+Rarely. A printed band or sleeve over the standard shell handles the spike at a fraction of the tooling cost, and it leaves no orphan stock behind.
+
+### How quickly can a repeat run be scheduled?
+
+Once files are approved there is no proof stage, so the run enters the schedule directly. Handling still needs 3 to 5 business days before dispatch.

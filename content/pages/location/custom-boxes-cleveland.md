@@ -108,3 +108,27 @@ Often, yes. Case weight should follow the product's actual weight, not the box d
 ### Do you make boxes sized for a museum gift shop?
 
 Yes. Small rigid boxes with a fitted insert work well for keepsakes and specialty items sold at retail counters.
+
+### Can a case be labeled for a hospital receiving department?
+
+Yes. Hospital receiving usually wants a department name, a purchase order reference and a clear item description on one face. Send the format the facility uses, since a case routed to the wrong store adds days to an order.
+
+### Does a gallery print need a rigid mailer?
+
+Anything on paper does. A flat rigid mailer with a board backer keeps a print true, while a tube reintroduces a curl that has to be flattened again. Corners are where the damage happens, so a stiff edge matters most.
+
+### What board suits a part stored on a cold dock?
+
+A grade that tolerates the swing between a cold dock and a warm plant, since moisture forms on board as it warms. A coated liner handles that cycle. Plain board left through several cycles loses stiffness.
+
+### Can a lot code panel be left unvarnished?
+
+Yes, and it should be. Varnish and laminate both resist ink and adhesive, so a code stamped or labeled over them smears or peels. We leave the panel clear when you tell us where the code will go.
+
+### Should a case be sized for a hospital supply cart?
+
+If stock moves around a building on carts, sizing to the shelf depth removes a lot of handling friction. Cases that overhang a cart shelf get restacked by hand at every stop.
+
+### Can a diagnostic kit carton carry a temperature instruction?
+
+Yes, and it belongs on a panel visible before the carton is opened. Storage instructions printed inside get read too late. Keep the wording short so it survives at the small type sizes these cartons usually run.

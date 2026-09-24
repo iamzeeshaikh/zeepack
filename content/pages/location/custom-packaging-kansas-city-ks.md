@@ -97,3 +97,23 @@ Yes. Low minimum order quantities are available, so a new retail account can sta
 ### Does shipping by rail change the case size you recommend?
 
 It can. A railcar load sometimes favors a different case size than a standard truck pallet. Sending the shipping method up front helps match the right dimensions.
+
+### What are the two jobs a pallet case must do?
+
+Protect its own contents and carry the weight of everything stacked above. A case that only does the first collapses in the middle of a loaded pallet.
+
+### Can an assembly plant case be reused on the line?
+
+Corrugated is not built for repeated cycles. Where reuse matters, the plant usually runs returnable containers and keeps corrugated for inbound supply.
+
+### What suits an entertainment district retailer?
+
+A compact printed pack with a strong front face. Those shelves are shallow and crowded, so footprint matters more than a large presentation box.
+
+### Does rail freight need a different closure?
+
+Rail is gentle but long, so vibration rather than impact is the risk. A closure that resists working loose beats one that simply resists a knock.
+
+### How do I keep a stack square on a long haul?
+
+Build to a complete pallet layer with no overhang. Gaps let cases shift, and a shifted stack leans before it fails.

@@ -99,3 +99,23 @@ Low minimums are available for most box styles across the state. The exact numbe
 ### Can packaging be sized for a long rural delivery route?
 
 Yes. Send the typical route length and the handling conditions along the way, and the case can be built with extra corner and edge protection if needed.
+
+### Can a case be built for an oilfield tool with sharp edges?
+
+Yes, with a heavier grade and an internal liner at the contact point. Hardened steel edges cut board from the inside, which is how most cases in this trade fail rather than from outside impact.
+
+### Does dry winter air make board brittle?
+
+Very dry air lowers the moisture content of board, which makes creases crack more easily during folding. Letting stock acclimatize in a heated space before assembly removes most of the problem.
+
+### What packaging suits a pulse or lentil crop?
+
+A multiwall bag for the product and a case or tray for pallet stability. Bagged pulses do not stack squarely alone, and an unstable pallet is what splits the bottom bags.
+
+### Can a case be sized to a rail boxcar pattern?
+
+Yes. Give us the loading pattern and the layers per stack, and the case is built back from them. A case that wastes a layer of height wastes it on every car.
+
+### Should a rural retailer order a full season at once?
+
+Usually yes. One run prices better than several small ones, and rural deliveries in winter are unpredictable. Keep the design undated so leftover stock carries into the next year.

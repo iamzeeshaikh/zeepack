@@ -107,3 +107,19 @@ No large minimum applies. Low minimum order quantities are available, so a small
 ### Can a case be sized for both an Iowa and an Illinois dock?
 
 Yes. Send both dock heights and any door restrictions, and one case size can often be found that works for both receiving points.
+
+### Does a river closure change when I should order?
+
+It does. Once the locks shut for the season, anything moving by water waits until spring. Build your stock position before that window closes rather than after.
+
+### How is a heavy part best supported inside a case?
+
+Carry the mass on the base and block it from below. A dense component held only at its sides will drop through in transit and burst the bottom flap.
+
+### Can a clinic and a plant share a case specification?
+
+Occasionally, where both simply need a strong plain box. The divergence usually comes from marking, since clinical stores want fast identification and plants want part numbers.
+
+### What suits a Quad Cities maker selling at markets?
+
+Flat stock and a rubber stamp or sticker. Fold as you sell. Nothing ties up money faster than pre packed counts that the weekend does not clear.

@@ -100,3 +100,23 @@ A tight fit to the container matters more than an elaborate finish. Add a window
 ### Is a small order possible for an early-stage Rockville brand?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Can a pilot batch use the final dieline?
+
+Yes, and it is the better approach. Running the pilot on the real dieline means the full run needs no new tooling and no second proof. Only the quantity changes.
+
+### Does a government order need a specific marking?
+
+Many contracts specify case marking, including content, position and sometimes the font size. Ask the contracting officer for the requirement before artwork is finalized, since it is rarely negotiable afterwards.
+
+### What packaging suits a diagnostic product?
+
+A carton with a clear panel for a lot and expiry stamp, and an insert that holds each component. Storage instructions belong on a face visible before the carton is opened.
+
+### Can a carton be scaled up without a new proof?
+
+If nothing but the quantity changes, yes. The approved files and dieline carry over. A change in board grade or finish does need a new proof, since both affect how the print appears.
+
+### Should a seal be chosen before the carton is drawn?
+
+Yes. A tamper sticker, a glued end and a shrink band each need different structures. Deciding late usually means redrawing the carton, which is the most avoidable delay in this category.

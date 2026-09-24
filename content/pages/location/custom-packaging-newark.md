@@ -109,3 +109,23 @@ Yes. Send the pallet or container dimensions you are working with. The case can 
 ### Does Newark offer low-minimum runs for a small first-time order?
 
 Low minimums are available. The number depends on the box style and finish, and it is confirmed with your quote.
+
+### Which gateway should set the case specification?
+
+Whichever handles it most often. Air rewards a small cube, sea rewards moisture resistance, and road rewards a square stack. Building for all three overspecifies the box.
+
+### What suits a compact urban storefront?
+
+A slim carton that stacks. Storage here is measured in feet, so a pack that folds flat and reorders quickly beats one with a large face.
+
+### Does air freight punish a heavy carton?
+
+Directly, since weight is charged on every parcel. Lightening the board only works if the fit tightens at the same time, otherwise damage replaces the saving.
+
+### Can a health care order run alongside a retail one?
+
+They can share a setup where the structures match. The marking differs, so expect two print versions rather than one shared file.
+
+### Is a coated grade needed near the port?
+
+For anything stored there, yes. Air around the terminals stays damp, and uncoated board loses stiffness over a season rather than failing outright.

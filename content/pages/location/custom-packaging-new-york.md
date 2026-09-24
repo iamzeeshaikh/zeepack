@@ -107,3 +107,23 @@ Sometimes. If cases sit on an unheated dock or an outdoor trailer, tell us when 
 ### How fast can I get a quote?
 
 Most requests get a reply within 24 hours. Sending size, quantity and ship-to address up front speeds it up.
+
+### Do upstate and downstate buyers want different boxes?
+
+Usually. Downstate leans toward finish and a small footprint; upstate toward durability and value. One dieline with two print treatments often serves both.
+
+### What suits a corridor town retailer?
+
+A practical printed carton on a mid weight board. That trade values a box that survives a stockroom over one that photographs well.
+
+### Can a winter route use standard adhesive?
+
+Where cases sit unheated through the season, a cold tolerant grade is safer. Standard glue turns brittle and a loaded seam can split.
+
+### How do I serve both a boutique and a chain?
+
+Keep the carton common and vary the case. Chains publish pallet and marking rules; boutiques do not, so the difference lives in the outer.
+
+### Is a single statewide run practical?
+
+Yes, if the spec suits the harsher condition. Build for upstate winter storage and downstate stores will be comfortable with the same stock.

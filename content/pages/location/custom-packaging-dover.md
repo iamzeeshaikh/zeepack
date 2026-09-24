@@ -107,3 +107,23 @@ Yes. Food-grade board options handle cold and damp processing conditions. Share 
 ### Is there a minimum order for a small Dover retail shop?
 
 Low minimum order quantities are available, so a small shop does not need to match a large distributor's order size.
+
+### Does an air base order follow civilian lead times?
+
+Often not. Base receiving works to its own access rules and hours, so build in time for that rather than treating it as an ordinary commercial address.
+
+### How long can a government dieline stay on file?
+
+Indefinitely. Files stay against the job, which is why an agency reordering years later pays no setup and skips the proof stage entirely.
+
+### What board handles a poultry or produce line?
+
+A coated inner face, because the product brings moisture to the board. Left uncoated, the base weakens first and the stack fails from the bottom up.
+
+### Can retail and institutional versions share artwork?
+
+The look can carry across. The panels rarely do, since an institutional case wants item numbers and a retail carton wants a barcode and required text.
+
+### Is a small food producer's first run practical?
+
+Yes. Minimums sit low enough that a first batch of a few hundred cartons makes sense, and the design work is included rather than charged separately.

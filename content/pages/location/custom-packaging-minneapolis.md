@@ -86,3 +86,23 @@ Yes. Low minimum quantities suit a maker or gift brand selling through a smaller
 ### Do you print large, consistent runs for corporate mailings?
 
 Yes. Folding cartons print consistently at scale and ship flat. That suits a recurring finance or corporate mailing far better than a bespoke gift format built for one single occasion.
+
+### Why treat a vendor spec as fixed?
+
+Because receiving does. Barcode position, case marking and pallet patterns are checked on arrival, and a delivery that misses them gets held rather than corrected.
+
+### Does a cold carton behave differently on a line?
+
+It does. Board straight from a cold truck creases sharply and can split, so let stock reach room temperature before it is folded or filled.
+
+### What suits a brand pitching to a national retailer?
+
+A finished sample on the final board, plus a case built to the published vendor guide. Buyers judge both the pack and whether you read their rules.
+
+### Can a retail carton nest inside the shipper?
+
+Yes, and it should. Size the case to a whole number of cartons so the pallet builds without a partial layer.
+
+### Is a spot finish worth it on a crowded shelf?
+
+A single contrasting detail helps the eye land. Covering the whole face in finish flattens the effect and costs more.

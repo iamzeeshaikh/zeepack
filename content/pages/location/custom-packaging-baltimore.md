@@ -107,3 +107,23 @@ Corrugated shippers specified by container fit and case weight usually work best
 ### Can a small Baltimore retailer place a modest first order?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Can a case be sized to an export container?
+
+Yes, working from the container's internal dimensions. Cases sized without that reference leave gaps on every layer, and that space is paid for across the whole route.
+
+### Does an export case need a stronger board?
+
+Ocean freight adds humidity and long storage rather than impact. A coated grade resists absorption, which matters more on that route than simply adding weight to the board.
+
+### What packaging suits a lab reagent kit?
+
+A carton with a clear panel for lot and expiry, and an insert that holds each component. Storage instructions belong on a face visible before the carton is opened.
+
+### Can a retail carton and an export case be quoted together?
+
+Yes, and it usually saves money. One setup, one approval round and one delivery covers both, while ordering them separately means paying twice for each.
+
+### Should a first order be small while a product is tested?
+
+It is the sensible route. Low minimums let a retailer prove a product before committing to a larger run, and the reorder needs no new setup or proof.

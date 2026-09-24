@@ -107,3 +107,23 @@ Yes. Send the part's weight, dimensions and how many ship per case. Board grade 
 ### Are low minimum orders available for a smaller Mississippi brand?
 
 Yes. Low minimum order quantities are available. That suits a smaller coastal or inland producer testing a new item before a larger commitment.
+
+### Can a case be built for a shipyard component?
+
+Yes, with a heavier grade and an internal liner where any edge sits. Large metal parts cut board from the inside. Sizing to the handling equipment also matters more than it does for smaller freight.
+
+### Does a catfish carton need a moisture barrier?
+
+Anything chilled or wet does. The base takes the moisture and the weight together and fails first. A coated inner face is the standard answer, and the outer case needs the same tolerance.
+
+### What packaging suits a casino retail gift item?
+
+Something small, undated and cheap to hold in stock. Gift shop buyers reorder often and in modest quantities, so a design that carries across seasons is worth more than a themed one.
+
+### Can stock be held safely through a humid summer?
+
+With wrapped pallets and raised storage, yes, but not indefinitely. Uncoated board softens over a season here. Ordering quantities you will use within a few months is simpler than fighting the climate.
+
+### Should a case be sized to a plant pallet pattern?
+
+If you supply into a plant, yes. Ask for the pallet size and the layer count before the dieline is drawn. A case that does not build the pattern gets repacked at receiving.

@@ -107,3 +107,23 @@ Rigid boxes with foil stamping or a soft-touch finish give a polished first impr
 ### Do you ship to businesses located inside the Millyard buildings?
 
 Yes. Orders ship to any Manchester address, including converted Millyard office and lab space, with free shipping across the USA.
+
+### What suits a mill district software firm's kit?
+
+A modest rigid box with a fitted tray and a card. Those kits go to individuals at home, so a plain outer keeps the parcel discreet.
+
+### Does health care buying favor plain packaging?
+
+For clinical supply, yes. Legibility and consistency matter; print does not. The saving over a printed case is real on a standing order.
+
+### Can a first order be split across two sites?
+
+Yes. Tell us the split before packing, since cartons are made up per destination rather than sorted afterwards.
+
+### How does a cold winter affect a loaded pallet?
+
+The swing does the damage, not the cold. A frozen load warming indoors sheds moisture onto the board, so let it acclimatize wrapped.
+
+### Is a short run realistic for a new local brand?
+
+Yes. Minimums sit low enough for a first batch of a few hundred, and the design work comes with the job.

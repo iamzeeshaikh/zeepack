@@ -104,3 +104,23 @@ Many gift shops use a rigid box or a printed gift box for keepsakes and local fo
 ### What is the lowest quantity a new Jersey Shore shop can order?
 
 Low minimums are available. The exact number depends on the box style and finish, and it is confirmed with your quote.
+
+### Can a case be delivered to a bonded port warehouse?
+
+Yes, with the receiving hours, a reference number and any carton labeling the site requires. Port warehouses reject deliveries on paperwork more often than on goods, so send those details with the order.
+
+### Does a pharma carton need a serialization panel?
+
+Where serialization applies, the code is applied after the carton is made rather than printed in the run. Leave a clear unvarnished panel sized to the code, and confirm the position with your packer.
+
+### What packaging suits a shore town food stand?
+
+A coated carton or a lined tray for anything with grease, plus a simple bag. Shore stands sell to people already carrying things, so light and easy to hold beats presentation.
+
+### Can a case be built for an import repack operation?
+
+Yes. Repack sites open and reclose cases, so a closure that reseals matters more than a strong seal. Tell us the pallet pattern the site works to and the case is sized to build it.
+
+### Should salt air change where stock is stored?
+
+It should. Coastal air carries moisture that softens board over a season. Stock kept near the shore should be wrapped, raised and used within a reasonable window.

@@ -100,3 +100,23 @@ It can. Cold slows adhesive cure time, though the region's dry climate helps boa
 ### Does a smaller, spread-out population affect delivery to Great Falls?
 
 No. Shipping across the USA is free regardless of population size or distance from a major metro area. Handling and transit windows stay the same nationwide.
+
+### Does a wheat season squeeze packaging lead times?
+
+It squeezes freight more than production. Trucks get scarce while the crop moves, so bring packaging in before the harvest rather than alongside it.
+
+### What board copes with a cold dry winter?
+
+Ordinary grades cope well; the issue is brittleness. Very dry board cracks on the fold, so let stock warm and keep it wrapped until the moment it is used.
+
+### Can a base supplier order plain protective cases?
+
+Yes, and plain is usually preferred. A clear label carries what receiving needs, and the saving over a printed case is real on a repeat line.
+
+### How do I pack for a long rural delivery leg?
+
+Tighten the fit and strengthen the closure. Miles of vibration work contents loose long before any single impact threatens the box itself.
+
+### Is a small town retailer's order too small?
+
+No. Minimums are low enough that a few hundred pieces is ordinary work, and the design help comes with it rather than as an extra line.

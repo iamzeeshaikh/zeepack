@@ -105,3 +105,23 @@ Not usually. Packaging demand generally comes from a business with an actual off
 ### Can retail packaging handle humid coastal storage near Wilmington's port?
 
 Yes. Heavier corrugated grades and moisture-resistant options perform better than standard board in humid coastal conditions. Mention your storage setup and typical handling with your quote request.
+
+### Can a carton carry a batch and expiry stamp panel?
+
+Yes, and leaving a clear unvarnished panel is the right approach. Printing a fixed date locks the run to one batch. A stamped or labeled panel keeps one print run usable across the whole year.
+
+### Does a supplement carton need room for a QR code?
+
+Only if you plan to use one, but leaving space is cheap insurance. A code needs a quiet zone around it to scan reliably. Deciding late usually means squeezing it somewhere that scans poorly.
+
+### What board suits storage near the Wilmington waterfront?
+
+A moisture resistant grade, since riverside warehousing runs damp for much of the year. The risk is stored stock rather than the journey. Wrapped pallets and raised storage do as much as the board grade.
+
+### Does a chemical product need a specific outer case?
+
+Anything regulated for transport follows the carrier and agency rules rather than a packaging preference, and those rules set the case and the marks. Tell us what applies and we build the case to that specification.
+
+### Should a small brand register a barcode before printing?
+
+Yes, always. A carton printed without a valid code has to be relabeled or reprinted, and both cost more than waiting. Get the number assigned, then send it with the artwork.

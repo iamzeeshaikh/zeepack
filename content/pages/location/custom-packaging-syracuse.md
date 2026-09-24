@@ -108,3 +108,23 @@ Lake-effect snow can slow local trucking and adds cold, damp conditions at a doc
 ### Can a hospital or university order a small, recurring batch?
 
 Yes. Low minimum quantities are available, which suits a department reordering the same box on a steady schedule rather than placing one large annual order.
+
+### What carries weight in a manufacturing case?
+
+The base and the corner columns. Wall strength matters far less than a square build that keeps the stack loaded through its corners.
+
+### Can an institution reorder a case years later?
+
+Yes. Files stay against the job, so a reorder skips setup and proofing entirely and matches the earlier run closely.
+
+### What suits a campus bookstore item?
+
+A light carton at a student price point. Turnover around term dates matters more than finish, so reorder speed is the real requirement.
+
+### Does heavy snow affect delivery planning?
+
+It adds short unpredictable delays rather than long ones. A few days of margin through midwinter usually covers it.
+
+### Is a coated grade needed for a heated store?
+
+Usually not. In a conditioned building an uncoated case performs well and costs less, so save coating for unheated space.

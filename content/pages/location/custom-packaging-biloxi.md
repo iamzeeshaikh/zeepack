@@ -111,3 +111,23 @@ Yes. Order ahead of the fall season, and build in some buffer time. That protect
 ### Are small first-run quantities available for a new resort gift item?
 
 Yes. Low minimum order quantities suit a resort shop testing a new item for one season. That avoids committing to a full year of stock upfront.
+
+### Can a resort gift shop reorder mid season?
+
+Yes. Repeat runs from approved files need no new setup, so a shop can restock during the summer. Allow for handling of 3 to 5 business days plus transit.
+
+### Does a seafood gift pack need a sealed inner bag?
+
+Anything cured, smoked or dried does. The bag carries the barrier and the shelf life, while the printed carton carries the branding and survives being packed into luggage.
+
+### What packaging suits a low priced souvenir?
+
+A printed sleeve or a light carton rather than a rigid box. At a low price point the pack has to cost very little, and a rigid box rarely earns its place.
+
+### Will printed cartons last a full season in coastal storage?
+
+With wrapped pallets and raised storage, for a season. Beyond that uncoated board softens here. Ordering quantities you will sell within a few months avoids the problem.
+
+### Should a casino program use one box across properties?
+
+One shell with a property specific label is the efficient route. The print, the tooling and the freight stay common, and only the applied label changes between sites.

@@ -99,3 +99,23 @@ Yes. Custom printing in CMYK or Pantone colors works on gift boxes, kraft boxes 
 ### Are small production runs available for a seasonal Portland product?
 
 Yes. Low minimum order quantities suit a producer or shop testing a new item for one summer season, rather than committing to a full year of stock.
+
+### What suits a shop photographed by visitors?
+
+A clean box with tight registration. That trade sells partly through images, so a crisp print on a simple structure outperforms an elaborate build.
+
+### Does a short summer justify a single run?
+
+Usually. One delivery before the season prices better and removes the risk of a mid summer gap, provided the design carries no year.
+
+### Can a working waterfront store stock safely?
+
+Only for a short period. Harbor buildings stay damp, so raise the pallets, keep them sealed and turn stock over within the season.
+
+### What packs a seafood gift for shipping?
+
+A sealed inner and a coated outer. The barrier holds the product; the coating stops the box softening as the contents sweat.
+
+### Is a ferry leg harder on a case than a truck?
+
+It adds a transfer rather than distance. Each lift between dock, vessel and vehicle is a chance for a corner, so tighten the fit.

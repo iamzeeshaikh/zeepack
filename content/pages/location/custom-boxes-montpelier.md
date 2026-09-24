@@ -103,3 +103,15 @@ Yes. Design support is free on every order, including a first-time buyer's initi
 ### Is there an online tool for building a quote?
 
 Yes. The online quote configurator builds a request from box type, size, material, finish and quantity in a few short steps. No phone call is needed to start one.
+
+### Can an office order boxes sized for file storage?
+
+Yes, with a lid and a reinforced base rated for paper weight. Records boxes fail at the base, because paper is far heavier than it looks. Hand holes need a doubled panel or they tear.
+
+### Does a co-op product need a recycled content board?
+
+It is not required, but co-op shoppers read panels closely and the material choice gets noticed here. Recycled white board prints close to virgin stock, so it costs little in print quality.
+
+### What packaging suits a maple syrup bottle?
+
+A carton around the bottle for retail, and a divided shipper for direct sales. Syrup bottles are heavy for their size, so the divider matters more than the fill around them.

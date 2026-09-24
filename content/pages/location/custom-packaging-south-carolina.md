@@ -105,3 +105,23 @@ It can be, especially near the coast. If boxes wait in an un-air-conditioned war
 ### Do you offer smaller order sizes for a farm stand or gift shop?
 
 Yes. Low minimum order quantities are available, so a small seasonal seller can order a properly sized, printed run.
+
+### What does in stock mean during storm season?
+
+Less than it usually does. Power loss at a warehouse damages stock as surely as weather, so holding less and reordering more often is the safer pattern.
+
+### Can a port case suit an automotive line?
+
+It can if it is built for the line's pattern. Ask the plant for the footprint and layer count before drawing, since a mismatch means a repack.
+
+### What suits an Upstate manufacturer?
+
+A plain case with clear part marking, sized to the pallet in use. Those cases feed a process rather than a shelf.
+
+### Does the coastal band need a different grade?
+
+Yes, a coated one. Salt air keeps board damp year round, while Upstate storage is far kinder to an uncoated stock.
+
+### Is a peach or produce case different from retail?
+
+Quite different. Field cases need venting and stacking strength; the retail carton is a separate part sized to nest inside them.

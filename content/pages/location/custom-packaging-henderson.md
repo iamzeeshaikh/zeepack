@@ -105,3 +105,23 @@ Extreme heat can affect adhesives during long outdoor storage. Otherwise, the dr
 ### Can one supplement line ship as both a single unit and a multi-pack?
 
 Yes. Share both formats in your quote request so the artwork and sizing stay consistent across each version and each retail channel.
+
+### Does a wellness brand need a facts panel from day one?
+
+If the product makes a supplement claim, yes, and that panel is larger than most first layouts expect. Block it out before the creative work begins.
+
+### What suits a brand selling into a planned community?
+
+A restrained pack with clear information. These shoppers compare carefully, so legible detail on a calm design outperforms a loud one.
+
+### Can a tub carry a sleeve rather than a label?
+
+Yes, and a shrink sleeve covers a tapered tub without a seam. A flat label is cheaper and easier to reorder, so the choice turns on the container shape.
+
+### How does desert heat affect a stored pallet?
+
+Adhesive softens and a tall stack can lean. Keep pallets off hot concrete and out of direct sun, and avoid stacking higher than the board is rated for.
+
+### Is a small first order realistic for a new blend?
+
+Yes. Minimums are low, and a first run proves the formula and the label before committing to volume. Reorders then skip setup entirely.

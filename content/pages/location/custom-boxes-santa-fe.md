@@ -100,3 +100,23 @@ Yes. Share reference images or Pantone colors with your quote request so the pri
 ### What is the smallest order a new Santa Fe studio can place?
 
 Low minimum quantities are available. The exact number depends on the box style and finish chosen. Design support is free on any first order.
+
+### Can a ceramic piece ship without a wooden crate?
+
+Usually yes, with a suspension or braced insert inside a rigid outer. Ceramics break from shock rather than pressure, so something that absorbs the impact matters more than a heavier shell.
+
+### Does a gallery need a box a buyer can carry?
+
+For anything bought and carried out, yes. A handled bag or a box with a clean grip turns a fragile purchase into something a visitor can manage without help from staff.
+
+### What packaging suits a silver or turquoise piece?
+
+A small rigid box with a soft lining and a tarnish resistant liner for silver. Stones chip where they touch each other, so a set needs a wall between pieces rather than a shared tray.
+
+### Can a studio order a very small first run?
+
+Yes. Low minimums suit an individual maker selling a few hundred pieces a year, and design support is included rather than billed separately.
+
+### Should stock be ordered before a market week?
+
+Yes, with margin. Market weeks here are fixed dates and deliveries into town get harder as they approach. Plan arrival at least a couple of weeks ahead.

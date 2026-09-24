@@ -103,3 +103,23 @@ Yes. Share both formats in one quote request so the artwork and finish stay cons
 ### Is there a minimum order for a first-time Oakland business?
 
 Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can port cargo and small batch retail share a supplier?
+
+Yes, but not a specification. Container freight wants stacking strength; a small brand wants a printed face at a shelf size.
+
+### What suits an independent brand on a tight budget?
+
+A plain shell with a printed sticker for the first run, moving to a printed carton once volume justifies the setup.
+
+### Does a compliance carton limit the design?
+
+It constrains the panel rather than the whole pack. Place the required symbols first at their fixed sizes, then design around what is left.
+
+### How does bay damp affect stored stock?
+
+Slowly and steadily. Board never fully dries near the water, so stiffness declines over months. Sealed pallets and quick turnover are the practical answer.
+
+### Is recycled board a compromise on print?
+
+Recycled white holds detail well. Recycled kraft softens hairlines, so set type against a printed sample rather than judging from a screen.

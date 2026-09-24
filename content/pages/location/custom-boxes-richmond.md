@@ -105,3 +105,23 @@ Less than the coast, but summer humidity still softens uncoated board over time.
 ### Is there a minimum order for a small Scott's Addition brand?
 
 Low minimum order quantities are available. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Can a corporate order hold a spot color across runs?
+
+A spot ink holds far truer than a process build across separate runs. Specify the ink rather than a screen value, and keep an approved printed sample as the reference for every reorder.
+
+### Does a can carrier need a moisture coating?
+
+Chilled cans sweat in any climate, and the base of the carrier takes it first. A coated base panel handles it. Full lamination is usually more than a carrier needs.
+
+### What packaging suits a cider or wine bottle?
+
+A divided case with a partition to the shoulder, since bottles knock at their widest point. For gifting, a printed outer around the same divider keeps the protection and adds presentation.
+
+### Can a taproom reorder a small batch of carriers?
+
+Yes. Low minimums suit a taproom selling a few hundred carriers a season, and repeat runs from approved files need no new setup.
+
+### Should a brand order the shipper with the carrier?
+
+It usually saves money. One setup, one approval round and one delivery covers both. Ordering the shipper later means a second setup charge and a second freight charge.

@@ -91,3 +91,23 @@ Kraft and paper-based structures start at $0.75 per piece. Corrugated and mailer
 ### Can packaging be built for a coffee or wine gift set?
 
 Yes. A gift set combining more than one item can be built around a fitted insert sized to the specific products.
+
+### Does an older packaging law change my material choice?
+
+It changes what you report rather than what you can use. Ask us for the board specification and weight, which is the data most schemes are built around.
+
+### What suits a coast, valley and desert brand?
+
+One dieline built for the coast. Salt air is the harshest of the three, and a stock that handles it is comfortable in the drier regions.
+
+### Can a dispensary carton be reused across products?
+
+One shell with an applied label often works, provided the required content fits the shared panel. Otherwise a second print version is cheaper than a second dieline.
+
+### How do I keep a pack in one material stream?
+
+Drop the film window and use a folded board insert. Those two components are what usually split an otherwise paper pack.
+
+### Is uncoated stock risky through a wet winter?
+
+Indoors it is fine. In an unheated shed it softens over a season, so the storage matters more than the season itself.

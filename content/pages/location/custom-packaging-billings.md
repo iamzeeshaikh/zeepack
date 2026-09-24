@@ -109,3 +109,23 @@ Food-contact paper and compliant materials are available. Share the product type
 ### Do you serve retailers who restock towns outside Billings itself?
 
 Yes. Orders ship to any USA address, so a Billings-based retailer can have goods sent directly to satellite locations if needed.
+
+### Can one case size serve several outlying towns?
+
+Yes, and standardizing is what makes regional restocking manageable. One size means one pallet pattern and predictable handling at every stop on a long route.
+
+### Does a refinery supply case need a sealed liner?
+
+Anything oily or treated does. Oil wicks into paperboard within days and reaches the printed face. The liner also keeps other items in the case clean.
+
+### What packaging suits a pharmacy retail product?
+
+A carton with room for the required panel and a clear area for a lot stamp. Pharmacy retail reorders steadily, so a repeatable specification matters more than finish.
+
+### Can a case be delivered to a rail served warehouse?
+
+Yes, with receiving hours and a contact name. Rail served sites work to a schedule around arrivals, and a delivery outside that window usually waits.
+
+### Should winter stock be ordered in autumn?
+
+Yes. Northern routes see short unpredictable delays through winter, so holding a buffer is easier than trying to expedite a delivery in January.

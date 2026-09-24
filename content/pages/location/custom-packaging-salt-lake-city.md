@@ -101,3 +101,19 @@ Often yes, since the airport serves as a major hub with frequent direct flights 
 ### Do fulfillment centers near the airport need a different box than a retail store?
 
 Usually. A fulfillment center wants one consistent structure across every SKU. A retail store often wants packaging built to stand out and catch a shopper's eye on a shelf instead.
+
+### What should I send before a carton is drawn?
+
+The filled primary container, its exact dimensions with the closure fitted, the panel copy and the quantity. Those four remove most of the back and forth.
+
+### Does an existing bottle limit the carton design?
+
+It sets the sizing, not the look. The carton is built around the bottle you already buy, and the design then works within those panel dimensions.
+
+### Can one carton serve two fill sizes?
+
+Only where the bottles share a height and differ slightly in diameter. Otherwise a second dieline is cheaper than a carton that fits neither properly.
+
+### Is dry air a risk for stored cartons?
+
+At the fold, yes. Board that has dried out creases sharply and can split, so keep pallets sealed until the stock is used.

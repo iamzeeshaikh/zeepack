@@ -108,3 +108,23 @@ Yes. Send your artwork, or ask about design support. Custom printing in CMYK or 
 ### Are low minimum orders available for a seasonal batch?
 
 Yes. Low minimum order quantities are available. That suits a producer testing a new item ahead of a single festival weekend, rather than committing to a full year's stock.
+
+### Can a box be built for an unconditioned warehouse?
+
+Yes, and in this climate it should be assumed rather than treated as an exception. A moisture resistant grade, wrapped pallets and raised storage are the three changes that matter most.
+
+### Does a seasoning blend need a sealed inner bag?
+
+Ground spice loses aroma through board within weeks and picks up odor from it. A sealed inner bag holds the volatile oils. The carton then carries the panels and the shelf presence.
+
+### What packaging suits a parade or festival merchandise run?
+
+Light, cheap and quick to hand over. A printed bag and a plain box cover most of it. Keep the design undated so unsold stock carries into the following year.
+
+### Can stock be ordered before storm season starts?
+
+Yes, and holding a buffer ahead of it is sensible. The greater risk is a warehouse losing power and climate control rather than a direct hit, so storage conditions matter as much as timing.
+
+### Should a seafood carton have a coated base?
+
+Anything wet or chilled needs one. The base carries the weight and takes the moisture first, so it fails before any other panel. A coated inner face is the standard specification for this trade.

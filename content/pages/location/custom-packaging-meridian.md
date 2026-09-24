@@ -100,3 +100,23 @@ It depends on the closure style and material. Send the product details in a quot
 ### Can printing include a barcode and a supplement facts panel together?
 
 Yes. Both can be laid out on the same panel, as long as the box size leaves enough room for label content to stay legible.
+
+### What raised the retail bar in this area?
+
+A newer shopping district with national tenants. Local brands sitting beside them need registration and finish at the same level, which usually means a coated stock.
+
+### Does a hospital campus buy like a retailer?
+
+No. It reorders the same specification steadily and values consistency over novelty, which suits a standing dieline and a plain case.
+
+### What suits a wellness brand entering local stores?
+
+A carton with the facts panel planned first and a case sized to the retailer's pallet pattern. Entry usually fails on panel space rather than design.
+
+### Can one design cover a growing product range?
+
+If the panel structure stays fixed, yes. New variants then drop into the same layout instead of forcing a rebuild each time.
+
+### Is dry air a problem for stored stock?
+
+Only at the fold. Very dry board creases sharply and can split, so keep pallets sealed until the moment the stock is used.

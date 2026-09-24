@@ -92,3 +92,23 @@ Yes. Branded product boxes and folding cartons both suit giveaway items well. Sh
 ### How soon will I hear back on an Orlando quote?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and event date up front speeds that up, and design support at this stage is free.
+
+### Why does everything end up in a suitcase?
+
+Because visitors fly home. A pack that will not lie flat in a case gets abandoned at the hotel, whatever it cost to make.
+
+### What suits a display restocked daily?
+
+A tray that fills from the top with the header fixed in place. Displays needing dismantling to refill get abandoned within a week.
+
+### Can a park season run on one design?
+
+Yes, if it carries no year. Undated stock covers several windows, and that flexibility is worth more than a seasonal graphic.
+
+### Does humidity affect stock stored on site?
+
+It does. Storage here is often unconditioned, so keep pallets wrapped and raised and buy in quantities that turn over quickly.
+
+### Is a rigid box ever right for a souvenir?
+
+Only at a high price point. For most park retail a printed carton or sleeve carries the design for far less.

@@ -104,3 +104,23 @@ Folding cartons start at $0.75 per piece. Rigid gift boxes start at $5.00 per pi
 ### How fast can I get a quote for a Connecticut order?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and ship-to address up front speeds that up.
+
+### What finish reads as corporate without looking cold?
+
+A soft touch laminate with a single blind emboss. It photographs quietly, survives a desk, and avoids the glare that a gloss lid throws under office lighting.
+
+### Can one carton serve a Hartford office and a coast shop?
+
+Seldom. An office kit is opened once by one person. A shop item competes on a shelf. Those two jobs pull the structure in opposite directions.
+
+### How do I protect a sensitive instrument in shipping?
+
+Suspend it. Film or webbing holds the unit clear of every wall, so a knock on the outside never reaches the contents. Foam cradles pass shock straight through the base.
+
+### Does shoreline storage shorten a carton's useful life?
+
+It does. Salt laden air keeps board slightly damp year round, and stiffness drains away over months. Buy to a season rather than to a year.
+
+### Is a spot ink worth it on a small corporate run?
+
+If the same mark will reappear next year, yes. Spot inks repeat across separate runs far more faithfully than a four color build, which drifts.

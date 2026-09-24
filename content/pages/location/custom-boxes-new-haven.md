@@ -100,3 +100,23 @@ Yes. Recycled-content board is available across several product lines. Mention i
 ### How do returns work if a New Haven order arrives damaged?
 
 New, unopened items can be returned within 15 days. Contact us with your order details and photos of the damage, and we will walk through the return process.
+
+### Can a lab carton carry a sample handling label?
+
+Yes, as a clear unvarnished panel for a printed label. Handling and storage labels are applied after the carton is made, so the area has to be free of coating for the adhesive to hold.
+
+### Does a pizza box need a vented lid?
+
+It does if the crust matters. A sealed box traps steam and softens the base within minutes. Small perforations along the top edge let it escape without losing too much heat.
+
+### What packaging suits a spinoff shipping small volumes?
+
+A single carton size with a fitted insert, plus a printed label for variants. Low volumes cannot carry several dielines, so one flexible structure is the practical starting point.
+
+### Can a box be sized for a bike courier route?
+
+If deliveries move by cargo bike, keeping the footprint within a standard courier box makes every run more efficient. Send the dimensions the courier works to and the box is built back from them.
+
+### Should a shop order ahead of commencement week?
+
+Yes, by a clear margin. Commencement is the busiest retail week of the year near campus and deliveries into the area slow as it approaches. Plan stock to land well before.

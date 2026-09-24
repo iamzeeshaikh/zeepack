@@ -108,3 +108,23 @@ It can, especially near the waterfront. Keeping stock in its shipping wrap until
 ### What packaging suits a small Saint Louis food producer?
 
 Folding cartons start at $0.75 per piece for retail-ready packaging. Corrugated shippers start at $1.00 per piece for cases moving further. Low minimum quantities are available for a first order.
+
+### Can a case be built for a slow barge route?
+
+Yes, with a moisture resistant grade and a tighter fit. Barge freight is gentle but slow and damp, so the risk is absorption over time rather than a single impact.
+
+### Does a humid hold need a heavier board?
+
+Grade matters less than coating here. A coated liner resists absorption, while simply adding weight to an uncoated board buys only a little more time in a damp hold.
+
+### What packaging suits a small batch brewery gift set?
+
+A divided carrier inside a printed outer, sized to the bottle or can you actually use. Mixed formats rarely share one carrier well, so pick the format before the dieline.
+
+### Can one order be split between two freight modes?
+
+Yes. Tell us the split before the job is packed, since cases are made up per destination and mode. Barge and parcel need different case specifications, so plan both at quote stage.
+
+### Should stock be stored away from a river warehouse?
+
+If a dry alternative exists, yes. River side storage runs humid for much of the year, and board held there softens over a season even when it travels fine.

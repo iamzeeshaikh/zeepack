@@ -101,3 +101,19 @@ Yes. Low minimums are available across most styles, and the exact number is conf
 ### Does packaging demand slow down completely once winter arrives?
 
 It slows, but does not stop completely. Ellsworth Air Force Base and year-round local residents keep a modest, steady demand going through the quieter winter months.
+
+### Can a rally vendor order a short run quickly?
+
+Yes, at low minimums, though the timing has to allow for approval and handling. Rally dates are fixed, so place the order early enough that a proof round does not eat the window.
+
+### Does a mountain road delivery need a stronger case?
+
+The extra handling matters more than the road. Loads that transfer to a smaller vehicle for a final leg take an extra lift, and that is where corners get crushed.
+
+### What packaging suits a souvenir bought by a traveler?
+
+Something light, flat and undated. Travelers pack purchases into a bag, so bulk is the enemy. Keeping the year off the design means unsold stock carries into the next season.
+
+### Can stock be ordered once for a whole summer?
+
+Usually the best approach. One run prices better and removes the risk of running out in July, when a reorder would arrive after the season has peaked.

@@ -120,3 +120,23 @@ Heat itself rarely harms paperboard, but dry heat often carries dust that settle
 ### Does ZEEPACK have a warehouse in California?
 
 No. ZEEPACK is based in Bensalem, Pennsylvania, and ships to every California address with free shipping in the USA.
+
+### Can a case be shipped into California from out of state?
+
+Yes, and shipping within the USA is free. Any state reporting obligation sits with the brand placing the product on the market, so check what applies to your own business.
+
+### Does inland heat affect a stored carton?
+
+Extreme heat softens adhesive and can warp a stack. Keep pallets off hot concrete and out of direct sun. Dry heat is otherwise kinder to board than coastal humidity.
+
+### What packaging suits a brand selling coast and inland?
+
+Specify for the harder condition, which is coastal humidity, and use the same dieline for both. A stock that survives fog will be fine in a dry valley warehouse.
+
+### Can a carton carry a state required symbol?
+
+Yes, at whatever size and position the rule sets. Because those elements are fixed, we place them first and design around them rather than fitting them in later.
+
+### Should a first run be sized to one region?
+
+For a brand testing a market, yes. A smaller run limited to one region proves demand before committing to statewide stock, and the reorder needs no new setup.

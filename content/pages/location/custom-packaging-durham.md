@@ -108,3 +108,23 @@ Folding cartons start at $0.75 per piece for most dry or shelf-stable goods. Foo
 ### How fast do quotes come back for a lab or campus order?
 
 Most quote requests get a reply within 24 hours regardless of order type. Sending the specification and quantity up front speeds the process along.
+
+### Does a biotech buyer usually arrive with a spec?
+
+Generally yes, and that shortens everything. When the primary container, the fill and the panel copy are settled, the carton can be drawn and proofed in one pass.
+
+### How do I keep a pack inside one material stream?
+
+Drop the film window and use a paperboard insert. The pieces that normally break the stream are the window, the laminate and a foam cradle.
+
+### What works for a campus shop's small runs?
+
+One carton at a low minimum with variants on an applied label. Several dielines make no sense until a line proves it will keep selling.
+
+### Can a window be added to a research kit carton?
+
+It can, though it rarely helps. Kit contents are identified by the printed panel, and an opening weakens the face and adds a film the user must separate.
+
+### Is recycled stock a problem for fine print?
+
+Recycled white handles small type well. Recycled kraft softens hairlines and reverses, so set the point size against a printed draw down rather than a screen.

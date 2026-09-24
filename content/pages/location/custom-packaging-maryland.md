@@ -114,3 +114,23 @@ Yes. Folding cartons in food-grade board start at $0.75 per piece and suit most 
 ### Is there a minimum order for a smaller Maryland brand?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Why does the seal decision come first here?
+
+Because it changes the structure. A glued end, a tuck with a sticker and a shrink band each need a different dieline, so deciding late means starting again.
+
+### What suits a federal contract deliverable?
+
+A plain case with the required markings in their specified positions. Contract marking is rarely negotiable, so gather the format before artwork begins.
+
+### Can a biotech carton be scaled to a larger run?
+
+Yes, without new tooling, provided the board and finish stay the same. A change in either does need a fresh proof.
+
+### Does a corridor address change delivery times?
+
+Not materially. Production still takes 3 to 5 business days of handling, and transit within the USA follows the carrier network rather than the address.
+
+### Is a window ever right on a regulated carton?
+
+Rarely. Required panels take the space, and an opening weakens the face while adding a material the user must separate.

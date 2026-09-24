@@ -93,3 +93,23 @@ Usually yes. Consistent sizing across a product family and clear labeling tend t
 ### Do small clinics or campus shops need to meet a large quantity?
 
 No. Low minimum order quantities are available for a first order too. The exact number depends on size, material and finish, confirmed once we see your specifications.
+
+### Can a case be assembled after a cold delivery?
+
+Let it acclimatize first. Board folded straight out of a freezing truck cracks at the crease, especially in dry air. A few hours in a heated space removes the problem entirely.
+
+### Does a clinic order need a plain outer case?
+
+For clinical supply, a plain case with a clear label is usually preferred and costs less. The label carries whatever receiving needs, and print budget goes to legibility rather than finish.
+
+### What packaging suits a regional food brand shipping inland?
+
+A coated carton for the retail pack and a case sized to the retailer's pallet pattern. Inland routes are long but dry, so handling matters more than moisture here.
+
+### Can a campus shop reorder between semesters?
+
+Yes. Repeat runs from approved files need no new setup, so a shop can restock in the quiet weeks. Allow for handling of 3 to 5 business days plus transit.
+
+### Should stock be stored through a dry winter?
+
+Dry storage is kind to board, but very low humidity makes creases brittle. Keep the stock wrapped until use, which holds its moisture content steady until it is folded.

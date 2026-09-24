@@ -110,3 +110,23 @@ It does. Tenants range from small engineering firms to established contractors, 
 ### Can auto parts suppliers near the Huntsville plant get cases matched to a delivery schedule?
 
 Yes. Send the part dimensions, weight and delivery frequency, and the case gets sized to fit that daily schedule.
+
+### How does a case document what is inside it?
+
+Through a clear panel for a part number, a revision and a lot reference. The marking is applied afterwards, so that area has to stay free of varnish.
+
+### What suits a research park ordering little and often?
+
+One case size across several products, distinguished by label. Frequent small orders cannot carry a dieline each, and a shared case keeps the reorder simple.
+
+### Can an insert hold a component without touching a face?
+
+Yes, by supporting it at points you nominate. Send a drawing marking which surfaces must stay clear, and the cavity is built to bear only on the rest.
+
+### Does precision hardware need a suspension pack?
+
+Where shock is the risk rather than abrasion, yes. Suspension holds the item away from every wall, so an impact on the outside never reaches the hardware.
+
+### Is a plain outer acceptable for defense work?
+
+Usually preferred. Marking requirements matter far more than print, and a plain case with correct references reads as professional in that supply chain.

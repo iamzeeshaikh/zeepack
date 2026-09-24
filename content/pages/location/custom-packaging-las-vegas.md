@@ -104,3 +104,23 @@ Yes. A flat-packed display structure ships more compactly and assembles quickly,
 ### Does extreme summer heat affect stored packaging in Las Vegas?
 
 It can soften some adhesives during long outdoor storage. Mentioning a non-climate-controlled storage area in your quote request helps the right materials and finish get chosen.
+
+### What happens if a show date slips past my order?
+
+Nothing good, because show dates do not move. Work backward from the first day, allowing for approval, handling and transit, then add a buffer.
+
+### Do resorts buy in larger quantities than shops?
+
+Generally yes, and they reorder on a program rather than a season. That favors one shell with property specific labels over separate printed runs.
+
+### Can a dispensary carton double as a gift box?
+
+Rarely. Required symbols and warning text dominate the panel, which leaves little room for a design that reads as a gift.
+
+### What suits a convention giveaway?
+
+A flat, light pack that travels in a bag. Attendees fly home, so anything bulky is abandoned at the hotel regardless of what it cost.
+
+### Is heat a problem for stored packaging here?
+
+Adhesive softens in extreme heat and a tall stack can lean. Keep pallets off hot concrete and below the rated stack height.

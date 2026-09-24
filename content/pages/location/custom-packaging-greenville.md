@@ -103,3 +103,23 @@ Usually, yes. Recruitment gifts and client presents call for a finished rigid bo
 ### Is Greenville's climate different from the rest of South Carolina?
 
 Yes. Its higher elevation near the Blue Ridge escarpment brings cooler winters and occasional ice storms that the coast and Midlands rarely experience. Summers still run warm and humid, much like the rest of the Upstate and the Piedmont below it.
+
+### How tight should an automotive case tolerance be?
+
+Tighter than general retail. Tell us the internal dimension you work to and it is held through the run, because a loose fit on a line becomes a rework station.
+
+### Does trapped cold air cause condensation indoors?
+
+It can, where a chilled load warms in a closed space. Moisture forms on the board rather than in the air, which is why wrapped pallets fare better.
+
+### What suits a supplier feeding a line hourly?
+
+A case that opens the same way every time, marked clearly on the face the operator sees. Consistency beats strength once the case reaches the station.
+
+### Can a foothills retailer order a short run?
+
+Yes, and low minimums make a first run practical. Reorders from approved files skip the setup and the proof, so the second is quicker and cheaper.
+
+### Is a divider cheaper than a molded tray?
+
+Usually, and it recycles with the case. Molded trays earn their cost only where each item has an awkward profile that folded board cannot hold.

@@ -93,3 +93,23 @@ Yes. A simple folding carton or food-grade box with a clear facts panel usually 
 ### Does Duluth's lake-effect winter change the board you recommend?
 
 It can. Cold and lake-effect snow both affect board and adhesive, so telling us the storage conditions helps match the right grade.
+
+### Why does kraft suit a North Shore gift so well?
+
+It matches what visitors came for. A brown uncoated box with one dark ink reads as made nearby, while a glossy carton reads as bought in from anywhere.
+
+### Does a closed shipping season affect my ordering?
+
+If your own freight moves by lake, yes. Plan the inbound packaging so it lands before the season shuts, or the stock waits out the winter with the boats.
+
+### How cold can a glued case get before it fails?
+
+Standard adhesive turns brittle below freezing and a loaded seam can split. Where storage is unheated through winter, specify a cold tolerant glue from the start.
+
+### What suits a shop selling to summer visitors?
+
+Small, light, undated. People carry purchases back in a bag, and anything bulky stays on the shelf. Leaving the year off means leftovers sell next June.
+
+### Can bulk and retail packaging come from one order?
+
+They can be quoted together, which saves a setup and a delivery, though they remain separate dielines. The saving is in the run, not in the tooling.

@@ -108,3 +108,23 @@ Folding cartons starting at $0.75 per piece take full-color, retro-style printin
 ### Should Balloon Fiesta vendors order packaging early?
 
 Yes. Ordering well before October avoids a costly rush during the event's short, high-demand window.
+
+### Can a lab supplier case carry a plain outer only?
+
+Yes, and for many lab products it is preferred. A plain case with a clear label reads as clinical rather than retail, and the saving is real on a repeat order.
+
+### Does a film production order need a fixed delivery date?
+
+Shoot dates do not move, so tell us the date and the run is scheduled backward from it. Allow for artwork approval, handling and transit rather than working forward from today.
+
+### What packaging suits a shop on a historic highway route?
+
+A restrained design on kraft or a textured stock. This trade sells on character, and a busy full color pack reads as generic against a district built on heritage.
+
+### Can a carton be built around a state required panel?
+
+Yes, and that is the right order of work. Place the required elements first at their set sizes, then design around them. Fitting them in afterwards usually means a redraw.
+
+### Should a festival vendor order well ahead?
+
+Yes. Festival dates are fixed and deliveries into the city get harder as they approach. Plan stock to land at least a couple of weeks before the event opens.

@@ -104,3 +104,23 @@ We do not certify facilities, but we can build packaging to your specified food-
 ### Is there a minimum order for a small Wisconsin creamery or farm?
 
 Low minimum order quantities are available for a first order too. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### What does a dairy standard require of a case?
+
+A coated inner face and a grade that holds up in cold damp storage. The base takes the moisture and the weight together, so it fails first.
+
+### Can paper country pricing help a local brand?
+
+Not directly. Board is priced on grade and volume, and shipping within the USA is free, so proximity to a mill is not a lever on a quote.
+
+### What suits a cheese gift sold to visitors?
+
+A sealed inner and a printed outer sized for a suitcase. The barrier holds the product; the carton does the selling and survives the trip.
+
+### Does a hard winter test a glued seam?
+
+It does. Standard adhesive turns brittle below freezing, so unheated storage calls for a cold tolerant grade specified at the start.
+
+### Is a coated grade needed for dry indoor storage?
+
+Usually not. In a heated building an uncoated case performs well and costs less, so save the coating for cold or damp space.

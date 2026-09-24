@@ -96,3 +96,23 @@ Bradley sits north of the city in Windsor Locks. It does not change our shipping
 ### What is a typical starting price for a Hartford corporate gift box?
 
 Rigid gift boxes start at $5.00 per piece. A folding carton alternative starts at $0.75 per piece. Final pricing depends on size, quantity and finish.
+
+### What does corporate grade mean in practice?
+
+Tight registration, a considered finish and a consistent color across reorders. It is less about expensive materials than about the pack looking identical every year.
+
+### Does a client mailing need a rigid structure?
+
+Only if it must survive a desk and be kept. For a mailing that gets opened and discarded, a well made folding carton does the same job for far less.
+
+### How do I hold one color across several years?
+
+Specify a spot ink and keep an approved printed sample. A four color build drifts between runs, while a spot ink repeats faithfully against a physical reference.
+
+### Can a state and a corporate order run together?
+
+They can be quoted together to share a setup, though the panels usually differ. Government work tends to require item numbers that a corporate piece does not.
+
+### Is a heavier board always a better impression?
+
+No. Fit and registration read as quality long before weight does. A tight box on a mid weight stock beats a loose one on a thick board.

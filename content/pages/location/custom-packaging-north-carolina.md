@@ -106,3 +106,23 @@ Mailer boxes start at $1.00 per piece and suit smaller home goods well. Corrugat
 ### How fast do quotes come back?
 
 Most quote requests get a reply within 24 hours. Sending the size, quantity and ship-to address up front speeds the whole process along.
+
+### Do the three regions want different packaging?
+
+They do. Coastal storage needs coated board, the Piedmont leans on finish, and the Triangle works from fixed specifications. One dieline can serve all three if it is built for the coast.
+
+### What suits a furniture adjacent brand?
+
+A restrained pack on a textured stock. That heritage shapes local taste, and a busy full color carton reads as generic against it.
+
+### Can a pharma spec be reused for a supplement?
+
+The habits transfer well. Lot panels, a defined seal and fixed required text all apply, though the specific panel content differs between the two.
+
+### Does mountain delivery need a stronger case?
+
+The extra handling matters more than the terrain. A final leg on a smaller vehicle adds a lift, and lifts are where corners go.
+
+### Is one statewide specification realistic?
+
+Yes, built for the coast. A stock that copes with salt air is comfortable inland, while the reverse is not true.

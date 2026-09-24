@@ -105,3 +105,23 @@ Yes. Food-grade cartons and boxes are available for retail food items, sized to 
 ### Is Hawaii's HI-5 deposit program the same as an extended producer responsibility law?
 
 No. HI-5 is a container deposit program focused on beverage containers, separate from the broader packaging laws some mainland states have adopted.
+
+### Why does a flat packing box matter so much here?
+
+Because ocean freight charges by volume. A structure that ships flat and builds on arrival costs a fraction of one that travels assembled across the Pacific.
+
+### Does an interisland leg need extra strength?
+
+It adds handling rather than distance. Each transfer between vessel, dock and truck is another chance for a corner, so tighten the fit and step the board up.
+
+### What holds up in constant humidity?
+
+A coated grade, stored sealed. Uncoated board here never fully dries out, and stiffness drains away over a few months even in a covered warehouse.
+
+### Can a visitor gift survive a flight home?
+
+If it is flat and crush resistant. Anything tall or fragile gets repacked or left behind, so design for a suitcase rather than a display shelf.
+
+### Is buying in one large run sensible here?
+
+Up to a point. Freight favors consolidation, but humidity punishes long storage. Most buyers land one substantial run per season rather than one per year.

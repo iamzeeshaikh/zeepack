@@ -101,3 +101,23 @@ For goods passing through a distribution center, yes. Cases handled and reloaded
 ### Does summer humidity affect packaging stored in Omaha?
 
 It can, in unconditioned storage. Mention your storage conditions when requesting a quote so the right board grade gets suggested for your climate and season.
+
+### How does food compliance change the brief?
+
+It fixes the panel before the design starts. Required content has set positions and minimum sizes, so creative work has to fit around it rather than the reverse.
+
+### What suits an insurance client mailing?
+
+A clean folding carton with a consistent color and a card slot. These are opened at a desk, so restraint reads better than an elaborate structure.
+
+### Can a rail shipper double as a retail case?
+
+No. Rail cases are built for dwell and stacking, retail cases for a printed face. Nesting one inside the other is the workable arrangement.
+
+### Does a food case need a separate liner?
+
+Where the product touches board or brings moisture to it, yes. The liner is specified separately from the outer and is what carries the contact requirement.
+
+### Is one annual run enough for a steady product?
+
+Often, if storage is dry. Buying once prices better, though it ties up cash and floor space that a quarterly cycle would not.

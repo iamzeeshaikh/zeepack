@@ -100,3 +100,19 @@ Not usually by season, but many shops tie a smaller batch order to a specific to
 ### Should a Saint George shop plan differently for retirees than for park visitors?
 
 Yes. Retirees shop on a steadier weekly pattern year-round, while park visitors arrive in seasonal waves tied closely to spring and fall hiking conditions each year.
+
+### Can stock survive a summer in an unconditioned store?
+
+Board tolerates dry heat better than humidity, but extreme heat softens adhesive and can warp a stack. Keep pallets off a hot concrete floor and out of direct sun through the peak months.
+
+### Does a wellness product need a labeling panel?
+
+Anything making a supplement or cosmetic claim carries required panels, and they take more room than brands expect. Plan the panel before the design, since retrofitting it usually costs a proof round.
+
+### What packaging suits a park souvenir sold to hikers?
+
+Light, flat and hard to crush. Hikers carry purchases in a pack, so anything bulky gets left on the shelf. A printed sleeve on a flat item beats a box for this buyer.
+
+### Can a shop order once for two seasons?
+
+Yes, if the design is undated. Park visitor seasons here run spring and fall, so one run covering both is cheaper than two. Store the stock out of summer heat between them.

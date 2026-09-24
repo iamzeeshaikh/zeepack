@@ -92,3 +92,23 @@ A plain folding carton or food-grade box usually fits best, with a clean facts p
 ### Does Saint Paul's winter change the board you recommend?
 
 Yes. Tell us the storage and shipping conditions, and the board and adhesive can be matched to a genuinely cold Minnesota climate.
+
+### Can an agency mailing use one case size throughout?
+
+Yes, and it simplifies everything downstream. One size means one pallet pattern, one label format and predictable postage. Mixed sizes in a large mailing create sorting work at every stage.
+
+### Does a winter delivery need a cold rated adhesive?
+
+For cases that sit unheated through a Minnesota winter, yes. Standard hot melt goes brittle in deep cold and a seam can open under a stacked load.
+
+### What packaging suits a medical device for a clinic?
+
+A carton with room for the required panels and an insert that holds the device and accessories. Clinic packs need fast identification, so a clear product name on two faces helps.
+
+### Can a case be delivered to a river terminal dock?
+
+Yes, with receiving hours and a contact name. Terminals run to a tight schedule and a delivery outside the window usually waits rather than being accepted late.
+
+### Should a large mailing be palletized by zip range?
+
+If the mailing is sorted by destination, palletizing to match saves handling at the mail house. Tell us the split and the cartons are made up that way rather than sorted afterwards.

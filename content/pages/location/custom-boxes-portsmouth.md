@@ -103,3 +103,23 @@ Yes. Ordering before late spring leaves enough time for standard handling and tr
 ### What packaging suits a small-batch coffee or jam maker here?
 
 Kraft and window-style food boxes both show the product while keeping a handmade, local feel that suits Portsmouth's food and gift market.
+
+### Can a retailer order in batches to fit small storage?
+
+Yes, though several small runs cost more per unit than one. A common compromise is one print run held at your supplier's schedule and called off in parts, which we can plan with you.
+
+### Does a tradeport shipment need a plain outer case?
+
+For business to business freight, a plain case with a clear label is usually the right call. Print budget is better spent on legibility than finish where the box is opened once at receiving.
+
+### What packaging suits a small batch jam or preserve?
+
+A carton around a sealed jar for the shelf, and a divided shipper for direct orders. Jars break where they touch each other, so dividers do more than fill.
+
+### Can a case be stored in a harbor front basement?
+
+Not safely for long. Older harbor buildings run damp, and board on a basement floor takes moisture from below. Pallets, wrap and a short holding period are the practical protections.
+
+### Should a gift box be sized for a visitor's luggage?
+
+It is worth checking. A gift that will not fit a cabin bag often gets left behind. Keeping the footprint within a standard carry-on depth solves most of it.

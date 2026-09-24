@@ -102,3 +102,23 @@ Some do. Share whether the box holds hot, cold or room-temperature food in your 
 ### Can packaging be sized for an item that does not fit a standard box?
 
 Yes. Every box is sized to the product, so an unusual shape or size can be built around the item itself.
+
+### What suits a student brand selling online only?
+
+A printed mailer with a simple insert. It replaces the retail carton entirely, so one part carries the protection, the branding and the shipping label.
+
+### Does a research institute buy like a business?
+
+More like an agency. Orders repeat against a standing specification, and consistency of size and marking matters more than a striking design.
+
+### Can stock be ordered once for a school year?
+
+Yes, if storage is dry and the artwork carries no date. One run prices better than several and removes the risk of a mid semester gap.
+
+### How do I plan around a sharp seasonal peak?
+
+Count back from the peak, not forward from today. Allow for approval, handling of 3 to 5 business days and transit, then add a buffer.
+
+### Is a weather sealed pack ever necessary?
+
+For instruments sent to field sites, yes. A sealed inner bag inside a rigid case handles it better than trying to make the box itself weatherproof.

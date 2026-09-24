@@ -102,3 +102,23 @@ Often, yes. A case bound for a large fulfillment center should match that center
 ### Is kraft or white board better for a Pennsylvania farm-market brand?
 
 Kraft board suits a rustic, farm-stand look and hides handling marks well. White board reads brighter under grocery lighting, which some produce brands prefer instead, particularly for jams and baked goods.
+
+### Do the two river systems really need different cases?
+
+The freight patterns differ more than the rivers do. Western routes carry heavier industrial loads; eastern routes carry more life science and retail freight.
+
+### What suits a life science supplier?
+
+A plain case with clear lot marking and a fitted insert. That sector values documentation and repeatability over any printed treatment.
+
+### Can a heavy case be built without a pallet?
+
+Up to a point. Beyond a comfortable single lift you are relying on equipment, and a case that needs a forklift should be palletized from the start.
+
+### Does a mountain corridor add handling?
+
+It adds transfers rather than distance. Each change of vehicle is another lift, so tighten the fit and step the board up on those routes.
+
+### Is one specification workable statewide?
+
+Yes, if it is built for the heavier industrial leg. A case that survives that will be comfortable on a lighter retail route.

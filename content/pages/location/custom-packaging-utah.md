@@ -102,3 +102,19 @@ Most order once for the whole state, since the corridor along I-15 keeps freight
 ### Does the same board grade work at every altitude in Utah?
 
 Mostly, since dryness matters more than elevation for board strength in this state. Very high mountain storage is rare for retail packaging, so this is less often a real concern.
+
+### Why is dry air harder on the fold than the board?
+
+Because moisture is what lets a crease bend cleanly. Board that has dried out cracks along the score instead of folding, which shows on the finished box.
+
+### Can one corridor delivery serve several cities?
+
+Yes, and it usually should. Tell us the split before packing so cartons are made up per destination rather than sorted afterwards.
+
+### What suits a supplement brand along the front?
+
+A carton built around the existing bottle, with the facts panel blocked out first. Panel space is where these projects usually run into trouble.
+
+### Is a coated grade needed in this climate?
+
+Rarely for moisture. The reason to coat here is scuff resistance in handling rather than protection against damp.

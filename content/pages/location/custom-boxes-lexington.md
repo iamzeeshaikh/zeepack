@@ -100,3 +100,23 @@ Yes. Food-grade board is rated for direct food contact and works for both gift b
 ### What is the smallest order you can fill for a Lexington shop?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Can a gift box carry a farm or stable name?
+
+Yes, printed or foil blocked from artwork you supply. Where the name belongs to a farm rather than your own business, get written permission first, since we print what you have the right to use.
+
+### Does a bourbon gift box need a bottle cradle?
+
+A cradle rather than a flat tray, because a heavy bottle standing loose will topple inside the box. Supporting the base and shoulder keeps the weight controlled through the whole journey.
+
+### What packaging suits a leather or tack accessory?
+
+A kraft carton with a soft liner. Leather marks against bare board and picks up its smell, so a tissue or fabric layer between the two is worth the small cost.
+
+### Can a shop reorder the same box between meets?
+
+Yes. Once files are approved, a repeat run needs no new setup, so a shop can reorder between race meets without a fresh proof round. Tell us the date you need stock on the shelf.
+
+### Should a box be sized to fit in a carry-on bag?
+
+For anything sold to visitors, it is worth checking. A gift that will not fit a cabin bag often gets left behind. Keeping the footprint under a standard carry-on depth solves most of it.

@@ -103,3 +103,19 @@ No. Hilo's visitors mostly come for the volcano and Mauna Kea, and tend to buy l
 ### Does ZEEPACK ship packaging to the Big Island directly?
 
 Yes. ZEEPACK ships to any Hawaii address, including Hilo, from its facility in Bensalem, Pennsylvania. Ordering ahead of your season helps offset the longer transit to the islands.
+
+### Can a carton be shipped without absorbing moisture on arrival?
+
+Wrapped pallets travel fine. The risk starts once the wrap is opened in a wet climate. Keep stock sealed until it is used, and order quantities you will work through rather than holding a long buffer.
+
+### Does a coffee bag need a valve here?
+
+Freshly roasted coffee needs one wherever it is packed, since the beans release gas for days after roasting. Without a valve a sealed bag swells. Tea and dried goods do not need it.
+
+### What packaging suits a flower or plant shipment?
+
+A vented case with an internal brace, since airflow matters as much as protection. Blooms spoil in a sealed box. The brace keeps stems from shifting, which is what causes most damage in transit.
+
+### Can a farm stand order a short run of printed bags?
+
+Yes. Low minimums suit a stand selling a few hundred units a season. A printed bag with a stamped weight label covers a range of products without a print run for each.

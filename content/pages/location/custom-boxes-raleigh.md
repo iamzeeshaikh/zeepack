@@ -109,3 +109,23 @@ Mailer boxes start at $1.00 per piece and suit most consumer electronics well. R
 ### How much lead time should a launch date allow?
 
 Handling runs 3 to 5 business days and transit adds another 3 to 5. Plan for 6 to 10 business days total once artwork is approved.
+
+### Can a carton be built before the primary container is chosen?
+
+The structure can be sketched, but the sizing cannot be finalized. A few millimeters of difference in a bottle changes the carton. Most brands settle the container first and then draw the carton around it.
+
+### Does a research kit need a tamper seal?
+
+Where contents must be verified as untouched, a seal is standard. A sticker across the closure is usually enough. Confirm what your own protocol requires, since it varies between programs.
+
+### What packaging suits a campus spinout's first run?
+
+A single carton with a fitted insert, ordered at a low minimum. First runs are about proving the product rather than filling a shelf, so flexibility matters more than unit cost.
+
+### Can a case be delivered to a research park dock?
+
+Yes, with the building name, dock hours and a contact. Research park addresses often route through central receiving, so a company name alone can leave a delivery sitting for days.
+
+### Should a launch date drive the order date?
+
+It should. Work backward from the launch, allowing for artwork approval, handling of 3 to 5 business days and transit. Most missed launches come from artwork sign off rather than production.

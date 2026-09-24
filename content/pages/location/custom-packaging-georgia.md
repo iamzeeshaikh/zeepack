@@ -105,3 +105,23 @@ A printed mailer suits parcels shipped directly to a buyer. A corrugated case su
 ### What starting price should I expect for a carton or mailer?
 
 Folding cartons and kraft boxes start at $0.75 per piece. Corrugated cases and mailer boxes start at $1.00 per piece. Final price depends on size, quantity and finish.
+
+### How does a single day delivery radius change a box?
+
+It lets you ship lighter. Fewer handovers and shorter dwell mean less accumulated damage, so a grade chosen for a cross country trip is often more than you need.
+
+### Does an export carton need different marking?
+
+Usually, and the requirement follows the goods. Ask your freight forwarder what marks apply before artwork is signed, since they carry fixed positions and sizes.
+
+### What packs a crop harvested in a short window?
+
+Cases ordered and stored well ahead. You cannot draw a new dieline mid harvest, so size with a little tolerance and have stock on site before picking starts.
+
+### Can a retail carton nest inside a field case?
+
+Yes, and designing the two together is what makes it work. Size the case to a whole number of cartons so the pallet builds without a partial layer.
+
+### Is inland storage kinder than coastal storage?
+
+Somewhat, though summers inland stay humid. The real variable is whether the building is conditioned, which matters more than distance from the water.

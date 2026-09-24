@@ -103,3 +103,23 @@ Yes. Custom printing in CMYK or Pantone colors works on folding cartons, kraft b
 ### Are small production runs available for a single festival weekend?
 
 Yes. Low minimum order quantities suit a producer testing a new item for one event, rather than committing to a full year of stock in advance.
+
+### What does a mail order food brand need most?
+
+A sealed inner barrier and an outer that survives heat. The recipe travels well; the packaging is usually what lets a first shipment down.
+
+### Does below sea level humidity reach indoor stock?
+
+It does, and the floor is the worst place for it. Raise the pallets, keep the wrap intact, and buy to a season rather than to a year.
+
+### What suits a restaurant shipping its own product?
+
+A printed carton around a sealed jar or pouch, inside a plain shipper. The carton sells the brand, the shipper survives the journey.
+
+### Can festival stock carry over to next year?
+
+Only if it is undated. Keep the year on a sticker and the printed shell stays usable, which matters when a season underperforms.
+
+### Is gloss a poor choice in this climate?
+
+It can bloom in sustained damp, leaving a haze that reads as age. A matte or soft touch surface holds its appearance far better here.

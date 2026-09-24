@@ -99,3 +99,23 @@ Once a dieline and artwork are approved, a reorder follows the standard producti
 ### Can personal care packaging include a window to show the product?
 
 Yes. A window can be added to a folding carton or rigid box design. Plan for it at the test stage if a later version might need one.
+
+### Can a test run use the same dieline as a rollout?
+
+Yes, and it should. Running the test on the final dieline means the larger order needs no new tooling and no second proof, only a change of quantity.
+
+### Does a window add much to a carton price?
+
+It adds a cut and a film application, so it is a real line rather than a rounding. On a short test run it costs proportionally more, since the setup is spread across fewer units.
+
+### What packaging suits a gift set assembled in house?
+
+A shell with a removable tray, so your team can pack it without tools. Trays that need folding at the bench slow assembly and are the most common complaint on gift programs.
+
+### Can a reorder be produced faster than a first run?
+
+Yes, because the dieline and print files are already approved and no proof round is needed. Handling still takes 3 to 5 business days before it ships.
+
+### Should a display be ordered with the first retail run?
+
+Only if a buyer has asked for one. Displays are a separate tooling cost, and most brands prove the product on shelf before paying for a display.

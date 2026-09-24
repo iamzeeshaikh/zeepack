@@ -105,3 +105,19 @@ Low minimums are available across most box styles. The exact number depends on t
 ### Can packaging be timed to a specific corporate event?
 
 Yes. Share your target date with your quote request, and production can be planned to have stock ready well before that date arrives.
+
+### Do two health systems buy the same way?
+
+Broadly, yes. Both value a repeatable specification and clear marking over design, which makes a standing dieline the sensible arrangement.
+
+### What suits a financial services client gift?
+
+A restrained rigid box with a card slot. These go to individuals rather than shelves, so the card and the fit carry the impression.
+
+### Can a winter delivery be relied on?
+
+Mostly, with a few days of margin through the coldest months. Delays on northern routes tend to be short and unpredictable rather than long.
+
+### Is a plain case ever a false economy?
+
+Only where the box is seen by a buyer. For anything opened at a dock, print is spend without return.

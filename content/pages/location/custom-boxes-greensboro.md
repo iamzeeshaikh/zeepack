@@ -106,3 +106,23 @@ Folding cartons start at $0.75 per piece and suit most retail goods. Corrugated 
 ### How soon will production start after I approve a proof?
 
 Handling takes 3 to 5 business days after approval, and transit adds another 3 to 5. Most quotes themselves get a reply within 24 hours of the request.
+
+### Can a case be built to a dimensional weight band?
+
+Yes. Give us the band limits your carrier uses and the case is worked back from them. Sizing just inside a band lowers the cost of every parcel, which adds up faster than most brands expect.
+
+### Does an air cargo case need a flat label panel?
+
+It needs at least one clean flat face large enough for the air waybill label. Cases with a printed texture or a curved panel cause label failures, and a lost label means a delayed shipment.
+
+### What packaging suits a textile or apparel brand?
+
+A printed mailer for direct orders and a poly or paper inner to keep fabric clean. Board dust marks light colors, so an inner layer matters more here than extra outer strength.
+
+### Can a case be delivered to a distribution center dock?
+
+Yes. Send the receiving hours, any appointment requirement and the carton label format. Distribution centers reject more deliveries on paperwork and labeling than on the goods themselves.
+
+### Should a case be sized to a standard air pallet?
+
+If freight moves by air regularly, yes. Unused height in an air position is paid for on every shipment. Cases that stack cleanly to the position height cut the cube and the cost.

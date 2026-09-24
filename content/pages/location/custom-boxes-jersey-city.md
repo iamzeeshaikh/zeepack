@@ -100,3 +100,23 @@ Yes. Low minimum quantities are available for food boxes, which suits a single-l
 ### Do you offer packaging that works for both retail and e-commerce?
 
 Yes. A folding carton can suit a shelf, and a mailer box can suit a shipped parcel. Many Jersey City brands order both from the same product line.
+
+### Can a gift be delivered to a building concierge?
+
+Yes, and for residential towers it is often the only reliable route. Put the recipient name and apartment on the label, and expect the parcel to sit at a desk. A plain outer keeps the gift discreet until it is collected.
+
+### Does a high-rise package room limit box size?
+
+Many do, either by shelf depth or by a rule on oversized parcels. Check before a large gifting run, because a box that cannot be stored gets refused or returned rather than held.
+
+### What packaging suits a restaurant doing delivery only?
+
+Vented containers for anything hot and a coated carton for anything with sauce. A tamper sticker across the closure is expected by most delivery platforms now, and it costs almost nothing.
+
+### Can a firm order gifts with two different value tiers?
+
+Yes, and the efficient way is one outer box with two insert versions. The shell, the print and the freight stay common, and only the contents and a colored inner card change between tiers.
+
+### Should a waterfront retailer plan around commuter traffic?
+
+Deliveries into the waterfront district move faster outside peak commuter hours. Tell us if a morning or evening window is difficult, and dispatch can be timed so the carrier arrives in a quieter part of the day.

@@ -103,3 +103,19 @@ Often, yes, though it adds an interisland transit leg. Tell us if your packaging
 ### Do you produce packaging for government or civic programs in Honolulu?
 
 Yes. Folding cartons and product boxes work well for branded civic and event materials, sized and printed to match your specifications.
+
+### Does a Waikiki shop need a bag as well as boxes?
+
+Almost always. Visitors buy several small items at once and want one thing to carry, so a handled bag does more work than an extra box size.
+
+### What food gift travels home from here best?
+
+Something sealed, flat and stable in heat. A vacuum or foil sealed product inside a slim carton survives a suitcase far better than a rigid presentation box.
+
+### Can government and retail orders share a design?
+
+The identity can carry across. The panels rarely do, since civic orders want item references and retail wants a barcode and shelf appeal.
+
+### How long can stock sit before humidity tells?
+
+A few months in a sealed pallet. Once opened, uncoated board starts softening within weeks here, so break into stock only as you need it.

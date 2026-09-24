@@ -101,3 +101,15 @@ Yes. Low minimum order quantities apply across the board, so a single hospital g
 ### Should I mention elevation or winter storage conditions in a quote?
 
 Yes. Noting whether boxes will sit in a cold, exposed mountain location helps match the board and adhesive to the actual delivery conditions.
+
+### Can a case be delivered to a site up a mountain road?
+
+Yes, though the final leg may need a smaller vehicle. Tell us if a large truck cannot reach the address, since an unplanned transfer is what turns a delivery into a failed drop.
+
+### Does an industrial container need a fitted outer?
+
+Drums and pails ship better with a tray or a collar that holds them square on a pallet. Loose containers lean, and a leaning pallet is what causes damage in this trade.
+
+### What packaging suits a gorge area gift shop?
+
+Light and undated, ordered once before the summer. Visitors carry purchases in a pack, so a flat item in a printed sleeve beats a box for most of this trade.

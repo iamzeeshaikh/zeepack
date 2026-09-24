@@ -105,3 +105,23 @@ Yes. Board selection can account for storage conditions on either end of that sw
 ### Does being a freight pass-through state change delivery times?
 
 No. Standard handling and transit timelines apply to any Nebraska address, whether goods stay local or continue on to another state entirely.
+
+### Can a case be built for a beef or protein product?
+
+Yes, with a coated inner face and a grade that holds up in cold storage. Chilled protein brings moisture to the base of the case, which is where an uncoated board loses its strength first.
+
+### Does a case stored through both seasons need a coating?
+
+A swing between humid summers and dry winters is harder on board than either extreme. A coated grade holds its stiffness through the cycle, which matters if stock is held across the year.
+
+### What packaging suits a feed or supplement bag?
+
+A multiwall bag for the product and a case or tray for pallet stability. Bagged goods do not stack squarely alone, and an unstable pallet is what splits the bottom bags.
+
+### Can a case be sized for an intermodal container?
+
+Yes, working from the container's internal dimensions. A case that leaves a gap on every layer wastes space you pay for on the whole route. Send the container type you use.
+
+### Should a brand order ahead of the harvest freight peak?
+
+Yes. Trucks get scarce and rates rise when harvest freight moves, and that affects inbound packaging as much as outbound crops. Ordering ahead of the peak avoids both.

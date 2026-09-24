@@ -103,3 +103,23 @@ Yes. Send your current pallet layout with your quote request. The case can be si
 ### Is there a minimum order for a small Fresno producer?
 
 Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed in your quote.
+
+### Can a packing house case be vented?
+
+Yes, and fresh produce usually needs it. Vent holes have to be placed where they do not weaken the stacking columns, which are at the corners. A vented case also needs a slightly heavier board to hold its rating.
+
+### Does heat affect adhesive on a sealed case?
+
+High heat softens hot melt and a seam can creep under load. For cases stored in an unconditioned valley warehouse through summer, a heat tolerant adhesive grade is the standard answer.
+
+### What packaging suits a dried fruit or nut brand?
+
+A sealed inner bag inside a printed carton. Nuts release oil that marks plain board, and dried fruit picks up odor from it. The bag carries the barrier and the carton carries the shelf presence.
+
+### Can a case be reordered ahead of harvest?
+
+Yes, and it is the sensible pattern here. Tell us the volume and the date you need stock on site, and the run is scheduled backward from that rather than from the order date.
+
+### Should a retail carton differ from a field case?
+
+Almost always. A field case is built for stacking, venting and cooling. A retail carton is built for a shelf. Trying to make one part do both usually produces a case that performs poorly in the field.

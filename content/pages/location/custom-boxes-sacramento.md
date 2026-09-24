@@ -108,3 +108,23 @@ Often they run on a steady, predictable schedule rather than a single seasonal p
 ### Is there a minimum order for a small Sacramento farm stand?
 
 Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can a case be resized quickly if a crop runs early?
+
+A new size means a new dieline, which takes time the harvest rarely allows. The practical hedge is to size the case with a little tolerance so an early or heavy crop still fits.
+
+### Does a dispensary exit bag need to be child resistant?
+
+California sets the requirement, and it applies to the container the product leaves in. Confirm the current rule with your compliance source, and we build the pack to the specification you give us.
+
+### What packaging suits a farm stand selling by weight?
+
+Plain bags and a printed sticker applied at the stand. Pre printing weights ties stock to fixed sizes you may not sell. The sticker also carries a date where one is needed.
+
+### Can a retail pack nest inside a field case?
+
+Yes, and designing both together is what makes it work. Size the field case to a whole number of retail packs, so the pallet builds squarely and no space is wasted.
+
+### Should an agency order run on a contract schedule?
+
+If the contract sets release dates, tell us the schedule and runs can be planned to it. Ordering against a schedule rather than each release usually shortens the time to delivery.

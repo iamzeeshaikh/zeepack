@@ -103,3 +103,23 @@ Yes. Safety data or handling information can be printed on multiple faces of a c
 ### How fast do quotes come back for a Charleston order?
 
 Most quote requests get a reply within 24 hours. Sending the product size, quantity and destination up front speeds up the response.
+
+### Can a case be labeled on two adjacent faces?
+
+Yes. Where a stack turns in a rack, one printed face disappears from view. Marking two faces lets a worker read the contents whichever way the stack has ended up.
+
+### Does valley humidity affect stored board?
+
+It does. Air here settles in the valley floor and stays damp. Cartons left directly on concrete draw that dampness upward. Raise them, keep the wrap intact, and turn the stock over quickly.
+
+### What packaging suits a plain industrial shipment?
+
+Unprinted corrugated with a bold label. Nobody displays these, so ink adds nothing. What earns its keep is a square build that holds a stack and a size that repeats every time.
+
+### Can a drum tray be made in a short run?
+
+Yes. Trays and collars for a handful of drums are ordinary work here. The quantity threshold is low enough that a plant replacing a dozen containers can still order them made to measure.
+
+### Should a state office order include a contract reference?
+
+Frequently, and the wording tends to be prescribed down to where it appears. Get that detail out of your purchasing contact early. Discovering it after sign off sends the artwork back around.

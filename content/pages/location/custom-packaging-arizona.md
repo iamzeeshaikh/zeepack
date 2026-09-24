@@ -105,3 +105,15 @@ Most quote requests get a reply within 24 hours. Sending the product, quantity a
 ### Can a new Arizona brand start with a small order?
 
 Yes. Low minimum order quantities suit a new brand that has not yet confirmed its full production volume. Design support is also free.
+
+### Can a case be stored through a desert summer?
+
+Board itself copes. Glue is the weak link once a warehouse passes a hundred degrees, and a tall stack begins to lean. Shade the pallets, lift them clear of the slab, and keep stacks well under their rated height from June onward.
+
+### Does an electronics case need an antistatic liner?
+
+Exposed circuitry, yes. Anything already inside a shell, no. The second group has a different worry entirely, which is the housing picking up scuffs from bare corrugated on the way.
+
+### What packaging suits a fast growing retail brand?
+
+Pick a single shell that stretches, then separate the products with applied labels. Cutting fresh tooling for every new item burns cash while the lineup is still shifting month to month.

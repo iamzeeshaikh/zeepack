@@ -103,3 +103,23 @@ Yes. Send the part dimensions and any divider needs, and the case can be built a
 ### Does board choice change for Worcester's colder, higher elevation?
 
 Yes. Tell us the storage conditions on both ends, and the board grade can be matched to a colder inland climate.
+
+### Can a case be delivered across several campuses at once?
+
+Yes. Give us the split and the receiving addresses before packing, since cartons are made up per destination. Each campus usually has its own receiving rules, so send those too.
+
+### Does a research kit need a component list printed?
+
+It helps, because kits are judged complete or incomplete at the moment they are opened. A printed list on the insert lets the user check against what is there.
+
+### What packaging suits a parts shop shipping small batches?
+
+A plain case with an internal liner, sized to a pallet pattern. For small batches, one case size across several part numbers is usually cheaper than a fitted case for each.
+
+### Can a campus retailer order twice a year?
+
+Yes, and two runs timed to the academic calendar suit this market. Repeat runs from approved files need no new setup, so the second order moves faster than the first.
+
+### Should a colder winter change the adhesive?
+
+For cases stored unheated through winter, a cold rated grade is worth specifying. Standard hot melt goes brittle in deep cold and a seam can open under a stacked load.

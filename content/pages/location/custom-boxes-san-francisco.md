@@ -107,3 +107,23 @@ Yes. State rules require child-resistant closures and specific label space for c
 ### Is there a minimum order for a small San Francisco shop?
 
 Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can a closure be designed to separate for recycling?
+
+Yes, and it is the most useful change in this category. A tuck or a glued seam keeps the pack in one material. A magnet or a plastic clip forces the customer to separate parts by hand.
+
+### Does a small shop shelf limit box height?
+
+Often it does, and it is worth asking the buyer before the dieline is drawn. A box too tall for a shelf gets stocked lying down, which hides the front panel you designed.
+
+### What packaging suits a product sold without any film?
+
+A cut window with no film for dry goods, or a closed carton with a printed photograph. Where a barrier is genuinely needed, a sealed inner bag inside a plain carton keeps the outer clean.
+
+### Can a brand state the board grade on the pack?
+
+You can state what the board is, and we confirm the specification in writing. Anything naming a certification scheme needs that certification behind it before it can be printed.
+
+### Should stock be stored away from a foggy basement?
+
+If a drier space exists, yes. Coastal fog keeps basement storage damp year round, and uncoated board held there softens over a season even though it ships fine.

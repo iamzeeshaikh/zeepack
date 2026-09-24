@@ -106,3 +106,19 @@ Low minimums are available for jewelry boxes and most other styles. The exact nu
 ### Can a design studio order a small test run before a full launch?
 
 Yes. A smaller first order is a reasonable way to check a finish or a material before committing to a larger print run.
+
+### Why does the insert matter more than the outer here?
+
+Because the piece is what is being judged. A jewelry buyer opens the lid and looks at how the item is held, so the tray carries the impression the outer only introduces.
+
+### Can a tray be relined without a new outer?
+
+Yes. The shell and the tray are separate parts, so a change of lining or flocking can be made while the box itself stays exactly as approved.
+
+### What suits a design school graduate's first line?
+
+One well made structure at a low minimum, with variants on an applied label. Getting the fit and registration right matters more than range at that stage.
+
+### Does an evening event change what a shop stocks?
+
+It shifts sales toward gifts bought on impulse and carried home. Small, finished packs move; anything needing careful transport tends to stay on the shelf.

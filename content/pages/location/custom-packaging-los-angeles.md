@@ -100,3 +100,23 @@ Sometimes, but many brands find it cheaper to run two versions. A heavier PR run
 ### Is there a minimum order for a small Los Angeles brand?
 
 Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Which face should carry the strongest design element?
+
+The one seen first when the lid lifts. Most boxes are laid out flat and then filmed from an angle nobody planned for, which wastes the best panel.
+
+### Why run two packaging versions at all?
+
+Because a parcel that gets filmed and a parcel that gets warehoused want different things. One needs an interior moment, the other needs a low cube.
+
+### Does interior print cost much more than plain?
+
+It is a second pass rather than a second box. On a run of any size it adds less than most brands expect, and it lands where the camera is pointed.
+
+### What keeps a box looking new after courier handling?
+
+A plain outer around it. Couriers scuff every parcel, and a reveal filmed on arrival shows every mark on an unprotected printed box.
+
+### Can a freight case and a retail box be quoted together?
+
+Yes, and one setup covers both. Ordering them separately means paying twice for setup and twice for delivery.

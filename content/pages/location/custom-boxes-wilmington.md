@@ -109,3 +109,23 @@ It can. Heavier corrugated grades and moisture-resistant liners suit humid, wate
 ### What is a good starting box for a small Wilmington retail shop?
 
 Folding cartons start at $0.75 per piece for most retail-ready packaging. Final price depends on size, quantity, material and print finish.
+
+### Can a welcome kit be assembled and shipped ready to give?
+
+Yes, if the contents are supplied to us or sourced by you and packed in one place. Most programs ship the box flat with the tray fitted, and the client adds the items.
+
+### Does a pharma case need a clear coding panel?
+
+Yes, left unvarnished so a stamped or printed code holds. Coating resists ink and adhesive, and a code applied over it smears. Tell us where the code will sit.
+
+### What packaging suits a supplement brand moving into retail?
+
+A carton with the facts panel planned first, plus a case sized to the retailer's pallet pattern. Retail entry usually fails on panel space rather than on design.
+
+### Can a bank program run the same box for several years?
+
+Yes, if nothing on it is dated. Keep the year and any campaign line on a card, and the printed shell stays usable across renewals and new client intakes.
+
+### Should coastal storage change the board specification?
+
+Storage near the water runs damp for much of the year, so a coated grade holds up better. Wrapped pallets and raised storage do as much as the board choice itself.

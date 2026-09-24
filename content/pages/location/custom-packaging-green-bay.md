@@ -108,3 +108,23 @@ Similarly, yes. Hard freezes can make board brittle at the fold in both cities, 
 ### Is there a minimum order for a small Green Bay shop or processor?
 
 Low minimum order quantities are available for a first order too. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### What packaging holds up at a freezing stadium?
+
+Something that opens with gloves on and does not shatter in the cold. Brittle films and tight tear notches both defeat cold hands at a winter game.
+
+### Does a food plant need a coated inner face?
+
+Where the product touches the board or brings moisture to it, yes. The coating protects the base, which is the panel that fails first under a wet load.
+
+### How short is a game weekend selling window?
+
+Short enough that a late delivery misses it entirely. Land stock midweek before, since traffic and parking make a game day delivery impractical.
+
+### Can port freight and retail share a specification?
+
+Almost never. Bulk cargo wants stacking strength and nothing else; retail wants a printed face and a shelf footprint. They are separate jobs.
+
+### Is a cheese or food gift box worth printing?
+
+If it sells to visitors, yes. That buyer is choosing between several similar products, and the printed box is doing most of the persuading.

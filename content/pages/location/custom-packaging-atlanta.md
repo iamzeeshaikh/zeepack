@@ -101,3 +101,23 @@ Not for ZEEPACK's own shipping, which comes from Bensalem, Pennsylvania. It can 
 ### What is the starting price for a folding carton or mailer box?
 
 Folding cartons start at $0.75 per piece. Mailer boxes start at $1.00 per piece. Final price depends on size, quantity and finish.
+
+### Can a gift program ship to a distributed team?
+
+Yes. Give us the address list and the split before packing, since cartons are made up per destination. A plain outer keeps a gift discreet on a doorstep.
+
+### Does a film prop box need to match a period?
+
+We print what you supply, so a period look is an artwork decision rather than a production one. Uncoated stock and a single ink usually read as older than a coated full color pack.
+
+### What packaging suits a brand launching at a trade show?
+
+A finished sample rather than a mock up, because buyers judge the real thing. Keep the dieline approved before the show so a written order goes straight into production.
+
+### Can a case be sized for a regional next day network?
+
+Yes. Give us the carrier size bands and the case is built just inside one, which lowers the cost on every parcel rather than on one shipment.
+
+### Should a corporate program keep one box across quarters?
+
+Yes. Fix the shell and the insert footprint, then change only the contents. Reorders then run from approved files with no new proof round and no new tooling.

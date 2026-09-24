@@ -104,3 +104,23 @@ It can. Very dry air affects static and glue performance differently than humid 
 ### Is there a minimum order for a small Washington grower or roaster?
 
 Low minimum order quantities are available. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Do the two sides of the state need different stock?
+
+They do. The Sound is damp year round and wants a coated grade; the east is dry and mainly risks brittle creasing at the fold.
+
+### What suits a coffee, hop or apple producer?
+
+Sealed inner packaging for freshness and a case built for the harvest window. The crop sets the deadline, so stock has to be on site early.
+
+### Can one specification cover both climates?
+
+Yes, built for the Sound. A coated stock handles damp and performs perfectly well in a dry eastern warehouse.
+
+### Does a port route change the case?
+
+It adds dwell and humidity rather than impact, so coating and stacking strength matter more than cushioning.
+
+### Is a short run available for a small producer?
+
+Yes. Minimums are low enough for a few hundred pieces, and the design work is included rather than charged separately.

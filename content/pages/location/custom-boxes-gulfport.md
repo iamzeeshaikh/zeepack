@@ -105,3 +105,23 @@ Yes. Custom printing in CMYK or Pantone colors works on gift boxes, folding cart
 ### Are small production runs available for a seasonal Gulfport item?
 
 Yes. Low minimum order quantities suit a shop or producer testing a new item for one tourist season, rather than committing to a full year of stock.
+
+### Can a gift box survive a humid storeroom?
+
+Not indefinitely without help. Coastal humidity softens uncoated board within weeks. A laminate and wrapped pallets both slow it. Ordering in quantities you will sell within a season is the simplest protection.
+
+### Does a seafood carton need a coated inner face?
+
+Anything wet or chilled does. Uncoated board wicks moisture from the product and loses its strength at the base, which is where the weight sits. A coated inner face is the standard specification here.
+
+### What packaging suits a souvenir sold in summer?
+
+Something light, cheap to hold in stock and undated. Visitors buy small items on impulse, so cost per unit matters. Keeping the design free of a year means leftover stock carries into next season.
+
+### Can stock be ordered early and held safely?
+
+Yes, with the right storage. Keep pallets wrapped, raised and out of an unconditioned shed if possible. Ordering early is far easier than arranging a mid season delivery into a busy coastal town.
+
+### Should a resort order include a carry bag?
+
+Most do. Visitors buy several items and carry them along a boardwalk or a beach front, so a handled bag is the practical need. Boxes are for the pieces that need protection on the way home.

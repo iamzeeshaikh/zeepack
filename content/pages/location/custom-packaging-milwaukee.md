@@ -105,3 +105,23 @@ Not directly, but knowing which route your freight actually uses helps size a ca
 ### Is there a minimum order for a small Milwaukee producer?
 
 ZEEPACK keeps minimums low for a first order. The exact count depends on size, material and finish, and we confirm it once we see your specifications.
+
+### What does a tight color match actually need?
+
+A spot ink, a printed reference sample and a fixed board. Change any one of those and the match drifts, however carefully the file was prepared.
+
+### Can a four color build match a brand color?
+
+It can come close, but it moves between runs. Where the color is the brand, a spot ink is the only dependable route.
+
+### Does a printed proof replace a press check?
+
+For most work, yes, provided the proof is on the actual stock. A press check earns its cost only on very large runs or very exacting color.
+
+### What suits a healthcare buyer with a print heritage?
+
+High registration on a plain structure. The value here sits in the accuracy of the print rather than in an elaborate box.
+
+### Is a textured stock harder to match on?
+
+Yes. Texture scatters ink and softens fine detail, so approve a draw down on the real stock rather than judging from a smooth proof.

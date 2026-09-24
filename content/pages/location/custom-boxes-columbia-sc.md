@@ -102,3 +102,27 @@ Yes. Low minimum order quantities are available, so a small shop can order a pro
 ### Is Columbia's interstate crossroads relevant to my own shipping plans?
 
 It can be. Columbia sits well inland, so freight timing there tends to stay more predictable than on the coast during hurricane season.
+
+### Can a campus shop order a smaller pack size?
+
+Yes, and it often sells better. Students buy small and often, so a lower price point moves faster than a larger pack. Running the same artwork at two sizes lets one design serve campus and general retail.
+
+### Does a box stored in an unconditioned unit survive summer?
+
+Board stored through a Midlands summer without climate control softens noticeably. Keep pallets wrapped and off the floor, and order in quantities you will use within a season rather than holding a year of stock.
+
+### What packaging suits a tailgate food product?
+
+Something that carries easily and does not need a plate. A coated carton or a lined tray handles grease and survives being held. Keep the footprint small, since tailgate buyers already have their hands full.
+
+### Can an agency reorder from an approved dieline?
+
+Yes. Once a dieline and print files are approved they stay on file, so a repeat order needs no new setup or proof round. That is why institutional reorders price better than first runs.
+
+### Should merchandise ship before a game weekend closes roads?
+
+Yes, by a clear margin. Deliveries into the campus area get difficult on a home game weekend, and a missed drop then waits until the following week. Plan arrival for midweek before.
+
+### Can a hospital and a retail product share one carton size?
+
+Only where the contents match closely. The two have different label and receiving rules. Most buyers keep one dieline and run two print versions rather than forcing a shared pack.

@@ -98,3 +98,23 @@ Cosmetic boxes and folding cartons both start at $0.75 per piece. A rigid presen
 ### What is the response time on a Miami quote request?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and destination up front speeds that up, and shipping within the USA stays free either way.
+
+### How do two languages share one panel?
+
+By planning the longer one first. Spanish usually runs longer than English, so a panel sized for English alone forces the type down when the second is added.
+
+### Why does gloss fail in this humidity?
+
+A high gloss film blooms, leaving a faint haze that reads as age. A matte or soft touch surface holds its appearance far better in the same conditions.
+
+### What does a border crossing add to the brief?
+
+Marking and documentation. The requirements follow the goods, so ask your broker what applies before artwork is signed rather than afterwards.
+
+### Can a fashion mailer carry a return label cleanly?
+
+Leave one flat area free of heavy print. A label stuck over artwork looks poor if the parcel is photographed on its way back.
+
+### Is long storage advisable in this climate?
+
+No. Several modest runs through the year beat one large delivery, since board here never fully dries and softens over months.

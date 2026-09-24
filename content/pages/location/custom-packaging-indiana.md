@@ -114,3 +114,23 @@ Yes. Folding cartons in kraft or coated paperboard suit dry goods and start at $
 ### Is there a minimum order for a small Indiana supplier?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Why do northwest shipments run heavier than most?
+
+Steel and industrial goods dominate there, and weight rather than volume sets the specification. Those cases are built for stacking load, not for shelf appeal.
+
+### Can a case be built to cross several freight modes?
+
+It can, if it is specified for the harshest leg. Mixing rail and parcel usually means building for parcel handling, since that involves the most individual lifts.
+
+### What suits a supplier feeding several plants?
+
+One case marked for multiple destinations, with the plant reference on an applied label. Printing a plant name locks the stock to one customer.
+
+### Does an interstate corridor shorten delivery times?
+
+It helps, though the gain sits in the carrier network rather than in production. Handling still takes 3 to 5 business days before anything leaves.
+
+### Is a divider cheaper than a fitted cavity?
+
+Almost always, and it adapts when the count changes. Cavities earn their cost when each item has a different profile that a flat divider cannot hold.

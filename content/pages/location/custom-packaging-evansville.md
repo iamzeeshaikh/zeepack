@@ -105,3 +105,23 @@ Yes. Food-grade board is rated for direct food contact and available in both car
 ### Is there a minimum order for a smaller Evansville business?
 
 Low minimum order quantities are available. The number depends on the box style, size and finishing chosen.
+
+### How slow is barge freight compared with a truck?
+
+Considerably, and that changes the brief. The risk becomes absorption and stack load over days rather than a single knock, so coating matters more than cushioning.
+
+### Does river humidity reach board stored indoors?
+
+It does in an older building without climate control. The base of a pallet suffers first. Raise it, keep the wrap on, and rotate stock quickly.
+
+### What suits a factory shipping repeat part numbers?
+
+One plain case across several numbers, identified by label. Tooling a case per part costs more than the space it saves on all but the highest volume lines.
+
+### Can a case be labeled on its short side?
+
+Yes, and it is worth asking for where cases sit in racking. The face that shows depends on how the stack was built, so two marked faces beat one.
+
+### Should a small food brand order a shipper too?
+
+If the product leaves the region, yes, and quoting both together saves a setup. Local only sales rarely justify the second part.

@@ -99,3 +99,23 @@ No. Boxes ship to any Montgomery address under the same nationwide policy, wheth
 ### Can a food brand get both a retail box and a shipping case sized together?
 
 Yes. Sizing both at once keeps the retail carton fitting the shipping case with little wasted space inside.
+
+### Can a case carry a plant part number in a fixed position?
+
+Yes, and plants usually publish the position and size. Printing to a general layout is the most common reason a first delivery gets flagged at receiving. Send the guide with your request.
+
+### Does a state storeroom need a case count printed?
+
+Many do, so staff can check stock without opening cases. It is a small addition to the artwork and easy to include if you tell us at quote stage rather than after approval.
+
+### What packaging suits a pecan or peanut product?
+
+A sealed inner bag inside a printed carton. Nuts release oil that marks plain board and go stale in it. The bag carries the barrier, the carton carries the shelf presence.
+
+### Can a supplier hold safety stock for a plant schedule?
+
+Tell us the call off pattern and the volume, and runs can be planned so stock is available when the plant needs it. Plants running tight buffers rarely tolerate a packaging delay.
+
+### Should a bakery carton be coated for humidity?
+
+In this climate, yes. Uncoated board softens in a warm kitchen and in unconditioned storage. A coated inner face also handles the grease from anything baked with butter or oil.

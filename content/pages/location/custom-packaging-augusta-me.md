@@ -105,3 +105,23 @@ Yes, usually. Government reorders often need to match dieline and print specific
 ### Are small production runs available for a new Augusta business?
 
 Yes. Low minimum order quantities are available. That suits a smaller local processor or retailer testing a new product before a larger commitment.
+
+### Can a state reorder match a previous print exactly?
+
+Working from the same approved files and the same board, a reorder matches closely. Keep an approved printed sample as the reference, since that is what a new run is checked against.
+
+### Does a small processor need two packs from the start?
+
+Not always. A retail carton alone works if the product sells locally. The shipping case becomes necessary once the product moves to stores outside the region.
+
+### What packaging suits a single product line?
+
+One carton and one case, both sized to the product rather than a stock format. A single line does not need variants, so the budget goes into getting the fit right.
+
+### Can an office order be delivered in winter reliably?
+
+Usually, with a few extra days allowed through January and February. Storms here cause short unpredictable delays, so a small buffer covers most of it.
+
+### Should a fiscal year order be placed early?
+
+Yes. Budget driven orders cluster at the same point each year, and ordering early in the window avoids competing with every other agency for the same dates.

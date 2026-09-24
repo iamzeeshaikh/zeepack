@@ -110,3 +110,23 @@ Yes. Kraft board prints well in one or more colors. Brown kraft makes inks look 
 ### Is kraft or white board better for an Ohio farm-market brand?
 
 Kraft suits a rustic look and hides scuffs from market handling. White board makes colors brighter, which helps on a crowded grocery shelf.
+
+### Which board suits the manufacturing belt?
+
+Corrugated chosen for stacking load rather than appearance. Those cases feed a process, so squareness and a repeatable size matter more than print.
+
+### What makes a carton shelf ready?
+
+A tear line that leaves a tidy tray and a printed face that still reads after the top is removed. Both have to be designed in, not added later.
+
+### Does lake effect weather reach stored stock?
+
+Indirectly. The risk is condensation as cold loads warm indoors, so let pallets acclimatize wrapped rather than opening them immediately.
+
+### Can one case serve a plant and a store?
+
+Rarely well. A plant case wants strength and a part number; a store case wants a printed face and a shelf footprint.
+
+### Is a small run practical for a shelf test?
+
+Yes. Low minimums let a brand prove a shelf before committing, and the reorder needs neither setup nor a proof.

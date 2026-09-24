@@ -111,3 +111,23 @@ Yes. Send the product dimensions and any protective requirements, and the box is
 ### How is shipping handled for Fort Wayne orders?
 
 Shipping within the USA is free. Orders placed before 2:00 PM Central Time begin processing the same day.
+
+### Can a case be built for an electrical assembly with pins?
+
+Yes, with a cut insert that supports the body and keeps pins clear of any surface. Bent pins are almost always caused by the part resting on a wall rather than by an impact on the case.
+
+### Does a freeze thaw cycle affect glued seams?
+
+It can. Standard adhesive goes brittle below freezing and a seam that flexes while cold may open. Where cases sit in unheated storage through winter, a cold tolerant glue is worth specifying.
+
+### What packaging suits a clinic supply reorder?
+
+A plain case with a clear printed label and a consistent size. Clinical stores value fast identification and predictable stacking far more than print quality, and the saving is real on a repeat order.
+
+### Can a retailer order two sizes in one run?
+
+Yes, and it usually prices better than two separate orders. Each size still needs its own dieline, but the print setup and the delivery are shared, which takes real cost out of a small program.
+
+### Should a case be sized for a truck dock pallet?
+
+If the goods ship on pallets, yes. A case that leaves no overhang keeps the stack square, and a square stack is what survives a dock. Send the pallet size and the layers you want.

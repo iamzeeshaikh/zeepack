@@ -105,3 +105,23 @@ Yes. Kraft board takes one or two color printing well and suits an outdoor or fa
 ### Is a small Idaho farm or craft brand's order too small to quote?
 
 No. Low minimum order quantities are available, so a first small run from a farm stand or craft brand can still get a quote.
+
+### Can a case be rated for a freezer store?
+
+Yes, with a moisture resistant board and a cold tolerant adhesive. Standard glue goes brittle below freezing and a seam can open. Tell us the storage temperature and the stack height before the case is specified.
+
+### Does a mountain route need a stronger case?
+
+More transfers rather than the distance is what matters. Loads that change vehicles at a pass or a regional depot take extra handling, and each transfer is a chance for a crushed corner.
+
+### What packaging suits a lab or seed product?
+
+A carton with a clear panel for a batch and a lot reference, and an inner bag where the contents can escape. Seed in plain board leaks at the seams and the count goes wrong.
+
+### Can a resort shop order before ski season?
+
+Yes, and it is the right pattern. Plan arrival well before the first weekend, since mountain deliveries slow once winter sets in. Ordering the full season in one run also prices better.
+
+### Should a case be sized to a cold storage pallet?
+
+If product sits in a cold store, yes. Racking there is expensive and a case that wastes a level of height wastes the same on every pallet. Send the pallet size and layer count.

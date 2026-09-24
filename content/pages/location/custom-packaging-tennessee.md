@@ -112,3 +112,23 @@ Yes. Low minimum order quantities are available, so a small maker can order a pr
 ### Does freight move faster through Memphis than the rest of the state?
 
 Often, yes, given its air cargo, rail and river connections. That speed benefits Memphis-based shippers directly, though it does not change ZEEPACK's own standard shipping estimate.
+
+### Do the three divisions need different cases?
+
+They lean different ways. The west runs on speed and parcel handling, the middle on retail and gifting, the east on research and outdoor goods.
+
+### What suits a brand selling across the state?
+
+One dieline built for parcel handling, since that involves the most lifts. A case that survives it will cope with the gentler routes.
+
+### Can a music or gift item share a food brand's box?
+
+No. Food cartons need a coated inner face and a barrier; gift items need presentation. The overlap is the board, not the structure.
+
+### Does a late cutoff operation change the pack?
+
+It rewards a case that is already assembled and clearly labeled. There is no time for packing decisions once the cutoff approaches.
+
+### Is one statewide specification workable?
+
+Yes, if built for the hardest leg. Specifying for parcel handling covers the rest comfortably.

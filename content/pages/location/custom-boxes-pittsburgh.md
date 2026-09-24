@@ -101,3 +101,23 @@ Cold slows glue from setting fully. If cases sit in an unheated garage or dock o
 ### Can a university spinout order a short run with its own branding printed on it?
 
 Yes. Custom sizing and printing are standard, not an upgrade, and design support is free even on a first, smaller order.
+
+### Can a case be carried up a flight of steps safely?
+
+Weight and hand holds decide it. A case above a comfortable lift becomes a two person job on steps, which slows a delivery. Splitting a load across two smaller cases usually beats reinforcing one large one.
+
+### Does a barge leg need a moisture resistant grade?
+
+River freight sits in damp air longer than road freight, so a coated grade earns its place. The storage at either end is as much of a risk as the journey itself.
+
+### What packaging suits a lab instrument with a probe?
+
+A suspension or braced insert that holds the body and leaves the probe clear of every surface. Probes bend from contact rather than impact, so keeping them untouched is the whole design brief.
+
+### Can a spinout order two products in one run?
+
+Yes, and it prices better than two separate orders. Each product still needs its own dieline, but the print setup and the delivery are shared, which takes real cost out of a small program.
+
+### Should a case be built for a narrow street delivery?
+
+Tell us if a large truck cannot reach the address. Tight city streets often need a smaller vehicle or a curbside handover, and knowing in advance avoids a failed drop.

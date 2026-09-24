@@ -105,3 +105,23 @@ Yes. Low minimum order quantities are available, so a stall or small producer ca
 ### Does humidity near the Delaware River affect packaging for local businesses?
 
 Humid summer air can soften some boards over time. If your stock sits near the waterfront or in an un-air-conditioned space, mention it so the right board can be suggested.
+
+### Which cargo door should set the case brief?
+
+Whichever your goods actually use. Sea freight rewards moisture resistance and stacking; air freight rewards a small cube and a clean label face.
+
+### What suits a market stall trader?
+
+Flat stock folded as you sell, with a printed sticker. Pre packed counts tie up money that a slow market day will not release.
+
+### Does a label reading workforce change the copy?
+
+It raises the standard rather than the volume. Specific, verifiable detail lands better here than general claims, which invite scrutiny.
+
+### Can a lab supplier use a printed carton?
+
+It can, though plain with a strong label is usually preferred. Print adds cost where nobody is selling from the box.
+
+### Is a coated grade needed for city storage?
+
+In an older building without climate control, yes. Pallets off the floor and intact wrap extend the life of uncoated stock considerably.

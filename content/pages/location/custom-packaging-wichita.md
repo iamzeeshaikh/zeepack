@@ -109,3 +109,23 @@ Extreme heat in an uncooled space can soften some adhesives over time. Noting yo
 ### Can boxes be sized for a cold food processing line?
 
 Yes. Send the storage temperature and case dimensions, and a coated board and liner can be matched to the line.
+
+### Why does weight matter more than size here?
+
+Because dense parts concentrate load. A small heavy component will punch through a base rated by area rather than by the weight it actually carries.
+
+### What does a final assembly line expect?
+
+A case that opens the same way every time, marked on the face the operator sees. Consistency beats strength once the case reaches the station.
+
+### Can a hospital system order plain cases?
+
+Yes, and it usually prefers them. A clear label serves the store room, and print is spend that nobody in that chain sees.
+
+### What suits a main street retailer?
+
+A compact printed carton on a mid weight board. Shelf depth is limited, so footprint matters more than a large front face.
+
+### Is a fitted insert worth it for a small part?
+
+Where the part is precise or coated, yes. A loose part rubs against board, and the mark or the misalignment costs more than the insert.

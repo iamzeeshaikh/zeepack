@@ -101,3 +101,23 @@ Not a specific one, but most prefer a restrained, well-finished look over bright
 ### Is there a minimum order for a small Arlington startup?
 
 Low minimum order quantities are available. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Can a kit be built to a fixed contract deadline?
+
+Yes, and the schedule is worked backward from the date. Allow for artwork approval, handling of 3 to 5 business days and transit. Most missed deadlines come from sign off rather than production.
+
+### Does a kit have to fit through a building mailroom?
+
+It should. Many office buildings refuse pallet deliveries or hold them at a dock for days. A kit sized to arrive as parcels reaches the floor far faster.
+
+### What packaging suits a consulting firm client gift?
+
+A modest rigid box with a card slot, in a restrained finish. These are given individually rather than displayed, so the card and the fit matter more than a heavy coating.
+
+### Can a small startup order at the same quality?
+
+Yes. Low minimums mean the difference is quantity, not specification. A small run uses the same board and finishes as a large one, at a higher unit price.
+
+### Should a federal order carry a contract reference?
+
+Many require it on the case, in a set position. Ask the contracting officer for the format before artwork is approved, since it is rarely negotiable afterwards.

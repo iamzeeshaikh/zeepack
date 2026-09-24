@@ -101,3 +101,19 @@ A mailer or product box sized efficiently for air freight often works well for g
 ### Is a low minimum order quantity available for a new part number?
 
 Yes. Low minimum order quantities suit a newly launched product or a small production run before it scales up to full volume.
+
+### Can an insert be cut for a machined part with a bore?
+
+Yes. A post or a peg through the bore holds the part more securely than a cavity around it, and it uses less material. Send the bore diameter and depth with the part drawing.
+
+### Does an air shipment need a lighter case?
+
+Weight is charged on air freight, so a lighter case saves on every shipment. The limit is protection, since a case too light for the load fails and costs far more than the freight saved.
+
+### What packaging suits a food processor's retail line?
+
+A coated carton for anything with oil or moisture, plus an outer case sized to the retailer's pallet pattern. Retail and shipping specifications are different jobs and usually need two parts.
+
+### Can a case carry a part number and a revision?
+
+Yes, and keeping the revision on a label rather than in the print is the practical route. Revisions change more often than packaging does, and a printed revision locks the run.

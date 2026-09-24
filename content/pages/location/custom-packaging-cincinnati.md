@@ -112,3 +112,23 @@ Generally not for typical products. A well-constructed mailer box closes securel
 ### Is barge shipping still relevant to a small brand's packaging?
 
 Not directly. Barge transport mainly serves bulk commodities. Most finished consumer goods move by truck or rail regardless of a company's size.
+
+### Can a small gift order be reprinted later?
+
+Yes. Once files are approved, a reprint needs no new setup or proof. A second round therefore costs less per unit than the first did.
+
+### Does a shelf test need the final board?
+
+It should, if buyers are judging the product. A test on a lighter stock feels different in the hand and sets the wrong expectation for the rollout.
+
+### What packaging suits a product moving to a national rollout?
+
+The same dieline scaled up in quantity. Keeping the structure fixed between test and rollout means no new tooling and no second proof, only a larger run.
+
+### Can a mailer be sized to a carrier band?
+
+Yes. Give us the band limits and the mailer is built just inside one, which lowers the cost on every parcel rather than on a single shipment.
+
+### Is a riverside stockroom a poor place to keep cartons?
+
+If a drier space exists, yes. River side storage runs humid for much of the year, and board held there softens over a season even though it ships fine.

@@ -109,3 +109,23 @@ Yes. Printed folding cartons start at $0.75 per piece and suit most everyday ret
 ### Is a small order possible for a new Bowling Green business?
 
 Low minimum order quantities are available. The exact number depends on size, material and finishing.
+
+### Can an insert hold a painted part without marking it?
+
+Yes, with a soft lined cavity that supports the part away from painted faces. Paint marks against bare board under vibration, and the mark is usually permanent.
+
+### Does an automotive case need a fixed open direction?
+
+It usually should. Lines run faster when every case opens the same way at the same station. Mark the open face clearly and keep the orientation constant across sizes.
+
+### What packaging suits a campus area retailer?
+
+A light carton or a printed band on plain stock at a student price point. Campus retail turns stock around term dates, so cost and reorder speed matter most.
+
+### Can a case be built to a supplier tolerance?
+
+Yes. Tell us the tolerance you work to and it is held through the run. Automotive supply usually specifies a tighter internal dimension than general retail packaging does.
+
+### Should a food processor order the retail pack and case together?
+
+It usually saves money. One setup, one approval round and one delivery covers both, while ordering the case later means a second setup and a second freight charge.
