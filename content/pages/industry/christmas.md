@@ -123,3 +123,23 @@ Usually yes. A hamper needs a divided or layered tray to separate multiple items
 ### Is a small order possible for a limited holiday release?
 
 Yes. Low minimum quantities are available, with the exact number depending on the box size and finish confirmed in your quote.
+
+### Can a holiday sleeve sit over a year round box?
+
+It is the most efficient seasonal route there is. One shell runs all year and a printed band carries the holiday design. The sleeve is a small printed part, so a new one each year costs a fraction of a new box run.
+
+### What stops an advent calendar tray collapsing?
+
+A cross divider that carries the load rather than a glued tray alone. Twenty four cavities in a thin board will sag once filled. The divider also stops the doors pressing inward, which is what makes a calendar look cheap.
+
+### Does a hamper need a lid or a wrap?
+
+A lid protects better and stacks. A clear wrap shows the contents, which is most of what sells a hamper. Many brands use a shallow tray with a wrap for display and add an outer carton for shipping.
+
+### How do I avoid dating a holiday box to one year?
+
+Leave the year off the printed box. Put it on a sticker or a card if it is needed at all. Boxes carrying a year become worthless the moment the season ends, and overordering then turns into waste rather than stock.
+
+### Should holiday packaging use a heavier board?
+
+Only where the pack is heavier. Seasonal gifting sees more handling and more direct shipping, so the risk rises even when the product has not changed. Stepping the board up one grade is cheaper than replacing damaged orders in December.

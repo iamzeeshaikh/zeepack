@@ -148,3 +148,23 @@ A layered, vector file at full size with any die line marked separately works be
 ### How many pieces do I need to order to get started?
 
 Low minimums are available across every label and sticker format. The exact number depends on shape, stock and finish, and it is confirmed in your quote.
+
+### Will a label peel on a curved surface?
+
+It will if the label is too wide for the radius. A stiff face stock fights the curve and lifts at the corners. On a small bottle or a lip balm tube, a narrower label with rounded corners holds far better than a square one.
+
+### Can a sticker be removed without leaving residue?
+
+With a removable adhesive, yes, for a period of months. Permanent adhesive builds its bond over the first day and will not come off cleanly after that. Say at quote stage whether the sticker has to come off, since the two adhesives are ordered differently.
+
+### How is a clear label different from a white one?
+
+A clear label lets the container show through, which reads as no label at all when it is done well. The catch is that any color printed on clear film needs a white ink layer behind it, or the artwork turns transparent over a dark bottle.
+
+### Should a label carry the barcode or should the box?
+
+Whichever the scanner sees first at the till. If the product sells in a carton, the barcode belongs on the carton. Printing it on both is a common error and causes double scans. Keep it on one surface and leave a quiet zone around it.
+
+### What causes a printed label to fade on a shelf?
+
+Light, mostly. Standard process inks lose strength under strong store lighting or a sunlit window over months. A laminate slows it down, and a pigment ink holds longer than a dye. For a product that sits on display for a season, ask for both.

@@ -127,3 +127,23 @@ Yes. An insert card or a printed inner lid both work for usage guidance that wou
 ### Is a small first order possible for a new aromatherapy line?
 
 Yes. Low minimum quantities are available, with the exact number confirmed once your bottle sizes and finish are set.
+
+### Should the carton be printed on the inside for a dropper set?
+
+It is a cheap detail that lands well, since the buyer opens the box to reach the bottles. A blend guide or a short usage note on the inner face gives the customer something to keep. Keep it clear of the glue seam.
+
+### How do I stop bottle labels peeling in a warm store?
+
+Peeling is usually adhesive choice rather than the box. A label on glass in a warm room needs an adhesive rated for it. The box helps by keeping bottles upright and apart, because labels lift fastest where two bottles rub together.
+
+### Does an amber bottle still need a light blocking box?
+
+The glass already filters much of the light, so a carton is more about presentation and panel space. Where a blend is sensitive and sits on a bright shelf for months, a closed carton adds real protection. A window undoes it.
+
+### What divider material suits small milliliter vials?
+
+Folded paperboard is usually enough, because the vials are light. The cavity has to be cut close, since a loose vial tips and the cap loosens. For a set that ships direct to customers, a corrugated divider adds crush resistance.
+
+### Can a starter kit and a refill share one shell?
+
+Often yes, if the bottle count matches. The saving comes from one dieline and one box run, with the difference carried by a printed sleeve or a label. Where the refill holds fewer bottles, a second insert in the same shell works.

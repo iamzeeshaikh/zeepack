@@ -131,3 +131,23 @@ Yes. Sizes can be standardized across flavors so a retail shelf set looks consis
 ### What is the smallest order for a new treat brand?
 
 Low minimum order quantities are available for pouches and boxes. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Does a resealable treat pouch need a tear notch?
+
+It does, otherwise the customer cuts the bag above the zipper and the reseal is useless. A notch placed below the zipper line is a small die detail that decides whether the feature works at all.
+
+### Can a single pouch size cover two treat weights?
+
+Only if the weights are close. A pouch filled well under its capacity slumps and looks like short measure. Where one product is much lighter, a second smaller pouch on the same design is the better answer.
+
+### What keeps an oily treat from darkening the bag?
+
+A barrier layer on the inside of the film. Fatty and freeze dried treats both release oil that soaks into an unlined pouch and shows as a dark patch. The barrier also keeps the smell from escaping the pack.
+
+### How do I show a batch code on a printed pouch?
+
+Leave a clear panel and print the code at filling. A varnish free strip takes ink cleanly. Printing the code into the artwork means a separate run for every batch, which no small brand can justify.
+
+### Should a treat bag have a hang hole or a flat base?
+
+A flat base suits shelf display and larger weights. A hang hole suits small impulse packs near a till. Trying to do both usually means a bag that neither stands well nor hangs straight.

@@ -133,3 +133,23 @@ Yes, with a divided insert sized to each vessel. A jar and a tin in the same set
 ### Is a small first order possible for a new scent launch?
 
 Yes. Low minimum quantities are available, with the exact number depending on the box size, insert and finish confirmed in your quote.
+
+### Does a lidded jar need a taller box than a tin?
+
+Yes, and the lid is usually forgotten. Measure the vessel with the lid on and add clearance above it. A box cut to the jar body alone will not close, which is one of the most common candle sizing errors.
+
+### Can a candle box carry a scent description panel?
+
+One side panel is the usual home for it. Keep it short, since a long description at small type size goes unread on a shelf. The scent name belongs on the front, the notes on the side, the safety text on the base.
+
+### What keeps a wick trimmer from scratching the jar?
+
+A board divider or a paper sleeve around the trimmer. Loose metal against glass will mark it, and the mark shows on a clear vessel. Giving the tool its own shallow cavity also makes the set look considered when the lid comes off.
+
+### Should a gift set box open like a book or lift off?
+
+A book style lid holds the presentation while the buyer looks, which suits a set photographed for online listings. A lift off lid is cheaper and easier to pack. For a single candle the lift off almost always wins.
+
+### How do I package a candle sold without a lid?
+
+Cover the wax. Dust settles on an open pour and shows immediately. A board disc or a printed insert sitting on the rim solves it. The box then needs enough height for that disc without pressing it into the wax.

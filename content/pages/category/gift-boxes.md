@@ -169,3 +169,19 @@ Send the product sizes, a photo of any set layout, the quantity, the closure you
 ### Do gift boxes require a large minimum quantity?
 
 No. Low minimums are available across the range. The exact number depends on size, closure and finishes, confirmed in your quote.
+
+### Should a gift box be printed inside?
+
+It is the detail people notice most, because the inside is what they see at the moment of opening. A printed inner lid or a colored base lifts a plain shell cheaply. Reserve heavier finishes for the outside, where handling shows them off.
+
+### How do I plan a gift set that may change later?
+
+Design the shell around the largest item and use a replaceable insert for the layout. The outer box then survives a change of contents, and only the insert is retooled. Brands that build seasonal sets this way reorder one part instead of two.
+
+### Do ribbons and magnets count as extra pieces?
+
+Yes, and both add hand assembly time. A ribbon pull is fitted by hand, and magnets are glued into cut pockets before the wrap goes on. Neither is expensive on its own. Together on a small run they can matter more than the board choice.
+
+### Can a gift box carry a message that changes per order?
+
+Not in the print run itself, but a blank card or an inner label panel gives the same effect. Print the card separately in short runs and drop it in at packing. That keeps one box design working across birthdays, thank you notes and corporate orders.

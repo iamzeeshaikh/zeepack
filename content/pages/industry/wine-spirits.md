@@ -121,3 +121,23 @@ A cut window in the lid or a front panel can reveal part of the label. It works 
 ### What is the lowest order quantity for a first bottle box run?
 
 Low minimum order quantities are available for wine and spirits packaging. The exact count depends on the box style and insert, so it is confirmed with your quote.
+
+### Does a wine bottle need a full height insert?
+
+A partition from base to shoulder is enough, and it is where the protection is needed. Bottles knock at the widest point. A full height divider adds board without adding protection where the impact actually lands.
+
+### Can a box carry a vintage without a reprint?
+
+Only through a label or a neck tag. Printing a year into the carton means a run per vintage, which few producers can justify. Keeping the year on a small applied part is how most handle it.
+
+### What protects a foil capsule from scuffing?
+
+A cavity that does not grip the neck. Capsules mark against board very easily, and the mark is visible on a shelf. Supporting the bottle lower down keeps the capsule clear of any surface.
+
+### How do I package a bottle with a wax seal?
+
+Give the top real clearance and avoid anything that presses it. Wax chips and crumbles, and the pieces then rattle inside the box. A deeper lid or a recessed top panel is the usual answer.
+
+### Should a wine box be a carrier or a gift box?
+
+A carrier suits multiples bought to take away. A gift box suits a single bottle bought to give. Trying to make one structure do both usually produces a carrier that looks cheap as a gift.

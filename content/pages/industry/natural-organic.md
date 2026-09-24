@@ -125,3 +125,23 @@ Often yes, if the structures share a similar scale. A consistent stock across a 
 ### Is there a minimum order for a natural packaging line?
 
 Low minimums are available across kraft, recycled and window box formats. The exact count depends on size, material and finish, so it is confirmed with your quote directly.
+
+### Does uncoated board mark more easily in transit?
+
+Yes, and that is the tradeoff for the finish. Uncoated stock takes scuffs and fingerprints that a laminate would shrug off. Shipping inside an outer carton protects it, and a light varnish can help without changing the hand feel much.
+
+### Can a brown box still carry a barcode reliably?
+
+It can, but the code needs a white printed panel behind it. Scanners read contrast, and a black code directly on brown board fails often enough to cause problems at a till. The white block is a small design cost.
+
+### What ink color reads best on a natural stock?
+
+A single dark ink, usually a deep brown, black or a strong green. Pale colors sink into the brown and lose definition. If the brand palette is light, print it on a white panel rather than fighting the stock.
+
+### How do I avoid a pack that looks unfinished?
+
+Commit to the material and spend the budget on one detail. An emboss, a die cut window or a heavy stock does more on kraft than extra ink. Packs read as unfinished when they look like a white design moved onto brown.
+
+### Should a natural line avoid laminate entirely?
+
+Not necessarily, but it changes how the pack is read. A matte laminate on kraft keeps the tone and adds protection. A gloss film on a natural stock reads as a contradiction, which is what customers notice rather than the technical detail.

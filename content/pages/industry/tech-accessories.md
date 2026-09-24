@@ -131,3 +131,23 @@ Only if it sells on a retail peg display. A shelf-only product usually does not 
 ### What is the smallest run for a new accessory color?
 
 Low minimums are available for tech accessory packaging. The exact count depends on the box and insert, so it is confirmed with your quote.
+
+### Does a small device need a thermoformed tray?
+
+Not always. A well cut paperboard insert holds most small accessories and keeps the pack in one material. Thermoform earns its place where the product has an awkward profile or where a premium presentation is expected.
+
+### Can a box be opened without tearing the artwork?
+
+Design the opening into it. A tuck flap or a lift off lid survives opening, while a sealed carton that must be torn does not. For products people keep the box for, that difference matters more than the print quality.
+
+### What protects a screen or a lens in the pack?
+
+A film over the surface plus a cavity that holds the product without contact on that face. Most scratches happen inside the box during transit rather than in use, from the product rubbing its own packaging.
+
+### How do I package a product with several cable lengths?
+
+One carton, one insert, and a printed label marking the length. Cutting a carton per length triples the setup for a difference nobody sees until the box is open. The label keeps stock manageable.
+
+### Should a tech box show compatibility on the front?
+
+In this category it is the first question every buyer has, so yes. A short device list or a clear icon row on the front prevents the wrong purchase, which is the main source of returns here.

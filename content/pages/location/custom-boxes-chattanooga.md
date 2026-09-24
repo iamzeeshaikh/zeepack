@@ -111,3 +111,23 @@ Often, yes. A tourist gift shop usually needs smaller, easy-to-carry keepsake bo
 ### Are Chattanooga customers more likely to care about packaging materials?
 
 Many are. The city's outdoor recreation and tech culture both draw shoppers who notice packaging materials. Recycled content and simple, honest finishes tend to matter noticeably more here than the national average.
+
+### Can a mailer be sized for a shared courier route?
+
+Yes. If your parcels move on a regional route with size bands, sizing just inside a band lowers the cost of every shipment. Send the band dimensions and we work the box back from them.
+
+### Does a box stored in a valley warehouse need a coating?
+
+Humidity swings here are the main risk to stored board rather than any single wet event. A coated grade holds its stiffness through the cycle. Keeping pallets wrapped until use matters just as much.
+
+### What packaging suits an outdoor brand selling at trailheads?
+
+A kraft carton or a printed band on plain stock, with a hang tab if it sells from a rack. Restraint suits the category, and a lighter pack is easier for a small shop to display.
+
+### Can a startup order one box for two products?
+
+Often yes, if the products are close in their largest dimension. One size halves the setup and simplifies packing. The tradeoff is void space around the smaller item, which fill can cover cheaply.
+
+### Should a case match an auto plant's returnable pattern?
+
+If you supply into that system, matching the footprint avoids repacking at receiving. Ask the plant for the pattern and the layer count before the dieline is drawn, since changing it later means new tooling.

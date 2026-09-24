@@ -121,3 +121,23 @@ Often, yes. A bar with no cosmetic claim is generally treated differently from o
 ### Can a small soap brand order a first batch without a huge minimum?
 
 Low minimum order quantities are available across soap boxes, window boxes and gift sets. The exact count depends on size and finish and is confirmed with your quote.
+
+### Does a curing bar need airflow in the box?
+
+A fully cured bar does not, but a bar boxed too early will sweat. The box is not the problem, the timing is. Cure fully first, then a closed carton is fine and keeps the bar clean.
+
+### Can a bath bomb ship without shrink wrap?
+
+Only if it is held firmly and kept dry. Bath bombs shed and chip against board, and any moisture starts the reaction. A fitted cavity plus a paper wrap is the usual alternative for brands avoiding film.
+
+### What stops a salt product caking in a carton?
+
+A sealed inner pouch. Board is porous and bath salts pull moisture from the air within days. The carton carries the brand and the panels, the pouch keeps the product loose and pourable.
+
+### How do I package a bar with an uneven top?
+
+Size the box to the tallest point of a normal batch, not the average. Hand poured tops vary, and a box cut to the mean will not close on half the run. A little headroom costs nothing.
+
+### Should a bath box carry usage instructions?
+
+For anything less obvious than a bar, yes. Soaks, melts and steamers all get used wrongly without a line of guidance. A short instruction on the back panel prevents the disappointment that follows a misused product.

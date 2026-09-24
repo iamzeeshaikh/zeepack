@@ -120,3 +120,23 @@ Ordering case stock in a larger batch, rather than weekly, usually lowers the un
 ### How small can a first order be for a new meal prep brand?
 
 Low minimums are available for food boxes and corrugated cases. The exact count depends on size, material and case complexity, so it is confirmed with your quote.
+
+### Does a chilled delivery box need an insulated liner?
+
+For anything going further than a short local run, yes. Board alone holds temperature for a very short window. A liner plus a coolant pack is the standard arrangement, and the box then has to be sized to fit both.
+
+### Can a lid hold a printed menu card?
+
+A slot or a printed inner lid both work. Printing directly on the inside of the lid removes a loose part and cannot be lost. A card suits a menu that changes weekly, since the box then stays the same.
+
+### What stops containers sliding during a delivery run?
+
+A snug footprint and a divider between rows. Containers packed with room to move will tip, and a tipped tray leaks. Sizing the carton to a whole number of containers is the cleanest fix, rather than adding fill.
+
+### How do I package a week of meals in one carton?
+
+Stack in layers with a board pad between them and keep the total weight liftable. A single deep carton loaded to the top crushes the lowest containers. Two smaller cartons often beat one large one for both damage and handling.
+
+### Should a reheat instruction print on the container or the box?
+
+On the container, because that is what reaches the microwave. The box is opened and discarded at the fridge. Anything the customer needs at the point of eating belongs on the part that travels with the meal.

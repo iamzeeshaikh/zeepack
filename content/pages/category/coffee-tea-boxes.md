@@ -147,3 +147,23 @@ Yes. A clear window can be added to most pouch and box formats so buyers can see
 ### How fast will my quote come back?
 
 Most quote requests get a response within 24 hours. Sending the format, fill weight and quantity up front speeds it up.
+
+### Where should the roast date sit on a coffee bag?
+
+On a panel that stays visible after the bag is filled and sealed, usually the back near the base. Most roasters leave that area clear and stamp or label it at packing. Printing a fixed date in the artwork locks the run to one batch, which wastes stock.
+
+### Do tea sachets need an inner carton as well as a box?
+
+It depends on the sachet. A foil wrapped sachet is already protected and can sit loose in a carton. A naked pyramid bag picks up odor from the board, so it needs either a sealed inner pouch or a coated liner inside the carton.
+
+### Can a coffee carton hold a bag without crushing it?
+
+Yes, if the carton is sized to the filled bag rather than the flat one. A one way valve bag puffs slightly and gains width at the base. Measure a sealed, filled sample. A carton cut from the flat dimension will bow at the sides.
+
+### Is a gusseted bag or a flat pouch better for a sampler?
+
+A flat pouch, in most cases. Samplers hold small weights, and a flat bag lies neatly in a box or an envelope. A gusset only earns its place once the product needs to stand on a shelf, because the base adds cost and film.
+
+### How do I keep a kraft face and still get a moisture barrier?
+
+The kraft you see is the outer layer of the laminate, not the whole structure. A barrier film sits behind it and does the sealing work. The bag still reads as paper on the shelf, though it is no longer plain paper for recycling.

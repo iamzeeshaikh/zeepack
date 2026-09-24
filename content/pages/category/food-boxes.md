@@ -164,3 +164,19 @@ A plain tuck or takeout carton in a common board with one-color print is usually
 ### Do you ship food boxes to Alaska and Hawaii?
 
 Yes. Custom packaging ships to all 50 states, including Alaska and Hawaii, and shipping within the USA is free. Boxes travel empty and flat where the style allows, so distance does not affect the food.
+
+### Do hot and cold items need different board?
+
+Yes. A hot item releases steam, which softens uncoated board and makes a lid sag. A vented structure or a coated inner face handles that. Cold items bring condensation instead, which wicks from the outside in, so a moisture resistant outer coating matters more.
+
+### How do vents change a takeout box?
+
+They let steam escape so fries and crusts stay crisp instead of going soft. The tradeoff is heat loss, so the hole pattern has to suit the food. Small perforations along the top edge work for most fried items. Soups and sauces get none.
+
+### Can a food box hold a sauce cup without spilling?
+
+Only with a cut cavity sized to the cup rim. A loose cup slides and the lid pops on a turn. A die cut ring in the base or a divider wall holds it upright. Send the cup diameter at the lip, because that is the part that seats.
+
+### What print area is lost once a lid folds shut?
+
+More than most artwork allows for. The tuck flap and the area that slides under the front wall are hidden, and the score lines take a few millimeters either side. We mark the safe area on the dieline. Keep logos and key copy inside it.

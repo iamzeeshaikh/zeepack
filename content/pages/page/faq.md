@@ -172,3 +172,23 @@ Every box is sized to the product, so custom sizing is standard. Size still affe
 ### Can I choose between matte and gloss lamination?
 
 Yes. Matte lamination gives a soft, low-glare surface, and gloss makes colors look brighter. Soft-touch lamination is a third option with a velvet feel.
+
+### Do you send a physical sample before a full run?
+
+Samples can be arranged for most structures and are discussed as part of the quote. A plain sample shows the structure and the fit. A printed sample costs more, because a short digital run has its own setup, so brands usually check structure first.
+
+### What file formats can I send?
+
+Vector files are best, with fonts outlined. A layered working file is fine too. Photographs should be high resolution at final size. If all you have is a logo in a small image file, say so early, because it may need redrawing before it prints cleanly.
+
+### Can I place an order without artwork at all?
+
+Yes. Plain unprinted boxes are quoted the same way, and many brands start there while a design is being finished. Our design team can also build the artwork from your logo and a direction, which is included rather than billed separately.
+
+### How does payment work?
+
+Checkout on this site is cash on delivery, so there is no card gateway to set up. For larger custom runs the terms are confirmed in writing with your quote before anything is scheduled.
+
+### What if the delivered boxes do not match the approved proof?
+
+Tell us within 15 days with photographs of the boxes next to the proof. Where the run has gone wrong on our side, we reprint the affected quantity. Keeping the approved proof on file is what makes that conversation quick.

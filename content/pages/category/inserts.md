@@ -143,3 +143,23 @@ Paperboard, molded pulp and recyclable board formats generally recycle alongside
 ### What is the minimum order for a custom insert?
 
 Low minimums are available. The exact number depends on the cavity shape and material, and it is confirmed with your quote.
+
+### How tight should an insert hold a product?
+
+Snug enough that the item does not move when the box is shaken, loose enough that it lifts out without a struggle. A fraction of a millimeter of play is the target on paperboard. Foam can be cut tighter, because it compresses and then releases.
+
+### Can an insert be printed as well as cut?
+
+Paperboard and corrugated inserts can be printed. It is worth doing where the insert is visible at opening, such as a tray around a bottle. Foam and molded pulp take print poorly, so brands using those usually add a printed card over the top.
+
+### What insert suits a product that ships and sells in one box?
+
+A paperboard platform with a raised wall. It presents the product face up on a shelf and still holds it off the box walls in transit. A deep foam cavity protects better but hides the product, which costs you the shelf moment.
+
+### Do inserts slow down packing on a busy line?
+
+A well cut insert speeds it up, because the packer drops the item into an obvious place. Inserts that need folding at the bench do the opposite. Ask for the insert pre folded or glued into the base if your team packs at volume.
+
+### When is a simple divider better than a fitted cavity?
+
+When the pack holds several of the same item, such as jars or tubes. A cross divider is cheaper to tool than a shaped cavity and adjusts to a count change with one new part. Fitted cavities earn their cost when each item differs.

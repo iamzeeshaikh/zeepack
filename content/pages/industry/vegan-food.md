@@ -127,3 +127,23 @@ Often yes, if the brand name and product type stay legible from a few feet away.
 ### What is the smallest order for a new plant-based product?
 
 Low minimums are available for vegan food packaging. The exact count depends on the format and finish, so it is confirmed with your quote based on your product.
+
+### Does a chilled plant product need a different board?
+
+It needs a moisture tolerant one. Chilled cabinets produce condensation, and plain board softens and delaminates. A coated stock or a laminated face keeps the pack crisp through its shelf life.
+
+### Can one carton serve a frozen and a chilled version?
+
+The structure can, but the board specification often cannot. Freezing is harder on adhesive and coatings than chilling. Running the same dieline in two board grades keeps the design common while suiting both conditions.
+
+### What keeps a plant based pack from looking clinical?
+
+Warmth in the palette and a real photograph of the food. Packs in this category often lean on green and white until they look pharmaceutical. Showing the product prepared does more for appetite than any claim.
+
+### How do I package a product with a short shelf life?
+
+Leave the date off the printed run and apply it at packing. Short life products cycle through batches quickly, and a printed date locks the whole run. A clear panel for a date stamp is essential here.
+
+### Should a front panel lead with taste or with the claim?
+
+Taste, in most cases. The claim brings a specific buyer, but growth comes from people choosing it on appetite. Leading with the claim narrows the audience to those already looking for it.

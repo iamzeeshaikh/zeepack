@@ -133,3 +133,23 @@ A folding carton with a fitted cavity insert usually works well. It holds the tu
 ### What is the smallest order for a new OTC product?
 
 Low minimum order quantities are available for OTC cartons and displays. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Does a carton need a braille panel?
+
+In several markets it is required for medicines, and the position and size are set by rule rather than design. Plan it into the layout from the start, since the embossed area cannot carry fine print underneath it.
+
+### Can a leaflet fold inside a small carton?
+
+Yes, though the fold pattern has to be planned with the carton size. An oversized leaflet folded too many times will not seat and the carton bulges. The leaflet size should be decided alongside the dieline, not after it.
+
+### What board suits a carton with heavy text coverage?
+
+A smooth coated stock, because fine type on a rough surface loses legibility. Required panels often run at small sizes with tight leading. A good printing surface is doing more here than it would on a decorative pack.
+
+### How do I package a bottle with a child resistant cap?
+
+Leave clearance above the cap so nothing presses it. Pressing a push and turn closure in transit can leave it partly open. The carton should hold the bottle upright with the cap free of the top panel.
+
+### Should a carton be glued or tucked for pharmacy stock?
+
+A glued end gives a stronger tamper signal, which suits anything dispensed. A tuck with a seal sticker is common for general retail. Pharmacy buyers usually expect the glued version, so it is worth confirming with the buyer.

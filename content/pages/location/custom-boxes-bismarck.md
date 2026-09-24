@@ -106,3 +106,23 @@ Food vendors typically use sturdy, food-safe boxes for outdoor service. Craft an
 ### Does Bismarck's dry winter air change how boxes should be stored?
 
 It can. Very dry, cold conditions raise static and slow glue set. Mention unheated storage with your quote request so the board and adhesive can be matched to it.
+
+### Can an agency order be split between two buildings?
+
+Yes. Tell us the split and the receiving addresses before the job is packed, since the cartons are made up per destination. Splitting after delivery costs more than arranging it in advance.
+
+### Does a rural retailer need a shelf ready case?
+
+It helps where staff numbers are low, because a case that becomes a display tray saves stocking time. For a store restocking from a back room, a plain case and a printed retail carton work out cheaper.
+
+### What packaging suits beadwork or a handmade craft item?
+
+A small rigid box with a soft liner, since these are usually gifts and keepsakes. Low minimums suit an individual maker. A printed card inside can carry the maker's own story.
+
+### Can a case be built for oilfield parts with sharp edges?
+
+Yes, with a heavier board and an internal liner where the edge sits. Sharp components cut through board from the inside, and that is where most failures in this category start.
+
+### Should a box be ordered before a winter freight slowdown?
+
+Ordering ahead of deep winter is sensible, since weather delays on northern routes are unpredictable rather than long. Holding a buffer of stock is easier than trying to expedite a delivery in January.

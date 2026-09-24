@@ -137,3 +137,23 @@ Use the same paper stock, print colors and finish as the full-size packaging, ju
 ### What is the lowest quantity a new skincare brand can order?
 
 Low minimum order quantities are available for cartons and rigid boxes. The exact number depends on size, insert type and finish, confirmed with your quote request.
+
+### Does an airless pump need extra height in the carton?
+
+Yes, measure to the top of the actuator with the overcap on. Airless bottles are taller than their fill volume suggests. A carton cut to the bottle body will not close, and pressure on the pump primes it inside the box.
+
+### Can a routine be sold as one box rather than several?
+
+A single box with a fitted tray reads as a routine rather than a bundle, and it saves on cartons. The limit is restocking, since customers finish products at different rates. Many brands sell the set once and singles thereafter.
+
+### What protects a glass dropper during shipping?
+
+A collar that holds the neck and a cavity deep enough that the bulb never touches the lid. Droppers break at the shoulder. Supporting the bottle below the cap takes the stress off the weakest point.
+
+### How do I show a shade or a strength without a reprint?
+
+Leave a clear panel and apply a label at packing. Brands with several strengths of the same serum cannot justify a carton run for each. The label also lets you add a variant without retooling anything.
+
+### Should a carton be recyclable if the bottle is not?
+
+It is still worth doing, and most customers separate the two anyway. What causes complaints is a carton that looks like paper but carries a laminate. If the pack is mixed, being clear about each part is better than implying more.

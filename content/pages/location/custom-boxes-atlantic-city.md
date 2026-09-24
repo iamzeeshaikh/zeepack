@@ -100,3 +100,23 @@ Yes. Once a dieline and specification are approved, a reorder can be placed quic
 ### What packaging suits a local food gift, like taffy or fudge?
 
 A window box or a printed food box both work well. Either lets the product show through clearly while keeping it protected during regular handling and transport.
+
+### Can a casino gift box carry a property logo?
+
+Yes, working from artwork the property supplies. Most resorts have brand rules covering logo size and clear space, so send those with the files. Approval usually needs to come from the property as well as the buyer.
+
+### Does a boardwalk shop need a bag as well as a box?
+
+Most do. Visitors buy several small items and carry them along the boardwalk, so a handled bag is the practical need. Boxes are for the gift items that need protection on the way home.
+
+### What packaging suits fudge sold by weight?
+
+A lined tray or a coated carton, since fudge releases oil into plain board. Weight is applied as a label at the counter rather than printed, so one carton covers every size you sell.
+
+### Can a display be restocked without replacing the whole unit?
+
+Design the tray so product drops in from the top and the header stays in place. Displays that have to be dismantled to refill get abandoned halfway through a season.
+
+### Should a resort order be delivered before the season starts?
+
+Yes, and with margin. Deliveries into a resort district get harder once summer traffic builds, and storage fills up. Ordering early and holding stock is simpler than arranging a mid season delivery.

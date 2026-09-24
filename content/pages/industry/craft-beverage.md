@@ -135,3 +135,23 @@ Yes. A rigid box with a fitted cavity is a common choice for a single-bottle spi
 ### What is the smallest order for a new bottle release?
 
 Low minimums are available for craft beverage packaging. The exact count depends on the format and finish, so it is confirmed with your quote.
+
+### Can a bottle box double as a shipper?
+
+Only with corrugated and a fitted insert. A printed presentation box sent alone arrives damaged, and glass makes the outcome expensive. Most producers ship the gift box inside a corrugated shipper built for the bottle weight.
+
+### What divider keeps two bottles from knocking together?
+
+A full height corrugated partition rather than a shallow pad. Bottles knock at the shoulder, so a divider that stops halfway does nothing. The partition also carries some of the stacking load, which a plain box does not.
+
+### Does a can multipack need a full wrap or a sleeve?
+
+A sleeve is cheaper and suits a pack carried a short distance. A full wrap holds the cans together and prints on every face, which matters on a crowded cooler shelf. Weight and shelf position usually decide it.
+
+### How do I package a bottle with an unusual neck?
+
+Support the body and let the neck sit free. Inserts that grip a long or angled neck put stress exactly where glass is weakest. A cradle under the shoulder holds the bottle steady without loading the narrowest point.
+
+### Should a tasting set share one printed shell?
+
+Yes, where the bottle count and size stay fixed. One shell with an insert per set keeps the cost down and lets seasonal releases reuse the box. A sticker or a card carries what changes between editions.

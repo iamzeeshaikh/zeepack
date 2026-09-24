@@ -130,3 +130,23 @@ Yes. Foil reads well against dark backgrounds and is a common choice for premium
 ### Can ZEEPACK produce a short run for a first collector drop?
 
 Yes. Low minimum order quantities are available for a first drop, with the exact count confirmed once your product and finish are set.
+
+### Does a card product need a sealed wrap?
+
+For anything with collectible value, a seal is what proves the pack is untouched. Without it, resale value drops and buyers get suspicious. A simple film wrap or a tamper sticker both do the job.
+
+### Can a box include a slot for a certificate?
+
+A slot under the tray or inside the lid keeps the certificate with the item, which is where its value comes from. Certificates packed loose get separated from the product within the first year.
+
+### What protects a painted figure from rubbing?
+
+A cavity that grips the base and leaves the painted surfaces clear. Paint rubs against any surface it touches under vibration. Supporting the figure at one point rather than cradling it is what keeps the finish intact.
+
+### How do I package a game with many components?
+
+Compartmentalize and print a contents list on the insert. Loose components mix during shipping and the first setup becomes a sorting exercise. A tray with named wells also speeds up pack down after play.
+
+### Should a collector box be numbered?
+
+Numbering drives the collectible value, and a numbered label or a foil plate achieves it without a variable print run. Printing sequential numbers into the box itself is far more expensive for the same effect.

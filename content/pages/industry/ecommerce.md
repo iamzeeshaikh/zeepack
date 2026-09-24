@@ -129,3 +129,23 @@ A fitted foam or paperboard cavity, sized to the bottle or jar, keeps it from sh
 ### What is the smallest order for a new e-commerce SKU?
 
 Low minimums are available for e-commerce packaging. The exact count depends on the box size and finish, so it is confirmed with your quote request.
+
+### Does the outer box need to be printed at all?
+
+Not for function. A plain corrugated shipper protects just as well and costs less. Print earns its place where the parcel is opened by the end customer rather than a warehouse, and where the unboxing gets photographed.
+
+### Can one carton cover several order sizes?
+
+One carton with a second score line covers a useful range, folding down for smaller orders. Beyond that you are shipping air. Most brands settle on two or three sizes covering the bulk of orders and accept the rest being imperfect.
+
+### What stops a parcel being rejected by a carrier?
+
+Staying inside the size and weight limits, and having a flat surface for the label. Odd shapes and bulging boxes get surcharged or refused. Checking the finished pack against the carrier table before the first run avoids that.
+
+### How do I reduce void fill without risking damage?
+
+Shrink the box rather than the fill. Fill is there to compensate for space that should not exist. Once the box fits the product, most of the fill becomes unnecessary and the parcel gets cheaper to send.
+
+### Should a first order include the shipping box and the retail box?
+
+Only if the product sells in stores too. A brand selling only online can run one printed mailer and skip the retail carton entirely. Ordering both on day one is a common way to tie up cash in stock.

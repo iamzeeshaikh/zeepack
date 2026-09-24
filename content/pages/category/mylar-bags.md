@@ -142,3 +142,23 @@ Short runs are available with low minimums, and unit price does drop as quantity
 ### Can artwork wrap around the gusset and back?
 
 Yes. Full wraparound print is available on stand-up formats. Send flat artwork files and we will map them to the dieline for approval before production.
+
+### Can a mylar bag be resealed after opening?
+
+Only if it has a zipper or a slider fitted at the time of manufacture. A plain heat sealed bag cannot be closed again once cut. Adding a zipper later is not possible. Decide before the run, because it changes the film layout and the seal width.
+
+### Does printing cover the whole bag or leave a clear window?
+
+Either. A full surface print gives a solid block of color and hides the contents. A window is cut out of the print layer, not the film, so the bag stays sealed. Keep the window away from the seal areas, since ink free film seals more reliably.
+
+### How much headspace does a filled pouch need?
+
+Enough for the seal jaws to grip clean film above the product. Overfilling puts powder in the seal, and a contaminated seal fails. Around an inch is a safe working figure for a hand sealed bag. A filling line needs that checked against the machine.
+
+### What thickness feels right for a retail pouch?
+
+Thicker film feels more substantial in the hand and resists puncture, but it costs more and folds less neatly. Most retail pouches sit in a middle range that holds a standing shape without feeling stiff. We send a sample stack so you can judge it.
+
+### Can two products share one pouch size?
+
+Yes, if their fill volume is close. Pouches tolerate a range better than boxes do, because the film settles around the contents. Where one product is much lighter, the bag looks half empty on the shelf, which is worth avoiding even if it fits.

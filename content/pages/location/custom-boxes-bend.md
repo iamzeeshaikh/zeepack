@@ -96,3 +96,23 @@ Low minimum order quantities are available, which suits a small shop ordering ah
 ### What is the starting price for a candle box?
 
 Candle boxes start at $0.75 per piece as a paperboard structure. Final price depends on the exact size, material and finish chosen.
+
+### Can a box be stored in an unheated shop through winter?
+
+Dry cold is not a problem for board. The risk is the swing when stock moves into a heated space and moisture forms on cold board. Let pallets acclimatize before opening them.
+
+### Does a four pack carrier need a moisture coating here?
+
+Less than in a humid climate, but chilled cans still sweat in any conditions. A coated base panel handles it. Full lamination is usually more than a local carrier needs.
+
+### What packaging suits a trail or camp product sold locally?
+
+A kraft carton with a hang tab, or a printed band on a plain box. Outdoor buyers respond to restraint, and a heavy gloss pack reads wrong in this category and this town.
+
+### Can a tasting room reorder a small batch of gift boxes?
+
+Yes. Low minimums suit a taproom selling a few hundred gift packs a season. Keep the box undated so leftover stock carries into the next year.
+
+### Should a box be sized for a bike rack or a pannier?
+
+For anything sold to be carried away by bike, it is worth checking. A pack that fits a standard pannier gets bought by people who would otherwise leave it. Keep the footprint narrow rather than wide.

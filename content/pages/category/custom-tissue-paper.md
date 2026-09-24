@@ -157,3 +157,19 @@ A vector file works best, such as AI, EPS or a vector PDF. Include your Pantone 
 ### Can I order tissue together with boxes?
 
 Yes. Ordering both together lets the sheet size match the box. Share the box dimensions in your quote request, and the tissue can be planned around them.
+
+### How many sheets go around one product?
+
+One sheet is enough for a soft item folded once. Two give a fuller wrap for something with edges, such as a boxed candle or a pair of shoes. Beyond two the bundle gets bulky and the box has to grow, which costs more than the paper saves.
+
+### Does printed tissue rub off on light clothing?
+
+Properly cured ink does not transfer under normal handling. Heavy solid coverage on a thin sheet is the risk, because the ink sits on the surface rather than soaking in. A repeating line pattern with open space gives the same effect with far less ink.
+
+### Which weight of tissue suits a heavier product?
+
+A heavier sheet holds its shape around a rigid item and does not tear on a corner. Lighter stock suits soft goods and drapes better. The heavier sheet also takes print more cleanly, since it is less translucent and shows less of what sits behind it.
+
+### Can a sticker seal the tissue instead of tape?
+
+Yes, and most brands prefer it. A printed sticker holds the fold and carries the logo in one step. Choose a paper faced sticker if you want it to tear when opened. A film faced one lifts away cleanly instead.

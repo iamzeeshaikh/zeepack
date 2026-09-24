@@ -146,3 +146,23 @@ Match the insert and any void fill to the outer box material first. Foam and pla
 ### Do lower-impact materials cost more than standard board?
 
 Pricing still starts from the same tiers by board family. Availability and any added cost for a specific stock get confirmed as part of your quote.
+
+### Does an uncoated finish always look cheaper?
+
+No, but it has to be committed to. Uncoated board next to a glossy element reads as a mistake. Uncoated across the whole pack, with a deep emboss or a single strong ink, reads as a choice. Half measures are what look cheap.
+
+### Which single change cuts the most material?
+
+Reducing the box to the product. Most packs carry void space that was never designed, only inherited from a stock size. Removing it cuts board, fill and freight together, and it is the one change that never costs more per unit.
+
+### Can recycled board hold a sharp emboss?
+
+It can, though the relief softens a little compared with virgin stock. A bolder shape with fewer fine details holds up best. Run a sample before committing, because the difference is easy to see and impossible to judge on screen.
+
+### How do I avoid a pack that looks green but is not?
+
+Check the whole pack, not the outer box. A kraft carton with a plastic window, a foam insert and a laminated sleeve has one recycled looking part and three that are not. Consistency across every component is what makes a claim hold.
+
+### Does a lower impact pack take longer to source?
+
+Common recycled and kraft stocks are held like any other. A specific grade ordered in for one job can add time. Ask at quote stage which stocks are routine, because choosing from those keeps the schedule normal.

@@ -121,3 +121,23 @@ They can share a shape if the color scheme clearly separates them. Using the sam
 ### Can a new gluten-free brand start with a small trial order?
 
 Yes. Low minimum order quantities are available for a first production run, with the exact count confirmed once your product and packaging format are set.
+
+### Does a shared line need a statement on the pack?
+
+Where a product is made on equipment that also handles gluten, a precautionary statement is the normal route. The wording carries legal weight, so confirm it with your own advisor. We lay out the panel to the copy you supply.
+
+### Can a claim symbol sit with other certifications?
+
+Yes, grouped in one block rather than scattered. A row of marks in a consistent size reads as credible. Marks placed individually around a panel look like decoration and each one loses impact.
+
+### What keeps crumbs from escaping a boxed product?
+
+A sealed inner bag. Gluten free baked goods are typically drier and shed more, and a carton alone will leak crumbs into a shopping bag. The bag also keeps the product from staling faster.
+
+### How do I package a product that is fragile and dry?
+
+Limit movement and limit headspace. A tray that holds pieces in place beats a bag with room to tumble. Where a bag is required for the barrier, size it so the product fills it rather than rattling.
+
+### Should a pack compare itself to a standard version?
+
+Leading with what it is beats leading with what it lacks. Packs built around an absence tend to read as a compromise. Taste and texture claims, where they can be supported, sell better than the comparison.

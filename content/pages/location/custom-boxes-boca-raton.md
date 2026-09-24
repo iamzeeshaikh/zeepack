@@ -101,3 +101,23 @@ Low minimum order quantities are available for gift boxes. Handling takes 3 to 5
 ### How fast do Boca Raton quote requests get answered?
 
 Most quote requests get a response within 24 hours. Sending your product size, quantity and label needs up front speeds that up considerably.
+
+### Can a carton leave room for a later formula change?
+
+Yes, and it is worth planning. Keep the ingredient block in one area with a little spare depth, so a change means redrawing one panel rather than rebuilding the layout.
+
+### Does humidity affect a carton stored in a garage unit?
+
+Considerably. Unconditioned storage in this climate softens board and can lift laminates over a season. Cartons stored that way should be kept wrapped and used within a reasonable window.
+
+### What packaging suits a subscription skincare program?
+
+One fixed outer with a changing insert or card. Subscriptions depend on a stable per box cost, and that only holds if the shell stays the same from month to month.
+
+### Can a box be photographed well without a gloss finish?
+
+Matte photographs better in most setups, because it does not throw studio light back at the lens. Gloss and foil need careful lighting. For a brand selling mainly online, matte is usually the safer pick.
+
+### Should a supplement carton carry a QR code panel?
+
+A code is useful for detail that will not fit on the pack, such as sourcing or testing. Keep it small, give it a quiet zone and test the scan on a printed sample rather than on screen.

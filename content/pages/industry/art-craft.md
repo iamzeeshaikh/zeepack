@@ -120,3 +120,23 @@ Yes. A display case and its individual kit boxes can share a finish and color sc
 ### Is a small first order possible for a new craft kit?
 
 Yes. Low minimum quantities are available, with the number depending on the box size, tray material and finish confirmed in your quote.
+
+### How do I keep dry pigment from dusting the box interior?
+
+Seal the pigment in its own pot or sachet before it goes in. No paperboard box is dust tight, and a loose powder will find the seams. A coated inner face makes any escape easier to wipe, but containment is what actually solves it.
+
+### Should a kit box open flat for use on a table?
+
+For kits used in a session, yes. A lid that folds back and lies flat turns the box into a work tray, which children and classrooms both benefit from. It needs a stronger hinge, because that fold is worked far harder.
+
+### Can a die cut tray hold brushes of different lengths?
+
+Yes, with a channel rather than individual slots. One long channel with a retaining strip takes several lengths and costs less to tool than a cavity per brush. Individual slots only make sense where the count never changes.
+
+### What board survives a retail shelf handled by children?
+
+A heavier caliper with a laminate, because the wear comes from repeated handling rather than one impact. Corners fail first. A rounded corner cut and a scuff resistant finish keep the pack looking sellable after a season on display.
+
+### Does a kit need a parts list printed on the pack?
+
+It helps at two points, on the shelf and at the bench. Buyers check the list before purchase, and users check it when something seems missing. Print it on a side panel so the front stays clear for the product image.

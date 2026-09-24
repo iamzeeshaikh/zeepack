@@ -105,3 +105,15 @@ It can. A railcar load sometimes prefers a different case size than a standard p
 ### Can insurance or tech offices reorder the same gift box each quarter?
 
 Yes. The dieline and artwork stay on file, so a repeat client gift or launch box can be reordered without redesigning it from scratch each time.
+
+### Can a carton carry a whole grain or fiber claim panel?
+
+Yes, laid out to the copy you supply. Claims of this kind carry rules about qualifying amounts, so confirm the wording with your own advisor. We set the panel size and position around the final text.
+
+### Does a precision part need an antistatic liner?
+
+For bare electronics, yes. For a machined metal part it is unnecessary and adds cost. What those parts do need is a liner that prevents surface marking and any oil reaching the board.
+
+### What packaging suits a small batch oat or granola brand?
+
+A sealed inner bag inside a printed carton. Granola stales quickly in board alone, and the bag also stops oil from nuts reaching the printed face. Cartons start at $0.75 a piece.

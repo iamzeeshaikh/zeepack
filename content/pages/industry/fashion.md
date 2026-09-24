@@ -125,3 +125,23 @@ Usually not. If you never sell in person, that budget is better spent on the shi
 ### Is a small first order possible for a new apparel line?
 
 Yes. Low minimum order quantities are available, with the exact count confirmed once your garment types and sizes are set.
+
+### Does a folded garment need a board backer?
+
+For anything structured, such as a shirt, it holds the fold and the collar shape. Soft knits do not need one and look better without. The backer also stiffens the parcel, which reduces creasing in transit.
+
+### Can a mailer be sized for a returns label?
+
+Leave a clear flat panel large enough for a second label. Mailers printed edge to edge force a label over the artwork. That looks poor if the parcel is photographed on its way back.
+
+### What keeps dye from transferring inside a box?
+
+A tissue wrap between the garment and the board. Deep dyes, especially on denim and dark cotton, mark a printed inside panel in humid conditions. Tissue is the cheapest insurance in the whole pack.
+
+### How do I package an item sold in multiple colorways?
+
+One printed box and a color label at packing. Printing a box per colorway multiplies setup for a difference the customer sees only once. The label also carries the size, which keeps warehouse picking simple.
+
+### Should a fashion mailer be printed inside?
+
+It is where the impression lands, since the outside is scuffed by the time it arrives. An inside print costs a second pass and consistently outperforms a heavier outer print in this category.

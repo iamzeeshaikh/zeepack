@@ -129,3 +129,23 @@ Yes. Many boutiques start with a bag and add box sizes as specific categories, l
 ### Is a small first order possible for a growing boutique?
 
 Yes. Low minimum quantities are available across boxes, bags and tissue, with the exact number depending on size and finish confirmed in your quote.
+
+### How many bag sizes does a small shop actually need?
+
+Two covers most shops. A small bag for single items and a larger one for multiples or bulkier stock. A third size is usually a response to one awkward product and can often be solved with a box instead.
+
+### Can a boutique box double as a gift box at the counter?
+
+That is the cheapest way to offer gifting. A plain box with a ribbon and a sticker turns a normal purchase into a wrapped one in seconds. It avoids stocking a second box line for a service most shops sell occasionally.
+
+### Should a carry bag carry the same print as a mailer?
+
+Sharing one element is enough. A bag and a mailer are made from different stock and print differently, so an exact match disappoints. Keeping the logo position and one ink consistent reads as one brand without chasing an impossible match.
+
+### What is the cheapest way to look consistent across categories?
+
+Fix one color and one type treatment, then apply them to plain stock in every format. Tissue, stickers and a single printed bag do more for consistency than printing every box. Print where the customer looks, keep the rest plain.
+
+### Does a boutique need a separate box for fragile pieces?
+
+A small padded option is worth holding, even if it is used rarely. Glass, ceramics and jewelry all need something the standard bag cannot give. One box size with a simple insert covers most of what a shop sells.

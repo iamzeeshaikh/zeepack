@@ -125,3 +125,23 @@ A rigid box usually suits a premium gift assortment better, since the sturdier l
 ### Can ZEEPACK handle a small trial batch before a full production run?
 
 Yes. Low minimum order quantities are available for a first trial batch, with the exact count confirmed once your piece count and format are set.
+
+### Does a food gift box need a sealed inner bag?
+
+Anything that can dry out, absorb odor or shed crumbs does. The outer box carries the presentation and the sealed bag carries the shelf life. Trying to make a printed carton do both usually shortens the life of the product.
+
+### Can a tray be changed without a new outer box?
+
+Yes, and it is the cheapest way to run seasonal assortments. Keep the outer footprint fixed and retool only the tray. The box, the print and the freight then stay constant across every edition.
+
+### What keeps a food box from smelling of board?
+
+A coated inner face or a sealed inner wrapper. Fresh board carries its own odor, which transfers to delicate products such as chocolate or tea within days. A barrier between the two is the only reliable fix.
+
+### How do I package a product sold chilled and ambient?
+
+Specify the board for the chilled version and use the same dieline for both. Condensation is the harder condition, so a stock that survives a cooler will be fine on a dry shelf. One design, two board grades.
+
+### Should a food box carry a best before panel?
+
+It has to be readable and it should never be printed into the run. Leave a clear panel and stamp or label the date at packing, so one print run covers every batch through the year.

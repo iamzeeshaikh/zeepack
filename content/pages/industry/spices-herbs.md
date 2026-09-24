@@ -126,3 +126,23 @@ A small window works for whole herbs or colorful blends. Ground spices that fade
 ### What is the smallest order for a new spice brand?
 
 Low minimums are available for spice and herb packaging. The exact count depends on the format and finish, so it is confirmed with your quote.
+
+### Does ground spice need a sealed inner pouch?
+
+Inside a carton, yes. Ground spice loses aroma quickly and board offers no barrier. A sealed pouch or a lined jar keeps the volatile oils in. The carton then carries the panels and the shelf presence.
+
+### Can a jar label survive a kitchen shelf?
+
+Only with a film face or a laminate. Paper labels near a hob absorb grease and steam and lift within months. A coated label wipes clean, which matters on a product used with wet hands.
+
+### What size box holds a six jar set?
+
+Measure the jar at its widest point, usually the lid, and lay six out with a divider between them. Jars packed rim to rim chip each other. The divider adds a small cost and prevents the most common damage.
+
+### How do I package a blend that changes seasonally?
+
+Fix the carton and vary a label or a band. Seasonal blends do not justify a print run each. One shell with a changing name panel keeps the range coherent and the setup cost down.
+
+### Should a spice pack show a heat level?
+
+For anything with chilli in it, buyers look for this before anything else. A simple scale on the front does more than a paragraph on the back. Keep it consistent across the range so it can be compared.

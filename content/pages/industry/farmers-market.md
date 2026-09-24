@@ -120,3 +120,23 @@ Yes. Low minimum order quantities are available, with the exact count confirmed 
 ### Should I plan packaging orders around harvest season?
 
 Yes, if your product ties to a harvest. Ordering ahead of that seasonal spike avoids running short during your busiest weeks.
+
+### Can packaging be reused across market days?
+
+Unsold stock in undamaged packaging can go out again, which is an argument for a sturdier box than the price suggests. Anything that creases or scuffs after one day becomes a weekly cost rather than a one off.
+
+### Does produce need a vented container?
+
+Fresh produce does, since a sealed pack traps moisture and spoils it within hours in the sun. Vented punnets or open trays are standard. Dried and baked goods need the opposite and do better closed.
+
+### What keeps a paper label readable outdoors?
+
+A film label or a laminate. Paper labels absorb moisture from morning air and the ink runs by midday. A coated label also survives being handled by customers with damp or sticky hands.
+
+### How do I package a product sold by the piece?
+
+Pack at the stall rather than in advance. A stack of flat bags and a printed sticker covers any count without pre packing stock you may not sell. Pre packed weights only make sense for wholesale accounts.
+
+### Should market packaging carry a stall or a brand name?
+
+The brand, since customers who buy at a market later look for the name online. A stall name only works in one place. Adding a simple contact line does more for repeat sales than any design element.

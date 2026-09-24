@@ -128,3 +128,23 @@ Often yes, if the insert holds the hinge open enough to seat the frame without p
 ### Is a low minimum order available for a small accessories line?
 
 Yes. Low minimums are available, and the exact count depends on the box size and finish confirmed in your quote.
+
+### Where should a hangtag sit on an accessories box?
+
+On a punched tab at the top edge, or on a string through a reinforced hole. A tag hung from a thin panel tears once the box is picked up a few times. If the product hangs on a peg, the slot needs a strip of board behind it.
+
+### Do belts and straps need a rolled or flat presentation?
+
+Rolled, in most cases. A coiled belt sits in a shallow round tray and takes far less box than a flat one. Leather can hold a crease if it is folded, so the roll also protects the product. Flat suits thin woven straps.
+
+### Can a watch box hold a spare link set?
+
+Yes, with a small covered compartment under the cushion or behind the pillow. Keep the links in a paper pouch inside it so they do not scratch the case. The compartment adds depth, so measure the box after the pillow is in place.
+
+### What protects a plated finish from tarnishing in the box?
+
+A tarnish resistant paper or a small sealed pouch does most of the work. Bare board can carry sulphur compounds that dull plating over months. If the product sits in stock for a long period, that liner matters more than the box finish.
+
+### How do I package a set with two very different shapes?
+
+Give each piece its own cavity rather than one shared well. A shaped insert holds both without either moving, and it keeps the presentation deliberate. One open tray with both items loose always ends up with the smaller piece under the larger one.

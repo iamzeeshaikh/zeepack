@@ -137,3 +137,23 @@ Low minimum order quantities are available, which suits a studio selling in smal
 ### How do I size a box for both an album and loose prints?
 
 Measure the largest item first, including any album cover thickness. A shared insert can then be built to hold both securely without either piece shifting during transit.
+
+### Can a print box hold several sizes at once?
+
+With a stepped insert or a set of board mats, yes. Mixed sizes loose in a box slide and the corners of the smaller prints dig into the larger ones. A mat around each print solves it and also improves presentation.
+
+### Does a print need an interleaving sheet?
+
+Between prints, yes. Emulsion and ink surfaces mark against each other, especially in warmth. An acid free tissue or glassine sheet is the standard answer and costs very little against the value of the prints.
+
+### What keeps a box corner from crushing in transit?
+
+Rigid construction plus an outer carton with space around it. Corners take the first hit in every parcel network. A presentation box shipped bare will arrive with at least one soft corner, however well it is made.
+
+### How do I package an album with a fitted slipcase?
+
+Build the case around the finished album thickness, measured after binding rather than from the spec. Albums gain a few millimeters in production. A case cut to the drawing will either not close or will scuff the cover going in.
+
+### Should a studio box carry the client name?
+
+A printed card or a label does it without tying the box to one client. Printing a name into the box itself means a run per client, which no studio can justify. The label keeps the box stock general.

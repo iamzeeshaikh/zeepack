@@ -151,3 +151,19 @@ Yes. Many brands order one carton for each product in a line. Sharing artwork an
 ### Is there a minimum order for folding cartons?
 
 Low minimums are available. The exact number depends on size, board and finishes. It is confirmed when you request a quote.
+
+### Does a glued seam ever come apart in the cold?
+
+It can if the wrong adhesive meets a chilled supply chain. Standard hot melt goes brittle below freezing. Tell us if the carton will sit in a cold room or a freezer, and the seam is glued with a cold resistant grade instead.
+
+### Which carton closure survives repeated opening?
+
+A tuck with a friction lock. The flap slots behind a small cut in the panel and holds each time. A plain straight tuck loosens after a few opens. Where the customer opens the pack daily, such as tea or supplements, the lock is worth the extra die work.
+
+### Can a carton be printed on the reverse board?
+
+Yes. Printing the inside face is a second pass and adds cost, but it lands well on cartons the customer opens fully. A pattern or a short message inside reads as a considered detail. Keep it away from the glue seam, since ink weakens the bond.
+
+### How much does a carton dieline change if the product grows?
+
+A small growth in one dimension is a new dieline, not an edit. Panels, tuck depth and dust flaps all scale together. That is why brands with several sizes usually tool two or three cartons and group products into them rather than sizing each one.

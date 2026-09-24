@@ -123,3 +123,23 @@ They rarely should. Treats need food-contact material and freshness features, wh
 ### Is there a minimum order for a pet products packaging line?
 
 Low minimums are available for mylar bags, display boxes and food boxes. The exact count depends on size and material, so it is confirmed with your quote.
+
+### Can a treat bag stand on a shelf when half empty?
+
+Only with a gusseted base built for it. A flat pouch slumps once the contents drop, and a slumped bag at the front of a shelf reads as old stock. A wider base panel keeps it upright through the pack.
+
+### Does a toy need a window to sell?
+
+Texture and size are hard to judge from a photograph, so a window helps for anything soft or unusual. For a rigid toy a clear product shot often does the same job at lower cost and with better print coverage.
+
+### What stops a kibble bag splitting at the base?
+
+A wider seal and a gusset sized to the weight. Splits start at the bottom corners where the load concentrates. Heavier fills need a stronger film and a deeper base seal rather than simply a thicker bag overall.
+
+### How do I package a product sold by weight?
+
+Print the pack without a fixed weight and apply a weight label at filling. Products that vary batch to batch cannot carry a printed figure. The label also carries the batch code, which keeps one print run usable.
+
+### Should pet packaging carry a feeding guide panel?
+
+For anything consumed, it is expected and often required. Keep it as a simple table, since owners read it at a glance rather than in full. Leave room for it early, because it takes more space than brands expect.

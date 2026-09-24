@@ -155,3 +155,15 @@ Yes. Measure your current box on the inside and send those three numbers. The ne
 ### Is there help with corrugated artwork?
 
 Yes, design support is free. Send your logo and brand colors. You will see a proof on the dieline before printing starts.
+
+### Does a double wall box always need a pallet?
+
+No. Double wall describes the board, not the shipping method. Plenty of double wall boxes move as single parcels. A pallet becomes worth it once the order fills enough cartons that handling each one separately costs more than the freight saving.
+
+### Why does my printed brown box look darker than the proof?
+
+A screen proof shows ink on white. Kraft liner is brown, so every ink sits over that base and reads warmer and deeper. A printed draw down on the actual liner is the only reliable check. Pale tones shift most, and true white needs a white top liner.
+
+### Can a corrugated box be scored for two heights?
+
+Yes. A second score line lets the same box fold down for smaller orders. It is common on subscription and book boxes. The tradeoff is a visible crease on the outside face, which some brands would rather not have on a printed panel.

@@ -126,3 +126,23 @@ Order stock ahead of the season based on an expected peak, not an average week. 
 ### Is there a minimum order for a seasonal Mother's Day run?
 
 Low minimums are available for gift and rigid boxes. The exact count depends on size, insert and finish, so it is confirmed with your quote once those details are set.
+
+### Can a dated sleeve sit over a plain gift box?
+
+It is the safest seasonal structure there is. The shell works all year and only the band is dated. If the season underperforms, you are left with plain boxes rather than a pallet of unusable printed ones.
+
+### Does a flower delivery box need ventilation?
+
+Fresh stems do, since a sealed box traps moisture and the blooms spoil. Small vents in the sides handle it. Dried or preserved arrangements need the opposite, because airflow dulls them over a long display.
+
+### What keeps a chocolate and a candle from sharing scent?
+
+A sealed wrapper on the chocolate and a board wall between them. Chocolate takes on fragrance quickly, and a scented candle in the same box will reach it. Compartments alone are not enough without the wrapper.
+
+### How do I plan quantity for a single weekend?
+
+Work back from last season's sales for the same product rather than from a hopeful number. Seasonal overordering is the most expensive mistake in this category. A plain shell with a printed band lets you be conservative safely.
+
+### Should a gift box include a card envelope?
+
+A slot for one is worth including. These boxes are almost always sent rather than handed over, so the message is part of the product. A held card also survives the journey better than one placed loose on top.

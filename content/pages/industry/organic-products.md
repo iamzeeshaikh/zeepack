@@ -131,3 +131,23 @@ It can, if the panel design leaves the certification space unused on the non-cer
 ### Is there a minimum order for a certified organic packaging line?
 
 Low minimums are available across kraft, recycled and window box formats. The exact count depends on size, panel complexity and finish, so it is confirmed with your quote.
+
+### Where does a certifier name usually appear?
+
+Near the seal, at a size the rules for that scheme set out. Because both the seal and the certifier line are fixed, place them first and build the design around them. Reworking a layout to fit them later is common and avoidable.
+
+### Can a seal be applied as a sticker instead?
+
+Many schemes allow it, which helps a brand running one carton across certified and standard lines. Check the scheme rules first, since some require it printed. Leave the sticker area free of varnish so it adheres.
+
+### Does a mixed pack need separate labeling?
+
+Where only some items are certified, the pack cannot imply the whole thing is. Most brands label the certified items individually and keep the outer neutral. Confirm the approach with your certifier before the artwork is finalized.
+
+### How do I keep claim text from crowding the front?
+
+Give it one fixed block and keep the rest of the front clear. Claims scattered across a panel compete with the product name and make the pack look busy. A single ordered block reads as confidence rather than clutter.
+
+### Should a certified line use a different box color?
+
+A clear visual difference helps staff and buyers pick the right item, especially where a standard version exists alongside. A change of ink on the same dieline is enough. A whole different structure is rarely worth the cost.

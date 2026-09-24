@@ -104,3 +104,23 @@ Folding cartons start at $0.75 per piece and suit most dry or shelf-stable goods
 ### Does winter weather change what board you recommend?
 
 If cases sit on an unheated dock or outdoor trailer, tell us when you request a quote. We can suggest a board suited to cold, damp handling through the winter months.
+
+### Can a carton carry both English and French panels?
+
+Yes, and the bilingual layout should be planned before the dieline is fixed. French text runs longer than English, so a panel sized for one language will not hold both without shrinking the type.
+
+### Does a box crossing the border need a country of origin mark?
+
+Goods entering Canada carry marking rules, and the requirement sits with the product rather than the packaging. Confirm what applies to your goods, and we will place the mark where you specify.
+
+### What packaging suits a frozen food brand shipping short distance?
+
+A coated carton that tolerates condensation, inside an insulated shipper for the journey. Board that survives a freezer will still fail if it sits wet during the transfer between cold and warm.
+
+### Can a case be built to handle road salt and slush?
+
+Not directly, since no paper case survives standing water. What helps is a coated outer and pallet wrap, plus keeping cases off the floor at both ends. Most damage happens in the yard rather than in transit.
+
+### Should a case be palletized for a cross border broker?
+
+Yes, and labeled clearly. Brokers handle mixed loads quickly, and a pallet that is easy to identify and count moves faster. Loose cases are where delays and misplacements begin.

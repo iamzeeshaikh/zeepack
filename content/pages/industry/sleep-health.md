@@ -137,3 +137,23 @@ Yes. A compartmented rigid box can hold a gummy jar, a tea pouch and a small ite
 ### What is the smallest run for a new sleep brand to start with?
 
 Low minimum order quantities are available for cartons and rigid boxes. The exact count depends on size, insert and finish, confirmed with your quote request before production begins.
+
+### Does a nighttime product need a darker carton?
+
+It is a strong shorthand in this category, and buyers scan for it. The practical cost is that dark stock scuffs and needs a laminate. A deep color with a matte finish gives the signal without the pack looking worn on a shelf.
+
+### Can a dosing instruction sit on the front panel?
+
+A short timing line on the front works well here, because when to take it is the main question buyers have. The full directions still belong in the required panel. Keep the front line to a few words.
+
+### What packaging suits a spray rather than a capsule?
+
+A carton sized to the bottle with the actuator locked, or a tall narrow box for a bedside format. Sprays are used at night in low light, so a pack that stands steady on a nightstand is doing real work.
+
+### How do I package a sleep kit with different formats?
+
+Give each format its own well and keep depths different. A capsule bottle, a spray and a sachet strip share no dimension. A stepped tray holds all three and makes the kit read as designed rather than collected.
+
+### Should a sleep brand avoid a window box?
+
+Usually, because the category sells on calm rather than on showing the product. A window also lets light onto gummies, which dulls color. A closed carton with a restrained finish fits both the product and the shelf.

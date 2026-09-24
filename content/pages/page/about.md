@@ -129,3 +129,23 @@ No. Design support is free. Send a logo and your brand colors, and the artwork c
 ### Can I return an order if my plans change?
 
 New, unopened orders can be returned within 15 days. Opened or used boxes do not qualify, so check the proof carefully before you approve it.
+
+### Does ZEEPACK make the packaging or resell it?
+
+We take the brief, develop the structure and run the job through production, then ship it to you. You deal with one team from the first measurement to the delivery. The work sits under the parent company, ZEE Custom Boxes, which is named in the footer.
+
+### What happens between approval and dispatch?
+
+Once you approve the proof the job is scheduled, printed, finished and packed. Handling takes 3 to 5 business days before it leaves. Transit adds another 3 to 5 business days within the USA, so most orders land inside 6 to 10 business days from approval.
+
+### Can I change the quantity after a quote?
+
+Yes, and it is worth asking. Price per piece moves with quantity, because setup is spread across the run. Send two or three numbers and we quote each one. The change has to happen before the job is scheduled, since board is ordered to the run size.
+
+### Who checks the artwork before it prints?
+
+Our design team lays your files onto the dieline. They flag anything that will not print well, such as low resolution images or type too close to a fold. You then see a proof. Nothing goes to press until you approve that proof in writing.
+
+### What if my product is still in development?
+
+We can start on structure while the product is being finalized, working from a sample or a drawing. Final sizing has to wait for a real unit, because a few millimeters change the fit. Many brands lock the style early and confirm dimensions later.

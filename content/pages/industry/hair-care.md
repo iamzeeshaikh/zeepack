@@ -125,3 +125,23 @@ Yes. A snug paperboard tray can hold a bar in place without a wrap, though some 
 ### What is the smallest order I can place for a new line?
 
 Yes. Low minimums are available, and the exact count depends on the carton size and finish confirmed in your quote.
+
+### Does a pump bottle need a locked actuator?
+
+A clip or a lock ring is standard, because pressure inside a carton will depress an unlocked pump. Product released inside the box ruins the carton and the customer receives a stained pack.
+
+### Can a carton survive a steamy bathroom?
+
+Only with a coating. Uncoated board softens within weeks in a shower room and the print goes dull. Most hair cartons are opened and discarded, so this matters mainly for a carton the customer keeps refilling from.
+
+### What protects a bar from softening in a box?
+
+Airflow and a dry store, not the carton. A solid bar left in a sealed box in a humid room will soften regardless. A vented carton or a slotted box helps, and the customer guidance matters more than the pack.
+
+### How do I package a set with different bottle heights?
+
+A stepped tray, with the tallest bottle in the deepest well. Cutting every well to the tallest item wastes depth and leaves the shorter bottles sunk out of sight when the lid comes off.
+
+### Should a hair pack show a hair type on the front?
+
+In this category it is the first filter a buyer applies, so putting it on the front reduces wrong purchases. Keep the wording consistent across the range so the comparison works on a shelf.

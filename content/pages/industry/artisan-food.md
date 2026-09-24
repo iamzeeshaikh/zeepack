@@ -123,3 +123,23 @@ Space can be reserved for a batch reference during design. The number itself is 
 ### What is the smallest run available for a new flavor?
 
 Low minimum quantities are available. The exact count depends on the box size and material, confirmed once your quote details are set.
+
+### Can a handwritten look be printed rather than written?
+
+Yes, and at any volume above a few dozen it is the only practical route. A scanned hand lettered logo prints exactly the same every time. Where a personal touch matters, brands add a small handwritten element such as a signed label.
+
+### What keeps a label straight on an irregular jar?
+
+A label sized to the flattest part of the curve, applied with a simple jig. Trying to wrap a wide label around a tapered jar guarantees a wrinkle. A narrower band with more space above and below looks deliberate rather than rushed.
+
+### Does a market pack need a different size than a shipped one?
+
+Usually. A market pack is carried home in a bag and can be lighter. A shipped pack takes a knock in a van and needs either a sturdier box or an outer carton. Many small producers keep one retail pack and add a shipper.
+
+### How do I show a short shelf life without reprinting boxes?
+
+Leave a clear panel and apply a date at packing. A small label or an inkjet stamp handles it. Printing a date into the artwork locks the whole run to one batch, which is the most common way small producers waste stock.
+
+### Can a single box design carry three product weights?
+
+Not in one size, but it can in one design. Keep the artwork and the panel layout fixed and scale it across three dielines. The boxes then read as a family on a table, and only the dimensions change between them.

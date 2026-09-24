@@ -123,3 +123,19 @@ Boxes print in CMYK for full-color artwork. Pantone matching is available when a
 ### Do you ship to Canada, the UK or Australia?
 
 Yes. Shipping is free to those three countries as well as to every US state.
+
+### Do I have to order a full pallet?
+
+No. Low minimums are available across most structures, which is why small brands and first runs are a normal part of the work here. The exact figure depends on the structure and the finishing, and it is confirmed in your quote.
+
+### Can I see the board before I commit?
+
+Ask for material samples with your quote. Board is much easier to judge in the hand than on a screen, especially the difference between a coated white and an uncoated one. Most decisions get simpler once a stack is on the desk.
+
+### What is the first thing you need from me?
+
+Three numbers and a photograph. The length, width and height of the product, and an image so the shape is obvious. With those, a useful conversation can start. Quantity and finish can follow once the structure is agreed.
+
+### Do you work with designers and agencies?
+
+Yes, and it usually runs smoothly, because a designer arrives with print ready files and a clear spec. We supply the dieline template to work on and review the artwork before press, the same as for a brand ordering directly.

@@ -156,3 +156,23 @@ Most quote requests get a reply within 24 hours. Sending the product size, struc
 ### Is custom sizing included in the price?
 
 Yes. Every soap box is sized to the product as standard, not as an added cost. The $5.00 starting price already assumes a custom size.
+
+### Will essential oils discolor the box over time?
+
+They can, especially on uncoated board with a strongly scented bar. The oil migrates into the fiber and leaves a shadow around the soap. A coated inner face or a wrap around the bar keeps it off the board. Cure the soap fully before boxing.
+
+### Should a soap box have a window or stay closed?
+
+A window sells the texture and color of a handmade bar, which is often why someone picks it up. It also lets the scent escape faster. Brands with a strong fragrance usually keep the box closed and put a photograph of the bar on the panel.
+
+### How is a soap box sized for a hand cut bar?
+
+Measure several bars, not one. Hand cut soap varies by a few millimeters from bar to bar, and a box sized to the smallest will not close on the largest. Take the biggest bar from a normal batch and add a little clearance to that.
+
+### Can one box hold a bar and a small sample?
+
+Yes, with a divider or a shallow shelf. It works well for a gift or a trial pack. The box grows in one dimension only, so the cost change is modest. Keep the sample in its own compartment so it does not press against the main bar.
+
+### Does the ingredient list have to be on the box?
+
+Where a cosmetic labeling rule applies, the required detail has to be readable at point of sale, and the box is usually where it lands. We lay out the panel to the copy you supply. Confirm the wording with your own compliance source first.

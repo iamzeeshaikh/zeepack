@@ -172,3 +172,23 @@ Low minimums are available across the kraft range. The exact number depends on t
 ### Will every kraft box in a reorder match the first run?
 
 Natural kraft can vary slightly between board lots. The difference is usually small, but it can show when boxes from two orders sit side by side. Plan shelf displays with that in mind.
+
+### Does kraft board come in more than one shade of brown?
+
+Yes. Natural kraft runs from a light tan to a deeper brown depending on the fiber and the mill run. Shade varies slightly between batches, which is normal for an unbleached stock. If an exact tone matters, hold a run sample and we match to that.
+
+### Can white ink print cleanly on brown kraft?
+
+It can, but it needs a heavier lay down and it never reaches the brightness of white board. A single pass looks washed out over brown. Two passes cost more and hold better. Where a bright white is essential, a white top kraft liner is cleaner.
+
+### Is a kraft box suitable for direct food contact?
+
+Unbleached kraft can be made food grade, but not every kraft stock is. It depends on the mill specification and any coating. Tell us the food and how long it sits in the box, and we quote a stock cleared for that contact rather than assuming.
+
+### Why does a kraft box feel rougher than a white one?
+
+Because the surface is left unbleached and uncoated. That texture is the point for most brands buying kraft. If you want a smoother hand without losing the tone, a matte laminate evens the surface while keeping the brown showing through.
+
+### Does recycled content weaken a kraft box?
+
+Some, and it shows up in edge crush rather than appearance. A recycled liner takes a little less stacking load than a virgin one of the same weight. For most retail boxes that never matters. For heavy shipments we step the board weight up instead.

@@ -138,3 +138,23 @@ A folding carton in SBS board is usually the most affordable route for a standar
 ### How fast can a first supplement packaging order ship?
 
 Orders placed before 2:00 PM Central Time begin processing the same day. Handling and transit together usually run 6 to 10 business days in total.
+
+### Does a bottle need a carton at all?
+
+Not always. A labeled bottle sells fine online where the photograph does the work. A carton earns its place on a retail shelf. It gives a flat face for the panel, stops the label scuffing and makes the product look larger.
+
+### How do I stop capsules rattling in an oversized bottle?
+
+A cotton or paper filler at the top is the usual fix, added at the filling stage. The better fix is a bottle sized to the count. Brands often inherit an oversized bottle from a stock catalog and then pay for filler on every unit.
+
+### Can a powder tub carry a printed sleeve instead of a label?
+
+Yes. A shrink sleeve wraps the full curve and gives a continuous panel, which suits a tub with a taper. A flat label is cheaper and easier to reorder. The sleeve wins where the design needs to run around the container without a seam.
+
+### Where should a note about the scoop sit on the pack?
+
+The serving size line on the facts panel covers the requirement, but brands often add a short note near the top of the back panel. Keep that note out of the required panel area, since mixing marketing copy into it causes review problems.
+
+### Should a gummy pouch have a window?
+
+It helps, because color is most of the appeal. Keep the window small and away from the seals. A large window also exposes the product to light, which dulls color over a long shelf stay, so a narrow strip is a reasonable middle.

@@ -119,3 +119,23 @@ Switching from plastic void fill or a plastic window to a paper insert and a sol
 ### Can I ask for recycled-content options on any format?
 
 Ask when you request a quote. Availability depends on the format and the finish, and it gets confirmed as part of that quote.
+
+### Does a lighter board always mean a lower footprint?
+
+Only if the box still does its job. A box that fails and gets reshipped costs far more than the board it saved. Right sizing is the safer lever, because it cuts material and freight at once without putting the product at risk.
+
+### How do I check what a material claim actually means?
+
+Ask what it is made from, who verified it and what happens to it where your buyers live. A claim that cannot answer those three is a marketing line. We tell you what a stock is and leave the claim to you.
+
+### Is recycled content visible in the finished box?
+
+Often, and many brands want it to be. Recycled board shows more speckle and a warmer tone than bleached stock. If that reads as quality for your product, it is an advantage. If your design needs a clean white, plan for it early.
+
+### Do lower impact choices change the lead time?
+
+Not usually. The stocks run on the same equipment and follow the same handling window. A specific recycled grade ordered in for one job can add time. We say so at quote stage rather than after the job starts.
+
+### Can inserts be kept in the same material as the box?
+
+Yes, and it makes the pack simpler to dispose of. A folded paperboard or corrugated insert keeps everything in one stream. Foam and molded pulp both work well too, but they split the pack into two materials for the customer.

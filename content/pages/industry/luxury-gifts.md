@@ -126,3 +126,23 @@ Yes. Shipping within the USA is free, and a single order can go to one address o
 ### What is the smallest order for a luxury gifting run?
 
 Low minimums are available for gift and rigid boxes. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Does a ribbon pull need a dedicated cutout?
+
+It needs a slot or a channel so the ribbon lies flat under the insert. A ribbon simply laid in the base bunches under the product and shows as a lump. The cutout is a small die change and makes the lift work properly.
+
+### Can a luxury box be reused as storage?
+
+That is often the point of paying for one. A rigid box with a clean interior and a lid that still closes after months gets kept. Design the inside as carefully as the outside, because reuse is what keeps the brand visible.
+
+### What insert suits a set with one tall item?
+
+A stepped tray, with a deep well for the tall piece and shallow positions around it. Making the whole tray deep to suit one item wastes board and leaves the smaller pieces sitting too low to be seen at opening.
+
+### How do I keep a wrap paper from scuffing in transit?
+
+Ship it inside a plain outer. Wrapped rigid boxes mark easily on sorting belts, and a soft touch wrap shows every mark. The outer costs little against the box it protects and keeps the reveal intact.
+
+### Should a gift box carry a printed inner lid?
+
+It is the highest value square inch on the whole box. The inner lid is seen at the exact moment of opening, with the recipient paying full attention. A short message or a pattern there outperforms a heavier finish outside.

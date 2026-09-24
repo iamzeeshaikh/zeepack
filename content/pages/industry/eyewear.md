@@ -125,3 +125,23 @@ Yes. Share your optician's shelf or drawer dimensions, and the box can be sized 
 ### Is a small first order possible for a new eyewear line?
 
 Yes. Low minimum order quantities are available, with the exact number confirmed once your frame size and finish are set.
+
+### Does a hard case need its own outer box?
+
+For retail, yes, since the case alone has no flat panel for branding or barcodes. For direct shipping, a case in a padded mailer is enough. The outer box is doing shelf work rather than protection.
+
+### Can a cleaning cloth be packed with the frames?
+
+It should be, but under the frames rather than against the lens. A cloth pressed against a coated lens can trap grit and cause fine scratches. A pocket in the lining keeps it available and out of contact.
+
+### What stops a hinge marking the box lining?
+
+A cavity that supports the frame front and leaves the temples folded clear. Hinges carry sharp edges and will cut a soft lining if they bear weight. Supporting the bridge rather than the arms solves it.
+
+### How do I package frames sold without a case?
+
+A fitted cavity with a soft liner and a closed lid. Without a case the box becomes the protection, so it needs to be rigid. A pouch inside the box is a cheap middle route for lower price lines.
+
+### Should an eyewear box open like a clamshell?
+
+A hinged lid presents the product well and stays attached, which suits a box the customer keeps. A lift off lid is cheaper and stacks better in a stockroom. Retail display usually decides it rather than the product.

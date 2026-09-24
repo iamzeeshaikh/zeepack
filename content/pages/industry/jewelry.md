@@ -130,3 +130,19 @@ Yes. Low minimums are available for a small or newer jewelry line, and the exact
 ### Do rings and earrings need separate box styles entirely?
 
 Not necessarily. One outer box can serve both, as long as the insert underneath is designed with a slot and a card matched to each piece.
+
+### How deep should a ring cushion sit in the lid?
+
+Deep enough that the band is gripped and the stone clears the lid when it closes. A cushion set too high presses the stone against the lining every time the box shuts. Measure with the tallest ring in the range, not an average one.
+
+### Can a pouch replace a box for online orders?
+
+For lightweight pieces it can, inside a rigid outer. A pouch alone offers no crush protection and arrives flat. Brands shipping direct usually send the pouch inside a small rigid box, which keeps the cost close and protects the piece.
+
+### What stops a bangle from sliding inside a wide tray?
+
+A raised board post or a pair of notches that the bangle sits over. A flat tray lets a rigid circle travel from one side to the other, and the clasp marks the lining. The post also holds the shape for photography.
+
+### Does a jewelry box need a certificate slot?
+
+For anything sold with a valuation or an authenticity card, yes. A slot under the cushion or inside the lid keeps the paperwork with the piece. Loose cards get separated from the box within weeks and the piece loses part of its value.

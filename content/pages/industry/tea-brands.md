@@ -125,3 +125,23 @@ Many brands do seal each bag separately. It keeps the rest of the box fresh once
 ### Is there a minimum order for a first tea blend run?
 
 Low minimums are available for tea packaging. The exact count depends on the format and finish, so it is confirmed with your quote.
+
+### Does a pyramid bag need an outer envelope?
+
+If it sits loose in a carton, yes. Board passes odor and the mesh offers no barrier. An individually sealed envelope protects each bag and lets the product be sold singly in hospitality settings.
+
+### Can a caddy be refilled by the customer?
+
+That is a strong selling point where the caddy is worth keeping. It needs a lid that reseals properly and a refill pouch that pours cleanly. A caddy that cannot be closed again is a one use tin with extra cost.
+
+### What keeps a tea box from absorbing kitchen smells?
+
+A sealed inner pouch. The carton itself cannot block anything. Once the pouch is opened, resealability is what decides whether the last cup tastes like the first, which is why zippered pouches suit this category.
+
+### How do I package a sampler of several blends?
+
+Individual sealed sachets in a compartment tray. Keeping each blend separate is the whole point, and loose leaf in a shared tray cross contaminates within days. Label each compartment so the blends stay identifiable.
+
+### Should a tea box show the leaf through a window?
+
+For whole leaf and floral blends it sells well, since appearance is part of the quality argument. The tradeoff is light exposure, which fades delicate leaf. A small window with a sealed inner pouch balances both.

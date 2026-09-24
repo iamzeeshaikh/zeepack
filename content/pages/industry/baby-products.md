@@ -121,3 +121,23 @@ Yes, personalization at the design stage is possible, such as adding a name to a
 ### Is a small first order possible for a new baby product line?
 
 Yes. Low minimum quantities are available, with the exact number depending on the box size and finish confirmed in your quote.
+
+### Does a baby box need rounded corners?
+
+It is a sensible detail on anything a parent handles with one arm full. Rounded corners survive knocks better and look softer on a shelf. The cut adds a little to the die, which is worth it on a keepsake pack.
+
+### What holds a folded garment set neatly in a box?
+
+A shallow board tray with a belly band, or a tissue wrap tied once. Clothing shifts and unfolds in transit, and a set that arrives loose looks careless. The band costs little and keeps the fold exactly as it was packed.
+
+### Can a keepsake box survive being stored for years?
+
+A rigid box with an uncoated or lightly coated wrap will, if it is kept dry. Heavy laminates can lift over long periods in a loft or a damp cupboard. Acid free tissue inside protects anything that will be stored with it.
+
+### Should age guidance sit on the front or the back panel?
+
+On the front, where a buyer scans before picking the box up. Age suitability is a purchase decision rather than a detail, so hiding it on the back costs sales and causes returns. Safety wording can then sit on the back.
+
+### How do I package a gift set that includes a soft toy?
+
+Give the toy a compressed cavity of its own and let the harder items sit separately. A soft item squashed against a bottle will end up marked. A window over the toy also sells the set, since that is the piece people respond to.

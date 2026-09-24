@@ -135,3 +135,23 @@ The carton or pouch does not control temperature. Any refrigeration requirement 
 ### What is the smallest order for a new probiotic brand?
 
 Low minimum order quantities are available for cartons, pouches and displays. The exact count depends on size, finish and packaging format, so it is confirmed with your quote.
+
+### Does a blister pack need an outer carton?
+
+For retail, almost always. The blister carries the product and the carton carries the required panels, the branding and the protection. A bare blister on a shelf bends and the foil backing punctures easily.
+
+### Can a carton carry a storage instruction clearly?
+
+It should, and it belongs on a panel the customer sees at purchase rather than buried on the base. Storage is a genuine performance issue in this category, so treating it as fine print costs product quality later.
+
+### What protects a bottle from heat during delivery?
+
+Packaging alone cannot control temperature on a long route. An insulated liner and a coolant pack are the practical answer where it matters. The carton then has to be sized to hold both without crushing the bottle.
+
+### How do I package a product that needs refrigeration?
+
+Assume condensation and specify for it. A coated carton and a moisture resistant label both survive a cold shelf, while plain board and paper labels do not. The pack should also be easy to wipe down without smearing print.
+
+### Should a probiotic carton show a strain list?
+
+Buyers in this category compare strains, so putting them where they can be read is an advantage rather than a compliance chore. Keep the list in a table and leave the detailed panel in the position the rules require.

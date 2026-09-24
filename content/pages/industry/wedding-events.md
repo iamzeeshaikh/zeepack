@@ -118,3 +118,23 @@ Order to your buffered count once RSVPs close, and add a small margin for last-m
 ### Is there a minimum order for a small ring box?
 
 Low minimum order quantities are available, including for a single small run like a ring box. The exact number is confirmed with your quote.
+
+### Does a favor box need to arrive assembled?
+
+Usually not, and flat packed saves a great deal of freight. What matters is that the fold is simple enough for helpers to do quickly the night before. Complex structures do not survive a volunteer assembly line.
+
+### Can a welcome box ship directly to a hotel?
+
+Yes, though hotels need notice and a contact name. Send them in one outer carton per batch rather than individually, since front desks will not store dozens of separate parcels. Label the carton with the event date.
+
+### What stops a small box crushing in a bulk carton?
+
+Filling the outer completely. Small boxes shift and collapse when there is space around them. Packing them tight in layers, with a pad between, keeps the stack rigid and does the job that fill cannot.
+
+### How do I package favors that guests will carry home?
+
+Keep them small, flat and pocketable. Favors get left on tables when they are awkward to carry. A box that fits a jacket pocket or a small bag is far more likely to leave with the guest.
+
+### Should a ring box be rigid or folded?
+
+Rigid, without question. It is handled, photographed and kept, and a folded box will not survive any of that. It is also the one box in this category where a very small quantity is normal.

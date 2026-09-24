@@ -129,3 +129,23 @@ Low minimums are available for subscription packaging. The right starting count 
 ### Can the same box handle a heavier holiday or milestone shipment?
 
 Often yes, if there is spare depth built into the original design. A separate box is worth planning only when the milestone item is much larger than usual.
+
+### Does a subscription box need a return path?
+
+If the category sees returns, building it in pays for itself. A second adhesive strip lets the same box go back without the subscriber finding their own packaging. Without it, returns arrive in whatever was to hand.
+
+### Can the outer carry the month or the theme?
+
+A printed band or a sticker handles it without a new box run. Printing the month into the box means twelve runs a year and no flexibility if a shipment slips. The band is the part that should change.
+
+### What keeps a box cost stable as contents change?
+
+One fixed shell and a changing insert. The board, the print and the freight then stay constant month to month. Brands that resize the box whenever the contents change lose the volume pricing that makes subscriptions work.
+
+### How do I package a first box differently from the rest?
+
+Add something to the inside rather than changing the box. A welcome card, a different tissue or a printed inner lid marks the first shipment without breaking the one shell model that keeps costs down.
+
+### Should a subscriber see the same insert every time?
+
+Keeping the structure and changing one element works best. Total repetition gets dull, and a complete change each month loses recognition. Most successful programs keep the layout and vary the printed card inside.

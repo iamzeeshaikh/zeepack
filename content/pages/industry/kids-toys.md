@@ -130,3 +130,23 @@ Not much. A case is typically sized around the individual retail boxes already d
 ### Is a low minimum order available for a new toy line?
 
 Yes. Low minimums are available for a new or smaller toy brand, and the exact count depends on the box size and finish confirmed in your quote.
+
+### Where does an age grading mark usually sit?
+
+On the front panel, near the product image, at a size that reads from a shelf. Parents use it as a filter before picking the box up. Warning text then sits on the back or a side panel, close to the required format.
+
+### Can a toy box be reclosed after opening?
+
+A tuck closure or a lidded box can be, and parents value it. Toys with many pieces end up stored in their original box for years. A box that tears open has to be replaced with a tub within a week.
+
+### What holds a plush toy without flattening it?
+
+A loose cavity with a window rather than a tight cover. Compressing a plush toy for months leaves a permanent dent in the filling. Give it room to keep its shape and let the window do the selling.
+
+### Does a play pattern image help on the pack?
+
+It does more work than a plain product shot. A child using the toy shows scale, age fit and what the toy actually does in one image. Keep the shot clean enough that the product is still obvious at shelf distance.
+
+### How do I package a toy with loose small parts?
+
+Bag the small parts and fix the bag into the insert. Loose pieces migrate to the corners of a box and get thrown out with the packaging. A printed parts count on the insert also helps a parent check nothing is missing.

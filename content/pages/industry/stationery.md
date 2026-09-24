@@ -123,3 +123,23 @@ Many brands add foil stamping or a ribbon-style closure for a holiday planner re
 ### How small can a first stationery print run be?
 
 Low minimums are available for stationery packaging. The exact count depends on the item and finish, so it is confirmed with your quote.
+
+### Does a notebook need a shrink wrap or a band?
+
+A band is enough for most, and it keeps the cover visible and touchable. Wrap suits products that must stay pristine or carry loose inserts. Buyers in this category want to feel the cover, so full wrap can cost sales.
+
+### Can a card set share a box with envelopes?
+
+Yes, with a divider or a slightly deeper base. Envelopes and cards are close in size, so they slide together and the envelope flaps crease. A thin board separator solves it and keeps the set tidy on a shelf.
+
+### What stops a pencil set rolling inside a box?
+
+A channelled tray or a board insert with slots. Round items in a flat tray roll to one end and dent each other. Slots also present the set evenly, which is most of the appeal of a boxed pencil range.
+
+### How do I package a product sold as a refill?
+
+Keep it plain and cheap, and make the fit obvious. Refills sell on price and convenience, so a heavy pack undermines both. A printed band with a clear compatibility line is usually all that is needed.
+
+### Should stationery packaging be openable in store?
+
+Buyers want to feel paper, so a pack that cannot be sampled loses to one that can. An open front with a band, or a display copy alongside sealed stock, is how most shops handle it.

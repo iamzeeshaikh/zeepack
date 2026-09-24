@@ -147,3 +147,19 @@ Round containers usually need a wraparound band. Square cartons, trays or jar se
 ### Can two different sleeve styles share one artwork file?
 
 Often, yes, with the diecut adjusted for each shape. Send one master design and note which styles it needs to cover, and the layout can be checked against each dieline before the proof stage.
+
+### How much overlap does a sleeve seam need?
+
+Enough for the glue to hold under handling, usually a narrow band on the back panel. Too little and the seam opens when the sleeve is pushed on. Too much wastes board and creates a visible ridge that shows through on a light stock.
+
+### Will a sleeve mark the box underneath it?
+
+It can if the fit is tight and the inner box has a soft coating. A matte laminate scuffs where the sleeve edge drags. A fraction more clearance and a smooth inner edge fix it. On a gloss box the risk is much lower.
+
+### Can a sleeve carry the barcode and leave the box plain?
+
+Yes, and it is a common way to run one plain shell across several products. The sleeve carries the name, the barcode and the details, and the box stays generic. The saving is real once several products move through the same shell.
+
+### What happens to a sleeve in a shipping carton?
+
+It slides if there is room to slide. Sleeves are made to a close fit, not a locked one, so a loose outer carton lets them creep and the edges scuff. Ship the sleeved box in a snug mailer or add a light insert to hold it.

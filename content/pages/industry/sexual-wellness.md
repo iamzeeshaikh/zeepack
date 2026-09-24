@@ -138,3 +138,23 @@ Yes. Keeping the outer packaging consistent across refills matters here, since a
 ### Is a small first order possible for a new intimate brand?
 
 Low minimum order quantities are available for boxes, mailers and inserts. The exact count depends on size, finish and insert complexity, confirmed with your quote request.
+
+### Does the shipping label need to hide the brand name?
+
+Most brands in this category use a neutral sender name and a plain outer. The label is the part a neighbor or a mailroom sees. Agreeing the sender name before the first shipment avoids an awkward correction later.
+
+### Can the inner box still be fully branded?
+
+That is the usual arrangement and it works well. The outer is plain, the inner is where the design lands. The customer gets the discretion at the door and the brand experience once the parcel is opened privately.
+
+### What holds a device and its charger together?
+
+A two well tray, with the cable coiled in its own channel. A loose cable wraps around a device and scratches it. Keeping them separate also makes the set look considered rather than bundled.
+
+### How do I package a product that needs cleaning instructions?
+
+Print them inside the lid or on a card that sits above the product. This is information people look for immediately and rarely keep. Putting it on the box itself means it is still there months later.
+
+### Should a discreet outer still look considered?
+
+A plain outer can be well made without being identifiable. A good quality unbranded mailer says careful rather than cheap. Discretion and a poor pack are two different things, and customers in this category notice the difference.

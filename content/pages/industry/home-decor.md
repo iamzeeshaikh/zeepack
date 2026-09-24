@@ -126,3 +126,23 @@ Often yes, with a reinforced carton and corner guards sized to the frame. Very l
 ### Is a low minimum order available for a small décor line?
 
 Yes. Low minimums are available for a small or growing décor line. The exact count depends on the box size, material and finish confirmed in your quote.
+
+### Does a ceramic piece need a suspended insert?
+
+For anything thin walled or with a handle, yes. A suspension pack holds the piece away from every face so an impact on the box never reaches it. Cradles in the base still transmit shock through the board.
+
+### Can a box be opened without the product falling out?
+
+It should be designed that way. Heavy pieces in a top opening box slide out when the box is tipped, which is exactly how they break. A lid that lifts clear while the piece stays seated is the safer structure.
+
+### What keeps a metal finish from marking in transit?
+
+A soft sleeve or a wrap, because brushed and plated finishes mark against bare board. The mark is usually permanent and shows under room lighting, which is where the piece will be used.
+
+### How do I package a set of pieces that nest?
+
+Separate every contact point with board or tissue even where they nest neatly. Nesting looks efficient but concentrates load on rims and edges, which are the weakest parts of most ceramic and glass pieces.
+
+### Should a decor box show the piece in a room setting?
+
+A room shot does more than a product shot here, because buyers are judging scale and style fit. Keep a clear product image too, since the room shot alone leaves the actual dimensions unclear.

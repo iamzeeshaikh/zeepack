@@ -119,3 +119,23 @@ Not entirely, but illustration should support the product rather than dominate t
 ### What is the smallest first order for a new pet health formula?
 
 Low minimums are available for pet health packaging. The exact count depends on the container and finish, so it is confirmed with your quote.
+
+### Does a dosing syringe need its own cavity?
+
+Yes, and preferably one that holds it flat. A syringe loose in a carton rolls against the bottle and the graduations wear. A shaped well also makes it obvious that the syringe belongs with the product.
+
+### Can a carton carry a species and weight table?
+
+It should, since that is the information the owner needs before dosing. A clear table on a side panel is read far better than the same data in a paragraph. Leave room for it before the design is set.
+
+### What packaging suits a product stored in a clinic?
+
+Something that stacks, labels clearly and survives a shelf handled daily. Presentation matters less than fast identification. A strong product name and strength on the top and side panels is what clinic staff actually use.
+
+### How do I package a course of treatment?
+
+Blister or strip the doses so progress is visible. Owners lose track of which dose is next when tablets sit loose in a bottle. A marked strip improves compliance and reduces the calls that follow a missed dose.
+
+### Should a clinic pack skip retail print?
+
+Where the product never faces a consumer, a plain carton with a strong label is enough. The saving is real on volume lines. Keep full print for anything sold from a waiting room shelf.

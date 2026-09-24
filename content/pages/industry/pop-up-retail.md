@@ -137,3 +137,23 @@ Low minimum order quantities are available, so a seller can test a new product o
 ### Does ZEEPACK ship in time for a specific event date?
 
 Handling takes 3 to 5 business days and transit another 3 to 5, so ordering with that window in mind avoids a late arrival.
+
+### Can packaging be assembled at the stall?
+
+Only the simplest structures. A tuck box folded in one move works. Anything needing several steps slows a queue and gets done badly. Most stallholders keep a stock of pre folded boxes and fold more between customers.
+
+### Does a market stall need a bag with handles?
+
+For anything above a small item, yes. Customers at a market are already carrying things, and a flat bag without handles gets tucked under an arm and crushed. A simple twisted handle bag solves most of it.
+
+### What stops a stack of boxes blowing over outdoors?
+
+Weight at the base and a shallower stack. Flat packed boxes are light and catch wind easily. Most traders keep them in a lidded crate under the table rather than stacked on it, which also keeps them dry.
+
+### How do I carry stock and packaging in one trip?
+
+Flat packed everything. Boxes folded flat, bags stacked and tissue in a single sleeve take a fraction of the space of built packaging. That is the main reason a folded structure suits market selling better than a rigid box.
+
+### Should a pop up use the same pack as an online order?
+
+The retail pack can be shared, but the shipping outer is extra. A market customer carries the item home, so the outer is wasted. Holding one retail box and adding a shipper only for online orders keeps both efficient.

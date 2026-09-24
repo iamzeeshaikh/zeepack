@@ -126,3 +126,23 @@ It depends on the price point. A standard bottle sold at volume often works in a
 ### What is the smallest order for a spirits packaging run?
 
 Low minimums are available for rigid and gift boxes. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Can a bottle box include a serial or edition number?
+
+Yes, applied as a numbered label or a foil blocked plate rather than printed in the run. Printing sequential numbers means a variable data pass. A numbered card or label achieves the same effect at a fraction of the cost.
+
+### Does a presentation case need a lift ribbon?
+
+For a bottle sitting in a deep well, it helps a lot. Without one the recipient has to tip the case to get the bottle out, which is awkward and risks a drop. A ribbon under the base solves it for very little.
+
+### What holds a stopper in place during shipping?
+
+A collar in the insert that traps the neck below the stopper, or a small foam ring above it. Stoppers work loose on a long route and the seal breaks. Support the neck rather than clamping the stopper itself.
+
+### How do I package a decanter with a wide base?
+
+Build the cavity from the base up, since that is where the weight sits. A decanter held only at the neck will swing and crack. A deep base well with a soft lining takes the mass and keeps the shape stable.
+
+### Should a collector box be wrapped or open topped?
+
+A closed box protects better and suits shipping. An open topped case with a clear lid sells better behind glass in a store. Brands doing both usually run a closed box with a window rather than choosing one extreme.

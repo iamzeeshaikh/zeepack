@@ -104,3 +104,23 @@ Folding cartons start at $0.75 per piece and hold up well to repeated handling. 
 ### How much lead time should we allow for a fixed presentation date?
 
 Handling takes 3 to 5 business days and transit adds another 3 to 5, for 6 to 10 business days total. Confirm your date early so production can be planned around it.
+
+### Can a box be quoted against a fixed agency budget line?
+
+Yes. Tell us the ceiling and we specify to it rather than quoting a design and then negotiating down. Board grade, finish and quantity are the levers, and a small change in any of them moves the figure.
+
+### Does a recognition award need a fitted insert?
+
+Anything with weight or an irregular shape does. A plaque or a glass piece loose in a box arrives chipped. A cut cavity also improves the moment it is presented, which is the whole point of the item.
+
+### What packaging suits a conference held at the Empire State Plaza?
+
+Flat packed boxes assembled on site, or pre packed kits in counted inner cartons. Venue storage is limited and loading windows are fixed, so a compact delivery matters more than presentation on arrival.
+
+### Can an order be delivered to a loading dock with set hours?
+
+Tell us the receiving hours and any appointment requirement when you order. Most missed deliveries at institutional sites come from a carrier arriving outside the window rather than from a late dispatch.
+
+### Do research kits need a tamper seal?
+
+Where contents must be verified as untouched, a seal is standard practice. A sticker across the closure is usually enough. Confirm what your own protocol requires, since the expectation varies between departments.

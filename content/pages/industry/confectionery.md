@@ -129,3 +129,23 @@ Yes. Kraft board takes one or more ink colors well, though pale shades read slig
 ### What is the smallest batch I can order for a seasonal candy launch?
 
 Low minimums are available for confectionery packaging. The exact count depends on the box size and finish, so it is confirmed with your quote.
+
+### Does a lollipop need a stick slot in the tray?
+
+Yes, otherwise the sticks cross and the heads knock together. A slotted tray holds each stick upright and keeps the head clear of its neighbor. It also makes the pack look full, which matters on a gift assortment.
+
+### Can a pick and mix bag be printed cheaply?
+
+A single ink on a plain stock is the low cost route and suits the category. Heavy print on a bag that is filled at a counter adds cost the customer never looks at. Save the budget for a printed sticker seal.
+
+### What holds a sugar coated piece without shedding?
+
+A cavity with a slightly loose fit and a liner. Tight cavities rub the coating off in transit. A glassine or waxed liner catches what does come loose, so the box does not arrive with a dusting across the tray.
+
+### How do I package a novelty shape without wasted board?
+
+Build the cavity around the shape and let the outer box stay rectangular. Cutting an outer box to an unusual silhouette wastes board and complicates shipping. The shaped part belongs in the insert, where it costs far less.
+
+### Should a candy box have a resealable closure?
+
+For anything eaten over several sittings, it earns its place. A tuck with a friction lock is the cheap version and works well. A full resealable pouch inside a printed carton suits products where freshness drops quickly once opened.

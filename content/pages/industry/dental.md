@@ -131,3 +131,23 @@ Yes. A practice can order a branded carton for a take-home kit or a retail item,
 ### What is the smallest order for a new oral care product?
 
 Low minimums are available for oral care packaging. The exact count depends on the carton size and finish, so it is confirmed with your quote request.
+
+### Does a carton need space for a lot number?
+
+Yes, and it should be planned rather than squeezed in. A clear panel for a lot and an expiry stamp keeps one print run usable across batches. Applying a code over printed artwork makes it hard to read and easy to miss.
+
+### Can a practice pack use a plain outer with a label?
+
+It is a sensible route for anything sold into practices rather than retail. The buyer is professional and the box is opened once. A printed label carries the product detail at a fraction of the cost of a printed carton.
+
+### What finish suits a product stored in a bathroom?
+
+Something that tolerates humidity. Uncoated board softens and the print goes dull in a steamy room. A laminate keeps the panel crisp. It matters most on a carton the customer keeps, such as a whitening kit used over weeks.
+
+### How do I package a kit with a tube and a tray?
+
+Give each a fitted position and keep the tray flat. A tube rolling against a molded tray will crack it. A two cavity insert also means the customer sees an ordered kit rather than loose parts when the lid comes off.
+
+### Should a dental carton be sealed for tamper evidence?
+
+Anything applied in the mouth benefits from a visible seal. A sticker across the tuck is enough for most retail products. Where the carton is sold through a practice, the expectation is stronger and a glued end is common.

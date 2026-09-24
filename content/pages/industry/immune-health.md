@@ -131,3 +131,19 @@ Yes. Low minimums are available for a first launch, and the exact count depends 
 ### Should packaging match the flavor of a gummy immune product?
 
 Many brands do tie color to flavor, such as orange for citrus or purple for berry. It is a helpful shortcut, though not a requirement for the box to work well.
+
+### Does an effervescent tube need a desiccant cap?
+
+Effervescent formats are highly moisture sensitive, so the cap with its desiccant is part of the product rather than an option. The carton around it protects the tube and carries the panels, but the cap does the real work.
+
+### Can a carton be reused after the season?
+
+If nothing on it is dated or seasonal, yes, and this category peaks hard enough that it matters. Keeping seasonal cues on a sticker or a band means unsold cartons stay usable the following year.
+
+### What keeps a gummy from sticking in a warm store?
+
+Formulation and a coating do most of it, but packaging helps by limiting headspace so pieces cannot tumble and compact. A jar half full of gummies fuses faster than a full one.
+
+### How do I package a family sized pack?
+
+Make it resealable and easy to handle one handed. Family packs get opened many times over weeks, so a closure that fails after a few uses is the main complaint. A wide opening also suits reaching in.

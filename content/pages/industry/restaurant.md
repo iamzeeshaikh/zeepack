@@ -135,3 +135,19 @@ Yes. Share the item count and stacking needs with your quote request. Boxes can 
 ### How much steam venting does fried food actually need?
 
 A small perforation or vent panel is usually enough. Too much venting lets food cool fast, while too little traps steam and turns the coating soft and limp.
+
+### Can one bag size cover most takeout orders?
+
+One size covers a surprising share if it is chosen around the average order rather than the largest. Keep a second larger bag for big orders. Running only the large size means most customers carry a half empty bag home.
+
+### What stops a sauce container leaking in a bag?
+
+A cut cavity or a separate small bag holding it upright. Sauce cups tip as a bag swings, and the lid seal is not designed for that. Keeping them upright costs less than replacing a ruined order.
+
+### Does a delivery pack need a tamper seal?
+
+Many platforms now expect one, and customers notice it either way. A sticker across the bag fold or the box flap is enough. It also tells the kitchen the order was closed before it left the pass.
+
+### How do I keep a cold item away from a hot one?
+
+Separate bags, not separate compartments. Heat moves through board quickly and a salad packed beside hot food wilts within minutes. Two smaller bags stapled to one receipt is the practical answer for most kitchens.

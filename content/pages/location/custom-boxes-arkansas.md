@@ -101,3 +101,23 @@ If your freight moves by both river and truck, mention that in your quote. A hea
 ### Can a small Arkansas farm brand order a short retail run?
 
 Yes. Low minimum order quantities are available, so a smaller producer does not need to match a large mill's order size.
+
+### Can a case carry a retailer's own barcode placement rule?
+
+Yes, and it should. Large retailers set the code position, size and quiet zone in their vendor guide. Printing to a general layout is the most common reason a first delivery gets flagged at receiving.
+
+### Does a rice bag need an outer case for pallet stacking?
+
+Bagged grain does not stack squarely on its own, so a case or a tray keeps the pallet stable. Without one the load leans and the bottom bags split. The case also gives a surface for pallet labels.
+
+### What packaging suits a hot sauce or preserve brand?
+
+A printed carton for the shelf and a divided shipper for direct orders. Glass bottles break where they touch, so dividers matter more than fill. Cartons here start at $0.75 a piece.
+
+### Can a case be reordered on a fixed weekly schedule?
+
+Yes. Once the dieline and print files are approved, repeat runs need no new setup. Tell us the cadence and the volume so board can be planned rather than ordered week by week.
+
+### Does a box shipped by barge need moisture resistant board?
+
+River freight sits in damp air for longer than road freight, so a coated grade is worth it. The risk is the storage at either end as much as the journey. Wrapped pallets help considerably.

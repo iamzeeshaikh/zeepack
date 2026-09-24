@@ -128,3 +128,23 @@ The main difference is consistency. A corporate order usually locks one layout a
 ### Can a new gift basket brand start with a small trial batch?
 
 Yes. Low minimum order quantities are available, with the exact count confirmed once your typical assortment and format are set.
+
+### Does a hamper need a carry handle?
+
+If the customer carries it from a store or a car, yes, and it has to be anchored through a reinforced panel. For shipped hampers a handle is often wasted, since the box travels inside an outer carton.
+
+### Can a tray be made from one piece of board?
+
+A single die cut and folded tray works up to a moderate size and weight. Beyond that the walls flex and the contents lean. Larger hampers use a separate tray and divider set, which costs more but holds shape.
+
+### What keeps a basket looking full when it is not?
+
+A raised false base and shred or paper fill around the edges. Presentation hampers almost always sit on a platform, because a flat base makes the same contents look sparse. It also lifts items into view.
+
+### How do I package a hamper for direct shipping?
+
+Fit everything tightly and put the whole thing inside a corrugated outer. Hampers shipped bare arrive with the contents rearranged and the presentation lost. The outer is not optional for a parcel network.
+
+### Should a hamper be wrapped or boxed?
+
+A clear wrap shows the contents and suits a display. A lidded box protects better and stacks. Many brands display wrapped and ship boxed, using the same tray for both.

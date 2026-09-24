@@ -117,3 +117,23 @@ Yes. A shallow tray or a slot beside the main cushion holds a card, a link tool 
 ### What is the smallest order for a new watch brand?
 
 Low minimums are available for watch packaging. The exact count depends on the box style and finish, so it gets confirmed with your quote.
+
+### Does a watch pillow need to be removable?
+
+Most buyers prefer it, since the pillow is used to size and store the watch. A glued pillow also makes the box harder to reuse. A friction fit holds it in place while still lifting out.
+
+### Can a strap change kit fit in the same box?
+
+With a second compartment under the pillow, yes. Straps and a spring bar tool take very little depth. Keeping them in the same box is what makes an interchangeable strap product feel like one product.
+
+### What protects a crystal from pressure in the lid?
+
+Clearance. The lid should never touch the glass when closed. Pillows that sit too high press the crystal against the lining on every close, and over time that marks an anti reflective coating.
+
+### How do I package a watch sold with a spare strap?
+
+Show both. A tray with the watch in the center and the strap coiled beside it presents the offer at opening. Hiding the strap in a drawer underneath means the buyer may not register what they bought.
+
+### Should a watch box be heavy on purpose?
+
+Weight reads as quality here more than in most categories. That said, weight adds freight cost on every unit. A rigid box with a dense board gives the impression without moving into a genuinely heavy pack.

@@ -164,3 +164,19 @@ Send one unit's dimensions and weight, the count per display and any artwork you
 ### Are display boxes recyclable?
 
 Many curbside programs accept paperboard and corrugated once the units are gone. Heavy lamination or plastic parts can limit that in some areas. Check the rules where the display will be thrown away.
+
+### Who assembles a counter display in the store?
+
+Usually the store staff, which is why the fold sequence matters. A display that needs more than a few steps gets left in the back room. Number the flaps on the inside face and keep the build under four moves. Send us a sketch if a retailer has a rule.
+
+### How is a display sized to a retailer's shelf?
+
+Ask the buyer for the planogram slot before designing anything. Most chains publish a maximum footprint and height for counter space. Design to just under that, not to it, because a display that overhangs gets pulled. Build the unit count around the slot.
+
+### Does the header card have to be part of the same piece?
+
+No. A separate header slots into the tray and ships flat alongside it, which lowers freight and lets you change the message between promotions. A one piece display with an attached header is stronger and tidier, but every new message means a new run.
+
+### What stops a display tipping when it is half empty?
+
+Weight low down and a base wider than the top. A tray that holds the last few units at the front keeps the load forward. Some brands add a weighted insert or a shelf talker that clips to the counter edge. Tall narrow displays tip first.

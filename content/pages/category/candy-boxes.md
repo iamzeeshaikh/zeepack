@@ -161,3 +161,19 @@ Yes, with a split insert. One side holds the bar flat and the other holds truffl
 ### How do I choose between a window and a printed lid?
 
 Choose a window when the candy is colorful and sells itself on sight. Choose a printed lid when the story, the brand or a surprise reveal matters more than the product view.
+
+### Does a foil liner have to be glued in?
+
+No. A loose foil or glassine liner is folded in at packing and works well for small runs. Glued liners suit a production line where speed matters. The loose version costs less and lets you change the liner stock later without a new box run.
+
+### What holds truffles in place without a plastic tray?
+
+A paperboard cavity tray does the same job and recycles with the box. It is die cut from a single sheet and folded into cups. The fit needs the true diameter of a finished piece, including any dusting, since chocolate is rarely as round as the mold.
+
+### Can seasonal candy boxes reuse the same structure?
+
+Yes, and that is the cheapest way to run a holiday line. The dieline stays fixed and only the print file changes. Setup drops on every repeat after the first. Keep the panel layout identical so a new design drops straight into the template.
+
+### Is a printed sleeve cheaper than printing the box itself?
+
+Often, for short seasonal runs. A plain stock box plus a printed band means one cheap shell and one small printed part. It stops paying off at volume, where printing the box directly costs less than making two pieces and joining them by hand.

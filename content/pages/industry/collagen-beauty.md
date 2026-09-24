@@ -125,3 +125,23 @@ For a multi-item kit meant to be gifted or kept, yes. A single tub sold alone of
 ### What is the smallest run I can order for a new blend?
 
 Low minimums are available for beauty supplement packaging. The exact count depends on the format and finish, so it is confirmed with your quote.
+
+### Does a sachet box need a tear strip?
+
+It helps for a pack opened daily. A tear strip turns a carton into a dispenser and stops the flap wearing out. Without one, the tuck loosens within a week and the box ends up sitting open in a cupboard.
+
+### Can a tub label wrap without a visible seam?
+
+A flat label always leaves a seam somewhere. A shrink sleeve covers the full curve and hides it, at a higher cost per unit. If the design has a clear front and back, placing the seam at the side is usually enough.
+
+### What carton suits a monthly sachet pack?
+
+A shallow carton with a divider or a shelf so the sachets stand rather than stack. Stacked sachets slide and the pack rattles. Standing them also lets the user take one from the front, which keeps the count obvious.
+
+### How do I package a powder and a capsule bottle together?
+
+A two well tray with different depths. A tub and a bottle rarely share a height, so one shared cavity leaves one item loose. Different depths hold both and make the set look designed rather than assembled.
+
+### Should a beauty supplement look like skincare or nutrition?
+
+It depends where it sells. On a beauty shelf it competes with skincare and needs that restraint. In a supplement aisle it needs the clarity of a nutrition pack. Trying to do both usually produces something that fits neither.

@@ -123,3 +123,23 @@ Yes. A printed inner lid works well for identifying flavors in a mixed assortmen
 ### Is a small first order possible for a seasonal chocolate release?
 
 Yes. Low minimum quantities are available, with the exact number depending on the box size, tray and finish confirmed in your quote.
+
+### Does a bar sleeve need a foil inner wrap?
+
+For anything above a very short shelf life, yes. The sleeve carries the brand, the inner wrap carries the barrier. Chocolate picks up odor from board quickly, so a bare bar inside a printed sleeve tastes of its packaging.
+
+### Can a tray be cut for hand made pieces that vary?
+
+Cut it to the largest piece from a normal batch and accept a little play on the rest. A tray cut to the average will not close over the bigger pieces. A slightly deeper cavity also lets a dusted piece sit without smearing.
+
+### What finish survives a refrigerated display case?
+
+One that tolerates condensation. Uncoated board softens as it takes on moisture from the air. A laminate or a good varnish keeps the panel flat. Anything stored cold should be tested as a sample in the actual cabinet first.
+
+### How do I package a bar and a drinking chocolate together?
+
+A two compartment tray with a board wall between them. The powder pouch is soft and the bar is rigid, so without a wall the bar presses into the pouch. Keep the bar flat, since a bar stored on edge bows.
+
+### Should a chocolate box carry an allergen panel on the front?
+
+The required detail has to be readable at point of sale, and most brands place it on the back or a side panel. Front placement is unusual unless a claim is being made. Confirm the wording with your own compliance source.

@@ -124,3 +124,23 @@ Not usually. It suits limited or collaboration releases best, where the box itse
 ### Can a new footwear brand start with a small trial order?
 
 Yes. Low minimum order quantities are available for a first trial run, and the exact count is confirmed once your size range and box tiers are set.
+
+### Does a shoe box need a lid or a drawer?
+
+A lift off lid is the standard because it stacks, stores and reopens well. A drawer style reads as premium and suits a limited release. Drawers also take more board and more hand assembly, so they cost more per pair.
+
+### Can a box handle being stacked ten high?
+
+Only with the right board and a square build. Stockrooms stack to the ceiling, and a box that bows will crush the pair at the bottom. Specify for the highest stack the warehouse actually uses, not an average.
+
+### What keeps tissue from marking a light upper?
+
+Acid free tissue and no printed ink against the shoe. Printed tissue in contact with a pale leather or canvas can transfer over months in a warehouse. Keep printed sheets on the outside of the wrap.
+
+### How do I package a pair sold with laces and a bag?
+
+Put the spare laces in a small pocket or envelope and fold the dust bag under the shoes. Loose laces work into the toe box and get missed. A defined place for each part also makes the unboxing read as complete.
+
+### Should a shoe box carry the size on two faces?
+
+On the end and the top is the usual arrangement, since boxes are stacked both ways in different stockrooms. A size printed on only one face means staff pulling boxes out to check, which slows every fitting.

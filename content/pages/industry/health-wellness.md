@@ -128,3 +128,23 @@ Yes, if the set box is sized around the taller item first. A light insert then k
 ### Is a low minimum order available for a new wellness product?
 
 Yes. Low minimums are available for new and growing wellness lines, and the exact number depends on the box size and finish confirmed during your quote.
+
+### Does a tincture need a carton or just a label?
+
+Online, a good label is enough and keeps the cost down. In a store, a carton gives the flat panels required text needs and stops a small bottle disappearing behind larger products on a shelf.
+
+### Can one box serve a trial and a full size?
+
+Not in one dieline, but one design scaled across two sizes keeps them recognizable. A trial pack in an oversized box reads as poor value, which undoes the point of offering a smaller entry price.
+
+### What keeps a glass bottle from chipping in a set?
+
+Board walls between bottles. Chips happen where glass meets glass, so a divider matters more than the padding around the outside. A snug cavity also stops bottles gaining momentum inside the box.
+
+### How do I package a product sold in a pharmacy and online?
+
+Build for the pharmacy shelf and add a shipper for online orders. Retail is the more demanding of the two, so a pack that works there will survive a parcel inside an outer. The reverse is rarely true.
+
+### Should a wellness carton be sealed at one end?
+
+A glued end with a tuck opening is the usual arrangement, sealed with a tamper sticker. It gives a clear first open signal without the customer having to tear the carton apart to reach the product.

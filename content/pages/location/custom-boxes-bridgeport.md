@@ -102,3 +102,23 @@ A heavier board grade can. Tell us about your storage conditions when you reques
 ### How do I get a quote for a Bridgeport order?
 
 Share your product size, quantity and ship-to address. Most quote requests get a response within 24 hours, and shipping within the USA is free.
+
+### Can a case be built for a part with an oily surface?
+
+Yes, with a sealed liner between the part and the board. Oil wicks into paperboard within days and stains through to the printed face. The liner also keeps other items in the case clean.
+
+### Does a box stored in an old mill building need a coating?
+
+Often yes. Older industrial buildings run damp, and uncoated board on a concrete floor takes on moisture from below. Pallets and a moisture resistant grade solve most of it.
+
+### What packaging suits a commissary kitchen brand?
+
+A coated carton for anything with oil or moisture, sized so several products share one footprint. Shared kitchens have little storage, so flat packed and stackable matters more than usual.
+
+### Can an order be delivered on a narrow city street?
+
+Tell us if a large truck cannot reach the address. Deliveries into tight urban streets often need a smaller vehicle or a curbside handover, and knowing in advance avoids a failed drop.
+
+### Should a case be sized for a shared pallet load?
+
+If you ship with others on a mixed pallet, a case that stacks squarely protects everything above it. Odd sizes on a shared pallet are the usual cause of damage in less than truckload freight.

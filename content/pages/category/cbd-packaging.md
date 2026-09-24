@@ -181,3 +181,19 @@ Opacity rules mostly come from state cannabis programs, and many require opaque 
 ### How long do CBD boxes take to arrive?
 
 Orders placed before 2:00 PM Central Time start processing that day. Handling takes 3 to 5 business days and transit takes 3 to 5 business days. The shipping policy estimates 6 to 10 business days in total.
+
+### Can a batch number be added after the boxes arrive?
+
+Yes. Most brands leave a blank panel and apply a printed label or an inkjet code at packing. That keeps one box run usable across many batches. Tell us the label size so the panel stays clear of varnish, which stops adhesive from gripping.
+
+### Does a tincture bottle need its own insert?
+
+A glass dropper bottle does better with one. The dropper cap makes the bottle top heavy, so it tips inside a plain carton and the label scuffs. A folded paperboard cradle holds the base and keeps the bottle off the printed walls.
+
+### What size box suits a pre-roll multipack?
+
+Start from the count and the tube diameter, not a stock size. Pre-rolls sit tightest in a shallow tray with a divider per tube. Without dividers the tubes roll and the pack rattles. Send the tube length, the diameter and the count you want to sell.
+
+### Can the same box be sold in two states with different rules?
+
+Sometimes, if the stricter rules are met on the shared panel. More often brands run one shell with a state specific label, or a separate print version. We hold both files against the same dieline, so repeat runs stay quick.

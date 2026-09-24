@@ -132,3 +132,19 @@ Yes. Low minimums are available for a smaller property, and the exact count depe
 ### Can a multi-property brand keep every location on the same design?
 
 Yes, if every location orders from one shared master file. That keeps the print consistent, whether the order ships to one hotel or several across different cities.
+
+### Does an amenity pack need a barcode?
+
+Only if it is also sold, such as in a lobby shop. Pure amenity stock does not need one and the space is better used. Properties selling retail versions usually run a second print with the code added.
+
+### Can a box be opened by a guest without tearing?
+
+It should open cleanly with one hand and with wet hands. Amenities are opened in a bathroom, often by someone in a hurry. Sealed cartons that need two hands and a fingernail generate complaints rather than delight.
+
+### What keeps a soap wrap from scuffing in a cart?
+
+A coated wrap and enough stock in the cart that items do not slide. Housekeeping carts are rough on packaging. A matte laminate survives it better than uncoated paper, which arrives in the room looking used.
+
+### How do I package amenities for a housekeeping trolley?
+
+In counted inner cartons sized to a day's use. Loose amenities in a large case get spilled and miscounted. Inner packs also let a supervisor check stock quickly without opening everything.

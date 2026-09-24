@@ -120,3 +120,23 @@ Pastel and neutral tones are common in this category, but they are not required.
 ### What is the smallest order for a maternity gift line?
 
 Low minimums are available for gift and rigid boxes. The exact count depends on size, tray complexity and finish, so it is confirmed with your quote.
+
+### Can a gift box be shipped to a hospital address?
+
+Yes, though the outer should be plain and the box light enough to carry. Hospitals hold parcels at a desk, so a smaller footprint is genuinely useful. Avoid anything that needs a signature from the recipient directly.
+
+### Does a memory book need a flat cavity?
+
+It does, because a book sitting on an uneven base will bow over time. A flat shelf cut to the book size keeps the cover true. If the set includes softer items, keep them in a separate well rather than underneath.
+
+### What keeps a knitted item from snagging on board?
+
+A tissue wrap or a smooth liner between the fabric and any cut edge. Die cut board leaves a slightly rough edge that catches loops. Wrapping the item also keeps it from picking up fiber from the box itself.
+
+### Should a maternity box include a blank card panel?
+
+A blank panel or a slotted card is worth building in. These boxes are almost always gifts, and the giver wants to write something. A card lying loose at the bottom gets missed under the contents.
+
+### How do I package a set that grows with the baby?
+
+Keep the outer fixed and change the insert per stage. Families often buy the same brand again, and a recognizable box builds that. Only the tray layout changes between a newborn set and a later one.

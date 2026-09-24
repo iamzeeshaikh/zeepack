@@ -186,3 +186,23 @@ Most bakery styles fold flat until you need one, so a stack of blanks takes litt
 ### How long does an order take to reach me?
 
 Handling takes 3 to 5 business days, and transit takes another 3 to 5. Plan on 6 to 10 business days in total. Orders placed before 2:00 PM Central Time start processing that day.
+
+### Will a window keep a pastry fresher, or just visible?
+
+A window adds visibility, not shelf life. The film seals the opening, so moisture behaves much as it would in a closed box. What changes is condensation. A warm item behind film fogs the panel, which looks worse than a plain box. Cool the bake before it goes in.
+
+### Can a cupcake insert be changed between orders?
+
+Yes, if the outer box stays the same. The insert is a separate tooled part, so a four cavity tray and a six cavity tray can share one shell. Each cavity count needs its own die, and that cost sits in the first run for each version.
+
+### Does grease staining mean the board was wrong?
+
+Usually it means the barrier was skipped, not that the stock failed. Plain SBS wicks butter over a few hours. A grease resistant coating on the food side holds it back. Very rich items still do better on a liner sheet inside the box, which is cheaper than coating every panel.
+
+### How should bakery boxes be stored before they are used?
+
+Keep them flat, off the floor and away from the oven line. Board takes on humidity, and a damp blank creases badly while print goes dull. A sealed pallet wrap holds them until the stack is opened. Rotate older stock first so nothing sits for a season.
+
+### Can the same artwork run on a box and a bag?
+
+The art can carry across, but the file cannot. A folded box and a flat bag have different panels, bleed and fold lines. We rebuild the layout on each dieline from the same elements. Colors are matched across both, though brown bag stock shifts lighter tones.

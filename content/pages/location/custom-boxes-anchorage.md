@@ -97,3 +97,23 @@ Often, yes. Ship freight tends to arrive in larger, less frequent shipments, whi
 ### Can a distributor reorder the same case for reshipping goods further into Alaska?
 
 Yes. The dieline and specifications stay on file, so a distributor can reorder a matching case for later shipments without resending every last detail.
+
+### Can a case be labeled for onward shipment within Alaska?
+
+Yes. Many distributors want a blank panel for a second label added when the goods move on. Leaving that panel free of varnish means the label adheres properly at the point of transfer.
+
+### Does condensation in a cargo hold affect printed board?
+
+It can. Air freight moves through large temperature swings and moisture forms as loads warm up. A coated board and a laminated print survive it. Uncoated stock can soften and the ink can lift at the edges.
+
+### What packaging suits a product flown out the same day?
+
+Something already assembled and sized to the cube. Same day air leaves no time for packing decisions. A pre folded case with a clear label panel keeps the process quick and the cost predictable.
+
+### Can a box be built to nest inside a standard air container?
+
+Yes, working back from the container dimensions. Cases sized without reference to the container leave gaps that are still charged for. Send the container type you use and the layers you want per position.
+
+### Should a box be stronger for a road leg to Fairbanks?
+
+A long road leg adds vibration and handling, so stepping the board up is sensible for anything fragile. For robust goods the existing spec usually holds. The number of transfers matters more than the distance.

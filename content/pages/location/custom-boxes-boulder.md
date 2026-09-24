@@ -104,3 +104,23 @@ It is risky. A specific, accurate material description holds up better with Boul
 ### Is a low minimum order available for a small Boulder brand?
 
 Yes. Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can a carton be run on a recycled content board?
+
+Yes, across most structures. Recycled white board prints close to virgin stock. Recycled kraft shifts warmer and softens fine detail, so judge a printed sample rather than a screen proof.
+
+### Does a trail food brand need a resealable pouch?
+
+For anything eaten over several sittings, it earns its cost. A zipper adds to the film price but stops the product going stale in a pack. Single serve formats do not need it.
+
+### What packaging suits a product sold at a co-op?
+
+Clear information and modest finish. Co-op shoppers read panels closely, so legible ingredient and sourcing text matters more than a heavy coating. Leave room for that text early.
+
+### Can a box avoid a plastic window entirely?
+
+Yes, and for dry goods it costs nothing to leave out. Where the product needs to be seen, a cut opening with no film works if a barrier is not required. Otherwise a photograph does the job.
+
+### Should a label claim be backed by a certificate?
+
+Any claim that names a scheme needs the certification behind it, and we will not print one without it. Claims about material or weight are facts you can state. The distinction matters here more than most places.

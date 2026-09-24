@@ -140,3 +140,23 @@ The board and paper wrap are recyclable in many curbside programs once any foam 
 ### Is there a minimum order for a first perfume box run?
 
 Low minimum order quantities are available for perfume boxes. The exact number depends on size, insert and finish, so it is confirmed once you send a quote request.
+
+### Does a perfume box need a cellophane overwrap?
+
+Most retail fragrance carries one, both as a tamper signal and to keep the carton clean on a counter. It is applied after the box is filled, by machine or by hand. The carton has to be square and well glued, because overwrap shows every bulge.
+
+### How is a heavy glass bottle kept off the carton walls?
+
+With a fitted cradle rather than fill. A folded board platform holds the base and shoulders so the bottle never touches the printed face. Glass that rests on a wall will rub the ink and, on a long route, can score the panel from inside.
+
+### What finish suits a dark perfume carton best?
+
+A soft touch laminate with a foil or spot gloss detail. Dark uncoated board scuffs and shows fingerprints. The laminate takes the handling and the gloss element gives the eye somewhere to land. Keep the gloss shape small, since large areas show every mark.
+
+### Can a tester carton reuse the retail design?
+
+It usually should not. Testers are marked plainly so they are not sold as retail, and most stores expect that. Brands keep the structure and strip the design back to a single ink with a tester line. It costs less and avoids a return problem.
+
+### How do I package a discovery set of small vials?
+
+A shallow rigid tray with a slot per vial, or a folded board sleeve with die cut holes. Vials are light but roll easily, so each one needs its own position. Keep the set thin enough to fit a letter box if it sells online.

@@ -134,3 +134,23 @@ Only if the insert changes between them. The outer box can often stay the same s
 ### Is a smaller first order possible before committing to a full batch?
 
 Yes. Low minimum order quantities are available, with the exact count confirmed once your gift type and quantity are set.
+
+### Does a keepsake box need a photo slot?
+
+A slot or a sleeve inside the lid gets used far more than a loose pocket. These boxes are kept for years and usually end up holding a photograph anyway. Building it in makes the box part of the memory.
+
+### Can a school order use one size for mixed gifts?
+
+One size works if the largest item sets the box and the rest sit in a shaped insert. Schools order in volume and cannot manage several box types. One shell with two insert versions is the usual compromise.
+
+### What stops a tassel tangling in a box?
+
+A small band or a slot holding it straight. Tassels knot against anything they share a compartment with, and untangling one is exactly the wrong first impression. A separate shallow well solves it.
+
+### How do I package a gift that ships to a dorm?
+
+Keep the outer plain and the box light. Dorm mailrooms handle high volumes and stack parcels, so a rigid box inside a plain shipper survives best. Avoid anything requiring a signature from the recipient.
+
+### Should a graduation box avoid a year on it?
+
+Printing a year makes leftover stock worthless in July. Keep the box undated and put the year on a card, a sticker or a printed band. The structure then carries over to the next cohort.

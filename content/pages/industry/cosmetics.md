@@ -129,3 +129,23 @@ A folding carton keeps cost lower for a first launch. A rigid box suits a higher
 ### What is the smallest order for a boutique cosmetics brand?
 
 Low minimums are available for cosmetics packaging. The exact count depends on the box style and finish, so it is confirmed with your quote.
+
+### Does a pump bottle need a taller carton than a jar?
+
+Almost always, and the pump is what gets missed. Measure to the top of the actuator with the cap on. A carton cut to the bottle shoulder will not close, and forcing it marks both the pump and the print.
+
+### Can a shade name be applied as a label instead?
+
+Yes, and for a range with many shades it is the only practical route. One printed carton with a shade sticker avoids a print run per shade. Leave the label area free of varnish so the adhesive holds.
+
+### What protects a pressed powder from cracking in transit?
+
+A cavity that supports the pan across its whole base, not just at the edges. Cracks come from flexing rather than impact. A foam pad under the pan and a snug fit around it stop the pan moving inside the compact.
+
+### How do I package a set with a mirror and a brush?
+
+Give the mirror a flat cavity with board on both faces and keep the brush in its own channel. Bristles crushed against a hard edge stay bent. A mirror loose in a tray will scratch anything it touches.
+
+### Should a skincare carton be sealed at both ends?
+
+One sealed end and one tuck is the common arrangement, with a tamper sticker on the opening end. Sealing both ends means the customer tears the carton open, which rules it out as packaging the product is stored in.

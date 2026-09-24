@@ -128,3 +128,23 @@ Yes. A mylar bag can carry strength, flavor and other required text in the print
 ### Is a small first order available for a new CBD product line?
 
 Yes. Low minimum quantities are available, with the exact number depending on the format and finish confirmed in your quote.
+
+### Can a QR code replace printed batch detail?
+
+It can carry the full report, but most rules still expect a readable batch reference on the pack. Treat the code as an addition rather than a substitute. Leave it a quiet area and test the scan on the finished box, not on screen.
+
+### Where does a warning symbol usually sit on a carton?
+
+On the principal display panel in most state rules, at a stated minimum size. Because it is fixed, place it first and lay the design around it. Designs that treat it as an afterthought end up reworked at the proof stage.
+
+### Does a topical jar need a carton at all?
+
+Not for online sales, where the label does the work. A carton earns its place in a dispensary, where it gives a flat panel for the required text and stops the jar label scuffing behind glass.
+
+### What board suits a product sold in dispensaries?
+
+A coated stock that holds print under strong display lighting and survives repeated handling by staff. Dispensary packs are picked up and put back often. A laminate is worth it here more than in a category sold from behind a counter.
+
+### How do I plan artwork for changing state rules?
+
+Keep the required text in one block on one panel. When a rule changes, only that block is redrawn and the rest of the design survives. Brands that scatter mandated text across three panels end up rebuilding the whole file.

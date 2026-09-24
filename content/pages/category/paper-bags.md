@@ -135,3 +135,23 @@ Yes. A printed interior is common on gift and launch bags, since it is the first
 ### How fast do quote requests come back?
 
 Most quote requests get a reply within 24 hours. Sending the size, quantity and handle preference up front speeds up the response.
+
+### Which handle type holds the most weight?
+
+A twisted paper handle glued under a reinforced top band carries the most for a paper bag. Die cut handles in the bag wall are weakest, because the load pulls on the same sheet as the body. Ribbon and rope sit between the two.
+
+### Does a bag need a base insert?
+
+For anything heavy or with corners, yes. A loose board insert spreads the load across the base and stops the seam splitting. It also keeps the bag standing open at the counter, which makes packing faster and the bag look fuller.
+
+### Can a paper bag be laminated and still be recycled?
+
+A plastic laminate makes it harder, because the layers have to separate at the mill, and many programs reject a laminated bag. If a coating is needed for scuff resistance, an aqueous varnish stays in the paper stream and is the safer pick.
+
+### How does gusset depth change what fits?
+
+The gusset turns a flat sleeve into a box shape, so its depth sets how thick a load can be. A shallow gusset suits garments and prints. A deep one takes boxed goods. The same face width with a deeper gusset holds far more.
+
+### Should the bag match the box inside it?
+
+Matching exactly is rarely worth the cost, because brown bag stock and white board take color differently. Sharing one element, such as a logo position or a single ink, reads as deliberate. Chasing an exact match across two substrates usually disappoints.

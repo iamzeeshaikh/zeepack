@@ -133,3 +133,19 @@ No. A printed mailer box is built to ship on its own, without an outer shipping 
 ### Should I use the same box every year or redesign it?
 
 A fixed structure with a refreshed graphic each year saves the most time. A full redesign makes sense only when the product line itself changes.
+
+### Does a seasonal box need a heavier board?
+
+Often yes, because seasonal orders see more direct shipping and rougher handling. Stepping the board up one grade for the season costs less than the replacements a crushed December delivery generates.
+
+### Can leftover stock be repurposed after the season?
+
+Only if the box itself is undated and unthemed. That is the strongest argument for keeping the theme on a band or a sleeve. A plain shell left over in January is stock, a printed one is waste.
+
+### What keeps a festive finish from scuffing?
+
+A laminate over any heavy ink coverage, and an outer carton in transit. Deep reds and metallics show every mark. Foil in particular scratches against board, so it needs a protective layer or a separating sheet.
+
+### How do I package a set that ships in December?
+
+Assume a slower, busier network and pack for it. Tighter fits, an outer carton and a stronger closure all matter more at peak. Orders that survive fine in June arrive damaged in the last two weeks of the year.

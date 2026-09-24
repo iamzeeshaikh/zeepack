@@ -106,3 +106,23 @@ Yes. Kraft board takes one or two colors of print well. A white base coat keeps 
 ### Are low minimum orders available for a smaller food processor?
 
 Yes. Low minimum order quantities are available. That suits a smaller Baton Rouge producer testing a new product before committing to a large print run.
+
+### Can a box be specified for a warehouse without climate control?
+
+Yes, and it should be. Unconditioned storage in this climate is the hardest condition most packaging here faces. A moisture resistant grade and wrapped pallets are the two changes that make the biggest difference.
+
+### Does a state agency order need a printed part number?
+
+Many do, and it usually has to appear in a set position. Ask the buyer for the requirement before artwork is finalized, since adding it later means a new proof round.
+
+### What packaging suits a boudin or seasoning producer?
+
+A coated carton for anything with oil content, and a sealed inner bag for ground seasoning. Board alone absorbs both oil and aroma. The carton then carries the panels and the shelf presence.
+
+### Can a case be sized to a river terminal pallet?
+
+Yes, working from the pallet dimensions your terminal uses. Cases that overhang get damaged in handling at a terminal more than anywhere else, because loads are moved often and quickly.
+
+### Should a campus retailer order ahead of move in week?
+
+Yes, by a comfortable margin. Move in week is the single busiest retail period near campus, and deliveries into the area get slower as it approaches. Stock held early is easier than a rushed reorder.

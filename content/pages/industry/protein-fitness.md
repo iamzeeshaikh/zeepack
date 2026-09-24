@@ -139,3 +139,23 @@ Yes. Send the shelf or case-pack requirement with your quote request, and the co
 ### Is there a minimum order size for a first powder run?
 
 Low minimum order quantities are available for bags, tubs and displays. The exact count depends on size, barrier level and finish, so it is confirmed with your quote request.
+
+### Does a scoop belong on top of the powder or under it?
+
+On top, sitting in the headspace, so the customer finds it without digging. A scoop buried at fill level often looks missing and generates complaints. It also has to be added after filling, which suits a scoop resting on the surface.
+
+### Can a tub be shipped without an outer carton?
+
+For a single tub sent direct, a snug mailer is usually enough, since the tub itself is rigid. The label is what suffers. An outer keeps the printed surface clean, which matters if the customer photographs the delivery.
+
+### What keeps a pouch from splitting when it is dropped?
+
+A stronger base seal and a film rated for the fill weight. Splits start at the bottom corners, where a dropped pouch concentrates the load. Increasing overall thickness helps less than widening that seal.
+
+### How do I package a trial size without a new design?
+
+Scale the same artwork onto a small sachet or a single serve stick. The panel layout shrinks but the identity carries. Trial sizes fail when they are designed separately and stop reading as the same brand on a counter.
+
+### Should a flavor name be the largest word on the pack?
+
+Second largest, usually. The brand and the product type have to be found first on a crowded shelf. Flavor then needs to be readable at arm's length, because that is the decision a returning buyer is actually making.

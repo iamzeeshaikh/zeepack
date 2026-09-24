@@ -132,3 +132,23 @@ Sometimes. A shipped order usually needs a sturdier outer structure or an added 
 ### Is a low minimum order available for a small fashion label?
 
 Yes. Low minimums are available for a small or emerging label, and the exact count depends on the box size and finish confirmed in your quote.
+
+### Does a garment box need tissue as standard?
+
+For anything folded, yes. Tissue keeps fabric from taking a hard crease against a board edge and it slows the transfer of any dye. It is also the cheapest part of the pack and the one customers mention most.
+
+### What keeps a bag handle from tearing the top edge?
+
+A reinforcing strip folded into the top rim before the handle is fixed. Without it the handle pulls on a single layer of paper and tears on a heavy load. This is where most bag failures start.
+
+### Can a shoe and a garment share one box size?
+
+Rarely well. A shoe box is deep and short, a garment box is wide and shallow. Forcing one size means one product is packed in a box that looks wrong. Two dielines sharing one print design is the usual compromise.
+
+### Should a luxury mailer look plain on the outside?
+
+Many houses keep the outer plain on purpose, both for discretion and to protect the parcel from interest in transit. The design then lands when the outer is opened. It also lets one outer serve several lines.
+
+### How do I package a piece that must not crease?
+
+Roll it or lay it flat with tissue between the folds. Tailored pieces travel best rolled around a board tube. Where the box has to stay flat, keep folds to a minimum and put tissue at every one of them.

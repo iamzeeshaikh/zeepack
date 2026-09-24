@@ -95,3 +95,23 @@ Usually yes. Keeping one design for both channels avoids the cost and confusion 
 ### Is there a minimum order for a small Bellevue startup brand?
 
 Low minimum order quantities are available for a first production run. The number depends on size, material and finish, and it is confirmed once we see your specifications.
+
+### Can a mall retailer get a box that matches a display?
+
+Yes, by running the same stock and finish across both. An exact match across different substrates is rarely achievable, so most brands fix one ink and one type treatment and let the materials differ.
+
+### Does a tech gift need a padded insert?
+
+Anything with a screen or a finished metal face does. The damage usually happens inside the box rather than to it. A cavity that holds the device without contact on the display face is the practical fix.
+
+### What packaging suits a closing gift for a home sale?
+
+A rigid box with a card slot, ordered in a small run. These are given once and kept, so the box is part of the gesture. Low minimums make a small batch practical for an individual agent.
+
+### Can a brand run one box for both counter and shipping?
+
+With a sturdier board and an outer mailer for online orders, yes. Asking a single pack to look right on a counter and survive a parcel network alone usually compromises one of the two.
+
+### Should a skincare launch include a sample carton?
+
+A small sample carton scaled from the same design is a cheap way to drive trial at a counter. Keep the artwork identical so the sample reads as part of the line rather than a separate item.

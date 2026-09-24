@@ -141,3 +141,23 @@ Yes. Spot UV reads as a subtle shine shift rather than a strong contrast on dark
 ### How many finishes should one box use?
 
 One or two finishes is the usual limit for a considered look. Three or more tends to compete for attention and often reads as less premium, not more.
+
+### Does a finish change how the box recycles?
+
+A plastic laminate makes separation harder at the mill, and many programs reject a laminated carton. An aqueous varnish stays in the paper stream. Foil in small areas is generally tolerated. The larger the coated area, the more it matters.
+
+### Can two finishes sit on the same panel?
+
+Yes, and the contrast is where the effect comes from. A matte laminate with a spot gloss logo is the clearest example. What fails is two similar finishes together, where the eye reads an uneven coating rather than a deliberate choice.
+
+### Which finish photographs best for online listings?
+
+A matte surface, because it does not throw studio light back at the lens. Gloss and foil need careful lighting to avoid hot spots. If the product sells mainly through photographs, weigh that against how the box feels in the hand.
+
+### How early does a finish decision have to be made?
+
+Before the artwork is finalized, because a spot finish needs its own layer in the file. Adding one after approval means reworking the artwork and a new proof. Deciding early costs nothing and saves a round.
+
+### Is digital printing suitable for a premium box?
+
+For short runs, yes, and it removes plate costs entirely. The limits show up in very large solid areas and in exact brand color matching, where an offset or spot ink run holds truer. Quantity usually decides it rather than quality alone.

@@ -129,3 +129,23 @@ Matte lamination tends to suit this positioning well. It reads as understated an
 ### What is the smallest first order for a new clean beauty formula?
 
 Low minimums are available for vegan beauty packaging. The exact count depends on the container and finish, so it is confirmed with your quote. That applies to a single hero item or a full launch set alike.
+
+### Does a claim need a symbol or just words?
+
+A recognized symbol is read faster than a sentence, but it usually comes with scheme rules about use. Words are always available to you. Many brands run both, with the symbol only where they hold the certification.
+
+### Can a solid bar ship without plastic?
+
+Yes, in a paper wrap or a fitted carton. Solid formats are the easiest in beauty to package without film. The carton needs a snug fit, because a loose bar rubs and leaves residue on the printed inside.
+
+### What finish suits a pared back beauty carton?
+
+An uncoated or lightly coated stock with one tactile detail, such as a deboss. Heavy gloss fights the positioning. The restraint only works if the print registration is clean, since there is nothing to hide behind.
+
+### How do I package a refill alongside the original?
+
+Keep them visibly related but clearly different. A refill in the same design as the full price product causes confusion at the shelf. Most brands drop a finish and simplify the structure while holding the color and type.
+
+### Should ingredient sourcing appear on the pack?
+
+If it is a reason people buy, give it a short block on a side panel. Long sourcing stories rarely get read on a carton. A line that can be verified does more than a paragraph that cannot.

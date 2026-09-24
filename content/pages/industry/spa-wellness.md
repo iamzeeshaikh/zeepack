@@ -121,3 +121,23 @@ Low minimum order quantities are available across rigid boxes, soap boxes and gi
 ### Can hotel and day spa retail kits be reordered at the same size later?
 
 Yes. Keeping the same box size and insert layout across seasons makes later reorders simpler, since only the quantity needs to be confirmed.
+
+### Does a spa kit need a reusable box?
+
+Where the kit is a gift or a retail keepsake, reuse is part of the value. A rigid box with a clean interior gets kept on a shelf. For a treatment room pack, reuse matters less than stacking and quick opening.
+
+### Can a retail kit and a treatment room pack share a design?
+
+Share the design, split the structure. The retail kit needs presentation, the room pack needs speed and stacking. Running the same print on two dielines keeps them recognizable without paying for presentation nobody sees.
+
+### What keeps an oil bottle from leaking into the box?
+
+A cap seal and an upright cavity. Most leaks come from a cap loosening rather than a bottle failing. An induction seal under the cap and a cavity that holds the bottle upright cover almost all of it.
+
+### How do I package a set sold at a reception desk?
+
+Keep the footprint small and the front panel clear. Reception displays are shallow and busy, so a tall narrow box with one strong face performs better than a wide box seen at an angle.
+
+### Should a spa box use a quiet palette?
+
+It suits the category, but quiet does not mean pale and lost. A muted palette with a strong type treatment and one tactile finish holds attention. Packs fail here by being so restrained that they disappear on a shelf.

@@ -131,3 +131,23 @@ Yes, sleeves are sized to match standard cup diameters. Confirming your cup size
 ### Is a small first order possible for a new cafe?
 
 Yes. Low minimum quantities are available across bags, sleeves and boxes, with the exact number depending on size and finish confirmed in your quote.
+
+### Can a sleeve fit both a single and a double cup size?
+
+Sometimes, if the two cups share a similar taper. More often the sleeve is snug on one and loose on the other. Two sleeve sizes cost little more than one and avoid the slipping that customers notice immediately.
+
+### What stops a takeaway box lid sticking to icing?
+
+Height. A lid that clears the topping by a finger width solves most of it. Where the box has to stay shallow, a board pad or a fluted insert under the lid keeps the surface off the product.
+
+### Should a retail bag match the cup sleeve exactly?
+
+They rarely can, since one is printed on a bag stock and the other on board. Aim for the same ink and the same logo scale. Customers read them as a set without ever comparing the two side by side.
+
+### How do I package a pastry that is sold warm?
+
+Vent it. A closed box traps steam and the pastry softens within minutes. A few small perforations or a partly open structure keep the crust. Anything glazed also needs a base pad, because the glaze moves once it warms.
+
+### Does a cafe need a box for a whole cake as well?
+
+Only if whole cakes sell regularly. Holding one large box size ties up storage for an occasional order. Many cafes keep a flat stock of one size and order a printed version once the line proves itself.

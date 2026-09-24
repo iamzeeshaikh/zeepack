@@ -125,3 +125,23 @@ Yes, grease-resistant coated board is available for items with higher oil or but
 ### Is a small order possible for a seasonal bakery item?
 
 Yes. Low minimum quantities are available, with the exact number depending on the box size and finish confirmed in your quote.
+
+### How many cookies fit before a box needs a divider?
+
+Once a layer starts stacking, a divider or a board pad earns its place. Loose cookies grind against each other and arrive with chipped edges. A single flat pad between layers costs very little and fixes most of the damage.
+
+### Does a bakery box need a base pad?
+
+For anything soft or glazed, yes. The pad gives a clean surface to lift from and stops the product sticking to a printed base. It also absorbs a little grease. For dry goods such as biscuits it is usually unnecessary.
+
+### Can a box be stamped rather than printed for a small bakery?
+
+Yes, and plenty of small bakeries start that way. A plain kraft box with a rubber stamp costs nothing to set up and can change daily. The limit is consistency and speed once volume rises, which is when printing becomes cheaper.
+
+### What size box suits a half dozen cupcakes?
+
+A two by three cavity insert in a box tall enough to clear the frosting without touching it. Height is where most cupcake boxes go wrong. Measure a fully decorated cake rather than a plain one before setting the inner height.
+
+### Should the lid lift off or hinge on a bakery box?
+
+A hinged lid is faster at a busy counter, because it folds shut in one movement. A lift off lid presents better for a cake and is easier to photograph. Volume counters lean to the hinge, gift bakers to the lift off.

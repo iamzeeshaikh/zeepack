@@ -104,3 +104,19 @@ Yes. Mailer boxes close without tape and are designed to move quickly through a 
 ### Do you offer low minimum order quantities for a smaller Aurora business?
 
 Yes. Low minimum order quantities are available across most box styles, and the exact number is confirmed with your quote based on size and finish.
+
+### Can a case be sized to fit a standard warehouse rack?
+
+Yes. Give us the rack bay dimensions and the layers you want per level. Cases sized without that reference either waste a level of height or overhang, and overhang is what crushes the load below.
+
+### Does a heavier part need a double wall case?
+
+Weight alone does not decide it. What matters is the stacking load and how many transfers the case sees. A dense part in a small single wall case is often fine, while a light bulky case stacked high is not.
+
+### What packaging suits a medical device sold at retail?
+
+A folding carton with room for the required panels, plus an insert that holds the device and any accessories. Retail medical packs usually need more text space than brands allow for at the design stage.
+
+### Can a box be delivered to a third party warehouse?
+
+Yes. Send the receiving address, any carton labeling the warehouse requires and their appointment rules. Third party sites reject deliveries on paperwork far more often than on the goods themselves.

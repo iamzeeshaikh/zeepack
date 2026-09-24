@@ -130,3 +130,27 @@ Yes. Send a question to Info@zeepack.co. Common questions are a good source for 
 ### Do the guides replace talking to someone about my order?
 
 No. They narrow the decision. The details of your product still need a quote request or a direct message.
+
+### How long is each guide?
+
+Each one is about a ten minute read, written to be used before a first order rather than skimmed. They carry tables and checklists so you can jump to the part you need. None of them are sales pages with a guide heading on top.
+
+### Are the guides updated when materials change?
+
+They are reviewed as the catalog changes. Where a board or a finish is described, the guide reflects what is actually available to order. If something reads out of date against a quote you have been sent, the quote is the current answer.
+
+### Do the guides include prices?
+
+They name the starting prices that apply across the catalog and explain what moves a quote above them. They do not price your job, because quantity, size, board and finishing all change the number. Use the guide to understand the levers, then ask for a price.
+
+### Which guide should a first-time buyer read first?
+
+The one closest to the structure you think you need. If you are choosing between a folded carton and a rigid box, start there, because that decision sets the cost tier. Material and finish guides make more sense once the structure is settled.
+
+### Can I share a guide with my team?
+
+Yes. The pages are public and can be sent as a link or printed. Brands often use one as a shared reference. A founder, a designer and a fulfillment lead each decide a different part of the same box.
+
+### Do the guides cover packaging you do not make?
+
+They stay inside what can actually be ordered here. A format may be named for comparison, such as a rigid tray against a molded tray. That is there to explain a tradeoff, not to point you elsewhere.

@@ -152,3 +152,19 @@ A window removes some board from one panel, so a solid border and, on larger cut
 ### How fast do window box quotes come back?
 
 Most quote requests get a reply within 24 hours. Sending your product size, board preference and quantity up front speeds that up further.
+
+### Does a window have to be glued in by hand?
+
+On most runs a machine tips the film in as the carton is made. Very small runs or unusual shapes are done by hand, which adds cost per piece. Either way the film goes in before the box is folded, so it cannot be added later.
+
+### Which film stays clearest over time?
+
+A clear polyester film holds its clarity longest and resists yellowing. Cheaper acetate can haze after a long shelf stay under bright light. For a product that sits on display for months, the better film is a small cost against a box that starts looking tired.
+
+### How close can a window sit to a fold?
+
+Not closer than a few millimeters, and further on a heavy board. A window cut into a crease weakens the fold and the film wrinkles as the panel bends. If the design needs the opening near an edge, we move the score rather than the window.
+
+### Can a window be added to a box I already order?
+
+It is a new dieline, not a modification. The cut changes the panel strength, so the layout is usually adjusted at the same time. The outside dimensions can stay identical, which means the box still fits your existing carton and insert.

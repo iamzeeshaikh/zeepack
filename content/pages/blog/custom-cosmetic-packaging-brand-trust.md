@@ -136,3 +136,23 @@ Reserve space based on your longest expected ingredient list, not your current o
 ### Is a custom insert included in the box price?
 
 Inserts are quoted alongside the box when requested. Paperboard, foam and EVA are the material options, chosen based on how fragile and heavy the components are.
+
+### How much does the box influence a repeat purchase?
+
+Less than the product, more than most brands assume. A carton that arrives crushed or a lid that never closes properly plants doubt about what is inside. Packaging rarely wins a second order on its own, but it can lose one.
+
+### Should a new beauty brand start with rigid boxes?
+
+Rarely. A well made carton with a considered finish reads as premium at a fraction of the cost and the storage. Rigid earns its place on a gift set, a launch edition or a price point where the box is part of what is bought.
+
+### What signals cheapness to a beauty buyer fastest?
+
+A loose fit and a misaligned print. Both are visible before anything is read. A bottle that rattles inside the carton undoes an expensive finish, which is why the insert deserves attention before the lamination does.
+
+### How do I keep a range looking like one family?
+
+Hold two things constant and let one vary. Most beauty lines fix the structure and the type, then change a single color per product. That reads as a family on a shelf and keeps the print files simple to manage.
+
+### Does a dark carton need special handling?
+
+It shows every scuff and fingerprint, so it usually needs a matte laminate or a soft touch coating to survive the counter. Dark stock also needs a heavier white ink lay down for any reversed text, which is worth planning for.

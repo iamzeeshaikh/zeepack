@@ -148,3 +148,23 @@ No. A quote is a price for the spec you sent. You can change the spec, ask for o
 ### Can you match a box I already buy elsewhere?
 
 Yes. Send its dimensions, the board type if you know it, and a photo. We quote the same build or suggest changes that suit the product better.
+
+### What if I do not know the quantity yet?
+
+Give a range and we price a few points inside it. Seeing how the unit price moves between a small run and a larger one is often what settles the decision. A quote with one number hides that.
+
+### Do you need my artwork to give a price?
+
+No. Structure, size, board, finish and quantity set the price. Artwork affects the proof stage rather than the quote. The exception is an extra process such as foil, which is priced as a line of its own.
+
+### How long does a quote stay valid?
+
+Board and freight both move, so a quote is a snapshot rather than a standing price. If you come back after a long gap we recheck it. Within a normal decision window the number usually holds.
+
+### Can I request a quote for a product I have not made yet?
+
+Yes, using the intended dimensions. Mark them as provisional so we know the sizing will be confirmed later. It is a useful way to budget a launch, as long as nobody treats the figure as final before a real unit exists.
+
+### What slows a quote down most often?
+
+A missing dimension, usually the height. Length and width get sent and the depth is forgotten, and no box can be priced without it. A photograph next to a ruler solves it faster than another round of messages.

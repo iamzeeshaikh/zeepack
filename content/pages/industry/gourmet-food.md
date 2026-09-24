@@ -125,3 +125,23 @@ Either can work, though many brands keep it on the label. That way the story sta
 ### Is a small trial run available for a new specialty food line?
 
 Yes. Low minimum order quantities are available for a first trial run, with the exact count confirmed once your container sizes and format are set.
+
+### Does a jar need a neck label as well as a body one?
+
+Only where the design needs it. A neck band adds a finishing touch on a premium jar and can carry a batch or a harvest date. It is a second application step, so it has a real cost per unit.
+
+### Can a box carry a producer story panel?
+
+One side panel is the right size for it. Keep it to a few short lines, since long text at small sizes goes unread. The specific detail, such as a region or a method, does more than general language.
+
+### What protects a glass jar in a gift set?
+
+A cavity that holds the jar at the base and the shoulder, with board between neighboring jars. Jars break where they touch each other, not where they touch the box. Separation matters more than padding.
+
+### How do I package a product with a wax or cloth top?
+
+Give the top clearance so nothing presses it flat. Cloth covers crease and wax cracks under a tight lid. A recessed top panel or a deeper box keeps the finish intact through shipping.
+
+### Should a gourmet pack show a price point clearly?
+
+The pack should look like its price before any label is read. Buyers judge value from the board, the print and the fit. A premium price on a pack that reads as mid market creates hesitation at the shelf.

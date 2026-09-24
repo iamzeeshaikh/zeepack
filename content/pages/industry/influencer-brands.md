@@ -125,3 +125,19 @@ Yes. Tell us the zone to reserve, and the artwork can be built around it so the 
 ### Does a repeatable box structure limit how creative each drop can be?
 
 No. The outer dimensions and closure can stay fixed while the printed graphics, colors and interior artwork change freely with each new drop released.
+
+### Does a drop box need a numbered edition?
+
+Numbering makes a limited release feel limited, and a numbered sticker achieves it without variable printing. It also gives buyers something to show, which is most of the value in a drop led launch.
+
+### Can a mailer be designed for a specific camera angle?
+
+Yes, and it is worth doing in this category. Decide which face is seen first when the lid opens and put the strongest element there. Most boxes are designed flat and then filmed from an angle nobody planned for.
+
+### What keeps a box looking new after a courier run?
+
+A plain outer around the printed box. Couriers scuff every parcel, and a drop that is filmed on arrival will show it. The outer costs little against a launch that depends on how the box looks on camera.
+
+### How do I package a collaboration with two logos?
+
+Give each a defined position rather than combining them. A lockup designed for the collaboration, used consistently, reads better than two logos placed near each other. Agree it before artwork starts, since it is rarely a quick decision.

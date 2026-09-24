@@ -118,3 +118,23 @@ It can, though many fragrance brands prefer a fully closed box to protect the sc
 ### What is the smallest order for a fragrance packaging run?
 
 Low minimums are available for rigid and perfume box formats. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Does a spray bottle need the nozzle locked?
+
+A clip or a collar is standard, since an unlocked actuator sprays inside the box in transit. The insert should also stop the bottle rising, because pressure on the lid is what depresses the pump in the first place.
+
+### Can a sample vial sit in the same carton?
+
+Yes, in a small slot in the insert. Pairing a full size with a travel vial is a common launch format. Keep the vial secured, since a loose glass tube beside a bottle will chip both.
+
+### What keeps a glass stopper from working loose?
+
+A collar in the insert holding the neck, plus a ribbon or band over the stopper. Stoppers turn slightly on a long route and the fragrance escapes. Supporting the neck stops the movement that loosens it.
+
+### How do I package a bottle with a fabric tassel?
+
+Give the tassel its own shallow recess so it is not compressed under the bottle. Fabric flattened for weeks keeps the crease. A recess also stops the tassel rubbing the printed insert and picking up color.
+
+### Should a fragrance carton be wrapped in cellophane?
+
+Most retail fragrance is, both as a tamper signal and to keep the carton clean on a counter. The carton has to be square and firmly glued, because the film shows any bulge or soft corner clearly.

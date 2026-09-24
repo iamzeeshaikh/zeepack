@@ -123,3 +123,23 @@ Yes. A small printed label or sticker can carry a barcode and price without addi
 ### What is the smallest order for a new yoga or meditation line?
 
 Low minimum order quantities are available for this category. The exact count depends on the format and finish, so it is confirmed with your quote.
+
+### Does a mat strap belong in the same pack?
+
+If it is sold with the mat, keeping them together avoids a lost part. A paper band around the rolled mat holding the strap is enough. A full box for a mat is rarely worth the freight it adds.
+
+### Can an incense pack keep its scent in board?
+
+Not on its own. Incense loses fragrance through paperboard within weeks and will scent everything stored nearby. A sealed inner sleeve holds the scent in and keeps neighboring products clean.
+
+### What keeps a ceramic piece safe in a light box?
+
+A cavity with give in it, such as a molded pulp or foam cradle, inside a rigid outer. Ceramics break from shock rather than pressure. Something that absorbs the impact matters more than a thicker box.
+
+### How do I package a set used during a class?
+
+Make it quiet and quick to open. Anything that crackles or needs tearing is disruptive in a studio. A simple lift off lid and a soft liner suit the setting better than a sealed retail pack.
+
+### Should a studio pack be plain or printed?
+
+Studios often prefer plain, since the product sits in a calm space and heavy print reads as retail. A single mark on a natural stock fits the setting, and it costs less than a fully printed carton.

@@ -105,3 +105,23 @@ Yes. Product boxes and mailers can be sized for smaller institutional items like
 ### Are small first-run quantities available for a new Bangor retailer?
 
 Yes. Low minimum order quantities are available. That suits a smaller shop or manufacturer testing a new product before committing to a larger print run.
+
+### Can a box be built for a records archive?
+
+Yes, with a lid and a reinforced base rated for paper weight. Records boxes fail at the base because paper is far heavier than it looks. Hand holes need a doubled panel or they tear on the first lift.
+
+### Does a campus retailer need a smaller pack size?
+
+Students buy small and often, so a smaller pack at a lower price point usually outsells a larger one. Running the same design at two sizes lets you serve both the campus shop and a regular retail shelf.
+
+### What packaging suits a forestry or wood product brand?
+
+A kraft carton suits the category visually and holds up well. For heavier items a corrugated case with a printed label costs less than printing the case itself. Keep any moisture claim modest.
+
+### Can a clinic order the same carton every quarter?
+
+Yes. Repeat runs from approved files need no new setup, which is why steady institutional orders price well. Tell us the quarterly volume so the board can be planned across the year.
+
+### Does winter road freight change what board is used?
+
+Cold alone is not the issue. Moisture is, and loads that move between a cold truck and a warm store gain condensation. A coated grade handles that cycle better than uncoated board.

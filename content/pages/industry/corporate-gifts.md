@@ -127,3 +127,23 @@ Yes. A matching paper bag can carry the same branding as the boxed gift, for eve
 ### What is the smallest batch we can order for a small executive list?
 
 Low minimums are available for corporate gift packaging. The exact count depends on the box style and finish, so it is confirmed with your quote.
+
+### Can a gift box be shipped straight to a recipient?
+
+Yes, with an outer mailer. A presentation box sent bare arrives scuffed, which undoes the gesture. The usual arrangement is a plain shipper around the gift box, so the recipient opens the parcel and finds an untouched box inside.
+
+### Does a corporate box need a card holder?
+
+A slot or a ribbon loop in the lid is a small addition that stops the card sliding under the contents. Recipients read the card first, so a card lying loose at the bottom is often missed entirely.
+
+### What insert suits a bottle and a notebook together?
+
+A two level tray, with the bottle laid in a cradle and the notebook on a flat shelf above or beside it. Standing a bottle next to a flat item wastes height and lets the bottle tip on its side in transit.
+
+### How do I keep a gift program running across quarters?
+
+Fix the box and vary the contents. Once the shell, the insert footprint and the print are settled, each quarter becomes a contents decision rather than a packaging project. Reorders then move quickly because nothing needs re proofing.
+
+### Should a corporate box carry the logo on the outside?
+
+A restrained mark reads better than a large one. The gift is from a company, so some identification is expected, but a box covered in branding reads as promotional rather than generous. Many brands put the logo inside the lid.

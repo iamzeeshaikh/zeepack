@@ -160,3 +160,23 @@ Yes. Low minimums are available across this category. The exact number depends o
 ### How fast will a quote come back?
 
 Most quote requests get a reply within 24 hours. Sending the product size, quantity and intended channel up front speeds that up.
+
+### Is a printed box always better than a plain one with a sticker?
+
+Not for a first run. A stock shell with a printed sticker lets you test a product without tooling a dieline. The economics flip once volume rises, because a sticker is applied by hand every time while print happens in the same pass as the box.
+
+### How many box sizes should a small brand start with?
+
+Two in most cases. One that fits the bestseller and one for the largest item. Adding a third usually costs more in setup and stock than the void space it saves. Group the rest of the range into those two and revisit once orders grow.
+
+### What makes a box feel expensive without a higher price?
+
+A tight fit, a clean fold and one considered detail. Boxes read as cheap when the product rattles or the flap gapes. Fixing the fit costs nothing extra at the dieline stage. A single spot finish then does more than a fully coated panel.
+
+### Should the product name print on every panel?
+
+No. Repeating it on all sides makes the box look like stock packaging. Put the name on the front and one side. Use the other panels for what the buyer looks for, such as contents, size or a short use line.
+
+### How long does artwork usually take to sign off?
+
+That part sits with you rather than with us. Brands that send print ready vector art and a clear panel list often approve a proof in one round. Where copy is still being written, sign off can stretch, which is the most common cause of a delayed start.

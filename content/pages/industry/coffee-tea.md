@@ -129,3 +129,23 @@ Most brands print a fixed layout and add the date with a separate label or stamp
 ### Can I order a small batch of bags for a new roast?
 
 Low minimums are available for coffee and tea packaging. The exact count depends on the bag size and finish, so it is confirmed with your quote.
+
+### Can a tin and a bag carry the same label size?
+
+Rarely. A tin is a fixed cylinder and a bag changes shape as it fills, so a label sized for one distorts on the other. Keeping the design and scaling it to two label sizes is the workable version of matching.
+
+### What size sampler box fits four retail bags?
+
+Measure a filled bag, not a flat one, and lay four out with a finger width between them. Filled bags gain width at the base. A box cut from flat dimensions will bulge at the sides once it is packed.
+
+### Does a tea caddy need an inner liner?
+
+Loose leaf does better with one. Board is porous and tea takes on odor faster than most products. A foil or coated liner holds the aroma in and keeps the box from flavoring the leaf over a long shelf stay.
+
+### How do I show a grind option without a new print run?
+
+Leave a blank strip and apply a grind label at packing. Roasters carrying whole bean and several grinds cannot justify a print run each. One printed bag and a set of small labels covers the whole range.
+
+### Should a wholesale bag skip the retail finish?
+
+Usually yes. A cafe decants from a wholesale bag, so the finish is never seen by a customer. Dropping the laminate and running one ink on a plain stock takes real cost out of the largest volume you buy.

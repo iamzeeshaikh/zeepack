@@ -167,3 +167,23 @@ It gives a velvet feel that people notice the moment they pick the box up. On ve
 ### How do I print an exact shade on the carton?
 
 Specify a Pantone spot color for the shade swatch. CMYK can shift slightly between runs, which shows most on skin tones. Check the proof against a printed color guide before you approve it.
+
+### Should a serum carton be sealed or left open ended?
+
+A tamper seal is standard for anything applied to skin. A small sticker across the tuck flap is the cheapest route and needs no change to the box. A glued end carton seals more firmly but has to be torn open, so the carton is not reusable.
+
+### Can a cosmetic box carry a mirror or an applicator?
+
+Yes, with a cavity sized for it. The applicator usually sits in a slot in the insert rather than loose beside the bottle. Anything with a hard edge needs a lip of board between it and the printed wall, otherwise it marks the print in transit.
+
+### How small can printed type go on a carton panel?
+
+Six point type stays legible on coated board with a clean font. On kraft or textured stock, push it to seven or eight, because the fiber breaks up fine strokes. Reversed white type needs to be larger still, since ink spread closes the letter shapes.
+
+### Does a refill pack need the same box as the original?
+
+It rarely should. A refill sells on being lighter and cheaper, so a flat carton or a printed sleeve fits the story better than a rigid box. Keep the color and type consistent so the two read as one line on a shelf.
+
+### What is the usual reason a cosmetic proof gets rejected?
+
+A shade that reads differently on the box than on the bottle. The two are printed on different substrates by different processes, so a match has to be checked side by side. Send a physical sample of the bottle label with the artwork, not a screenshot.

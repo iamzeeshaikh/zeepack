@@ -123,3 +123,23 @@ Yes, mostly in transit and storage after delivery. Humid or cold environments ca
 ### Is Alaska or Hawaii excluded from free shipping?
 
 No. Free shipping covers all 50 states, including Alaska and Hawaii.
+
+### Do prices change depending on where I am?
+
+The unit price does not change by state. Shipping within the USA is free, so a buyer in Oregon and a buyer in Florida see the same number on the same specification. What can differ is transit time, which runs longer to remote areas.
+
+### Can you ship to a fulfillment center instead of my address?
+
+Yes, and many brands do. Give us the receiving address and any requirements the center publishes, such as carton labels or a delivery appointment. Those rules are easier to meet if we know them before the job is packed.
+
+### Does a box designed for a dry state work in a humid one?
+
+Usually, but the margin narrows. Board loses stiffness as it takes on moisture, so a box that is borderline in Arizona can fail in Florida. If the product ships nationally, we specify for the harder climate rather than an average.
+
+### Which regions take longest to reach?
+
+Remote addresses, and anything off the mainland, sit at the long end of the transit window. Most of the contiguous states fall inside the normal 3 to 5 business days once the order leaves. We flag anything likely to run longer at quote stage.
+
+### Can a single run be split between two delivery points?
+
+Yes. Split deliveries are common where a brand supplies its own warehouse and a retail partner from the same run. Tell us the split before the job is packed, because the cartons are made up per destination.

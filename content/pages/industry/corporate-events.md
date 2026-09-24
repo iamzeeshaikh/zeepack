@@ -125,3 +125,23 @@ Often, yes, using a printed label or sticker on a standard box design. That keep
 ### What is the smallest quantity we can order for a small internal event?
 
 Low minimums are available for corporate event packaging. The exact count depends on the box style and finish, so it is confirmed with your quote request.
+
+### Can a kit box be packed by a venue team on site?
+
+Only if the build is simple. Venue staff pack at speed with no instructions, so a box needing more than a fold and a drop will be done wrong. Ship kits pre assembled where the contents allow it.
+
+### Does a name badge belong in the same box?
+
+Keeping it separate is usually easier, because badges are personalized and the kits are not. One generic kit plus a badge handed out at registration avoids matching a named box to a named person at a busy door.
+
+### What board survives being stacked at a loading dock?
+
+A corrugated outer sized so the cartons stack square. Damage at a dock comes from leaning stacks rather than impacts. A box that is taller than it is wide will lean, whatever the board grade underneath it.
+
+### How do I package a kit that changes per attendee tier?
+
+One outer box, different inserts. The shell, the print and the freight stay common, and only the contents change. Color coding the inner card is enough to tell tiers apart without running two printed box versions.
+
+### Should an event box carry the date on it?
+
+Only if the box is a keepsake. A dated box cannot be reused if the event moves or stock is left over. Most organizers print the event identity on the box and put the date on a card inside.

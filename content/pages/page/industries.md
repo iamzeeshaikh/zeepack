@@ -121,3 +121,23 @@ Many states require child-resistant packaging for cannabis, but the rules differ
 ### Which trades rely most on corrugated boxes?
 
 E-commerce, subscription and heavier food brands use corrugated most. Their products travel through the parcel network, where fluted board resists crushing.
+
+### Which industries need the most lead time?
+
+Anything tied to a season or a launch date. Confectionery, gifting and beauty all cluster their orders, so the window to approve artwork narrows. Working back from the on shelf date rather than forward from today is what keeps those jobs calm.
+
+### Does a regulated product cost more to package?
+
+The board and the printing cost the same. What adds cost is panel space and version control, because a required panel takes room and each variant may need its own print file. Planning the panel early keeps that under control.
+
+### Can one box serve both a retail shelf and an online order?
+
+Sometimes, with a sturdier board and a protective outer. A shelf box is designed to look right under lights, a parcel box to survive handling. Asking one piece to do both usually means losing the shelf look or paying for heavier board.
+
+### What do industrial and trade buyers usually need?
+
+Plain, strong and repeatable. Print matters less than consistency of size and stacking strength, because the boxes feed a process rather than a shelf. Those jobs are specified around board grade and tolerance rather than finish.
+
+### How do I package a product that spans two industries?
+
+Pick the structure from the harder requirement and the design from the softer one. A candle in a gift set is a candle for protection and a gift for presentation. Solving protection first avoids a box that looks right and arrives broken.

@@ -123,3 +123,23 @@ Yes, if the tray cavity is cut to the roller bottle's own shape rather than reus
 ### What is the smallest kit order ZEEPACK can produce?
 
 Low minimum order quantities are available. The exact count is confirmed once your bottle count and finish are set.
+
+### Does a dropper insert need cap clearance?
+
+Yes, measure with the dropper cap fitted. Dropper bulbs add height that the bottle spec does not show. A cavity cut to the bottle alone presses on the bulb and the pipette works loose in transit.
+
+### Can a kit box be restocked with single bottles?
+
+If the cavities are a standard size, yes, and customers value it. A kit that can be refilled from singles keeps the box in use and drives repeat sales. Odd cavity sizes make the box a one use item.
+
+### What keeps bottle labels from smudging in a box?
+
+A film label or a laminate, since oil residue on the outside of a bottle attacks paper labels. Cavities that hold bottles apart also help, because most smudging comes from bottles rubbing against each other.
+
+### How do I package a diffuser with its oils?
+
+Separate compartments and the heavier diffuser at the base. Glass vials packed beside a ceramic or plastic unit will chip unless walled off. A stepped tray handles the height difference between the two.
+
+### Should a kit carry a dilution chart?
+
+Inside the lid is the right place for it. It is the question buyers have first and the information they lose first. Printing it on the box means it stays available for as long as the kit is kept.

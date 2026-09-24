@@ -147,3 +147,23 @@ Paperboard formats such as cartons and inserts start at $0.75. Mailers and corru
 ### Can a recycled-content board still take a foil finish?
 
 Yes. Foil stamping, embossing and lamination all work on recycled-content and kraft stocks the same way they work on standard board. The finish choice does not depend on the fiber source.
+
+### Does removing a laminate change how a box prints?
+
+Yes. Ink sits differently without a film over it, so colors read slightly flatter and the surface scuffs more easily. An aqueous varnish recovers some of the protection while staying in the paper stream. Test a proof rather than assuming the design carries over.
+
+### Is a smaller box the cheapest change to make?
+
+Usually. Right sizing cuts board, fill and dimensional weight in one move, and it needs no new material. Most brands find the saving on freight alone pays for the new dieline. It is the change with the least risk attached.
+
+### Which recycled grades take print well?
+
+Recycled white board prints close to virgin stock for most work. Recycled kraft shifts warmer and softens fine detail. A high recycled content corrugated liner shows more speckle. None of these stop a design working, but they change what a proof should be judged against.
+
+### Can a window be kept without plastic film?
+
+A cut opening with no film works for dry goods that need no barrier, such as soap or a candle in a jar. Where the product must stay clean or sealed, the film is doing real work. Shrinking the window is the usual middle route.
+
+### How do I compare two options without the marketing language?
+
+Ask three things about each. What is it made from, what happens to it after use where your customers live, and how much of it is there. Weight and material are facts. Most other claims need a certificate behind them to mean anything.

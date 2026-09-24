@@ -149,3 +149,23 @@ Yes, unless a collapsible rigid style is chosen. Most rigid boxes ship and store
 ### Is there a minimum order for either structure?
 
 Low minimum order quantities are available for both. The exact minimum depends on the size, material and finish, and it is confirmed in your quote.
+
+### Which structure suits a subscription box?
+
+A folded structure, almost always. Subscriptions ship monthly and flat storage keeps the warehouse workable. A rigid box arrives built and eats space from the day it lands, which makes it awkward for a recurring program.
+
+### Can a folding carton hold a heavy product safely?
+
+Up to a point, with a heavier caliper board and a strong closure. Past that the carton bows and the closure strains. Products above that weight either move to corrugated for the shipping leg or to a rigid structure for presentation.
+
+### What does a rigid box do that a carton cannot?
+
+Hold its shape under a lid, take a wrap paper with a texture, and survive being kept. Those three things are what people pay for. If none of them matter to your product, the carton is doing the same job for less.
+
+### How does the price gap between them narrow?
+
+Quantity closes some of it, because rigid setup spreads across a larger run. A carton loaded with finishing closes more, since foil, spot gloss and a fitted insert push it toward rigid territory. Compare finished packs rather than base prices.
+
+### Which one is easier to change later?
+
+The carton. A new dieline is cheaper to tool and the flat format makes a revised version easy to introduce. A rigid box carries more tooling, so changes are worth batching rather than making one at a time.

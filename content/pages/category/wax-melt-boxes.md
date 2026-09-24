@@ -145,3 +145,19 @@ Rigid chipboard and heavier SBS hold their shape longest in warm rooms. Kraft is
 ### Can one dieline work for several scents in a line?
 
 Usually yes. Most brands keep one box size and structure across a scent line, then change only the printed artwork. That keeps setup costs down and speeds up new scent launches, since only the graphics need approval each time.
+
+### Does the clamshell go inside the printed box?
+
+In most lines, yes. The clamshell holds the wax and the box carries the brand and the scent name. Size the box to the clamshell with a little clearance, since the plastic flexes. Some brands skip the box and use a printed belly band instead.
+
+### Can the scent name be changed without a new box run?
+
+Yes, if the box is printed with a blank panel for a label. Many small lines run one printed shell and apply a scent sticker at packing. It costs a little per unit but removes the need for a separate print run for every fragrance.
+
+### How do I stop wax melts sticking together in a warm room?
+
+That is a wax and storage question more than a box one, though the box helps. A divided insert keeps cubes from pressing into each other. Storing the cartons away from a sunny wall or a heater matters more than any board choice.
+
+### Is a hanging tab worth adding to a wax melt box?
+
+If the product sells on a peg hook, it is essential. A euro slot is die cut into the top panel and needs a reinforced strip behind it, otherwise the board tears. For counter and shelf display it adds cost with no benefit.

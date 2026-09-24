@@ -131,3 +131,19 @@ Yes. Low minimums are available for a small or growing brewer, and the exact cou
 ### Do growlers and taproom formats need the same label as a retail bottle?
 
 No. A growler or keg format usually needs a lighter neck label or tap sign. That is distinct from the fuller retail label a bottled product carries on shelf.
+
+### Does a crown cap need a neck label as well?
+
+Not for function, but it is where brands add a flavor cue that reads when bottles are stood in a cooler. The body label carries the required detail. A neck band is a small printed part and easy to change per batch.
+
+### What holds bottles apart in a four pack?
+
+A full height divider, since glass knocks at the shoulder rather than the base. A basket carrier with partitions handles both the carry and the separation. A plain wrap without dividers will let bottles ring against each other.
+
+### Can a carrier handle condensation from a cold pack?
+
+Only if the board is coated or the carrier is designed for it. Plain board softens as the bottles sweat and the handle tears at the first lift. A moisture resistant coating is the standard fix for chilled display.
+
+### Should a taproom pack skip printed board entirely?
+
+Often yes. Product sold over a counter is carried a short distance and the customer already knows the brand. A plain carrier with a sticker covers it. Save printed board for the retail shelf, where the pack has to sell itself.

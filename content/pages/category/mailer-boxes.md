@@ -144,3 +144,23 @@ Mailer boxes start at $1.00 per piece. Size, board grade, print, finish and quan
 ### How fast does a quote come back?
 
 Most quote requests get a reply within 24 hours. Sending size, weight and quantity up front speeds up the response.
+
+### Will a printed mailer hold up to rain on a doorstep?
+
+Corrugated board absorbs water, so no printed mailer is waterproof on its own. A laminated finish slows that down and keeps the ink from lifting during short exposure. For products that cannot get wet, a poly bag inside the mailer is a safer answer than a heavier coating.
+
+### Can a return label fit inside a mailer for exchanges?
+
+Yes. Brands that expect returns often print a short instruction and a blank panel on the inside face. The label is applied after the box is made, so it stays out of the print file. Leave that panel unvarnished, because adhesive holds poorly on a laminated surface.
+
+### How do I stop a product rattling inside a mailer?
+
+Rattle means the inner dimensions are too generous. Measure the product at its widest point and add only what the packing material needs. A paperboard insert, a corrugated pad or crinkle fill each close the gap. Inserts also stop the product pressing against a printed panel and scuffing it.
+
+### Does a mailer box need tape across the front?
+
+No. A tuck front panel locks under the front wall and holds without tape at most weights. Heavier contents, or a long route with several handovers, are safer with a tamper strip. Some brands add a branded sticker instead, which seals the flap and doubles as a closing detail.
+
+### Can one mailer size work for several products?
+
+Often yes, if the products sit close in their largest dimension. One size cuts setup cost and simplifies packing at the bench. The tradeoff is void space around smaller items, which means more fill and more dimensional weight. Two sizes usually beat one once the range spreads out.

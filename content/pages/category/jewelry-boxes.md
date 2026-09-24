@@ -170,3 +170,19 @@ Paper-wrapped rigid board and paperboard are accepted in many curbside programs.
 ### What belongs in a first jewelry box quote request?
 
 The piece type, its measurements, the quantity, the opening style and any finish ideas. A photo of the piece helps a lot. Most requests get a reply within 24 hours.
+
+### Does a ring slot need to fit every band width?
+
+No, and trying makes it fit none well. A foam or flocked slot grips across a normal band range because the material gives. Very wide or very thin bands are better served by a pad the ring sits on, with a ribbon holding it in place.
+
+### What keeps a chain from tangling inside the box?
+
+A slotted pad or a small hook the clasp attaches to. Laying a chain loose in a tray guarantees a knot by the time it arrives. A velvet pad with a cut slit lets the chain sit in a line, which is also how it photographs best.
+
+### Is flocking or a paper lining better inside a jewelry box?
+
+Flocking feels closer to a traditional jeweler's box and hides small imperfections in the board. Paper lining costs less, prints in your own color and separates more easily from the shell. Flocking suits a keepsake box, paper suits a box that ships in volume.
+
+### How do I package a set without a separate box per piece?
+
+One tray with shaped positions for each piece, and a lid that closes over all of them. It reads as a set rather than a bundle and costs less than three boxes. Leave a board wall between hard stones so they do not touch in transit.

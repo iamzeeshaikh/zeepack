@@ -144,3 +144,23 @@ Most do, though flat surfaces take foil and embossing more cleanly than curved o
 ### What happens if I am not sure which style fits my product?
 
 Send photos and rough dimensions of the product. We will suggest a starting structure before you commit to artwork or a quantity.
+
+### Does the wrap paper have to match on the lid and the base?
+
+No. Many brands run a printed wrap on the lid and a plain stock on the base to hold the cost down. The two papers should share a finish family, since a matte base under a gloss lid reads as a mistake. Say so at quote stage, because a second wrap adds a print setup.
+
+### Can I reorder the same rigid box a year later?
+
+Yes. We keep the dieline and the print files against your job, so a repeat run starts from the approved spec rather than a fresh setup. Board and wrap stocks do change over time. If a paper has been discontinued we show you the nearest match before the run starts.
+
+### Are rigid boxes delivered assembled or flat?
+
+Standard rigid boxes arrive fully assembled, because the board is wrapped and glued before it ships. That means they take warehouse space from the day they land. Collapsible styles are the exception and travel folded flat. Choose that route if storage is tight or freight volume is the bigger cost.
+
+### What artwork format prints best on wrapped board?
+
+Send vector files for logos and type, with fonts outlined and a CMYK color space. Photographs should sit at 300 dpi at final size. Add bleed on every wrap edge, since the paper folds around the board and artwork that stops short will show a white line at the corner.
+
+### What happens if boxes arrive damaged?
+
+Tell us within 15 days and send photographs of the outer carton and the damaged pieces. We check those against the approved sample and the packing list. Where the fault is ours, we reprint the affected quantity. Transit damage is taken up with the carrier, and your photographs support that claim.

@@ -147,3 +147,23 @@ Yes. Tap the WhatsApp button on this page. It works well for sending product pho
 ### Can I send photos of the packaging I use now?
 
 Yes. Photos of your current box help us match its size and style. Add a note on what you want to change, such as the board, the print or the way it opens.
+
+### How soon should I expect a first reply?
+
+Messages sent during a working day are usually answered the same day. Requests that arrive over a weekend are picked up at the start of the week. If a reply has not reached you, check the spam folder before sending again, since attachments sometimes route there.
+
+### What is the fastest way to price an urgent job?
+
+Send the size, the quantity and a photograph of the product in one message. Those three things let us price without a back and forth. A phone call on top helps if the deadline is tight, because a structure decision takes only a few minutes.
+
+### Can someone review artwork before I commit to a run?
+
+Yes. Send the file and tell us the box type and size you have in mind. We check resolution, color space and whether anything sits too close to a fold. There is no charge for that review and it does not commit you to ordering.
+
+### Should I make contact before or after choosing a box style?
+
+Before, if the product is unusual or you are weighing two structures. A short conversation often removes a style that was never going to work. If you already know the style, going straight to a quote request is faster.
+
+### Can I get a written summary after a phone call?
+
+Ask for one and we send it. A written note of the structure, board, finish and quantity discussed keeps everyone working from the same spec. It also gives you something to circulate internally before a purchase decision.

@@ -127,3 +127,23 @@ A sturdy outer case helps limit crushing, though heat itself affects the product
 ### Is a small first order possible for a new supplement line?
 
 Yes. Low minimum order quantities are available, with the exact count confirmed once your container type and finish are set.
+
+### Does a shaker bottle need its own carton?
+
+For retail, a carton gives panels for the branding and protects the lid thread. Sold online, a printed band around the bottle is usually enough. The carton is mostly a shelf tool here.
+
+### Can a bar box double as a display tray?
+
+A case designed to tear down into a tray is common in this category, since bars sell from counters. Design the tear line into the artwork so the finished tray still looks deliberate rather than broken open.
+
+### What keeps a pouch upright on a gym shop shelf?
+
+A gusseted base sized to the fill weight. A pouch that slumps at the front of a shelf reads as old stock. If the product is light, a smaller pouch filled properly looks better than a big one half full.
+
+### How do I package a stack of the same product?
+
+A simple corrugated tray with a printed band, rather than a full carton. Multipacks in this category compete on price, so a heavy outer eats the saving that makes the pack worth buying.
+
+### Should a fitness pack show flavor or format first?
+
+Format first, since a buyer is choosing between a powder, a bar and a capsule before they choose a flavor. Once the format is clear at a glance, flavor becomes the second read and works well in color coding.

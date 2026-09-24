@@ -158,3 +158,19 @@ Yes. Printed paper bags are available for carrying boxed candles out of a store.
 ### Can each scent have its own design?
 
 Yes. Many brands keep one layout and change a color band or the scent name for each fragrance. Tell us how many versions you need and the quantity of each when you request a quote.
+
+### Should the box mention a burn time or a safety line?
+
+Most candle brands print a short safety line and a burn instruction on a side panel or the base. We set the panel size around the text you supply. We do not draft regulatory wording. Send the final copy and we place it where it stays readable after filling.
+
+### How much clearance does a glass jar need inside the box?
+
+Enough for the jar to drop in without scraping, and not so much that it rocks. A couple of millimeters around the widest point is typical for a straight sided jar. A tapered vessel needs the measurement taken at its shoulder, because that is the point that catches.
+
+### Do candle boxes ship better with an insert or with fill?
+
+An insert. Loose fill settles during transit and the jar ends up resting on a wall. A paperboard platform or a corrugated collar holds the glass off every face. It also keeps the jar upright, which matters if the wax has not fully cured.
+
+### Can a candle box double as the shipping box?
+
+Only if it is built for it. A printed carton sized to the jar has no crush room and arrives scuffed. Brands shipping direct usually put the retail box inside a mailer. A corrugated candle box with a fitted insert can travel alone on a short route.

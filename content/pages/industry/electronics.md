@@ -131,3 +131,23 @@ Often the outer box can stay consistent while the insert changes per item, keepi
 ### What is the smallest order for a new electronics accessory?
 
 Low minimums are available for electronics packaging. The exact count depends on the box style and insert, so it is confirmed with your quote request.
+
+### Does an antistatic bag belong inside the box?
+
+For bare boards and components, yes. For a finished consumer product in a housing it is usually unnecessary. Adding one where it is not needed sends a signal of fragility that the product may not deserve.
+
+### Can a box include a printed setup guide?
+
+Printing the first steps inside the lid works better than a loose sheet, because it is read at exactly the right moment. Keep the full manual as a separate document or online, and use the lid for the three steps that matter.
+
+### What keeps a battery product compliant in transit?
+
+The required marks on the outer and the cell packed to the carrier's rules. This is a shipping requirement rather than a design choice, so confirm the current rules before artwork is set. The marks have fixed sizes and positions.
+
+### How do I package a product with a detachable base?
+
+Separate cavities, with the heavier part at the bottom of the box. A base and a body packed together will knock through any thin divider. Keeping the mass low also stops the box toppling on a shelf.
+
+### Should a box be sealed or resealable for returns?
+
+Resealable helps in a category with high return rates. A tuck closure or a second adhesive strip lets the customer send it back in the original pack. Sealed cartons mean returns arrive in whatever the customer had at home.

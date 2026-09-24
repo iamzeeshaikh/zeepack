@@ -120,3 +120,23 @@ Yes. Every box is sized to the product, so there is no stock size to choose from
 ### How do I know if a product needs a rigid box?
 
 A rigid box earns its cost when the box is part of the product. Gifts, launches, jewelry and fragrance are common examples. Everyday retail goods rarely need one.
+
+### Can I mix formats in a single order?
+
+Yes. Brands often run boxes, tissue and stickers together so everything lands at once. Each format is priced on its own, since they are made differently. The advantage is one conversation, one approval round and one delivery.
+
+### Which formats can carry a full color photograph?
+
+Coated paperboard and rigid wraps hold photographic detail best. Kraft and recycled stocks soften it, and corrugated depends on the flute and the print method. If a photograph is central to the design, choose the board before the structure.
+
+### What is the difference between a stock size and a custom size?
+
+A stock size is an existing box you fit the product into. A custom size is cut to the product. Custom sizing is standard here rather than an upgrade, which is why the fit question is asked before anything else.
+
+### Do add-ons like inserts have to be ordered at the same time?
+
+It is cheaper if they are, because one setup covers both and they arrive together. Ordering an insert later is possible. You pay a second setup and a second delivery, and the fit has to be checked against a box that already exists.
+
+### How do I compare two formats fairly?
+
+Price them at the same quantity and include everything the pack needs. A cheaper box that requires an insert and an outer mailer can land above a rigid box that needs neither. Comparing the finished pack rather than the shell is the only fair test.

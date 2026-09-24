@@ -130,3 +130,23 @@ Often yes, especially for anything that gets wet or handled outdoors often. Ask 
 ### Is there a minimum order for an outdoor gear packaging line?
 
 Low minimums are available across corrugated, display and product box formats. The exact count depends on size and finishing, so it is confirmed with your quote.
+
+### Can a pack be opened with gloves on?
+
+If it sells to people using it outdoors, it should be. Small tear notches and tight blister seals defeat cold hands. A simple tuck or a pull tab sized for a gloved grip is a detail that gets remembered.
+
+### Does a hang tab hold a heavy accessory?
+
+Not without reinforcement. A euro slot in single board tears under weight, usually in the store rather than at home. A doubled strip behind the slot, or a separate hang card, is what holds a heavier item on a peg.
+
+### What protects a coated metal surface from rubbing?
+
+A soft sleeve or a lined cavity. Powder coated and anodized surfaces mark against bare board, and the mark is permanent. A thin foam wrap costs little and keeps the product looking new through several handling stages.
+
+### How do I package a folded item that must stay flat?
+
+A board backer behind it and a snug envelope or box around it. Maps, shells and technical layers all crease if the pack allows movement. The backer is cheaper than the returns that soft packing produces.
+
+### Should gear packaging survive being stored outdoors?
+
+Assume it will be, at least in a garage or a van. A laminated or varnished surface handles damp far better than bare board. Where packaging doubles as long term storage, that coating is doing real work rather than decoration.

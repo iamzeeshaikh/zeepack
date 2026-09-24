@@ -127,3 +127,23 @@ Yes. A printed sleeve can wrap a multi-can pack for shelf presentation without t
 ### What is the smallest order for a new energy drink launch?
 
 Low minimums are available for energy drink packaging. The exact count depends on the format and finish, so it is confirmed with your quote request.
+
+### Can a can be shipped without a tray?
+
+Singles sent direct need a fitted insert, since a loose can will dent and a dented can leaks. For volume, a tray inside a case is standard. Cans handle stacking well but poorly tolerate point impacts.
+
+### Does a shrink wrap need a printed film?
+
+Only if the pack sells as a unit on a shelf. A clear wrap over printed cans is cheaper and shows the product. Printed film makes sense for a multipack that needs its own identity next to singles.
+
+### What board survives a chilled cooler for weeks?
+
+A coated or laminated stock. Coolers run damp, and plain board softens at the base first, which is where the weight sits. A moisture resistant grade keeps the pack square until the last can is sold.
+
+### How do I package a multi flavor variety pack?
+
+Show every flavor through a window or print them on the front. Buyers pick variety packs on what is inside, so a closed box that hides the mix loses to one that shows it. Keep the count per flavor visible.
+
+### Should a case be designed as a shelf ready tray?
+
+For anything sold through a convenience chain, it usually should. A case that tears down into a display tray saves staff time and gets stocked faster. That often matters more to a buyer than the print on it.

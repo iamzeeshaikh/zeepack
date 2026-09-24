@@ -105,3 +105,23 @@ Usually, yes. Air freight suits a time-sensitive shipment, while standard truck 
 ### Is a low minimum order available for a small Aurora shop?
 
 Yes. Low minimum quantities are available. The exact number depends on the box style and finish, and is confirmed with your quote.
+
+### Can a dispensary carton carry a state warning panel?
+
+Yes, to the size and position Colorado sets. Because those elements are fixed, we place them first and build the design around them. Send the current requirement, since it is the part most likely to change.
+
+### Does altitude change how a sealed pouch behaves?
+
+A sealed pouch filled at lower elevation will look inflated at altitude, which customers read as a fault. Filling with slightly less headspace, or using a one way valve, avoids the complaint.
+
+### What packaging suits a clinic supplying its own patients?
+
+A plain carton with a clear printed label. The buyer is a professional and the pack is opened once, so print budget is better spent on legibility than on finish.
+
+### Can a case hold small parts without a plastic tray?
+
+Yes. A folded paperboard divider or a die cut insert holds small components and keeps the pack in one material. Plastic only becomes necessary where the part needs a precise shaped cradle.
+
+### Should a box be sized for a delivery van route?
+
+If the product is delivered locally rather than shipped, sizing to the van shelf or tote makes each run more efficient. Drivers handle a well sized case faster, which matters more than freight cost on a short route.

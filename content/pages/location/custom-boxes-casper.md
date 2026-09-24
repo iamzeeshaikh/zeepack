@@ -105,3 +105,15 @@ Most quote requests get a reply within 24 hours. Sending the product, quantity a
 ### Can returns be made if a job order changes?
 
 New, unopened orders can be returned within 15 days. Check the refund and returns policy before placing a large equipment-supply order.
+
+### Can a case be built for a part covered in protective grease?
+
+Yes, with a sealed inner liner. Grease reaches the printed face of a plain case within days. The liner keeps the case sellable and stops the part marking whatever travels with it.
+
+### Does a box need to survive a gravel access road?
+
+Vibration over a rough road works fasteners loose and lets contents shift. A tighter fit and a stronger closure matter more than a thicker board, since the damage comes from movement rather than impact.
+
+### What packaging suits a rodeo or event merchandise run?
+
+A simple printed bag and a plain box, ordered as a small run. Event merchandise sells over a few days, so cost per unit and quick handover matter more than presentation.

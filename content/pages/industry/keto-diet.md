@@ -131,3 +131,19 @@ Yes. Low minimums are available for a new or growing keto line, and the exact co
 ### Can a keto starter kit ship in one combined box?
 
 Yes. Sizing the outer box around the tallest item, usually a bottle, lets a bar and a powder pouch fit alongside it with light padding.
+
+### Will a high fat bar stain a printed carton?
+
+Without an inner wrap, over time it will. Fat migrates into board and leaves a translucent mark that shows through the print. The bar needs a sealed flow wrap or a foil sachet, and the carton then stays clean through its shelf life.
+
+### Can a powder tub label survive a refrigerator?
+
+Only with an adhesive rated for cold and damp. A standard paper label lifts at the edges once condensation forms on a cold tub. A film label with a cold rated adhesive holds, and it also survives being wiped down.
+
+### How do I package a snack that softens in heat?
+
+Support it rather than seal it tighter. A fitted tray keeps the shape while the product is warm, so it firms up again without deforming. Loose packing lets a soft bar flatten against a panel and it never recovers.
+
+### Should a macro breakdown sit on the front panel?
+
+For this category, usually yes. Buyers scan carbohydrate and fat numbers before anything else, so burying them on the back costs attention. Keep the front figure short and put the full panel where the rules require it.

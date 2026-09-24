@@ -135,3 +135,23 @@ A corrugated board with dividers works well, since it resists denting from sharp
 ### What is the smallest order for a new accessory launch?
 
 Low minimums are available for cycling accessory packaging. The exact count depends on the box style and finish, so it is confirmed with your quote.
+
+### Does a chain or cassette need a grease barrier?
+
+Anything oiled needs a sealed inner bag before it touches board. Grease wicks into paperboard within days and the stain reaches the printed face. The bag also keeps the part from marking whatever else shares the box.
+
+### Can a long part ship without a custom length box?
+
+Rarely without damage. Handlebars, forks and seatposts all sit outside standard cartons, and an oversized box with fill lets the part swing. A long narrow box with end caps costs less than replacing a bent component.
+
+### What keeps small fasteners from escaping in transit?
+
+A sealed pouch fixed to the insert, not loose in the box. Bolts and spacers work their way into corners and get thrown out with the packaging. Fixing the pouch in place also tells the customer nothing is missing.
+
+### How do I package a part sold with an instruction sheet?
+
+Put the sheet on top, under the lid, where it is seen before the part is lifted. A sheet at the bottom is found after the job has been attempted. Size it to the box so it lies flat rather than folded.
+
+### Should a workshop pack skip retail printing?
+
+For parts sold to trade, yes. A plain box with a clear part number label is what a mechanic actually needs. The saving is worth taking on the volume lines and spending on the accessories sold from a shop wall.

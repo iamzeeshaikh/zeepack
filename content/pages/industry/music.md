@@ -129,3 +129,23 @@ Often yes. A retail box may need a window or a hang tab for shelf display. A dir
 ### Is there a minimum order for a music accessory packaging line?
 
 Low minimums are available for rigid and product boxes. The exact count depends on size, insert complexity and finish, so it is confirmed once those details are set with your quote.
+
+### Does a cable need a coil tie inside the box?
+
+A tie or a channel, otherwise the cable unwinds and fills the box. A loose cable also presses against the printed panel and can mark it. A simple paper band costs almost nothing and makes the pack look ordered.
+
+### Can a pedal box double as a shipping carton?
+
+Only in corrugated with a fitted insert. A printed retail box sent alone arrives dented, and pedals are heavy for their size. Most brands ship the retail box inside a plain shipper and keep the retail box unmarked.
+
+### What protects a finished wood surface in a box?
+
+A soft liner and no direct contact with a cut edge. Lacquered wood scratches against board and the mark shows under stage lighting. A cloth sleeve or a flocked cavity is the usual answer for anything with a finished face.
+
+### How do I package a set with a manual and a warranty?
+
+Put the paperwork in a flat compartment under the lid so it is seen before the product is lifted. Paper slid down the side of a box gets bent and often missed. A printed pocket also keeps the two documents together.
+
+### Should an accessory box carry a hang tab?
+
+If it sells from a wall in a music store, it is essential. A euro slot needs a reinforced strip behind it, otherwise the board tears under a heavier accessory. For online only sales the tab adds nothing.

@@ -101,3 +101,23 @@ Yes. Low minimum quantities are available, so a short seasonal run does not requ
 ### Do you offer child-resistant cannabis packaging for the Alaska market?
 
 Not currently. ZEEPACK's product range does not include child-resistant cannabis packaging at this time, though standard board suits many other regulated categories.
+
+### Should a box be sized to an air freight pallet position?
+
+If freight moves by air, yes, because unused height is paid for on every shipment. Cases cut to stack cleanly within a pallet position cut the cube. That saving usually outweighs the cost of a custom size.
+
+### Can packaging arrive before a short summer retail season?
+
+Plan backward from your opening date. Handling takes 3 to 5 business days and transit adds its own window, which runs longer to Alaska. Ordering well before the season starts is the only reliable approach.
+
+### Does a box shipped to a village hub need extra strength?
+
+Usually yes, since the load is handled several times and may finish on a small plane or a barge. Each transfer is a chance for a crushed corner. A heavier grade costs less than the replacement freight.
+
+### What packaging suits a smoked fish product sold to visitors?
+
+A sealed pouch inside a printed carton. The pouch carries the barrier and the shelf life, the carton carries the branding and survives being packed in a suitcase. Vacuum packs alone tend to arrive home looking poor.
+
+### Can a remote lodge order gift packaging in a small run?
+
+Yes. Low minimums suit a lodge shop that sells a few hundred pieces a season. Order in one batch before the season rather than in small repeats, since each delivery carries its own transit time.

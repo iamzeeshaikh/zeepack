@@ -123,3 +123,23 @@ It is not required. A rigid box tends to suit a gift-focused kit better than a f
 ### Do you have a minimum quantity for a grooming brand's first order?
 
 Low minimums are available for product, rigid and cosmetic boxes. The exact count depends on size and finish, so it is confirmed with your quote.
+
+### Can a razor handle ship without a blade guard?
+
+The handle can, but any exposed blade needs a guard and a warning. Most brands ship the blade in its own sealed sleeve within the kit. The insert then holds the handle and the sleeve in separate positions.
+
+### Does a heavy glass bottle need a tray or a cradle?
+
+A cradle, because a flat tray only stops sideways movement. A heavy bottle standing in a shallow tray will topple and hit the lid. A cradle holding the base and shoulder keeps the weight controlled through the whole journey.
+
+### What finish hides fingerprints on a dark carton?
+
+A matte laminate or a soft touch coating. Gloss on a dark stock shows every mark within a day on a counter. Soft touch costs more but survives handling best, which suits a product picked up repeatedly before purchase.
+
+### How do I package a kit that adds items over time?
+
+Leave one position in the insert sized for a future addition, or design the tray in two halves. Rebuilding the whole insert each time an item joins the line is the expensive route. Planning one spare well avoids it.
+
+### Should a grooming box open from the top or the side?
+
+Top opening presents the kit better and suits a gift. Side opening suits a counter display where boxes stand upright and are pulled from a row. Where the product sells both ways, top opening with a hang tab covers more ground.

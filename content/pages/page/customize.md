@@ -143,3 +143,19 @@ It is optional. Some buyers prefer a quick call to settle size or material quest
 ### Is there a minimum order in the configurator?
 
 Low minimums are available. The quantity presets are only suggestions, so type a smaller or larger number if it fits your plan.
+
+### Can I save my configuration and come back to it?
+
+Submit it and you have a record, because the summary is sent with your request. The tool itself does not keep a draft between visits. Brands comparing two directions usually submit both and ask for the numbers side by side.
+
+### What happens right after I submit the form?
+
+The summary reaches our team with every choice you clicked. Someone reads it, checks whether the combination suits your product and comes back with either a price or one question. You are not dropped into an automated sequence.
+
+### Does the configurator show a price as I go?
+
+No. It collects a specification rather than pricing it, because quantity, size and finishing interact in ways a slider hides. A number produced that way would need correcting later, which helps nobody.
+
+### Can I use the tool for a reorder?
+
+You can, but it is slower than simply asking. For a repeat run, send the previous job reference and the new quantity. We already hold the dieline and the print files, so nothing needs specifying again.

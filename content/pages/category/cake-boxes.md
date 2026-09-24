@@ -165,3 +165,19 @@ Folding styles arrive flat and are set up at the counter, which saves storage sp
 ### How long does a cake box order take to arrive?
 
 Handling takes 3 to 5 business days and transit takes 3 to 5 business days. The shipping policy estimates 6 to 10 business days in total. Orders placed before 2:00 PM Central Time start processing that day.
+
+### How do I keep a tall cake from sliding on delivery?
+
+A cake board glued or taped to the base is the standard fix. It gives the cake a flat footing and stops it drifting when a driver brakes. For tiered cakes, add a center dowel and a snug inner height so the lid never presses on the top tier.
+
+### Is a handle worth adding to a cake box?
+
+For anything above a small single layer, no. A handle invites the customer to carry the box tilted, and frosting shifts. A flat two hand carry is safer. Handles suit cupcake and cookie boxes, where the contents sit low and the weight spreads across the base.
+
+### Does a greaseproof liner change the box size?
+
+Not in any way you need to design around. A liner sheet adds well under a millimeter and sits inside the base. What it does change is how the base prints, since you would not spend ink on a panel that gets covered. Keep the print on the lid and walls.
+
+### Can a bakery logo print in one ink to save cost?
+
+Yes, and on cake boxes it often looks better. A single ink on kraft or white board reads clean and keeps the setup low. The saving grows with quantity. Reserve full color for a window box or a lid where a photograph does the selling.

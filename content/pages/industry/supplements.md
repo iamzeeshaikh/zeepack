@@ -123,3 +123,23 @@ A folding carton usually works better when the ingredient list is long, since it
 ### What is the smallest order for a new supplement brand?
 
 Low minimums are available for supplement packaging. The exact count depends on the container and finish, so it is confirmed with your quote.
+
+### Does a bottle carton need a neck panel?
+
+Only if the bottle is tall and narrow enough that the carton would otherwise waste height. Most bottle cartons are plain rectangles sized to the cap. A shaped carton adds die cost for very little gain.
+
+### Can a gummy jar ship without a carton?
+
+Online, yes, since the label does the work and the jar is rigid. On a retail shelf the carton gives flat panels for the required text and stops the jar label being scuffed by neighbors.
+
+### What protects a softgel from heat in transit?
+
+Nothing in a paper pack controls temperature, so the answer is routing and timing rather than board. What packaging can do is keep the bottle upright and away from a hot outer wall of the parcel.
+
+### How do I package a multipack of the same bottle?
+
+A shrink wrap with a printed band, or a simple corrugated tray. Multipacks do not need a full carton, and paying for one eats the discount that makes the pack attractive in the first place.
+
+### Should a supplement carton list the serving count on the front?
+
+Buyers compare cost per serving, so putting the count on the front makes that easy and usually helps. Keep it clear of the required panel and consistent across the range so the comparison works.
