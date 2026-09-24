@@ -105,3 +105,23 @@ Kraft board itself is not typically the food contact layer. Most coffee touches 
 ### What is the minimum order for coffee cartons?
 
 Low minimums are available. The number depends on the format, count and any tray or divider, and it is confirmed with your quote.
+
+### Does a carton protect against light as well as air?
+
+It blocks light completely, which a clear pouch does not. Air is a separate problem, handled by the sealed bag inside rather than the board.
+
+### Can a carton hold a bag that has swelled?
+
+Only if it is sized to the filled bag. Valve bags puff after roasting, so measuring a flat bag produces a carton that bulges.
+
+### What suits a sampler of several roasts?
+
+A divided carton with a sachet per section. Keeping each roast sealed separately is what stops the flavors merging over a week.
+
+### Does a coffee carton need a tuck lock?
+
+For a carton the customer reopens daily, yes. A plain straight tuck loosens within a week of regular handling.
+
+### Can the carton carry brewing guidance?
+
+Yes, and the inner flap is a good place for it. It is read at opening and does not compete with the shelf face.

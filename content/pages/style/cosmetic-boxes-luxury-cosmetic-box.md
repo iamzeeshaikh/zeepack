@@ -103,3 +103,23 @@ Yes. The paper that lines the lid can carry a note, a pattern or a short how-to.
 ### Is a luxury box worth it for a small first run?
 
 It can be, if the product sells at a price that matches the box. Low minimums are available, so a launch edition does not need a huge order. The exact minimum is confirmed in your quote.
+
+### Does a wrap paper need to match across reorders?
+
+It should, and that means retaining an approved sample. Wrap papers vary slightly between mill runs, so a physical reference is essential.
+
+### Can a rigid box be made lighter without looking cheap?
+
+Yes, by reducing the board thickness rather than the finish. Weight is only one signal, and a tight fit reads as quality more strongly.
+
+### What interior finish suits a luxury cosmetic?
+
+A printed liner or a flocked tray. Both read as intentional, while a bare board interior undermines an expensive exterior.
+
+### Does a magnetic lid suit a heavy product?
+
+Up to a point. A very heavy item makes the lid work against the magnets, so a lift off or telescoping lid holds better.
+
+### Can a luxury box be produced in a small run?
+
+Yes, at a higher unit price. The board and finishes are the same; only the setup is spread across fewer pieces.

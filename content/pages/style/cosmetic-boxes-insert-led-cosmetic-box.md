@@ -105,3 +105,23 @@ Foam generally is not recycled through standard paper programs. EVA and paperboa
 ### Can the insert be reordered without reordering the outer box?
 
 Often yes, if the outer box design has not changed. Confirm this at the time of your original order, since some die setups are shared between the two parts.
+
+### Why draw the insert before the shell?
+
+Because the insert sets the internal dimensions. Drawing the shell first forces the insert to compromise, which usually means a loose fit.
+
+### Can an insert be updated without a new box?
+
+Yes, provided the outer dimensions stay the same. That is one of the main advantages of designing the two as separate parts.
+
+### Does a mixed weight set need two materials?
+
+Sometimes. A heavy glass item may need a firmer cradle while lighter pieces sit in board, and the two can share one tray.
+
+### What tolerance should a cosmetic insert hold?
+
+Tight enough that nothing rocks, loose enough to lift out cleanly. A millimeter of play is the usual target on paperboard.
+
+### Can an insert be printed to match the shell?
+
+Yes, and it is worth doing where the tray is visible at opening. A printed tray reads as part of the design rather than packing material.

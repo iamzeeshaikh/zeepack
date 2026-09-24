@@ -114,3 +114,23 @@ Send a reorder request as soon as you see it coming. A locked dieline with archi
 ### Can the box carry both a holiday theme and my everyday branding?
 
 Yes. Many brands keep their logo and brand colors as a base layer, then add seasonal imagery and an accent color around it.
+
+### Can a seasonal box avoid a year on it?
+
+It should. A dated box becomes worthless once the season passes, while an undated one carries into the following year as ordinary stock.
+
+### Does a seasonal tray need to change with the box?
+
+Only if the contents change shape. Where the assortment stays the same, one tray serves every seasonal print of the same shell.
+
+### What suits a short intense selling window?
+
+One run ordered well ahead, in an undated design. A reorder mid season arrives after the peak, which is when the stock is actually needed.
+
+### Can a holiday band be applied at packing?
+
+Yes, and most are. A slip on band takes seconds, needs no equipment and can be changed between occasions without touching the shell.
+
+### Is a heavier board worth it for a seasonal run?
+
+Where the pack ships direct, yes. Seasonal orders see more parcel handling, and a crushed box in December costs more than the board saved.

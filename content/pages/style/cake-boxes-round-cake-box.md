@@ -96,3 +96,23 @@ The seam sits at the back of the ring by default. Artwork is planned to keep any
 ### What is the largest diameter a round box can be made in?
 
 Diameter is custom to your board size, from small individual servings up to large celebration cakes. Send your exact measurement for a quote.
+
+### Does a round box need an insert for a round cake?
+
+Usually not, if the board is cut to the inner diameter. The wall does the containing work that an insert would otherwise have to do.
+
+### Can a round box be made in two pieces?
+
+Yes, as a base and a telescoping lid. That format is stronger for a heavy cake than a hinged or tuck closure on a curved wall.
+
+### How is the wall made rigid without corners?
+
+By wrapping a continuous strip around a cut base. The strength comes from the wrap and the base joint rather than from folded corners.
+
+### What size step is normal between diameters?
+
+Two inch steps cover most bakery ranges. Smaller steps mean more dielines for a difference the customer rarely notices.
+
+### Is a round box harder to store flat?
+
+A one piece round box does not fold as flat as a square one. Where storage is tight, a collapsible or two piece format is the practical answer.

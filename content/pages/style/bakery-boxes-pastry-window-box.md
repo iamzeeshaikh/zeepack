@@ -121,3 +121,15 @@ The film is sealed over the die-cut opening while the box is still flat. Boxes r
 ### Can a pastry window box double as a small gift box?
 
 It can for a single croissant or a pair of danishes. A mixed assortment usually needs a compartment box instead, so each piece keeps its own space.
+
+### Can a window box hold a filled pastry safely?
+
+Yes, with a base pad. Fillings weep a little at room temperature, and the pad keeps the pastry off a printed base where a mark would show.
+
+### Does the film add much to the box price?
+
+It adds a cut and an application step, so it is a real line rather than a rounding. On short runs it costs proportionally more.
+
+### Should the window face the aisle or the customer?
+
+Whichever the shopper sees first. In a counter display that is usually the top, while a shelf product is better served by a front window.

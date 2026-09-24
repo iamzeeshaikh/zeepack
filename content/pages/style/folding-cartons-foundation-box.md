@@ -99,3 +99,23 @@ Usually yes, if every bottle in the range shares the same size. Only the shade p
 ### Does a foam insert raise the order minimum?
 
 It can. A foam or EVA cushion adds an extra supplier step, which sometimes carries its own minimum separate from the carton itself.
+
+### Does a pump bottle need extra carton height?
+
+It does, measured with the actuator and overcap fitted. Bottles are quoted by fill volume, which says nothing about assembled height.
+
+### Can a glass bottle sit directly on board?
+
+It can if the fit is close. Glass only breaks when it gains momentum, so a snug carton often replaces an insert entirely.
+
+### What keeps a shade range looking like one line?
+
+One carton depth across the range, even where widths differ. A consistent depth makes the range read as a set from the side.
+
+### Should the flap be sealed before it reaches a counter?
+
+Anything applied to skin benefits from one, and a sticker across the tuck is the simplest route.
+
+### Can a carton be sized before the bottle is final?
+
+Only provisionally. Final sizing waits for a real bottle, since a millimeter of difference changes whether the carton closes.

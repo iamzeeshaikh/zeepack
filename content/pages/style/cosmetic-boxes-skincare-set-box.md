@@ -103,3 +103,23 @@ Either works. Printing it on the tray keeps it visible while the set is open. Pr
 ### Is a rigid box worth it for a starter kit?
 
 Often not, since a starter kit is priced to attract new buyers. A folding carton with a well-fitted tray usually suits that price point better.
+
+### Does a set box need a liner under the bottles?
+
+A liner helps where a cap may seep. It catches the small amount that escapes rather than letting it reach the printed tray.
+
+### Can a set box double as a shipper?
+
+Only with a sturdier board and an outer. A printed set box sent bare arrives scuffed, which undoes the presentation.
+
+### What keeps a set looking complete?
+
+Wells cut to each product and a tray that fills the box. Gaps around the items read as missing contents.
+
+### Does a routine order need to be printed?
+
+It helps where the sequence matters. Inside the lid is the right place, since it is seen at opening and stays with the box.
+
+### Can a set be reordered with one product changed?
+
+Yes, if the replacement shares dimensions. Otherwise the tray needs retooling while the shell stays the same.

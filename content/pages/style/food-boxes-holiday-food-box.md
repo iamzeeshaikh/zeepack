@@ -99,3 +99,23 @@ Yes. Many brands leave a slot or a printed insert card for a note as part of the
 ### Do seasonal boxes cost more than standard ones?
 
 Not automatically. Cost follows print complexity, foil use and quantity, the same as any other food box, regardless of the season.
+
+### Does a holiday box need a heavier board?
+
+Where it ships direct, yes. Seasonal freight is busier and handling is rougher, so a grade up costs less than replacements.
+
+### Can a holiday design avoid dating itself?
+
+Yes, by leaving the year off. An undated seasonal box carries into the following year rather than becoming waste.
+
+### What suits a set sold in a short window?
+
+One run ordered well ahead in a design that is not tied to a date. A mid season reorder arrives after the peak.
+
+### Does a holiday box need a card slot?
+
+For a gift, it helps. A card lying loose on the contents presses into them and is often missed when the box is opened.
+
+### Can a band carry the holiday rather than the box?
+
+Yes, and it is the cheapest route. The shell runs all year while only a small printed band changes between occasions.

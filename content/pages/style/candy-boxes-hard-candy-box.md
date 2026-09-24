@@ -110,3 +110,23 @@ Rock candy needs more headroom and a divider or nest, since its shape is irregul
 ### What is the smallest order for a hard candy carton?
 
 Low minimum order quantities are available. The exact number depends on size and closure style, confirmed once you request a quote.
+
+### Does hard candy stick together in a box?
+
+It can in humidity, even without melting. An inner wrapper or a sealed bag prevents it, and the carton then carries the branding.
+
+### Can a tin be used instead of a carton?
+
+Yes, and it suits a product kept and reopened. A carton costs far less for a product finished in one sitting.
+
+### What suits individually wrapped pieces?
+
+A plain carton with a liner is enough, since each wrapper does the protecting. The box is presentation rather than protection here.
+
+### Does a hard candy box need a heavier base?
+
+For a large count, yes. Hard candy is dense, so the base carries more weight than the same footprint would in a soft confection.
+
+### Can a box be reclosed after opening?
+
+With a tuck lock, yes, and buyers value it for a product eaten over several days. A glued end rules that out.

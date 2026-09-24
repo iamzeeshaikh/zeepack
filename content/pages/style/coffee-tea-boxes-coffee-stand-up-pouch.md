@@ -104,3 +104,23 @@ Yes, most coffee pouches include a zipper track above the seal. It lets a buyer 
 ### What is the minimum order for this pouch style?
 
 Low minimum order quantities are available. The exact number depends on the size, film and finish you choose, so it is confirmed in your quote.
+
+### Does a pouch need a bottom gusset to stand?
+
+It does. The gusset is what turns a flat sleeve into a standing bag, and its depth sets how much weight the base can carry.
+
+### Can a pouch be filled by hand reliably?
+
+Yes, with enough headspace above the fill for the seal jaws. Overfilling puts grounds in the seal, and a contaminated seal fails.
+
+### What keeps a pouch from creasing on a shelf?
+
+A film with enough stiffness for the fill weight. A thin film on a light fill wrinkles, which reads as an old or damaged pack.
+
+### Does a matte pouch scuff more than a gloss one?
+
+It shows handling marks less. Gloss film scratches visibly, which matters on a pack that sits in a display for weeks.
+
+### Can a pouch carry a window on the back?
+
+Yes, and the back is a good place for it. The front keeps a clean brand face while the window still lets a buyer see the beans.

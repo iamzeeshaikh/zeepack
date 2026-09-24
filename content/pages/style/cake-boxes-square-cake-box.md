@@ -100,3 +100,23 @@ That depends on box size and stacking limits. Square boxes generally pack tighte
 ### Is a square box more affordable than a round one?
 
 The base price is the same. Any difference comes from size, board weight and finish rather than the shape itself.
+
+### Does a sheet cake box need a center support?
+
+For a long sheet, yes. Without one the base flexes in the middle and the cake cracks, which is the usual failure on a wide box.
+
+### Can a square box be reinforced at the corners?
+
+Yes, with a lock corner or a glued tab. Corners are where a loaded square box fails first, so the closure matters more than the board weight.
+
+### How does a square box compare on van space?
+
+It stacks without wasted gaps, which a round box cannot. For a delivery heavy bakery that difference is worth more than the shape itself.
+
+### Is a square box suitable for a round cake?
+
+Yes, with a board cut to the cake. The corners leave space for a ribbon or a card, which many bakers use deliberately.
+
+### What stops a square lid bowing in the middle?
+
+A heavier caliper or a shallower lid. Long unsupported spans bow, so reducing the lid depth often helps more than adding board weight.

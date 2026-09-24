@@ -113,3 +113,23 @@ Paperboard and corrugated inserts add very little weight. Foam adds slightly mor
 ### Can the insert also hold a second item, like matches?
 
 Yes. A two-cavity insert can separate a candle from a small accessory, as long as both dimensions are shared when the cavity is designed.
+
+### Why is the insert drawn before the box?
+
+Because it sets the internal dimensions. Draw the shell first and the insert has to compromise, which usually means a loose fit or a taller box than needed.
+
+### Can a paperboard insert replace foam entirely?
+
+For most jar candles, yes. Foam earns its place where the vessel is unusually heavy or has a profile that folded board cannot grip.
+
+### Does a fitted insert slow down packing?
+
+A well cut one speeds it up, since the packer drops the jar into an obvious place. Inserts that need folding at the bench do the opposite.
+
+### What tolerance should an insert be cut to?
+
+Close enough that the jar does not rock, loose enough to lift out easily. A millimeter of play is usually the target on board.
+
+### Can the insert be printed as well as cut?
+
+Yes, and it is worth doing where the insert is visible at opening. A printed tray around a jar reads as a considered detail.

@@ -113,3 +113,23 @@ Yes. Once units sell, the floor shows through the empty holes. A color or patter
 ### Does this style work for nail polish?
 
 Nail polish bottles are glass and heavier than tubes. They need E-flute corrugated and a deeper well. The same shade-ordering rules still apply.
+
+### Does a shade display need an order to the layout?
+
+It helps sales considerably. Arranging shades light to dark lets a shopper find their match quickly, which a random layout prevents.
+
+### Can holes be resized after the first run?
+
+Not without a new die. The hole pattern is tooled, so a change of tube diameter means new tooling rather than an adjustment.
+
+### What stops tubes falling through a tray?
+
+A collar or a lip at the hole edge. A plain cut hole lets a slim tube drop, especially once the board softens with handling.
+
+### Does a cosmetic display need a mirror?
+
+Not usually. A mirror adds cost and breakage risk, and most counters already have one within reach of the display.
+
+### Can a display hold testers and sealed stock?
+
+Yes, with the tester at the front in its own position. Mixing them in one tray leads to opened stock being sold as new.

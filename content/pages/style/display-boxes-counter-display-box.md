@@ -111,3 +111,23 @@ Yes. A double-sided header helps when the tray sits on an island counter that sh
 ### Is there a minimum order for this tray?
 
 Low minimums are available. The exact number depends on size and print, and it is confirmed in your quote.
+
+### How deep should a counter tray be?
+
+Shallow enough that the last few units still show. Deep trays hide stock once they are half empty, which stops the display selling.
+
+### Does a tray need a printed front lip?
+
+It is the panel a customer sees from standing height, so yes. The floor of the tray is hidden by stock most of the time.
+
+### Can a tray be weighted to stop it sliding?
+
+A wider base or a non slip pad works better than weight. Counter trays slide when they are light and full rather than heavy.
+
+### What keeps a tray square as it empties?
+
+A locking corner rather than a folded one. Loose corners spread once the stock stops supporting the walls.
+
+### Does a counter tray need its own shipper?
+
+Yes. A printed tray sent bare arrives with bent corners, which is exactly what a display should not look like.

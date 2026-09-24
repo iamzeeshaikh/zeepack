@@ -110,3 +110,23 @@ Battery shipping rules apply to how the device is shipped. They are set by the c
 ### Can extra cartridges be added to an existing box design?
 
 Often yes, by adjusting the insert cavities. Send the new part list and it can be checked against the current box size.
+
+### Does a cartridge need a separate cavity from the pen?
+
+Yes. Glass cartridges chip against a metal body, so each needs its own position rather than a shared well.
+
+### Can a vape box carry a charging cable?
+
+With a channel for the coiled cable, yes. A loose cable wraps around the device and marks the finish in transit.
+
+### What insert suits a very slim device?
+
+A cut board tray with a shallow recess. Thermoform suits complex profiles, but a slim pen sits perfectly well in folded board.
+
+### Does the box need a battery marking?
+
+Transport rules for batteries follow the goods and the carrier. Tell us what applies and the panel is laid out to that requirement.
+
+### Can one box cover several cartridge counts?
+
+With a modular insert, yes. The shell stays fixed while a different tray carries one, two or three cartridges.

@@ -103,3 +103,23 @@ It can work, but placement needs care on a curved surface. Keep the window away 
 ### Do canister boxes have a minimum quantity requirement?
 
 Low minimum order quantities apply. The exact number depends on tin size and finish, confirmed in your quote.
+
+### Does a round tin need a square carton?
+
+A square carton is cheaper and stacks better, with a board collar holding the tin centered. A round carton suits presentation but costs more.
+
+### Can the carton be reused once the tin is out?
+
+Rarely, and it is not usually the point. The tin is the keepsake here, so the carton is presentation and protection for the shelf.
+
+### What keeps a tin from rotating inside the box?
+
+A collar cut to the tin diameter. Rotation is what wears the tin label against the board and dulls a printed lid.
+
+### Does a canister carton need a tamper seal?
+
+A sticker across the opening is common, since the tin itself is not sealed. It also keeps the lid from lifting in transit.
+
+### Can a carton fit two tin heights?
+
+Only if you accept a loose fit on the shorter one. Most brands run one carton per tin size and share the artwork across both.

@@ -99,3 +99,23 @@ Yes, a small window works well for masks with a distinct color or texture. Clear
 ### Is kraft board strong enough for a shampoo bar?
 
 Yes, kraft board holds up well for a light, solid bar. It is a common choice for bar-format hair care sold on a simple, natural positioning.
+
+### Does a bar need a vented carton?
+
+A cured bar does not, but it does need to stay dry. A closed carton is fine provided the bar is fully cured before boxing.
+
+### Can a bottle carton hold a pump upright?
+
+Yes, with clearance above the actuator and a locked pump. Without the lock, pressure inside the carton primes it during transit.
+
+### What suits a jar of hair mask?
+
+A carton sized to the lid rather than the jar body, with a collar to stop rotation. Rotation is what wears a jar label against board.
+
+### Does a hair carton need a moisture resistant finish?
+
+Where it is kept in a bathroom, yes. Uncoated board softens in a steamy room and the print dulls within weeks.
+
+### Can one design cover bars, bottles and jars?
+
+The artwork can carry across easily. The dielines cannot, so expect three structures sharing one look.

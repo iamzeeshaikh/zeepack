@@ -120,3 +120,23 @@ It can if the lid sits too close to the top. Extra headroom above the glaze redu
 ### What is the best box for a single grab-and-go muffin?
 
 A small single-serving carton or clamshell with a flat base and light spacing works well, especially with a small window to show the top.
+
+### Does a muffin box need a cavity tray?
+
+For anything domed or iced, yes. Muffins packed loose roll and the tops flatten against each other, which is the most common complaint.
+
+### Can a box hold both a muffin and a drink?
+
+Only with a cut cavity for the cup. A loose cup tips as the box is carried, and that ruins the bake as well as the lid.
+
+### What keeps a paper case from separating?
+
+A snug cavity. Cases loosen when the muffin can move, so holding the base still keeps the wrapper attached through the journey.
+
+### Is a window useful on a muffin box?
+
+It helps where the top carries fruit or a streusel. For a plain muffin a printed panel usually sells better and keeps the box stronger.
+
+### How much headroom should a domed muffin have?
+
+A finger width above the highest point. Less and the dome touches the lid, more and the muffin travels inside its own box.

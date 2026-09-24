@@ -110,3 +110,23 @@ The logic is similar, since both hold a wide, short jar. Exact sizing still depe
 ### Can peel-off tube boxes show the product through a window?
 
 Yes, a small window can show the tube's color. Most brands skip it, since a squeeze tube shows little through a narrow opening.
+
+### Does a sachet carton need a hanging tab?
+
+Only for peg display. Sachet cartons sold from a shelf do better with a flat top panel, which stacks and prints more cleanly.
+
+### Can a carton hold sachets upright?
+
+Yes, with a divider or a shelf. Upright sachets let the customer take one from the front and keep the remaining count visible.
+
+### What suits a single use mask sold at a counter?
+
+A printed sleeve rather than a carton. At that price point the sleeve carries the brand for a fraction of a folded box.
+
+### Does a jar mask carton need extra depth?
+
+It needs depth to the lid rather than the jar. Screw lids add height that a carton sized to the jar body will not clear.
+
+### Is the inner face worth printing on a sachet pack?
+
+Yes, and it works well for usage instructions. Those are read at the moment of opening and then discarded with the carton.

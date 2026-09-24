@@ -109,3 +109,23 @@ No, but it is the clearest way to add a logo or small text that will not fade in
 ### What is the smallest run you can print in black?
 
 Low minimum order quantities are available for this style. The exact number depends on size and finish, so it is confirmed with your quote.
+
+### Does a black food box need a food safe liner?
+
+Anything in direct contact does. The color is on the outer surface, but a liner is still specified for the face the food touches.
+
+### Can a black box be used for hot food?
+
+Yes, with a coated inner face. Heat and steam soften uncoated board regardless of the color printed on the outside.
+
+### What finish keeps black looking deep?
+
+A matte laminate. Uncoated black looks gray under store lighting, and gloss shows every fingerprint on a counter.
+
+### Does black hide grease marks better?
+
+Considerably. A stain that stands out on white blends into black, which is part of why the color suits food service.
+
+### Can black board be printed with a light ink?
+
+It can, with a heavier lay down. A single pale pass over black reads muted, so foil is often the better choice.

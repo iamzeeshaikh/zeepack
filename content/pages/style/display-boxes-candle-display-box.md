@@ -107,3 +107,23 @@ Yes. Share your label files and any Pantone colors. The tray and header can be p
 ### Is a kraft finish more affordable than a printed one?
 
 Not always. Kraft removes some print steps but a raised header and divided cells still add cost. The final price depends on the full build, not the finish alone.
+
+### Does a candle tray need individual wells?
+
+For glass, yes. Jars standing loose in a tray knock together every time a customer lifts one out, and glass chips at the rim.
+
+### Can a display hold a tester and stock together?
+
+With a separate front position, yes. Keeping the tester apart stops customers taking it by mistake and keeps stock sealed.
+
+### What board suits a tray holding glass?
+
+A heavier grade than the footprint suggests, since candles are dense. The base is what carries it and fails first if underspecified.
+
+### Does a candle display need a header?
+
+It helps, since the jars themselves show little from above. A header carries the scent range at eye level.
+
+### Can the tray be refilled without removing it?
+
+If it fills from the top and the header is fixed, yes. Trays that must be dismantled to refill get abandoned quickly.

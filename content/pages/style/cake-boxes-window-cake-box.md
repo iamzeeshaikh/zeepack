@@ -109,3 +109,23 @@ Moisture from a warm cake condenses on the cold film. Cooling the cake fully bef
 ### Can the window be a heart, circle or arch?
 
 Yes. Circles, ovals, hearts and arches are all possible. Very intricate shapes are harder to cut cleanly and may raise the price.
+
+### Does a window limit how the box is printed?
+
+It takes a chunk out of the largest panel, so the design has to work around it. Many bakers move the artwork to the sides and let the cake fill the top.
+
+### Can the film be left out entirely?
+
+For a cake, no. An open cut exposes the surface to dust and handling, so the film is doing real work rather than just finishing the cut.
+
+### What shape of window sells a decorated cake best?
+
+One that frames the top without hiding the edges. A window smaller than the cake reads as a peek, which usually sells better than a full view.
+
+### Does a window need a stronger board?
+
+The cut removes rigidity from the lid, so a slightly heavier caliper is worth it on larger sizes. Small boxes rarely need the change.
+
+### Can a window box go into a chiller?
+
+Yes, though it will fog as it warms. Cooling the cake fully before boxing removes most of the condensation that causes it.

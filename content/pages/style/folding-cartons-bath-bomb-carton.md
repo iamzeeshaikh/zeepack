@@ -109,3 +109,23 @@ Yes. The panel can carry the ingredient list, net weight and any usage note in o
 ### What is the smallest order for a bath bomb carton?
 
 Low minimums are available. Multi-cavity sets usually carry a slightly higher minimum than single-bomb cartons, and the exact number comes back with your quote.
+
+### Does a bath bomb shed inside the carton?
+
+It does a little, which is why a liner helps. Loose dust settles in the corners and escapes when the carton is opened.
+
+### Can a carton hold two bombs without contact?
+
+With a divider, yes. Bombs chip where they touch, and a chipped edge is the most common complaint in this category.
+
+### What keeps a bomb from absorbing moisture?
+
+A sealed inner wrap. The carton alone offers no barrier, and a humid bathroom starts the reaction on the surface.
+
+### Does a window suit a bath bomb carton?
+
+It sells the color and the surface, which are the appeal. Keep the film clear of the fold so it does not wrinkle.
+
+### Can the carton carry a fragrance description?
+
+Yes, usually on a side panel. Keep the front for the product name and the color, which is what sells it on a shelf.

@@ -104,3 +104,23 @@ Leave the field blank on early orders and add it once confirmed. Many roasters u
 ### Is there a minimum order for a rotating origin bag?
 
 Low minimum order quantities are available. The exact number depends on your chosen rotation approach, confirmed in your quote.
+
+### Can origin detail sit on a separate label?
+
+Yes, and that is the practical route for a rotating lot. One printed bag plus a lot label avoids a print run for every origin.
+
+### Does a rotating origin need a neutral bag design?
+
+It helps. A bag built around one farm becomes waste when the lot changes, while a neutral design carries the whole program.
+
+### What information do buyers actually look for?
+
+Origin, process and roast date, in that order. Altitude and varietal interest a smaller group and can sit in smaller type.
+
+### Can a bag carry a QR code to a lot page?
+
+Yes, with a quiet zone around it. Test the scan on a printed sample rather than on screen, especially on a matte or textured film.
+
+### Does a single origin bag need a different barrier?
+
+No. The barrier requirement follows the coffee rather than the story on the bag, so the film specification stays the same.

@@ -109,3 +109,23 @@ ZEEPACK prints what you supply and does not draft or verify supplement claims. Y
 ### What finish suits a clinical, pharmacy-style display?
 
 Matte lamination is the most common choice. It keeps the display looking calm and trustworthy rather than bright and promotional.
+
+### Does a supplement display need the facts panel visible?
+
+The requirement sits with the pack rather than the display, but showing the front panel helps buyers compare without picking each up.
+
+### Can a display hold bottles of different heights?
+
+With stepped wells, yes. A flat tray leaves the shorter bottles hidden behind the taller ones, which costs sales.
+
+### What finish suits a pharmacy style display?
+
+A clean coated white with restrained color. That setting reads clinical, and a heavily designed tray looks out of place.
+
+### Does a bottle display need individual wells?
+
+For glass, yes. Plastic bottles tolerate a divided tray, while glass needs separation to avoid chipping at the neck.
+
+### Can a display carry a price panel?
+
+Yes, usually as a strip on the front lip. Keep it separate from the printed design so a price change needs only a new strip.

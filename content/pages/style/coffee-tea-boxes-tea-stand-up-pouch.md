@@ -105,3 +105,23 @@ Yes. Whole leaf takes up more space per ounce, so the same fill weight needs a l
 ### Is there a minimum order for this pouch?
 
 Low minimum order quantities are available. The exact number depends on pouch size and finish, confirmed in your quote.
+
+### Does whole leaf tea need a deeper gusset?
+
+It does. Whole leaf is bulky for its weight, so a pouch sized by weight alone ends up overfilled and difficult to seal.
+
+### Can a tea pouch be resealed many times?
+
+A good zipper handles routine use for the life of the pack. What fails first is usually a tear made above the zipper line.
+
+### What keeps tea from absorbing outside odors?
+
+The barrier layer and a sound seal. Tea takes on odor faster than most products, so a partly closed zipper is enough to spoil it.
+
+### Does a window shorten tea shelf life?
+
+Light dulls leaf color over months, so a smaller window is the safer choice for a product that sits on display.
+
+### Can one pouch size serve several blends?
+
+Where bulk density is similar, yes. Very light blends look underfilled in a pouch sized for a denser tea.

@@ -102,3 +102,23 @@ There is no fixed number. It depends on piece size and how the collection is arr
 ### Does a mixed box cost more than a single-format box?
 
 Usually, since the insert takes more work to build. A single-format box, like an all-truffle layout, generally comes in a little lower for the same overall size.
+
+### Does a hinged lid suit a chocolate assortment?
+
+It presents well and stays attached, which suits a box opened at a table. A lift off lid photographs better for online listings.
+
+### Can the tray be changed between seasons?
+
+Yes, and that is the cheapest way to run a seasonal range. The shell stays fixed while only the tray and the printed band change.
+
+### What keeps pieces from sliding in a deep tray?
+
+Cavities cut to the piece rather than a flat tray. Chocolate slides easily, and sliding is what causes the scuffed surfaces buyers notice.
+
+### Is a ribbon worth adding to a chocolate box?
+
+For a gift, yes. A ribbon is fitted by hand so it adds assembly time, but it changes how the box reads at the moment it is handed over.
+
+### Can a printed card sit above the tray?
+
+Yes, in a shallow recess or under the lid. A card lying loose on the chocolates presses into them and arrives marked.

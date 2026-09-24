@@ -102,3 +102,23 @@ It helps most for taller, narrower pillars, where sideways movement causes rubbi
 ### What if my pillar sizes vary by scent?
 
 Send us each size you plan to sell. Boxes can be drawn separately per size, or one larger box can be used with a fitted insert for narrower scents. Either approach keeps the artwork consistent across the range.
+
+### Does a pillar need a base disc inside the box?
+
+It helps. A cut disc keeps the wax off the printed base and stops the candle sliding, which is what causes most surface marks.
+
+### Can a pillar box be made without a collar?
+
+For a short pillar, yes. Taller candles lean without one, and a leaning pillar presses against the wall and picks up a flat spot.
+
+### What protects a hand poured surface in transit?
+
+A smooth liner and no direct contact with a cut edge. Poured wax marks easily against board, and the mark does not polish out.
+
+### Does a taller pillar need thicker board?
+
+Not for weight, but for stability. A tall narrow box racks sideways unless the caliper holds it square, so the board choice follows the height.
+
+### Can one box hold two pillars side by side?
+
+Yes, with a divider. Without one the two rub and both surfaces mark, which is more visible on a pillar than on a jar.

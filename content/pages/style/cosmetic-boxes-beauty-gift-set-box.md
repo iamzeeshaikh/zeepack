@@ -110,3 +110,23 @@ Yes. On a rigid box, the inside of the lid is printed on a liner paper before as
 ### Can each set in a range use a different color?
 
 Yes. One dieline can carry several artwork versions, such as one color per scent or per skin type. Each version is set up as its own print file.
+
+### Does a set box need a tray or a divider?
+
+A tray, for anything where the items differ in shape. Dividers suit uniform items; shaped wells are what make a mixed set look designed.
+
+### Can a set box be restocked with singles?
+
+If the wells take standard product sizes, yes. That also lets the retailer rebuild a set from stock rather than ordering a new one.
+
+### What stops a set looking sparse?
+
+Wells cut to each item and a tray that fills the footprint. Space around the products reads as missing contents even when the count is right.
+
+### Does a set box need its own barcode?
+
+Where it sells as a unit, yes. Keep the code on the outer and leave the individual items with their own, since both get scanned at different points.
+
+### Can a set carry a printed routine card?
+
+Yes, in a shallow recess or under the lid. A card lying loose on the products presses into them and arrives creased.

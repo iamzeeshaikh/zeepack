@@ -110,3 +110,23 @@ Only if the box carries no year or date. A palette without a printed year can sa
 ### What happens if a holiday run does not sell through?
 
 New, unopened cases can be returned within 15 days under our standard policy. Planning quantity close to expected sales avoids this in the first place.
+
+### Does a metallic ink read as well as foil?
+
+Not quite. Metallic ink gives a sheen while foil gives a true reflection. On a small logo the difference is slight, and the ink costs considerably less.
+
+### Can a holiday scent name sit on a label?
+
+Yes, and it keeps one printed shell working across a whole range. Leave the label area free of varnish so the adhesive grips.
+
+### What suits a candle sold as a stocking gift?
+
+A slim carton rather than a rigid box. Stocking gifts are bought in multiples, so cost per unit matters more than presentation weight.
+
+### Does a red or green box scuff more easily?
+
+Saturated colors show handling marks more than pale or very dark ones. A matte laminate over a strong color keeps it looking fresh on a counter.
+
+### Can a holiday box be shipped straight to a customer?
+
+With an outer mailer, yes. A printed carton sent bare arrives scuffed, which matters more when the box is part of the gift.

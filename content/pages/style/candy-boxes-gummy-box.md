@@ -109,3 +109,23 @@ A window does not affect stickiness on its own. That depends on the seal quality
 ### What is the smallest order for a gummy carton?
 
 Low minimum order quantities are available. The number depends on carton size and label complexity, and is confirmed with your quote.
+
+### Does a gummy carton need a moisture barrier?
+
+The carton does not, but the inner pouch must. Gummies stick and lose shape in humidity, and board offers no protection against it.
+
+### Can a carton be sized to a pouch that varies?
+
+Size it to the filled pouch at its widest, not the flat one. Filled pouches gain width at the base and a tight carton will bulge.
+
+### What panel space does a gummy pack usually need?
+
+More than expected once servings and ingredients are included. Block that area out before the design rather than shrinking it later.
+
+### Does a window show gummies well?
+
+Color is most of the appeal, so a window helps. Keep it small, since light dulls the color over a long shelf stay.
+
+### Can one carton serve two flavor variants?
+
+Yes, with the flavor on an applied label. One printed shell across a range saves a print run for each variant.

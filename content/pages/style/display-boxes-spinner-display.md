@@ -109,3 +109,23 @@ For a high SKU count on a small counter, usually yes. For fewer SKUs or heavier 
 ### Can each tier be labeled separately?
 
 Yes. Printed dividers or small labels on each tier help shoppers find a category quickly without spinning through the whole tower.
+
+### Does a spinner need a weighted base?
+
+It benefits from one. A fully loaded spinner is top heavy, and a light base lets it rock when a customer turns it quickly.
+
+### Can a spinner be assembled in store?
+
+Simple ones can, though a spinner has more parts than a tray. Where staff assemble it, keep the build under a handful of steps.
+
+### What keeps a spinner turning smoothly?
+
+Clearance between tiers and a base that sits flat. Most spinners catch because a tier has been fitted slightly out of true.
+
+### Does each tier need its own header?
+
+Not usually. A single top header carries the brand, while small labels on each tier identify the items below.
+
+### Can a spinner be shipped assembled?
+
+It can, though it costs considerably more in freight. Most ship flat with a short assembly at the store.

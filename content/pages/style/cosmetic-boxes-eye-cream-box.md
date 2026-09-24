@@ -104,3 +104,23 @@ Yes. A short set of steps fits well on the inside flap or the reverse panel, whe
 ### Is a dropper safe in a paperboard carton?
 
 With a snug cavity, yes. Glass droppers do best with a die-cut foam or paperboard insert that stops the glass touching the walls directly.
+
+### Does a small carton need a heavier board?
+
+Not for strength, but for feel. A very light board on a small premium product reads as cheap, so the caliper is often chosen for the hand rather than the load.
+
+### Can a small box carry a full ingredient list?
+
+With careful typesetting, usually yes. Where it will not fit, a folded leaflet inside the carton is the standard answer.
+
+### What keeps a small jar centered in the box?
+
+A close fit or a small collar. At this size any movement is obvious, since the jar reaches the wall almost immediately.
+
+### Does a small carton benefit from foil?
+
+A small foil detail lands well, because the whole panel is within one glance. Large foil areas on a small box tend to overwhelm it.
+
+### Can the carton be sealed at both ends?
+
+One glued end and one tuck is more practical. Sealing both means tearing the carton open, which rules out reuse and looks untidy.

@@ -111,3 +111,23 @@ A well-designed display folds in under a minute with no tools. A fold guide is i
 ### Can the display ship flat to save on freight?
 
 Yes. Corrugated and paperboard displays both ship flat and fold up on-site, which keeps shipping compact.
+
+### Does a counter display need a header?
+
+It helps a great deal. The header carries the message at eye level, while the tray only shows the tops of the products.
+
+### Can a display hold stock for a full week?
+
+Size it to a realistic sell through rather than a maximum. A display packed too deep leaves stale stock at the bottom that never rotates.
+
+### What keeps a display from tipping when nearly empty?
+
+Weight low down and a base wider than the top. A front tray holding the last units forward also keeps the load stable.
+
+### Does a display need its own shipping carton?
+
+Yes. A display sent bare arrives with bent corners and a creased header, which is exactly what it was made to avoid.
+
+### Can a display be refilled from stock cartons?
+
+If it is sized to a whole number of retail units, yes. Odd counts leave staff opening a second carton for a few pieces.

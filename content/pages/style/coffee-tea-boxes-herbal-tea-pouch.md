@@ -105,3 +105,23 @@ Yes, usually on the back panel. A clean, uncluttered layout fits four or more in
 ### Is there a low minimum for a botanical blend run?
 
 Yes. Low minimum order quantities are available for herbal blends too. The exact number depends on pouch size and finish, confirmed in your quote.
+
+### Does a botanical blend need a wider fill opening?
+
+It helps. Large bark and root pieces bridge in a narrow opening, which slows filling and gives inconsistent weights.
+
+### Can a pouch keep a delicate floral aroma?
+
+With a good barrier and a reliable seal, yes. Floral blends lose aroma faster than leaf teas, so the seal matters more here than elsewhere.
+
+### What size pouch suits a low density blend?
+
+A larger one than the weight suggests. Botanicals are bulky, so a pouch sized by weight alone comes out looking overfilled or split.
+
+### Does a window suit a herbal blend?
+
+It often sells it, since the visual mix is the appeal. Keep the window modest so light does not fade the petals over a long shelf stay.
+
+### Can one pouch size cover a whole range?
+
+Where densities are similar, yes. Blends that vary widely in bulk need two sizes, or the lighter ones look like short measure.

@@ -105,3 +105,23 @@ Yes, when the tray height is planned against the lid depth from the start. That 
 ### Can I test a layout before committing to a full run?
 
 Yes. A sample of the tray and outer box is the normal way to confirm cavity fit before production quantities are ordered.
+
+### Should a set be packed with the largest jar first?
+
+Lay the tray out around it. The tallest item sets the box depth, and building around it avoids a tray where smaller jars sit sunk out of sight.
+
+### Can a set box carry a burn guide inside the lid?
+
+Yes, and the inner lid is the right place for it. It is seen at opening and stays with the box rather than being lost like a loose card.
+
+### Does a divided tray weaken the base?
+
+A tray strengthens it, since the walls spread the load. What weakens a base is a heavy set with no tray at all.
+
+### What stops jars knocking during transit?
+
+Board between every jar. Glass fails where it meets glass, so a wall matters more than fill around the outside of the tray.
+
+### Can a set be reordered with a different scent mix?
+
+Yes, if the jars share dimensions. The tray holds positions rather than scents, so only the labels and the printed panel change.

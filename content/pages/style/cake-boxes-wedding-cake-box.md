@@ -104,3 +104,23 @@ Not strictly, but a matching color or finish ties the reception table together v
 ### Can a favor box be printed with a monogram foil?
 
 Yes. A single-color foil monogram is one of the fastest personalized finishes to produce at this scale.
+
+### Can favor boxes arrive flat for volunteers?
+
+Yes, and they usually should. Flat packing cuts freight considerably, and a simple fold is quick for helpers assembling the night before.
+
+### Does a favor box need an insert?
+
+Only for something that rolls or crumbles. A single cake slice or a wrapped truffle sits fine in a plain box with a liner.
+
+### What size suits a slice of wedding cake?
+
+A shallow box just wider than the slice, with a liner. Too much space lets the slice tip, which spoils the presentation entirely.
+
+### Can two ribbon colors be used across one order?
+
+Ribbons are applied rather than printed, so mixing colors is a matter of ordering two and splitting the assembly rather than a print change.
+
+### How much spare should a guest count allow?
+
+A modest overage is sensible, since boxes get damaged and guest numbers move. Ordering exactly to a count usually leaves the day short.

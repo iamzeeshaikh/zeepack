@@ -114,3 +114,23 @@ Not on its own. An open top does not protect loose candy in transit. Pack sweets
 ### What is the smallest order for candy gift bags?
 
 Low minimum order quantities are available for this style. The exact number depends on size and finish, and is confirmed with your quote.
+
+### Does a gift bag need a base insert?
+
+For anything heavy, yes. A loose board at the base spreads the load and stops the seam splitting, which is where paper bags usually fail.
+
+### Can a bag be printed on the inside?
+
+It can, as a second pass. It lands well on a gift bag, since the inside is visible every time the recipient looks in.
+
+### What handle suits a heavier candy order?
+
+A twisted paper handle glued under a reinforced band. Die cut handles in the bag wall are the weakest option for a heavy load.
+
+### Does a gusset change how much a bag holds?
+
+Considerably. The gusset is what turns a flat sleeve into a box shape, so its depth decides how thick a load will fit.
+
+### Can a bag match a printed box exactly?
+
+Close, not exact. Bag stock and board take ink differently, so most brands share one logo position and one ink rather than chasing a match.

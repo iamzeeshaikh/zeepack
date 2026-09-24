@@ -108,3 +108,23 @@ Yes. Foil stamping and spot UV both work on kraft and tend to stand out well aga
 ### Is kraft only suitable for food brands?
 
 No. It works across food, beauty, home goods and any brand wanting a natural, unprocessed exterior on its boxes.
+
+### Does kraft print inks differently from white?
+
+It shifts every color warmer and darker, because the ink sits over brown. Pale tones lose the most and often need a white panel behind them.
+
+### Can a kraft box carry a full bleed design?
+
+It can, though heavy coverage on brown is expensive in ink and rarely reads as intended. Most brands use bold simple shapes instead.
+
+### What makes kraft feel more natural than white?
+
+The unbleached surface and the visible fiber. That texture is the reason to choose it, so heavy coating works against the effect.
+
+### Does kraft hide transit scuffs better?
+
+Considerably. Marks that stand out on white blend into the brown, which is why kraft suits boxes handled repeatedly before delivery.
+
+### Is kraft suitable for a premium product?
+
+Yes, with restraint. A single dark ink and a deep emboss on kraft reads as considered, while heavy print reads as a compromise.

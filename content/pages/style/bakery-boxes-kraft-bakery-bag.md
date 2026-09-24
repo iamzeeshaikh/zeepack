@@ -124,3 +124,15 @@ Yes. A sticker on a plain bag is a low-cost way to brand a small run. It also le
 ### Do gusseted bags cost more than flat fold-over bags?
 
 They use more paper for the same product, so they usually cost a little more. The upright shape can be worth it for bulkier or taller items.
+
+### Does a grease resistant kraft bag still look natural?
+
+It does. The treatment sits in the paper rather than on it, so the bag keeps its texture and matte finish while resisting oil.
+
+### Can a bag be stamped rather than printed?
+
+Yes, and many small bakeries start that way. A rubber stamp costs nothing to set up and can change daily, which printing cannot.
+
+### What suits a pastry that is served warm?
+
+An unlined kraft bag with a fold top. It lets steam escape, so the pastry keeps its crust rather than softening on the walk home.

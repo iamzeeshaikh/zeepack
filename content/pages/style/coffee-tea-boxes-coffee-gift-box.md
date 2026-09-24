@@ -103,3 +103,19 @@ Most brands echo the bag's colors and logo on the box, then add gift-specific to
 ### What is the smallest order for a gift box run?
 
 Low minimum order quantities are available for this style. The exact number depends on the structure and finish, confirmed in your quote.
+
+### Does a gift box need to hold the bag upright?
+
+It helps presentation considerably. A bag lying flat looks like stock, while a bag standing in a cut well reads as a set piece.
+
+### Can a mug and a bag share one tray?
+
+Yes, with different well depths. A mug is heavy and needs a deeper seat, while the bag sits shallow beside it.
+
+### What suits a set sent directly to a recipient?
+
+A printed inner and a plain outer. The outer takes the courier handling while the gift box inside stays untouched.
+
+### Can a gift box hold beans and a brewing tool?
+
+With a stepped tray, yes. Tools are rigid and heavy, so they need a wall between them and the bag rather than a shared space.

@@ -110,3 +110,23 @@ A pack built with a fixed divider is sized for the full set. Single-bottle reord
 ### How much does a divider add to the price?
 
 A simple center divider adds a small amount over an undivided pack. More complex multi-cavity layouts add more, depending on bottle count and material.
+
+### Does a multi bottle pack need a lid or a sleeve?
+
+A sleeve suits a light set and costs less. A lidded box protects better and presents well, which matters if the set is bought as a gift.
+
+### Can bottles share a divider if caps differ?
+
+Yes, since the divider works at the body rather than the cap. What changes is the box height, which follows the tallest closure.
+
+### What keeps labels from scuffing between bottles?
+
+A full height divider. Labels rub where bottles touch, and a shallow pad does nothing above the point of contact.
+
+### Does a set carton need its own required panel?
+
+Where the set is sold as a unit, usually yes. Confirm with your compliance source and the panel is laid out to the copy you supply.
+
+### Can a single bottle carton scale into a set?
+
+The artwork can carry across, though the dieline cannot. Expect a second tooling cost for the set version.

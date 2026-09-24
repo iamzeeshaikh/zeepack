@@ -110,3 +110,23 @@ Yes. A printed tray base adds a finished look once the sleeve is drawn back. It 
 ### What material holds up best on a dispensary counter?
 
 Rigid chipboard handles repeated handling the longest. SBS paperboard is lighter and more affordable for shorter promotional runs.
+
+### Does a sliding tray need a stop at the end?
+
+It does, otherwise the tray comes fully out and the contents spill. A small tab or a folded stop keeps it captive in the sleeve.
+
+### Can a tray box be opened with one hand?
+
+A well fitted one can, which matters on a busy counter. Too tight and it needs two hands; too loose and it slides open in a bag.
+
+### What finish survives repeated sliding?
+
+A laminate on the sleeve interior. The friction between tray and sleeve wears an uncoated surface within a few dozen openings.
+
+### Does a tray box suit a heavier product?
+
+Up to a point. Beyond a certain weight the tray drags and the sleeve edge wears, so heavier items do better in a lift off structure.
+
+### Can the sleeve carry all the required text?
+
+Usually yes, since it offers two full faces. Keep the tray free of mandated copy, because it is hidden whenever the box is closed.

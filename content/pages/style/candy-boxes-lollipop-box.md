@@ -106,3 +106,23 @@ Yes. A window works well above the insert panel, showing the heads while the pan
 ### What is the smallest order for a custom lollipop insert?
 
 Low minimum order quantities are available. A fully custom hole pattern for an unusual shape may need a slightly higher minimum to justify tooling.
+
+### Does the stick hole need a reinforced panel?
+
+For anything heavier than a small lollipop, yes. A plain board panel tears around the hole once the pack is handled a few times.
+
+### Can a lollipop box hold different stick lengths?
+
+Yes, since the hole sets the position rather than the length. What changes is the box depth, which follows the longest stick.
+
+### What keeps heads from touching each other?
+
+Spacing in the insert rather than the outer box. Heads chip where they meet, so the hole pitch is what matters most.
+
+### Does a clear lid suit a lollipop pack?
+
+It shows the heads, which are the product. A full clear box exposes them to light, so a window in a printed lid is the usual compromise.
+
+### Can cake pops use the same insert?
+
+Often, if the head diameter is close. Cake pops are heavier, so the insert panel usually needs a thicker board to avoid sagging.

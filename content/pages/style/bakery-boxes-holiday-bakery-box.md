@@ -116,3 +116,23 @@ Yes. A plain structural box with a swapped sleeve is a common way to handle corp
 ### What happens to leftover holiday stock after the season?
 
 A structural box built without a printed season on it can carry over into the next occasion with a new sleeve or sticker.
+
+### Can a seasonal sleeve be reordered alone?
+
+Yes, and that is the point of the format. The shell stays in stock all year and only the printed band is reprinted for each occasion.
+
+### Does a foil detail survive cold storage?
+
+Foil holds up well; the risk is the laminate beneath it lifting in damp. A box going into a chiller should be specified for that rather than assumed.
+
+### What suits a mixed holiday assortment?
+
+A tray with wells of different depths. Cookies, chocolates and small bakes rarely share a height, and a flat tray leaves the smaller pieces sunk.
+
+### Can a corporate logo sit alongside a bakery mark?
+
+Yes, on the sleeve rather than the box. That keeps the shell neutral so it can be used for other customers in the same season.
+
+### How early should seasonal stock be ordered?
+
+Before the autumn freight peak. Board and carriers both tighten later in the year, and a late order arrives after the selling window has opened.

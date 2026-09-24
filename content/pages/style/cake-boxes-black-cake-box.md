@@ -100,3 +100,23 @@ Foil can crack at a sharp crease if it sits too close to a fold. Keeping foil cl
 ### Can you match a specific shade of black across reorders?
 
 Yes, within normal print tolerance. Sending your approved sample or a Pantone reference with a reorder keeps later batches consistent.
+
+### Does a black box need a lighter inner surface?
+
+It helps. A black interior makes the cake harder to see when the lid opens, so many bakers specify black outside and plain board inside.
+
+### Can a black box be printed with white ink?
+
+Yes, though it needs a heavier lay down to reach full opacity. A single pass over black reads gray, so plan for two or use foil instead.
+
+### What finish hides handling marks best?
+
+A matte laminate. Gloss on black shows every fingerprint within minutes on a counter, which is the most common regret with this style.
+
+### Is black board the same strength as white?
+
+The strength comes from the caliper rather than the color. A black lined board of the same weight performs the same, though it costs a little more.
+
+### Can a black box be recycled normally?
+
+A dyed board recycles with paper in most programs. What complicates it is a plastic laminate, which is worth weighing against the scuff protection it gives.

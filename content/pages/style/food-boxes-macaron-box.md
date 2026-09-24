@@ -105,3 +105,23 @@ Six and twelve are the most common gift counts. Twenty-four suits events and cor
 ### Do macaron boxes arrive assembled?
 
 Tuck-end cartons and trays ship flat. Rigid boxes arrive built. Folded paperboard inserts arrive flat too and pop into shape in a few seconds.
+
+### Does a macaron box need a lid or a sleeve?
+
+A lid protects far better. A sleeve looks elegant but leaves the shells exposed at the ends, where they chip first.
+
+### Can the cavities hold shells on edge?
+
+Standing on edge is how most macarons travel best, since the flat faces support each other rather than the delicate foot.
+
+### What keeps color from fading in a display box?
+
+A closed lid rather than a window. Strong store lighting dulls shell color over days, which a printed lid prevents entirely.
+
+### Does a macaron box suit posting?
+
+Only inside an outer carton with cushioning. Shells crack from vibration rather than impact, so the outer does most of the work.
+
+### Can one insert hold two shell diameters?
+
+Rarely well. A cavity cut for the larger shell lets the smaller one move, which is exactly what causes cracking.

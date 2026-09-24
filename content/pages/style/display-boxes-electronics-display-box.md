@@ -112,3 +112,23 @@ Yes, if the hook arm is placed to leave the barcode clear. Tell us where the bar
 ### Can the display be updated when we add new connector types?
 
 A new header card is often enough for small changes. Larger SKU shifts, such as adding a wireless row, may need a new dieline for the tray itself.
+
+### Does a hook display need a reinforced panel?
+
+It does. Hooks concentrate load on a small area, and single board tears around the hole within a week of handling.
+
+### Can a display carry compatibility information?
+
+It should. Compatibility is the main question in this category, so a printed chart on the header prevents wrong purchases.
+
+### What keeps small accessories from being stolen?
+
+Larger packaging rather than the display itself. A pack too big to pocket does more than any feature built into the tray.
+
+### Does a mixed display need separate sections?
+
+Yes. Hanging and flat items behave differently, so a divided layout stops one type collapsing into the other's space.
+
+### Can a display be updated when a range grows?
+
+If the tray is modular, yes. A fixed layout tooled to one range needs retooling whenever an item is added.

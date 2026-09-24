@@ -111,3 +111,19 @@ A printed seal sticker across the tuck flap is the simplest answer. It tears whe
 ### Can the inside of the carton be printed?
 
 Yes. A short message or a dosing tip inside the top flap is a common touch. Inside printing adds to the price, so it is quoted as an option.
+
+### Does a dropper cap change the carton height?
+
+It usually does, and it is the most common sizing mistake. Measure with the dropper fitted rather than from the bottle spec.
+
+### Can a carton hold a bottle and a small leaflet?
+
+Yes, with the leaflet folded flat against a wall. Anything thicker needs the carton widening, so plan the fold with the dieline.
+
+### What stops a tincture bottle tipping inside a carton?
+
+A collar or a close fit at the base. Dropper bottles are top heavy, so supporting the bottom is what keeps them upright.
+
+### Is a window practical on a tincture carton?
+
+Rarely. The required panels take most of the space, and an opening lets light reach an oil that is usually better kept dark.

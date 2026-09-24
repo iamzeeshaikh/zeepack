@@ -118,3 +118,23 @@ A box sized for a larger board can carry a smaller cake on that same board. Many
 ### Are cake boxes delivered flat?
 
 Yes. Lock-corner and tuck styles arrive flat and fold up at the counter, which saves space in a small bakery.
+
+### Does the cake board need to match the box size?
+
+It should sit just inside it. A board cut too small lets the cake travel; one cut too large wedges in and makes the cake hard to lift out cleanly.
+
+### Can a cake box be carried by the lid?
+
+It should never be. Carrying by the lid is what causes most cake damage, which is why a box without a handle is often the safer choice.
+
+### What keeps a tall cake from touching the lid?
+
+Measuring to the highest decoration rather than the cake itself. Rosettes, drips and toppers add height that a standard box will not clear.
+
+### Is a lock corner box strong enough for a heavy cake?
+
+For everyday layer cakes, yes. Very heavy tiered or cheesecake loads do better in a two piece box, where the base carries the weight on its own.
+
+### How many sizes should a busy bakery hold?
+
+Three covers most shops. One small, one standard round and one sheet. Adding more ties up storage for cakes that are ordered occasionally.

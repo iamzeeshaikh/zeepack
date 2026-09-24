@@ -107,3 +107,27 @@ It depends on the cake and the drive. Many bakers stack at the venue for long tr
 ### Does a double-barrel cake need a tall box?
 
 Yes. A double-barrel tier is tall and narrow, which suits a tall box well. Size the footprint snugly to its board so it cannot slide.
+
+### What supports a tall box at the base?
+
+A double thickness base or a separate pad. The whole load sits on that panel, and a single layer will bow under a tiered cake.
+
+### Can a tall box be carried by one person?
+
+Up to a point. Beyond a certain height the box has to be carried level with two hands, which is why a front opening panel helps at delivery.
+
+### Does a tall box need a non slip base?
+
+A textured pad or a board disc helps considerably. A cake sliding even slightly inside a tall box will lean, and a lean becomes a collapse.
+
+### How is a tall box kept square in transit?
+
+By filling the footprint. A tall box with space around the cake racks sideways, so the base should match the board closely.
+
+### Can the lid be removed without disturbing the cake?
+
+With a front opening panel, yes. That is the main reason to choose this format over a lift off lid on anything tall.
+
+### Is a tall box practical to store flat?
+
+It folds flat like any carton, though it takes more shelf length. Most bakeries hold only a few, since tall cakes are ordered rather than stocked.

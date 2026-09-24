@@ -114,3 +114,23 @@ Dyed tissue can be harder for some curbside programs to accept than plain white 
 ### What is the smallest quantity I can order?
 
 Low minimums are available for this style. The exact number depends on sheet size and ink count, and it is confirmed in your quote.
+
+### Does black tissue rub off on pale fabric?
+
+A properly cured dyed sheet does not under normal handling. The risk sits with damp contact, so anything packed wet should have a barrier between it and the sheet.
+
+### How many sheets does a dark wrap usually need?
+
+Two, because a single black sheet lets the product shadow through. The second sheet gives the depth that makes the wrap read as solid.
+
+### Can foil print sit on a black sheet?
+
+Yes, and it is the strongest pairing for this stock. Metallic ink reads dull over black, while foil keeps its reflection.
+
+### Does black tissue suit a food product?
+
+Only with a food grade sheet specified for it. Standard dyed tissue is not intended for direct contact with anything edible.
+
+### Will a black sheet crease more visibly?
+
+Creases show as lighter lines on dark stock, so folding matters more here. Loose wrapping and fewer hard folds keep the sheet looking clean.

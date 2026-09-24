@@ -114,3 +114,23 @@ Only if the retailer uses peg hooks. Boutiques and counters usually display glos
 ### Can you box a gloss and a lip liner together?
 
 Yes. A duo box with a two-slot insert holds both. Send both products so the slots can be sized to each one.
+
+### Does a slim carton need a stiffer board?
+
+It benefits from one. A tall narrow carton bows easily, and a slightly heavier caliper keeps it square on a shelf.
+
+### Can a gloss carton carry a hang tab?
+
+Yes, with a reinforced strip behind the slot. Small cartons tear at the tab quickly if the panel is single thickness.
+
+### What keeps a slim tube from sliding inside?
+
+A close fit at the cap end. Slim tubes travel the length of a carton otherwise, which scuffs the label against the wall.
+
+### Does a gloss box need a tamper seal?
+
+Anything applied to the lips benefits from one. A small sticker across the tuck is enough and needs no structural change.
+
+### Can a set of glosses share one carton?
+
+With a divided tray, yes. Loose tubes in a shared carton roll and the caps mark each other's labels.

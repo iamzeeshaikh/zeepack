@@ -103,3 +103,23 @@ Yes. A short personalized line works well at this size, printed as part of the r
 ### What is the smallest quantity I can order for a mini cake box?
 
 Low minimums are available, and the exact number depends on the size and finish. It is confirmed when you request a quote.
+
+### Does a mini box need its own dieline?
+
+Yes. Scaling a larger box down changes the tuck depth and the flap proportions, so a small box is drawn rather than reduced.
+
+### Can a mini box hold a cupcake instead?
+
+Often, if the height clears the frosting. The footprint suits both, but a domed cupcake usually needs more headroom than a flat mini cake.
+
+### What keeps a small cake centered in the box?
+
+A cut board disc or a light insert. At this size even a little movement shows, since the cake reaches the wall before it builds momentum.
+
+### Is a window practical on a small lid?
+
+It can be, though the panel left around it gets narrow. A side window or a partial cut often works better than a full top opening.
+
+### How many minis usually go in one order?
+
+Event buyers tend to order in dozens rather than hundreds, which low minimums accommodate. Reorders from approved files need no new setup.

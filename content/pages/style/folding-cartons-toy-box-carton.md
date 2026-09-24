@@ -95,3 +95,23 @@ A snug interior or a simple insert tray keeps pieces from sliding around. Tell u
 ### What board holds up best to repeated handling in store?
 
 A heavier SBS paperboard resists corner wear better than a lighter sheet. For frequently handled items, mention that upfront so the board grade and caliper can be matched to it early.
+
+### Does a toy carton need to be reclosable?
+
+Parents value it highly. Toys with many pieces get stored in the original carton, so a tuck lock extends its useful life considerably.
+
+### Can a carton hold pieces without a tray?
+
+Loose pieces migrate and get discarded with the packaging. A simple tray or a bagged set keeps the count intact.
+
+### What board survives repeated shelf handling?
+
+A heavier caliper with a laminate. Wear comes from browsing rather than a single impact, and corners fail first.
+
+### Does a window need reinforcing on a toy carton?
+
+On a large opening, yes. The cut removes rigidity from the face, so the panel needs a heavier board or a smaller window.
+
+### Can a play scene be printed on the inner flap?
+
+Yes, and children respond to it. It costs a second pass and turns the packaging into part of the play.

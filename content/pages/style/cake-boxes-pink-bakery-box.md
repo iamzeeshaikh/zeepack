@@ -100,3 +100,23 @@ Yes. Gold foil in particular reads well against most pink shades, adding a bouti
 ### Is pink available on every cake box structure?
 
 Yes. Pink can be applied to any structure in this category, from a standard box to a tall tier or window box.
+
+### Is pink printed or dyed into the board?
+
+Either. A printed pink gives exact control and allows a gradient. A dyed board gives color on every cut edge, which printing cannot do.
+
+### Does a pink box need a clear coat?
+
+A varnish helps, since mid tones show scuffs more than very light or very dark boards. A matte finish keeps the color soft rather than shiny.
+
+### Can gold foil sit directly on pink?
+
+Yes, and it is the most common pairing for this style. Keep the foil area away from folds, where repeated bending can crack it.
+
+### What shade of pink reads as boutique?
+
+A muted or dusty tone rather than a bright one. Saturated pink reads as novelty, while a softer shade reads as considered on a counter.
+
+### Will the inside of the box be pink too?
+
+Only if you specify it. Most pink boxes are printed outside with a plain inner, which keeps the cost down and shows the cake more clearly.

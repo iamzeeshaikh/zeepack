@@ -100,3 +100,23 @@ Most pod cartons use a simple open-top or tear-strip design, since pods are used
 ### What is the minimum order for a pod carton?
 
 Low minimum order quantities are available. The number depends on insert complexity and print, and is confirmed with your quote.
+
+### Does a pod carton need a dispensing opening?
+
+For a product used daily, it helps. A perforated front turns the carton into a dispenser and stops the flap wearing out.
+
+### Can pods sit loose without a tray?
+
+They can, though they rattle and settle unevenly. A light divider keeps the count visible and the carton looking full.
+
+### What size carton suits a trial pack?
+
+Something that holds a few days of use. Trial packs sell on low commitment, so a smaller count at a lower price moves faster.
+
+### Does a pod carton need a barrier?
+
+The pod carries its own seal, so the carton does not. It is there for branding, stacking and the required panels.
+
+### Can one carton serve two roast levels?
+
+Yes, with the roast on an applied label. One printed shell across a range avoids a print run for each variant.

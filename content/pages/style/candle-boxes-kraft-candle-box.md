@@ -103,3 +103,23 @@ Kraft paperboard is broadly recyclable in most curbside paper programs, similar 
 ### Is kraft available in different weights?
 
 Yes. Heavier kraft board suits larger or heavier candles, while a lighter kraft weight works for smaller jars or accessory packaging like wax melts.
+
+### Does kraft suit a dark scent range?
+
+It suits earthy and woody ranges particularly well. Very bright or pastel identities tend to fight the brown, so those brands usually print on a white panel.
+
+### Can a kraft box carry a soft touch finish?
+
+Yes, and a matte laminate keeps the brown tone while adding protection. A gloss film on kraft reads as a contradiction to most buyers.
+
+### What ink color holds best on brown board?
+
+A dark one. Deep brown, black and strong green all read cleanly, while pale tones sink into the stock and lose definition.
+
+### Does kraft hide fingerprints better than white?
+
+Considerably. The texture and tone both disguise handling marks, which is part of why it suits a product picked up repeatedly on a shelf.
+
+### Can a kraft box be printed inside?
+
+Yes, as a second pass. A printed inner face lands well on a candle box, since the buyer opens it to reach the jar.

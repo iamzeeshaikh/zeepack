@@ -116,3 +116,23 @@ Yes. A short message or pattern inside the flap is a low-cost touch. It works be
 ### What if my ingredient list is too long for the side panel?
 
 We can widen the side panel slightly or run the list across the back panel too. Tell us the word count early so the layout plans for it.
+
+### Does a lipstick carton need a collar?
+
+For a slim bullet, yes. Without one the lipstick slides and the printed carton shows wear from the metal case inside.
+
+### Can a mascara carton be made shorter?
+
+Only to the wand length plus clearance. Mascara wands set the carton height, which is why they rarely share a size with lipstick.
+
+### What keeps a compact from cracking in a carton?
+
+A flat base with no flex. Compacts crack from bending rather than impact, so the carton should not allow the pan to twist.
+
+### Does a makeup range need one carton depth?
+
+It helps visually on a shelf, even where the widths differ. A consistent depth makes a range read as one line from the side.
+
+### Can shade names print on the end panel?
+
+Yes, and retail staff rely on it. The end is what shows in a drawer or a display tray, so the name there speeds up picking.

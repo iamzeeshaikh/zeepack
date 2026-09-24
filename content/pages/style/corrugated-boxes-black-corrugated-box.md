@@ -106,3 +106,23 @@ Yes. Dyed and printed corrugated is accepted in many curbside programs once any 
 ### Can the inside stay plain while the outside is black?
 
 Yes. Many brands print the exterior in black and leave the inside liner in its natural color to save cost.
+
+### Does black board need white ink for logos?
+
+Usually, and it needs a heavier lay down to reach full opacity. A single white pass over black reads gray rather than white.
+
+### Can a black box hide a repair or a patch?
+
+It hides small marks better than brown does, which is part of the appeal for a box that gets handled before it reaches a customer.
+
+### What finish keeps black from looking dusty?
+
+A light varnish. Uncoated black shows dust and fingerprints strongly, and a matte coat holds the depth of the color far better.
+
+### Does black corrugated cost more to produce?
+
+The liner costs more than brown, and the difference is larger at smaller quantities where the material is a bigger share of the price.
+
+### Can a black box be printed on the inside?
+
+Yes, though a printed inner on black usually means a light ink over a dark base. Many brands use a white or colored inner liner instead.

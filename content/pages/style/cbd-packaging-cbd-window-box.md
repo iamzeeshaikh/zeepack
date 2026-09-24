@@ -113,3 +113,23 @@ A window small enough to only show a corner of the product rarely earns its cost
 ### Can I get a sample before a full production run?
 
 Yes. A sample with the actual window and film is the best way to confirm the look before committing to quantity.
+
+### Does a window reduce the space for required text?
+
+It does, which is why the panel layout has to come first. Cutting the window before placing mandated copy usually forces a redraw.
+
+### Can the film be tinted rather than clear?
+
+Yes, and a tint can reduce light reaching the product. It also softens the view, so it suits a product where color is not the selling point.
+
+### What keeps the film from lifting at a corner?
+
+A clean glue area free of varnish and a radius rather than a sharp corner. Square corners are where film peel almost always starts.
+
+### Does a window box stack as well as a closed one?
+
+Slightly less, since the cut removes rigidity from the panel. On larger sizes a heavier caliper compensates for it.
+
+### Can a window be added to an existing carton?
+
+It is a new dieline rather than a modification, though the outside dimensions can stay the same so your storage is unaffected.

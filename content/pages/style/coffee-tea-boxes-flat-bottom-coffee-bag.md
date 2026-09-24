@@ -103,3 +103,23 @@ It holds its shape once filled, but an empty bag can look slack. Most stores fil
 ### What is the smallest run this bag is available in?
 
 Low minimum order quantities apply to this bag style. The number depends on size and finish, and is confirmed with your quote.
+
+### Does a flat bottom bag need a heavier film?
+
+Usually. The structure holds a larger fill and the base carries it, so the film is specified against the filled weight rather than the format.
+
+### Can the side gussets carry print?
+
+Yes, and they are useful for ingredient and brewing detail. The front then stays clear for the brand and the origin.
+
+### What makes a flat bottom bag hold its shape?
+
+Creases set during forming plus a fill that reaches the shoulders. A half filled bag of this type slumps more noticeably than a pouch.
+
+### Does this format suit a small roaster?
+
+At larger weights, yes. Below a certain fill the format looks empty and a stand up pouch presents better for the same coffee.
+
+### Can a valve sit on a side panel?
+
+It can, though the front is more common. Placement matters mainly for how the bag looks once the valve is visible on a shelf.

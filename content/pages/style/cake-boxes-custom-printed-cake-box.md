@@ -103,3 +103,23 @@ It costs more, since it uses more ink and needs careful alignment across every f
 ### Can I reorder the same design later with no color drift?
 
 Yes. Keeping your approved proof or Pantone reference on file lets later runs match the same colors closely.
+
+### What artwork format prints most reliably?
+
+Vector files with the fonts outlined. Photographs should be high resolution at final size. A small logo image usually needs redrawing before it prints cleanly.
+
+### Does print coverage affect the box strength?
+
+Heavy coverage can make board slightly stiffer but harder to recycle. The structural strength comes from the caliper rather than the ink.
+
+### Can a design run across the lid and the sides?
+
+Yes, with bleed at every fold. Artwork that stops short of a crease shows a white line once the box is folded up.
+
+### How is a color held across separate runs?
+
+With a spot ink and an approved printed sample. A four color build drifts between runs, while a spot ink repeats against a physical reference.
+
+### Is a proof included before printing?
+
+Yes. Files are laid onto the dieline and a proof comes back for approval. Nothing goes to press until that proof is signed off.

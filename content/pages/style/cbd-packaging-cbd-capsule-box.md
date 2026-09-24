@@ -111,3 +111,23 @@ Paperboard cartons are recyclable in most curbside recycling programs. The bottl
 ### How fast can I get a sample carton?
 
 Send your bottle dimensions and artwork, and a proof follows before full production. Most quote requests get a reply within 24 hours.
+
+### Does a capsule carton need a tamper feature?
+
+Anything taken internally benefits from one. A sticker across the tuck is the simplest route and needs no change to the carton itself.
+
+### Can a carton be sized for a bottle with a wide cap?
+
+Yes, and the cap is what gets missed. Measure across the closure rather than the bottle body, or the carton will not close.
+
+### What keeps a bottle from rattling in the carton?
+
+A close fit or a small board collar. Rattle reads as a short fill even when the count is correct, which generates avoidable complaints.
+
+### Does a carton need a serving count on the front?
+
+Buyers compare cost per serving, so putting it on the front usually helps. Keep it clear of the required panel and consistent across the range.
+
+### Can one carton serve two strengths?
+
+Yes, with the strength on an applied label. One printed shell across strengths removes a print run for each variant.

@@ -100,3 +100,23 @@ It is almost always left plain, since it sits inside the outer box and is rarely
 ### How is insert fit tested before a full order?
 
 A sample insert is built and checked with the real product inside it. Adjustments are made before the full run is cut.
+
+### Does a corrugated insert absorb shock well?
+
+Fairly well, since the flute compresses. It is not the equal of foam for a fragile item, but it keeps the pack in one material.
+
+### Can an insert be folded rather than glued?
+
+Yes, and a folded insert ships flat, which saves freight. Glued inserts arrive ready to use, which saves time at the packing bench.
+
+### What tolerance suits a corrugated insert?
+
+A little looser than board, since corrugated is less dimensionally precise. Cutting it too tight makes the product difficult to seat.
+
+### Does an insert need to reach the box walls?
+
+It should, so the load transfers into the walls rather than the base. An insert floating in the middle offers far less protection.
+
+### Can an insert be reused by the customer?
+
+Corrugated tolerates a few cycles. For a product returned regularly, a sturdier insert or a different material is the better answer.

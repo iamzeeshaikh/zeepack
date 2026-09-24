@@ -97,3 +97,23 @@ Yes. A film-covered window is common for color-led products, letting shoppers se
 ### Does a larger palette raise the order minimum?
 
 Sometimes. A complex, multi-pan tray can carry a higher minimum than a simple single-pan cavity. The number is confirmed once the tray layout is set.
+
+### Does a palette carton need a rigid base?
+
+It does. Pressed pans crack from flexing, so a flat unbending base matters far more than padding around the edges.
+
+### Can a carton hold a palette and a brush?
+
+With a separate channel, yes. A brush laid against a palette crushes the bristles and picks up pigment from the pans.
+
+### What keeps a magnetic palette closed in transit?
+
+A snug carton. If the palette can flex or slide, the magnets separate and the pans are exposed to each other.
+
+### Does a wide flat carton bow easily?
+
+It can, since the span is large. A slightly heavier caliper or a shallower depth both help keep the panel true.
+
+### Can shade names print on the carton edge?
+
+Yes, and it helps retail staff. The edge is what shows in a drawer, so the name there speeds up picking.

@@ -101,3 +101,23 @@ Only if both jars share close to the same height, diameter and lid style. Otherw
 ### Does the insert style change the order minimum?
 
 A little. A simple friction-fit carton can sometimes ship in smaller runs than one built around a custom die-cut insert. Exact numbers are confirmed with your quote.
+
+### Does a jar lid set the carton height?
+
+It does, and it is the measurement most often forgotten. Measure to the top of the closure rather than to the jar rim.
+
+### Can a carton hold a jar and a spatula?
+
+With a shallow slot for the tool, yes. A spatula loose beside a jar scratches the label and ends up under the product.
+
+### What stops a jar rotating inside a carton?
+
+A collar cut to the jar diameter. Rotation is what wears the label against the board and dulls a printed lid.
+
+### Does a cream carton need a moisture resistant finish?
+
+Where the product lives in a bathroom, yes. Uncoated board softens in a steamy room and the print goes flat.
+
+### Can two jar suppliers share one carton?
+
+Only where the dimensions match within a millimeter or two. Stock jars vary between suppliers, so verify with a real sample.

@@ -99,3 +99,23 @@ Yes. A printed insert card is a common addition for a gift message, a recipe or 
 ### Will the set survive shipping in the mail?
 
 With a snug interior layout, most sets ship well. Fragile glass items may need an outer shipping case in addition to the gift box itself.
+
+### Does a mixed set need a fitted tray?
+
+It does, with wells cut per item. A shared space lets jars press into soft items and the set arrives looking disturbed.
+
+### Can a gift box hold a bottle upright?
+
+Yes, with a cradle rather than a flat well. A bottle standing loose in a shared tray topples and damages everything beside it.
+
+### What keeps aromas from mixing in a set?
+
+Sealed inners for anything strongly scented. Compartment walls stop contact, but aroma travels through air within days.
+
+### Does a gift set box need an outer for shipping?
+
+Yes. A printed set box sent bare arrives scuffed, which undoes the presentation the box was chosen for.
+
+### Can a set be reordered with different items?
+
+Yes, if the replacements share dimensions. The tray holds positions rather than products, so only the insert changes.

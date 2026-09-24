@@ -102,3 +102,23 @@ The visible panels are planned to look correct both before and after the tear, s
 ### Is retail-ready more expensive than a standard case?
 
 Yes, typically. The perforation tooling and the two-state graphics plan both add cost over a plain shipping case with no tear line at all.
+
+### Does a retail ready case need a printed base?
+
+The tray that remains is what shoppers see, so the lower portion carries the print. The top half is removed and discarded at shelf.
+
+### Can a case be opened without a knife?
+
+That is the point of the perforation. A clean tear line means staff open it by hand, which is faster and avoids cutting the product.
+
+### What count suits a fast moving line?
+
+Enough for a day of sales rather than a week. A case too deep leaves old stock at the bottom that never rotates forward.
+
+### Does the perforation survive palletized transit?
+
+It does if the line is placed away from the load bearing corners. Perforations through a corner are what cause transit failures.
+
+### Can a retail ready case double as a shipper?
+
+Often yes, if the board is rated for it. That is usually the argument for the format, since it removes a separate outer carton.

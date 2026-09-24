@@ -106,3 +106,23 @@ Not usually. A refill often ships in a lighter carton with a simpler slot, since
 ### Can foam inserts be recycled with the box?
 
 Foam is harder to recycle than the paperboard box itself. Many buyers separate the two before recycling. A molded paperboard insert is the easier option where that matters.
+
+### Does a drawer box need a pull?
+
+For a deep drawer, yes. Without a ribbon or a cut pull the customer has to tip the box, which risks the bottle.
+
+### Can a presentation box hold two bottle sizes?
+
+Only with two inserts. The shell can stay common while the tray changes, which is the cheapest way to run a range.
+
+### What keeps a heavy bottle from shifting?
+
+A cradle supporting the base and shoulder. Fill alone lets a heavy bottle find its own path and strike the wall.
+
+### Should a wrapped box travel inside a plain shipper?
+
+Yes. A wrapped box sent bare arrives scuffed at the corners, which is exactly where the buyer looks first.
+
+### Can the window show a colored liquid accurately?
+
+Close, though film tints slightly. For a pale fragrance the difference is visible, so many brands print a swatch rather than relying on a window.

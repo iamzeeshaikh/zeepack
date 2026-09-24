@@ -101,3 +101,23 @@ The tray gives most of the strength. For direct-to-consumer shipping, most brand
 ### Can the sleeve include a window?
 
 Yes. A window cut into the sleeve can align with the product inside the tray. Keep a solid board border around it so the sleeve stays stiff while sliding.
+
+### Does a sleeve need to cover the whole tray?
+
+Not at all. A partial band shows the tray at both ends, which many brands use deliberately to add a second color.
+
+### Can a sleeve carry the barcode alone?
+
+Yes, and that is a common arrangement. The tray stays generic while the sleeve carries the product identity and the code.
+
+### What stops a sleeve sliding off in a bag?
+
+A close fit and a little friction. Too loose and it slips; too tight and it scuffs the tray as it is pushed on.
+
+### Does a printed tray add much cost?
+
+It adds a second printed part. Most brands keep the tray plain or print only the areas the sleeve leaves visible.
+
+### Can a sleeve be reordered in a different color?
+
+Yes, and that is the efficiency of the format. The tray stays in stock while only the sleeve is reprinted.

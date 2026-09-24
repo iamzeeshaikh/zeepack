@@ -105,3 +105,23 @@ It suits light to medium products. The exact limit depends on board thickness an
 ### Can I open a reverse tuck carton from both ends?
 
 Yes. Both ends use a tuck flap, so either one opens and closes again. That makes the style handy for products that are refilled or checked often.
+
+### Does a reverse tuck show a gap at the end?
+
+A small one, since the flaps fold from opposite panels. It is normal for the style and rarely noticed once the carton is filled.
+
+### Can a reverse tuck be printed edge to edge?
+
+Yes, with bleed at every flap. Artwork that stops short of a fold shows a line of bare board when the carton is assembled.
+
+### What makes a reverse tuck cheaper to produce?
+
+The flap layout nests efficiently on the sheet, so less board is wasted. That saving grows with quantity.
+
+### Does a reverse tuck need a lock?
+
+For a heavier product, yes. A friction lock stops the flap lifting, which a plain tuck will do once the carton is handled.
+
+### Can a reverse tuck carton stand on a shelf?
+
+Yes, and it is the most common retail carton there is. Stability comes from the footprint rather than the closure style.

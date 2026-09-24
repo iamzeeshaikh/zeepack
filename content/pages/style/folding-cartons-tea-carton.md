@@ -100,3 +100,23 @@ Yes. A short blend description or brewing note on the inner flap is a common tou
 ### How many sachets fit in a typical divided gift set?
 
 That depends on sachet thickness and how many blends you want visible at once. Send a sachet sample and the blend count, and we size the dividers around it.
+
+### Does a tea carton need a sealed inner?
+
+For loose leaf, yes. Board passes aroma both ways, so the carton will flavor the tea and the tea will scent the box.
+
+### Can a divided carton hold different sachet counts?
+
+Yes, with wells sized per section. Uneven counts look deliberate when the wells differ, and careless when they do not.
+
+### What keeps a tea carton from absorbing kitchen smells?
+
+The inner pouch rather than the carton. Once that is opened, resealability decides whether the last cup tastes like the first.
+
+### Does a premium tea need a coated carton?
+
+It benefits from one for print quality and scuff resistance. Uncoated stock suits a rustic identity but marks more easily.
+
+### Can a carton carry a steeping table?
+
+Yes, and a side panel suits it. Keep it as a short table rather than a paragraph, since it is read at a glance.

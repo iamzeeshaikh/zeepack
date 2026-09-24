@@ -106,3 +106,19 @@ They usually stack flat inside a snug interior. A thin divider can be added if t
 ### Can a supplement carton include a hang tab for a peg hook?
 
 Yes. A hang tab can be added above the top panel for retailers that display supplements on pegs rather than a shelf. Mention it early, since it changes the flat carton's footprint.
+
+### Does the facts panel have a minimum type size?
+
+It does, set by the rules rather than by design. That is why the panel is blocked out before anything creative is laid out.
+
+### Can a carton fit a bottle with a child resistant cap?
+
+Yes, with clearance above the closure. Pressing a push and turn cap in transit can leave it partly open, so height matters.
+
+### What keeps a supplement carton from bowing?
+
+A caliper matched to the height. Tall narrow cartons bow under their own span, which shows badly on a shelf.
+
+### Where should the number of servings be printed?
+
+Buyers compare cost per serving, so it usually helps. Keep it clear of the required panel and consistent across the range.

@@ -108,3 +108,23 @@ It can, next to bold neighbors. A debossed icon, a printed cap seal or a color-c
 ### Is recycled board a good fit for this style?
 
 Often, yes. Its slightly softer white tone suits a calm, natural palette. Ask for a proof, since color can read a shade darker than on virgin board.
+
+### Does a plain box show print faults more?
+
+Considerably. With no pattern to hide behind, registration and coating faults are obvious, so the press work has to be cleaner.
+
+### Can a single ink still look expensive?
+
+Yes, if the board and the finish do the work. An uncoated stock with a deep deboss and one ink reads as deliberate restraint.
+
+### What board takes a flat ink most evenly?
+
+A smooth uncoated stock. Textured boards break up a large solid area, which shows as mottling on a minimal design.
+
+### Does a minimal box need a stronger structure?
+
+It benefits from a tighter fit, since there is nothing to distract from a gaping flap or a loose lid.
+
+### Can a minimal design carry required text?
+
+Yes, and it usually reads better. Required copy set cleanly in one block fits the aesthetic rather than fighting it.

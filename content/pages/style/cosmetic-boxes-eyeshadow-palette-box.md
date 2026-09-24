@@ -101,3 +101,23 @@ Yes. One dieline can support several artwork versions as shade lineups change. E
 ### Is a magnetic hinge available on a paperboard palette box?
 
 Magnetic closures are usually built for rigid board rather than folding cartons. A rigid palette box can use the same magnet construction as other rigid styles on the site.
+
+### Does a palette need support under the pans?
+
+It does. Pressed powder cracks from flexing, so a flat rigid base under the palette matters more than padding around the outside.
+
+### Can a palette box be slim and still protect?
+
+Yes, if the fit is tight. Protection here comes from preventing flex rather than from cushioning, so a snug slim box works well.
+
+### What stops a mirror scratching in transit?
+
+A soft liner or a board flap over the mirror face. Mirrors scratch against anything rigid, and the mark shows immediately in use.
+
+### Does a palette box need a magnetic closure?
+
+Only if the palette itself lacks one. Many palettes close magnetically already, in which case the carton just needs to hold them flat.
+
+### Can shade names sit on a removable label?
+
+Yes, and it suits a range that changes. One printed carton with a shade label avoids a print run for each palette variant.

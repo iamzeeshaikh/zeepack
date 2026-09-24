@@ -105,3 +105,23 @@ Yes. A tray build can hold two or three tins of different scents in one box, sim
 ### Is a tin box heavier to ship than a jar candle box?
 
 Usually lighter. Metal tins are typically lighter than glass jars of a similar size, which can lower shipping weight for the same unit count.
+
+### Does a tin need less protection than glass?
+
+Less against breakage, more against denting and scratching. A tin arrives functional but marked, which for a gift is just as much of a problem.
+
+### Can a tin box be shallower than a jar box?
+
+Usually, since tins are wider than they are tall. That shallower footprint also stacks more efficiently on a shelf.
+
+### What keeps a tin lid from working loose?
+
+A snug box rather than tape. A tin held firmly cannot rotate, and rotation is what loosens a friction lid in transit.
+
+### Does a printed tin still need a carton?
+
+For retail, yes. The carton gives flat panels for required text and stops the printed tin surface scuffing behind other stock.
+
+### Can a tin box hold a lid and a candle separately?
+
+With a two well tray, yes. Some brands sell the lid as a separate stand, which needs its own position in the box.

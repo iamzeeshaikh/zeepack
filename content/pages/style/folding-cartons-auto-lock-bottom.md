@@ -112,3 +112,23 @@ It is built for shelves, not parcel networks. For direct shipping, pack it insid
 ### Can I get a window on an auto-lock carton?
 
 Yes. A window can sit on the front panel with clear film behind it. Keep it clear of the bottom panels, so the base keeps its full strength.
+
+### Does an auto lock base slow down assembly?
+
+It speeds it up. The base forms as the carton is squared, so the packer goes straight to filling rather than folding flaps.
+
+### Can an auto lock carton hold a heavy product?
+
+Considerably more than a tuck base, since the locking panels spread the load. Very heavy items still do better in a glued base.
+
+### What board suits an auto lock bottom?
+
+One with enough stiffness to hold the lock closed. A board too light lets the panels spring apart under load.
+
+### Does the base pattern show on the outside?
+
+Slightly, as fold lines on the underside. It is rarely visible in use, since the base sits on a shelf or in a hand.
+
+### Can an auto lock carton ship flat?
+
+Yes, it arrives collapsed and squares up in one movement. That is the main reason brands choose it over a glued base.

@@ -109,3 +109,23 @@ Fit the tube snugly and choose a slightly firmer board. A tray that holds a row 
 ### Can the inside of a mascara carton be printed?
 
 Yes. Inside print suits a short message or a pattern that appears on opening. It adds a print pass, so it raises the unit price a little.
+
+### Does the wand set the carton height?
+
+It does. The wand and the cap together are what the carton has to clear, and neither appears in the tube specification.
+
+### Can a mascara carton be made wider than the tube?
+
+Only slightly. A wide carton lets a slim tube fall over inside, which is why the fit matters more here than on a jar.
+
+### What keeps a tall narrow carton from tipping?
+
+A footprint wide enough for the height. Where the design demands a very slim carton, a shelf tray usually holds them upright.
+
+### Is a sealed flap expected on eye products?
+
+Anything used near the eye benefits from one. A sticker across the tuck is enough and needs no structural change.
+
+### Can the inner flap carry usage guidance?
+
+Yes, and it reads well at opening. Keep it short, since the flap area is narrow on a carton this size.

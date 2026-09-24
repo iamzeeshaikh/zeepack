@@ -107,3 +107,19 @@ Those features need a cutting die rather than a slotted blank. A die-cut structu
 ### How long until the cartons arrive?
 
 Handling runs 3 to 5 business days, followed by 3 to 5 in transit. The shipping policy puts the whole trip at 6 to 10 business days.
+
+### Does a standard carton need any print at all?
+
+Not for function. Many brands ship plain and apply a printed label, which costs far less and allows the same box across several products.
+
+### Can a slotted carton be made shallower than standard?
+
+Yes, and a custom depth often saves more than it costs. A carton sized to the product removes fill and lowers dimensional weight.
+
+### What decides the board grade for a plain carton?
+
+The load weight and the stack height together. A light product stacked high needs more than a heavy product shipped as a single parcel.
+
+### Does a standard carton suit fragile goods?
+
+Only with an insert. The carton protects the outside, but fragile items need something holding them off the walls inside.

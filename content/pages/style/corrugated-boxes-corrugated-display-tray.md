@@ -103,3 +103,23 @@ No. Many storage trays stay plain, with a barcode area or a written label added 
 ### What is the minimum order for a custom tray?
 
 Low minimums are available. The exact number depends on size and finish and is confirmed with your quote.
+
+### Does a tray need a reinforced front edge?
+
+For a display tray, yes. The front edge is where hands reach in and where the tray fails first once stock is picked over.
+
+### Can a tray be stacked when full?
+
+Only if it has corner posts or a stacking lip. An open tray without either crushes under the weight of the one above it.
+
+### What keeps a tray square once it is loaded?
+
+A locking corner rather than a simple fold. Loose corners spread under load and the tray loses its shape within a day.
+
+### Does a warehouse tray need a coated surface?
+
+Rarely. Print and coating add cost that nobody in a warehouse sees, so plain board with a clear label is usually the right call.
+
+### Can one tray serve both display and storage?
+
+It can if the front edge is right for display and the board is rated for stacking. Those two demands often pull in different directions.

@@ -103,3 +103,23 @@ Check it against current branding first. Colors can look slightly dated after a 
 ### What is the smallest seasonal tissue order?
 
 Low minimum order quantities are available, which suits a first seasonal test. The exact number depends on sheet size and is confirmed in your quote.
+
+### Does the same artwork read as stale in year two?
+
+Rarely, since most customers see it once a year. Changing one element such as the ink color refreshes it without new artwork.
+
+### Can seasonal tissue be stored between years?
+
+Yes, boxed and out of daylight. Tissue keeps well, so a modest overage carries forward rather than being written off.
+
+### What quantity is safe for a first seasonal run?
+
+Enough for the peak weeks rather than the whole season. A reorder mid season arrives late, so most brands err slightly high.
+
+### Does a seasonal sheet need to match the boxes?
+
+Sharing one ink is enough. Tissue and board take color differently, and customers read them as a set without comparing.
+
+### Can seasonal tissue work outside the season?
+
+If the artwork avoids explicit holiday motifs, yes. A wintry pattern without symbols stretches across several months.

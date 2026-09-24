@@ -107,3 +107,23 @@ Yes. Ink sits well on kraft, though very pale colors may look slightly warmer ag
 ### Can the interior design change between orders?
 
 Yes. Since the exterior dieline stays the same, only the interior print file needs to change between production runs. That makes seasonal refreshes far simpler to plan and approve.
+
+### Does interior print need a different board?
+
+A white inner liner gives far better results. Printing on a kraft inner shifts colors warmer and mutes anything pale.
+
+### Can interior print carry fine type?
+
+On a coated inner liner, yes. On kraft the flute texture breaks up small strokes, so keep the type larger than you would on carton board.
+
+### What part of the interior is actually seen?
+
+The inside of the lid and the upper walls. The base is usually covered by the product, so that is the cheapest panel to leave plain.
+
+### Does printing inside slow the run?
+
+It adds a pass rather than a delay of days. The larger effect is on cost, which is modest once the quantity is reasonable.
+
+### Can a message inside be changed per season?
+
+Yes, and it is a cheap way to refresh a pack. The dieline stays fixed while only the inner artwork is replaced.

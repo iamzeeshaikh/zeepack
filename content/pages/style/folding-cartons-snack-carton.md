@@ -102,3 +102,23 @@ Most snack cartons lie flat in a tray or a box rather than standing alone. A sli
 ### What is the fastest way to compare flavors before ordering?
 
 Order one printed sample per flavor at the same size. Checking them side by side catches color or panel issues before the full run prints.
+
+### Does a bar carton need an inner wrapper?
+
+Almost always. The bar carries its own flow wrap, and the carton provides shelf presence and the required panels.
+
+### Can a snack carton stand unsupported?
+
+A narrow carton needs a shelf tray or a deeper footprint. Tall thin cartons fall over once neighboring stock is removed.
+
+### What keeps a multipack carton from bulging?
+
+Sizing to the filled bars rather than the flat ones. Flow wrapped bars gain thickness, and a tight carton bows at the sides.
+
+### Does a snack carton need a tear strip?
+
+For a multipack opened repeatedly, it helps. Place it so the carton still holds shape, otherwise the remaining bars spill.
+
+### Can flavor variants share one carton?
+
+Yes, with the flavor on an applied label or a printed band. That avoids a print run for every variant in the range.

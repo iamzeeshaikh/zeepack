@@ -107,3 +107,23 @@ Yes. A window usually sits in one of the long walls, below the roof line. It nee
 ### What does a custom gable box cost?
 
 Gable boxes start at $1.00 per piece. Board grade, size, print coverage, the bottom style and the quantity all move the final price.
+
+### Does a gable handle need reinforcing?
+
+For anything above a light load, yes. The handle is cut from the same board as the walls, so weight pulls directly on the panel.
+
+### Can a gable box hold a drink and food together?
+
+With a cut cavity for the cup, yes. A loose cup tips as the box swings from the handle, which ruins the rest of the contents.
+
+### What keeps a gable top closed?
+
+The interlocking flaps plus a sticker if the load is heavy. Without a seal the top works open as the box is carried.
+
+### Does a gable box suit a hot item?
+
+Only with venting and a coated inner. The enclosed top traps steam quickly, which softens both the food and the board.
+
+### Where can an opening go without weakening the fold?
+
+Yes, usually on a side panel. A window in the gable itself weakens the fold, which is where the handle load concentrates.

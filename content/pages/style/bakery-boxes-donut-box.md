@@ -124,3 +124,19 @@ Kraft hides grease spots more easily and suits a classic shop look. White SBS pr
 ### Can I ship a dozen donuts as a gift?
 
 Yes, with a snug fit inside the box and a protective outer carton for the trip. Cooler weather is safer for glaze and fillings than a hot summer shipment.
+
+### How many rows fit before a divider is needed?
+
+Two rows sit fine loose. Beyond that the pieces press together and glaze transfers, so a light divider earns its place from a dozen upward.
+
+### Does a donut box need a coated inner face?
+
+Anything glazed or filled does. Plain board absorbs sugar and oil and shows a mark within hours, which looks worse than the crumb itself.
+
+### Can one box hold different donut heights?
+
+Yes, since depth is set by the tallest. The risk is the shorter pieces sliding under the lid, which a shallow divider solves.
+
+### What suits a single donut sold to go?
+
+A small folded carton or a lined bag. Either keeps glaze off hands and carries the logo, which a plain napkin does not.

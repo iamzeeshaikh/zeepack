@@ -101,3 +101,19 @@ Not automatically. Many luxury builds do use a fitted insert, but the outer stru
 ### Should the inside of the lid be printed too?
 
 It can be, and a printed inner lid is a common luxury touch. Weigh that extra print pass against the two-finish rule so the inside does not outshine the outside.
+
+### Does a heavier board always read as more luxurious?
+
+Not on its own. A tight fit and clean registration read as quality long before weight does. A loose box on thick board still feels wrong.
+
+### Will buyers keep this box after the candle is gone?
+
+Many are, which is why the interior deserves attention. A clean lining and a lid that still closes months later keeps the brand visible.
+
+### What finish survives a counter display best?
+
+Soft touch with a spot detail. It resists fingerprints better than gloss and gives the eye somewhere to land without covering the whole face.
+
+### Is a ribbon pull worth adding to a deep box?
+
+For anything sitting in a deep well, yes. Without one the recipient has to tip the box, which risks the jar and spoils the reveal.

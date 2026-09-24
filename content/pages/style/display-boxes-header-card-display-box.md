@@ -109,3 +109,23 @@ Yes. A small barcode or SKU reference on the back of the card is common and does
 ### Does the card need to match the tray's finish?
 
 Not always. A matte card can pair with a gloss tray, though matching finishes usually reads as more polished on the counter.
+
+### Does the header need the same board as the tray?
+
+Not necessarily. A lighter card keeps cost down, since it carries no load. What matters is that it stays upright in its slot.
+
+### Can a header be double sided?
+
+Yes, and it is worth doing for a display seen from both sides. An end aisle position makes the back of the header visible.
+
+### What size header suits a counter tray?
+
+Tall enough to read from standing height without overbalancing the tray. Too tall and the display tips as it empties.
+
+### Does a header slot weaken the tray back?
+
+Slightly, so the slot is placed away from the corners. Cutting through a corner is what causes back panel failures.
+
+### Can headers be ordered without the trays?
+
+Yes, and that is the main advantage of the format. The tray stays in stock while only the message is reprinted.

@@ -108,3 +108,23 @@ No insert stops melting on its own. It keeps pieces from shifting and touching e
 ### What is the smallest order for a custom cavity insert?
 
 Low minimum order quantities are available. A fully custom cavity shape usually needs a slightly higher minimum than a standard round or square well.
+
+### Does a dusted truffle need a deeper cavity?
+
+Slightly, since cocoa dust adds a little height and rubs off against a tight edge. A shallow extra clearance keeps the surface intact.
+
+### Can cavities be cut for irregular hand rolled pieces?
+
+Yes, cut to the largest piece from a normal batch. A cavity cut to the average will not close over the bigger truffles.
+
+### What material holds a truffle most gently?
+
+A paperboard cavity tray recycles with the box and holds well. Molded pulp grips a little more softly but takes print poorly.
+
+### Does a truffle box need a foil liner?
+
+For anything without its own wrapper, yes. Cocoa butter migrates into board and leaves a translucent mark within days.
+
+### Can one tray hold truffles and a bar together?
+
+With two different wells, yes. A shared flat tray lets the bar slide across the truffles, which damages both.

@@ -108,3 +108,23 @@ Yes, with food-grade board and film behind the cutout. Keep the printed side of 
 ### What is the smallest run for a custom window shape?
 
 Low minimum order quantities are available, though a fully custom die shape usually needs a higher minimum than a standard rectangle to justify the tooling cost.
+
+### Does the window need to be centered?
+
+Not at all. An offset window can show the product while leaving a clean panel for the brand, which often works better than a centered cut.
+
+### Can a window box hold wrapped and unwrapped candy?
+
+Yes, though unwrapped candy needs a liner behind the film. Sugar dust settles on the inside of the window and dulls the view.
+
+### What keeps the film from separating from the board?
+
+A clean tipping process and the right adhesive for the stock. Film lifts most often on a heavily varnished panel, so the glue area is left clear.
+
+### Does a window make the box harder to recycle?
+
+It adds a material the customer has to separate. Where a barrier is not needed, a cut opening with no film keeps the pack in one stream.
+
+### Can the window be on the lid rather than the front?
+
+Yes, and for a box displayed flat that works better. Front windows suit boxes standing on a shelf where the face is what shoppers see.

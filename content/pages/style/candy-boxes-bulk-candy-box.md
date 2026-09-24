@@ -109,3 +109,27 @@ Yes. Carton builds arrive flat and fold up in the shop as you need them. Rigid g
 ### Can one design run across several box sizes?
 
 Yes. Send all the sizes together. The artwork is fitted to each dieline so the logo and colors line up across the whole set.
+
+### Does a bulk box need a liner for loose candy?
+
+Anything unwrapped does. A food grade liner keeps sugar and oil off the board and stops the box flavoring the contents over time.
+
+### Can a bulk box be scooped from directly?
+
+Only if it is built for it. A box opened repeatedly needs a reinforced top edge, since the rim is what fails when hands reach in.
+
+### What board weight suits a heavy sugar load?
+
+A heavier caliper than the footprint suggests, because sugar is dense. Specify against the filled weight rather than the box dimensions.
+
+### Does a bulk box stack safely when full?
+
+Only if the walls carry the load rather than the contents. A loosely filled box collapses inward, so filling to the top actually helps the stack.
+
+### Can one bulk box serve wholesale and retail?
+
+Rarely. Wholesale wants plain and strong; retail wants a printed face. Most producers run a plain case and a separate retail carton.
+
+### Is a handle worth adding to a large box?
+
+For anything carried by a customer, yes, with a reinforced panel behind it. A die cut handle in single board tears under a heavy sugar load.

@@ -109,3 +109,23 @@ Order well ahead of peak demand, accounting for the shipping policy's estimated 
 ### Can water-resistance minutes go on the front panel?
 
 Only if the formula has been tested to support that specific claim. Confirm the exact wording with your regulatory adviser before it goes on any panel.
+
+### Does a sunscreen carton need a coated finish?
+
+It helps, since these products are handled with wet or oily hands. An uncoated carton marks quickly in that use.
+
+### Can the carton fit a tube and a pump bottle?
+
+Not well in one size. A tube is flat and a pump is tall, so most ranges run two dielines sharing one design.
+
+### What keeps a tube from collapsing in a carton?
+
+A close fit or a board insert. A soft tube in an oversized carton sags and the pack looks half empty on a shelf.
+
+### Does the required panel limit the front design?
+
+It limits the back and the sides more than the front. Planning that block first leaves the front free for the brand and the number.
+
+### Is interior print ever worth it on an SPF pack?
+
+Yes, though it is rarely worth it. These cartons are opened once and discarded, so the budget usually goes to the outer finish.

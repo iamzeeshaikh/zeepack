@@ -117,3 +117,19 @@ You can. A printed insert shows a pattern or a message between the cakes. Most b
 ### Can cupcake boxes go in the mail?
 
 Yes, inside a sturdy outer carton with the gap filled so the box cannot slide. Add a cold pack beside the box for frosting that needs to stay cool.
+
+### Can the insert be removed for a plain use?
+
+Yes, if it drops in rather than being glued. A removable tray lets the same shell carry cupcakes one day and a loose bake the next.
+
+### Does a six cavity tray fit in a four cavity box?
+
+No. Cavity count and box footprint are drawn together, so a different count needs its own tray and usually its own shell.
+
+### What stops a cupcake tipping in its cradle?
+
+A cavity sized to the wrapper base rather than the dome. Holding the bottom keeps the cake upright even when the frosting is heavy.
+
+### Is a window worth adding to a cupcake box?
+
+It sells decorated cupcakes well, since the design is the product. Keep it on the lid rather than the side, where a tilt would show the wrappers instead.

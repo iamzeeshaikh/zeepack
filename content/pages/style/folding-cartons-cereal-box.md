@@ -107,3 +107,23 @@ They can, but most brands keep the front clear for branding and use a side panel
 ### Is there a minimum order for cereal boxes?
 
 Low minimums are available. Multiple sizes ordered together may carry a combined minimum, which comes back with your quote.
+
+### Does a cereal carton need a liner bag?
+
+It does. The carton provides structure and print while the liner carries the freshness, since board offers no barrier.
+
+### Can a carton be sized around an existing liner?
+
+Yes, and it usually should be. Send the filled liner dimensions rather than the flat ones, since a filled bag gains width.
+
+### What keeps a tall carton from bowing?
+
+A caliper matched to the height. Tall panels bow under their own span, and a board chosen for a smaller carton will not hold.
+
+### Does a cereal carton need a resealable feature?
+
+A tuck lock handles it well and costs nothing extra. It is the difference between a carton used once and one used daily.
+
+### Can the front panel carry a character or photograph?
+
+Yes, and a coated board holds the detail best. On a recycled or kraft stock the image softens noticeably.

@@ -105,3 +105,23 @@ Yes. One panel on a sleeve or carton can carry the required label information. S
 ### Will a printed sleeve fade or scuff in a display case?
 
 Matte or gloss lamination protects the print from handling and light in a display case. Ask for it directly if bars sit out for long periods under store lighting.
+
+### Should a sleeve grip the bar or slide freely?
+
+It should hold without effort. A tight sleeve scuffs the foil going on, while a loose one slips off in a display and ends up on the floor.
+
+### Can a bar box carry a window?
+
+It can, though most brands print a photograph instead. A window on a bar exposes the chocolate to light, which dulls the surface over time.
+
+### What suits a thin bar versus a thick one?
+
+A sleeve for a thin bar and a full carton for a thick one. Beyond a certain depth a sleeve stops holding the bar flat.
+
+### Does a sleeve need a bleed on every edge?
+
+Yes. A sleeve wraps fully, so artwork that stops short of the fold shows a white line along the edge of the finished piece.
+
+### Can one carton hold two bars together?
+
+With a divider, yes. Without one the bars rub and the foil creases, which shows through a printed sleeve as an uneven surface.

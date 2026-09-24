@@ -105,3 +105,23 @@ The printed finish looks similar. Some plant-based stocks have a slightly differ
 ### Is there a minimum order for this film option?
 
 Low minimum order quantities apply. The exact number depends on size and finish, confirmed in your quote.
+
+### Does this film seal the same way as standard film?
+
+It seals with heat like any other laminate, though the settings differ. Tell your packer it is a plant based structure so the machine is set correctly.
+
+### Can the bag carry a printed matte finish?
+
+Yes. Plant based films take print well, and a matte surface suits the category better than a high gloss laminate does.
+
+### What shelf life should I plan for?
+
+Shorter than a foil structure gives. These films offer good but not equal barrier, so plan a tighter rotation and print the date accordingly.
+
+### Does the bag feel different in the hand?
+
+Slightly. It tends to be a little stiffer and quieter than a standard pouch, which most buyers read as a quality difference rather than a fault.
+
+### Can it be used for tea as well as coffee?
+
+Yes, and tea is an easier product for it, since there is no degassing to manage and the barrier demand is lower.

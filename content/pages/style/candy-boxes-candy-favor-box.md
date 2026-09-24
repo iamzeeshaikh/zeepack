@@ -104,3 +104,23 @@ No. ZEEPACK makes the empty boxes. You, your planner or your confectioner fill t
 ### Are rigid favor boxes worth the extra cost?
 
 They are when guests are likely to keep the box, such as a small keepsake for a milestone anniversary. For a large guest list, a carton with one foil detail usually gives the better balance.
+
+### Can a favor box be sealed without tape?
+
+Yes, with a tuck lock or a small sticker. Tape on a favor box looks unfinished, and a printed sticker doubles as a closing detail.
+
+### Does a favor box need a liner?
+
+For unwrapped candy, yes. A small glassine or foil liner keeps sugar off the board and stops the box carrying a mark.
+
+### What size suits three or four pieces?
+
+A shallow box just wider than the pieces laid flat. Deeper boxes let the sweets tumble, which looks careless when the lid comes off.
+
+### Can favor boxes arrive pre folded?
+
+They can, though flat packing cuts the freight considerably. Most orders ship flat, since the fold is quick and the saving is real.
+
+### Is a rigid favor box ever worth it?
+
+Only where it is kept, such as a keepsake at a formal event. For a table favor a folded carton does the same job for far less.

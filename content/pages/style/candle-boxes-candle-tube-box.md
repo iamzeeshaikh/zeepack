@@ -113,3 +113,23 @@ Yes. Many brands print a contrasting color or a small mark on the top cap while 
 ### Do tubes cost more than rectangular boxes at the same quantity?
 
 They can, mainly due to lower packing efficiency and the extra forming step for the caps. The gap narrows at higher order quantities.
+
+### Does a tube protect a glass jar better than a carton?
+
+Around the sides, yes, since the wound wall is stiff and has no corners to crush. The ends are the weak point, so the caps matter most.
+
+### Can a tube carry a full wrap design?
+
+Yes, printed on the outer paper before winding. Keep critical artwork away from the seam, since a small misalignment shows on a continuous pattern.
+
+### What holds a candle centered inside a tube?
+
+A cut board disc at the base or a shaped collar. Without one the jar travels the length of the tube and the label scuffs.
+
+### Is a tube practical to store before filling?
+
+Less so than a carton, since a tube arrives formed rather than flat. It takes real shelf space from the day it lands.
+
+### Can a tube be opened without tearing the label?
+
+With a friction fit cap, yes, and that makes the tube reusable. A sealed or taped end turns it into a single use pack.

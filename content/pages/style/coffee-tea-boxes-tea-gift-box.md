@@ -107,3 +107,19 @@ Yes, either printed directly on the insert or added as a small card next to each
 ### Is there a minimum quantity for a flight box order?
 
 Low minimum order quantities are available for this style. The exact number depends on structure and finish, confirmed in your quote.
+
+### Does a flight box need a lid or a sleeve?
+
+A lid presents better and protects more. A sleeve costs less and suits a lighter set, though it offers little protection in transit.
+
+### Can compartments be made different sizes?
+
+Yes, and it usually improves the set. A larger well for a signature blend and smaller wells around it reads better than uniform compartments.
+
+### What keeps blends from sharing aroma?
+
+A sealed inner for each. Compartment walls stop physical mixing, but aroma travels through air, so each blend needs its own pouch or sachet.
+
+### Can a flight box be refilled by the customer?
+
+If the wells take a standard sachet, yes, and many buyers keep the box for that. It also gives a reason to buy refills.

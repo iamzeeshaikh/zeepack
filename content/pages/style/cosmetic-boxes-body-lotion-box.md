@@ -109,3 +109,23 @@ Plain board can soften if it stays damp for long. Lamination adds a moisture-res
 ### Can the scent name be a different color on each carton?
 
 Yes. One dieline can carry many versions, each with its own scent color. Pantone spot colors keep every shade consistent across reorders.
+
+### Does a pump need to be locked before boxing?
+
+It does. An unlocked pump depresses under the lid and releases product inside the carton, which stains the board and the label.
+
+### Can a tall bottle carton be made narrower?
+
+Only to the bottle width plus clearance. Narrowing further makes the carton unstable, since a tall thin box tips easily on a shelf.
+
+### What keeps a lotion carton from bowing?
+
+A caliper matched to the height. Tall panels bow under their own span, and a board chosen for a short carton will not hold a tall one square.
+
+### Does a carton need a hang tab for retail?
+
+Only where it sells from a peg. Most lotions sell from a shelf, and a tab adds a cut that weakens the top panel for no gain.
+
+### Will a 250 ml and a 500 ml bottle share a carton?
+
+Rarely well. A smaller bottle in a carton sized for the larger one rattles and reads as short measure, which customers notice immediately.

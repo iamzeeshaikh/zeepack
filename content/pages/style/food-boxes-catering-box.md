@@ -104,3 +104,23 @@ Yes. Most catering styles ship flat and fold up by hand. Flat storage matters fo
 ### Are catering boxes suitable for hot food?
 
 For short trips, yes. Let the food vent briefly before closing, because trapped steam softens board. Laminated or corrugated boxes cope better with warm fills.
+
+### Does a catering box need a handle?
+
+For anything carried from a van to a table, yes, with a reinforced panel behind it. Single board tears under a full platter.
+
+### Can a catering box be stacked when loaded?
+
+Only if it has corner support. A plain tray without posts crushes under the weight of the one above it.
+
+### What keeps a platter from sliding inside?
+
+A close footprint or a low divider. Platters slide on a smooth base, and a shifting platter unsettles the whole load.
+
+### Does a catering box need vents?
+
+For hot food, yes. A sealed box traps steam and everything softens within the length of a short drive.
+
+### Can one box serve hot and cold platters?
+
+The structure can, though the board should suit the harder condition. Specify for hot and steam, and cold platters will be fine.

@@ -107,3 +107,19 @@ No. You supply the approved label text and nutrition values. The panel is then p
 ### What board suits a protein bar carton?
 
 SBS food-grade board suits most bars, because it prints sharply and folds tight. Kraft paperboard suits brands with a natural or whole-food look.
+
+### Does a multipack carton need a shipping case?
+
+For retail delivery, yes. A printed display carton sent bare arrives dented, which is what the display was meant to avoid.
+
+### Can a display carton tear down to a tray?
+
+Yes, with a perforation placed away from the corners. Corners carry the stack, so a tear line through one fails in transit.
+
+### What keeps bars from sliding in a carton?
+
+Sizing to the filled bars rather than the flat ones. Flow wrapped bars gain thickness, and a loose carton lets them shift.
+
+### Does a snack carton need a coated inner?
+
+Only where the product touches board directly. Most bars carry their own wrapper, so the carton needs no food contact layer.

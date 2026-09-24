@@ -103,3 +103,23 @@ Bright, saturated ink can look muted against the brown base. Dark or light inks 
 ### What is the smallest kraft tissue run available?
 
 Low minimums apply here as with every tissue style. The exact number depends on sheet size and ink count, confirmed in your quote.
+
+### Does kraft tissue tear more easily than white?
+
+At the same weight it is comparable, and often slightly tougher. What varies is the surface, which is rougher and grips a product more.
+
+### Can kraft tissue be printed in white ink?
+
+It can, though it needs a heavier lay down and still reads warm. A dark ink on kraft gives a far cleaner result.
+
+### What suits a product with a rough surface?
+
+Kraft, since its own texture disguises any fiber pick up. A smooth white sheet shows every mark a rough product leaves.
+
+### Does kraft tissue vary in shade between runs?
+
+Slightly, as with any unbleached stock. Where the tone matters, we match to a retained sample rather than a printed reference.
+
+### Can kraft tissue line a box as well as wrap?
+
+Yes, and it works well as a liner. The heavier texture holds its shape in a box better than a light white sheet does.

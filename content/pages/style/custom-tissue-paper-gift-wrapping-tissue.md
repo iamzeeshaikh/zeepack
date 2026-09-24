@@ -102,3 +102,23 @@ Yes. Many boutiques order a full and a half sheet size together to match the ran
 ### What is the smallest quantity for a first order?
 
 Low minimums are available, so a boutique can test a size and print before committing to a full season's supply.
+
+### What sheet size suits a counter wrap?
+
+One large enough to cover the item with a generous overlap. Sheets cut too close force staff to use two, which slows a queue.
+
+### Does a sticker seal work better than tape?
+
+It looks better and holds just as well. A printed sticker closes the fold and carries the brand in one step.
+
+### Can one sheet size cover most products?
+
+Usually one large and one small covers a shop. A third size ties up counter space for items that are wrapped occasionally.
+
+### Does tissue need to match the bag it goes in?
+
+Sharing one ink or one color is enough. An exact match across tissue and bag stock rarely holds, and customers do not compare them.
+
+### What stops a wrap coming loose in a bag?
+
+A sticker across the final fold. Without one the wrap opens as the bag moves, which spoils the effect before the customer gets home.

@@ -110,3 +110,23 @@ The display itself does not replace product labeling. Any allergen information s
 ### Can one tray hold both wrapped and unwrapped items?
 
 It can, in separate cells with different coatings. Keep the two zones apart so an unwrapped item never rests against an uncoated section.
+
+### Does a bakery tray need a liner?
+
+For anything unwrapped, yes. A food grade liner keeps crumbs and grease off the printed board and makes the tray easier to reuse.
+
+### Can a food display be wiped down?
+
+Only with a coated surface. Uncoated board absorbs any moisture used to clean it and the panel softens within a day.
+
+### What suits a display holding warm items?
+
+An open tray rather than a closed one. Warm food in an enclosed display sweats and the board softens from the inside.
+
+### Does a snack display need a header?
+
+It helps for anything sold on impulse. The header carries price and flavor at eye level, which a flat tray cannot do.
+
+### Can one tray hold several flavors?
+
+With dividers, yes, and it usually sells better. A single flavor tray empties unevenly while a divided one stays looking full.

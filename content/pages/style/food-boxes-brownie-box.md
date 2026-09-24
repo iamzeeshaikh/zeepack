@@ -111,3 +111,23 @@ Tuck-lid trays ship flat and fold up quickly at the counter. Rigid two-piece box
 ### What is the smallest run of brownie boxes I can order?
 
 Low minimums are available for brownie boxes. The exact number depends on the size and finish, and your quote confirms it.
+
+### Does a brownie box need a base liner?
+
+It does. Brownies release butter into plain board, and a liner keeps the base clean and makes lifting the pieces easier.
+
+### Can a box hold a single large slab?
+
+Yes, sized to the slab with a little clearance. A slab that fits exactly is hard to lift out without breaking the edges.
+
+### What board weight suits a dense tray?
+
+Heavier than the footprint suggests. Brownies are dense, so the base carries far more than a similar sized cookie box would.
+
+### Does a window suit a brownie box?
+
+It sells the texture, which is the appeal. Keep the film clear of the folds so it does not wrinkle when the box is assembled.
+
+### Can a brownie box ship in the mail?
+
+With an outer carton, yes. A printed retail box sent bare arrives crushed at the corners, which spoils both box and contents.

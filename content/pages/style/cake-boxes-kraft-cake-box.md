@@ -107,3 +107,23 @@ Yes. A window works the same way on kraft as on white board, with the same borde
 ### Is kraft recyclable in a standard curbside program?
 
 Kraft board recycles in most curbside paper programs once any plastic film or heavy coating is removed. Local rules vary by city.
+
+### Does kraft show grease more than white board?
+
+Less visibly, since the tone hides a mark that would stand out on white. The oil still travels, so a coated inner face is worth specifying.
+
+### Can a pale logo print on kraft?
+
+Only with a heavier ink lay down, and it never reaches the brightness of white board. A dark ink or a foil block reads far better on brown.
+
+### What weight of kraft suits a layer cake?
+
+A heavier caliper than a pastry box, since the base carries the whole load. Tell us the cake weight and the board is specified against it.
+
+### Is kraft board available with a white inner?
+
+Yes. A white lined kraft gives a brown exterior and a clean inner surface, which suits bakers who want the look without a dark interior.
+
+### Does kraft vary in shade between batches?
+
+Slightly, which is normal for an unbleached stock. If an exact tone matters, we match to a retained sample rather than to a printed reference.

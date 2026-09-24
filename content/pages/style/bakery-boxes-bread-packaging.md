@@ -116,3 +116,15 @@ Yes, inside an outer shipping carton once the loaf has cooled and been wrapped. 
 ### Can I put my bakery's logo on a plain kraft bag?
 
 Yes. A one-color logo prints cleanly on kraft paper and keeps the cost close to the starting price, which suits a high-volume bread program well.
+
+### Does a loaf need a board base inside the bag?
+
+A long loaf benefits from one. It stops the bag bending in the middle, which cracks the crust and makes slicing uneven at the point of sale.
+
+### Can one bag size cover several loaf shapes?
+
+A tall gusseted bag handles most round and oval loaves. Long batons need their own length, since a loaf standing proud of the bag gets handled directly.
+
+### What keeps a paper bag from tearing at the base?
+
+A gusset sized to the loaf and a fold that seats flat. Most tears start where a rounded loaf presses into a flat bottomed bag.

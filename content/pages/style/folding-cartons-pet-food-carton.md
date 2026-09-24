@@ -113,3 +113,23 @@ Yes. A hang tab above the top panel carries a punched hole for the hook. It suit
 ### Is a pet food carton recyclable?
 
 The paperboard is recyclable in many curbside programs once the inner pouch is removed. Laminated board may not be accepted everywhere. Check your local program and label the carton honestly.
+
+### Does a treat carton need an inner bag?
+
+For anything fatty or aromatic, yes. Oil marks plain board within days, and the aroma escapes without a sealed inner.
+
+### Can a carton be resealed by the owner?
+
+With a tuck lock, yes, and buyers expect it. Treats are used over weeks, so a carton that will not close again is a problem.
+
+### What board suits a heavier kibble pack?
+
+A caliper matched to the filled weight rather than the footprint. Kibble is dense, so the base carries more than the size suggests.
+
+### Does a pet carton need a feeding guide?
+
+For anything consumed, it is expected and often required. Keep it as a simple table, since owners read it at a glance.
+
+### Can one carton serve treats and supplements?
+
+Rarely. Supplement packs carry different required panels and usually a smaller fill, so most brands run separate structures.

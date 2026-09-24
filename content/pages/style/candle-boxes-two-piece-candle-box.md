@@ -112,3 +112,23 @@ Yes, rigid board adds weight compared to a folding carton. That is worth plannin
 ### How low can the order quantity go?
 
 Low minimum order quantities are available for this style. The exact number depends on the size and finish you choose, confirmed during your quote.
+
+### Does a two piece box store flat?
+
+A rigid two piece box arrives assembled and takes space from the day it lands. Collapsible versions exist where storage matters more than cost.
+
+### Can the lid overlap the whole base?
+
+A telescoping lid can, which gives a stronger box and hides the base entirely. A shallow lid shows a band of the base, which many brands use deliberately.
+
+### What stops a lift off lid sticking?
+
+A small clearance between the two walls. Cut too tight and the lid binds, which reads as a fault even though the box is well made.
+
+### Does a two piece box need an insert?
+
+For a jar, yes. The base is a plain well, so without an insert the candle slides and the label meets the wall.
+
+### Is this stronger than a magnetic closure box?
+
+It is simpler and has no hardware to fail, so for a heavy candle it often holds better. A magnetic lid wins on the opening moment rather than on strength.

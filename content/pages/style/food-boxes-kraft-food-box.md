@@ -99,3 +99,23 @@ Kraft comes in a range of calipers. A thicker kraft board or a kraft-wrapped cor
 ### Can you print white ink on kraft?
 
 Yes. White ink can print logos or text on kraft, though it needs a solid ink layer to stay opaque against the brown base.
+
+### Does kraft hide grease better than white?
+
+It hides the appearance of a mark, though the oil still travels. A coated inner face is what actually stops the stain.
+
+### Can kraft be used for hot food?
+
+With a coated inner, yes. Uncoated kraft softens under steam in the same way any uncoated board does.
+
+### What ink reads best on a kraft food box?
+
+A single dark ink. Pale colors sink into the brown, while black or a deep tone stays crisp across the whole run.
+
+### Does kraft suit a premium food product?
+
+With restraint, yes. One dark ink and a deep emboss reads as considered, while heavy full color on brown looks muddy.
+
+### Does brown board frame a clear panel well?
+
+Yes, and the contrast works well. The brown frame around a clear window makes the product itself the brightest thing on the shelf.

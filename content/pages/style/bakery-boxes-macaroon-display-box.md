@@ -118,3 +118,23 @@ Yes. Macaron shells are sensitive to moisture and can soften faster than most ba
 ### Can the box include a ribbon or wrap band?
 
 Yes. A ribbon or a printed wrap band is common on gift-oriented macaron boxes and adds little to the overall cost.
+
+### Does a clear lid change how shells keep?
+
+It does not affect moisture, but it does let light in. Colored shells fade under strong display lighting, so a short turnover matters more than the lid.
+
+### Can the tray hold shells on their side?
+
+Standing on edge is how most macarons travel best, since the flat sides support each other. Laying them flat puts weight on the delicate foot.
+
+### What suits a set sold as a gift rather than loose?
+
+A rigid tray with a lift off lid and a ribbon. That format reads as a gift immediately, where a folded carton reads as a bakery purchase.
+
+### How many flavors can one tray keep separate?
+
+As many as it has rows, provided each row is walled. Flavors transfer through contact rather than through air over a short period.
+
+### Is a transparent box better than a printed one?
+
+It sells the product and hides the brand. Most sellers use a printed shell with a window, which shows the shells and still carries the name.

@@ -109,3 +109,23 @@ Yes, with divided cells and a floor built for the loaded weight. Tell us the bot
 ### What finish suits a wellness-focused CBD brand?
 
 Matte lamination is a common choice. It reads as calm and clinical rather than bright and promotional, which suits many CBD and wellness counters.
+
+### Does a display need the same warnings as the pack?
+
+The requirement usually attaches to the product rather than the display. Confirm with your compliance source and the panel is laid out to the copy you give us.
+
+### Can a display hold glass tinctures safely?
+
+With individual wells, yes. Bottles standing loose lean and knock, and a dropper bottle is top heavy enough to tip on its own.
+
+### What keeps a wellness display from looking clinical?
+
+A muted palette and an uncoated stock. Heavy gloss and bright color push the pack toward a convenience store look.
+
+### Does a display need its own barcode?
+
+Only if it sells as a unit. Most displays carry the units inside, each with its own code, and the display itself is not scanned.
+
+### Can one display serve two product formats?
+
+With a divided tray, yes. Gummies and tinctures have different footprints, so each needs its own section rather than a shared well.

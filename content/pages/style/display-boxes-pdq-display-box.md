@@ -107,3 +107,23 @@ Yes, and many brands work this way. The outer case carries simple markings for t
 ### Do I need the retailer's specifications first?
 
 It helps a lot. Retailers that publish display rules often set limits on size, weight and markings. Sending them with your quote avoids a redesign later.
+
+### Does a PDQ need to survive a pallet stack?
+
+It does, which is why the tear line sits away from the corners. Corners carry the stack, and a perforation there fails in transit.
+
+### Can a PDQ be opened without tools?
+
+That is the point of the format. Staff tear the top away by hand, which is faster and avoids blades near the product.
+
+### What count suits a PDQ for a busy store?
+
+Roughly a day of sales for that line. A deeper tray leaves stock at the bottom that never rotates forward.
+
+### Does the retailer set the PDQ dimensions?
+
+Usually. Most chains publish a maximum footprint and height, and a display over that gets refused at the door.
+
+### Can a PDQ ship as its own outer?
+
+Often yes, if the board is rated for it. That is the main saving, since it removes a separate shipping carton.

@@ -111,3 +111,23 @@ Only if they share close to the same footprint. Otherwise each vessel needs its 
 ### What is the smallest run for a candle carton?
 
 Low minimums are available. Multi-candle gift sets usually carry a higher minimum than single-jar cartons, confirmed with your quote.
+
+### Does a candle carton need a base pad?
+
+For a heavy jar, yes. The pad spreads the load and stops the glass wearing through the base panel over time.
+
+### Can a carton hold a jar with a lid on?
+
+It has to be sized for it. Lids add height, and a carton cut to the jar body alone will not close over the closure.
+
+### What stops a carton absorbing fragrance?
+
+A sealed jar and a coated inner face. An open pour or a leaking lid will scent the board, and the smell persists.
+
+### Does a candle carton need a tuck or a glued end?
+
+A tuck suits a carton the customer reopens. A glued end holds better in transit but has to be torn to open.
+
+### Can one carton fit two jar sizes?
+
+Only where the heights match closely. Otherwise the smaller jar rattles, which reads as a fault in a premium product.

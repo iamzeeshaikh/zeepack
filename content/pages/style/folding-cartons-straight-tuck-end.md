@@ -104,3 +104,23 @@ Yes. A die-cut window with clear film can sit on the front panel, away from the 
 ### What products should avoid a straight tuck end?
 
 Heavy, liquid-filled or oddly balanced products strain a tuck bottom over time. An auto-lock bottom suits those better than a plain straight tuck.
+
+### Does a straight tuck look cleaner from the front?
+
+It does. Both flaps fold from the back panel, so the front face stays uninterrupted, which suits a shelf carton.
+
+### Can a straight tuck hold a heavier item?
+
+Less well than a lock base. The flaps rely on friction, and weight pushes the lower one open over time.
+
+### What makes a straight tuck use more board?
+
+The flap layout nests less efficiently on the sheet, so more material is trimmed away per carton.
+
+### Does a straight tuck suit a gift product?
+
+Yes, because the clean front reads better when the carton is handed over. That is the usual reason to choose it.
+
+### Can a straight tuck carton be glued shut?
+
+It can be sealed with a sticker or a glue dot. Gluing the flap itself removes the reopening the style is chosen for.

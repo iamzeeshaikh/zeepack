@@ -112,3 +112,23 @@ Rarely, since the sizes differ in height and often base width. Each size usually
 ### Is a window ever used on a serum carton?
 
 Occasionally, to show the liquid color. Most serum brands skip it, since a small window can weaken a narrow panel already carrying dense text.
+
+### Does a dropper need clearance above the bulb?
+
+It does. Pressure on the bulb inside a tight carton draws product up the pipette, which then leaks into the box.
+
+### Can a serum carton be made narrower than the bottle?
+
+No, and trying causes bowed panels. The carton has to clear the widest point of the bottle including any shoulder.
+
+### What stops a small bottle rattling in transit?
+
+A collar or a close fit. Rattle in a premium serum carton reads as a fault even though nothing is wrong with the product.
+
+### Does a serum carton need a tamper seal?
+
+Anything applied to skin benefits from one. A sticker across the tuck is the simplest route and changes nothing structurally.
+
+### Can a serum carton carry a leaflet?
+
+Yes, folded flat against a wall. Plan the fold with the dieline, since an oversized leaflet makes the carton bulge.

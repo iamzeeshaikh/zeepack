@@ -107,3 +107,19 @@ Yes. Shipping is free within the USA, Canada, the UK and Australia on ZEEPACK or
 ### Should the label go directly on the printed artwork?
 
 A separate plain panel for the shipping label works better than printing over your main artwork. It keeps the barcode scannable and the design clean once the label is applied.
+
+### Does a mailer ready box need an insert as well?
+
+It does. Corrugated protects the outside; the insert stops the jar moving inside. Without one the glass finds a wall and the label scuffs.
+
+### Can a mailer ready box be printed edge to edge?
+
+Yes, though leaving one flat area clear of heavy print gives the shipping label somewhere clean to sit.
+
+### What flute suits a single jar candle?
+
+A fine flute keeps the print quality close to carton board while adding real crush resistance. Heavier flutes suit multi jar packs.
+
+### Is a tear strip worth adding for the customer?
+
+It makes opening easier and gives a clean edge. Place it so the box still holds shape afterwards, in case the customer reuses it.

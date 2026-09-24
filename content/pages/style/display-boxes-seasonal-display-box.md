@@ -110,3 +110,23 @@ Many do, especially base trays meant to be reused. Ask for a fold-flat design if
 ### Can the header change for different store regions?
 
 Yes. Different header cards can carry different messaging or dates while using the same base tray across every region.
+
+### Does a seasonal display need a dated header?
+
+It should not carry a year. Keeping the year off means an unsold display is stock rather than waste after the season.
+
+### Can a seasonal tray be reused with a new header?
+
+Yes, and that is the efficient route. The tray stays neutral while only the header carries the occasion.
+
+### What happens to leftover seasonal displays?
+
+Undated ones go back into stock. Anything printed with a year or a specific date has no further use once the season ends.
+
+### Does a seasonal display need heavier board?
+
+Where it ships direct to stores, yes. Seasonal freight is busier and handling is rougher in the weeks before a holiday.
+
+### Can one display serve two holidays?
+
+With interchangeable headers, yes. The tray and the product stay the same while the message changes between occasions.

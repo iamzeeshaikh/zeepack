@@ -107,3 +107,19 @@ Low minimums are available. The exact number depends on size and finish, confirm
 ### Does shipping stay free for a large favor order?
 
 Yes. Shipping is free within the USA regardless of order size, whether it is a small bridal box or several hundred favors.
+
+### Can a favor box hold a tealight and a card?
+
+Yes, with a shallow divider. The card needs its own slot, otherwise it curls against the candle and arrives looking handled.
+
+### Does a bridal gift box need a different board?
+
+It usually wants a rigid structure, since it is kept. Favor boxes are opened once, so a folding carton serves them perfectly well.
+
+### What suits a favor assembled by volunteers?
+
+A box that folds in one move. Anything needing several steps gets assembled unevenly when a group is working through hundreds the night before.
+
+### Can a date be added without printing the whole box?
+
+Yes, on a sticker or a printed band. That also means unsold boxes stay usable rather than being tied to one wedding.

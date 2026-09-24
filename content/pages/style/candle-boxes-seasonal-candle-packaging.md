@@ -109,3 +109,23 @@ Low minimums are available, and the exact number depends on size and finish. Thi
 ### Can unsold seasonal stock be returned?
 
 New, unopened cases can be returned within 15 days under our standard policy. Ordering close to the season based on early sell-through limits this risk.
+
+### Does a seasonal wrap need the same board as the box?
+
+No, and it usually should not. A lighter stock for the band keeps the cost low, since the band carries no structural load.
+
+### Can one structure carry four drops a year?
+
+Yes, and that is the economic argument for it. The shell runs continuously while four small printed parts carry the changes.
+
+### What happens to the shell if a drop is cancelled?
+
+Nothing. The shell is neutral, so it goes back into stock. Only the printed band for that drop is wasted, which is a fraction of the cost.
+
+### Does a wrap hide the structure's own print?
+
+It covers whatever sits beneath it, so most brands keep the shell plain or print only the areas the band leaves visible.
+
+### Can a band be applied by hand at packing?
+
+Yes, and most are. A slip on band takes seconds and needs no equipment, which suits a small team packing to order.

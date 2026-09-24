@@ -108,3 +108,23 @@ Send us a sample from each supplier if the shape varies. The collar can be cut t
 ### Do single candle boxes ship well without an outer carton?
 
 They can for local pickup, but mail transit is rougher. For direct shipping, a box built to travel without a carton is the safer choice.
+
+### How tight should a single box fit the jar?
+
+Close enough that the jar does not rattle, loose enough that it lifts out without a struggle. Measure the widest point including any lid.
+
+### Can one box cover a range of scents?
+
+Yes, with the scent on an applied label. One printed shell across a range removes a print run per scent, which is the main saving here.
+
+### Does a single box need an outer for shipping?
+
+For direct orders, yes. A retail carton sized to the jar has no crush room, so a mailer around it protects the print and the glass.
+
+### What suits a candle sold without a lid?
+
+A closed box with enough height for a cover disc. An open pour collects dust, and the disc has to sit above the wax without touching it.
+
+### Is a tuck or a glued end better here?
+
+A tuck suits a box the customer reopens. A glued end gives a stronger seal but has to be torn, which rules out reuse.

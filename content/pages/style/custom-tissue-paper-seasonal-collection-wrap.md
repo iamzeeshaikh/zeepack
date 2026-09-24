@@ -109,3 +109,23 @@ Often yes, since a smaller quantity spreads setup cost across fewer sheets. Plan
 ### What is the smallest quantity for a collection wrap?
 
 Low minimum order quantities apply, which suits a smaller capsule drop. The exact number depends on sheet size, confirmed in your quote.
+
+### Does a collection wrap need its own artwork?
+
+It usually does, since the point is to mark one launch. Reusing a general design removes the reason for running it separately.
+
+### Can a launch wrap be used for samples too?
+
+Yes, and it stretches the run further. Sample orders wrapped in the same sheet tie the whole launch together at no extra cost.
+
+### What quantity suits a single launch?
+
+Enough for the expected orders plus a margin for samples and press. Running short mid launch is worse than a modest overage.
+
+### Does a launch wrap date itself?
+
+Only if it carries a date or a season name. Keeping it to the collection artwork means leftovers stay usable afterwards.
+
+### Can two collections share one sheet?
+
+If the artwork is general enough, yes. Most brands prefer a distinct sheet per launch, since that is what makes it feel like a launch.

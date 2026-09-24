@@ -100,3 +100,23 @@ Kraft hides small marks better than white board, but it still absorbs fat. For r
 ### Can I order different box sizes in one run?
 
 Yes. Many bakeries order single, half-dozen and dozen sizes together. Each size has its own dieline, and all of them can share one design.
+
+### Does a bakery carton need a coated inner face?
+
+For anything with butter or icing, yes. Uncoated board absorbs the fat and a stain appears through the print within hours.
+
+### Can a carton be assembled one handed at a counter?
+
+With a lock base, yes. That matters in a bakery where staff are holding a product in the other hand while forming the box.
+
+### What keeps icing off the carton lid?
+
+Height. A finger width above the highest point solves it, and measuring the decorated product rather than the bake is the key.
+
+### Does a bakery carton need a base pad?
+
+For anything soft or glazed, yes. The pad gives a clean lifting surface and keeps the product off a printed base.
+
+### Can one carton hold savory and sweet items?
+
+Physically yes, though aroma transfers. Where both are sold together, a divider plus a wrapper for the stronger item is needed.

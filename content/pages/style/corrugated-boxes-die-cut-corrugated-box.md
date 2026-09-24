@@ -106,3 +106,23 @@ No. Shipping cases also use die-cut features, most often handles or locking tabs
 ### Can an existing stock box be modified with a die cut?
 
 Not directly. A new die is built to match the exact shape and features you need, even if it is close to a standard size.
+
+### Does a die cut shape weaken the box?
+
+It can, depending where the cut falls. Corners and score lines carry the load, so cuts are placed in the panel faces rather than near them.
+
+### Can two products share one die?
+
+Only if their dimensions match closely. A die is cut to one set of measurements, so a second product usually needs its own tooling.
+
+### What is the lead time impact of new tooling?
+
+It adds a step before printing rather than a long delay. Once the die exists, repeat runs use it with no further tooling cost.
+
+### Can a die cut box still fold flat?
+
+Most can, since the cutting changes the outline rather than the folding. Very sculptural shapes are the exception and may ship assembled.
+
+### Does a die cut box need a stronger closure?
+
+Often yes. Removing material from a panel reduces the friction that holds a plain tuck, so a lock or a tab is usually added.

@@ -111,3 +111,23 @@ Often, yes. Keep the outer box the same and change only the insert layout. A two
 ### Do refill bottles need their own dieline?
 
 Usually yes, since a refill box is much smaller than a kit box. Matching the palette and board keeps it looking like part of the same line, even at a fraction of the size.
+
+### Does a steel tool need a separate liner?
+
+It does. Bare steel marks board and can rust against damp fiber, so a sleeve or a lined cavity is worth the small cost.
+
+### Can a kit box hold a bottle and a tin together?
+
+With two different well depths, yes. A tin is shallow and wide while a bottle is tall, so a uniform tray suits neither.
+
+### What finish hides marks on a dark grooming box?
+
+Soft touch or matte. Gloss on a dark board shows every fingerprint, which is the most common complaint on this style.
+
+### Does a razor need a blade guard in the box?
+
+Any exposed edge does, along with a warning. Most kits ship the blade in a sealed sleeve within its own cavity.
+
+### Can a kit box be reordered with a different contents mix?
+
+Yes, if the items share dimensions. The tray holds positions rather than products, so only the insert layout changes.

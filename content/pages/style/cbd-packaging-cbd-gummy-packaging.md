@@ -107,3 +107,23 @@ They can soften in hot weather. A barrier pouch keeps moisture out, but it canno
 ### Can the pouch be printed on both sides?
 
 Yes. Most gummy pouches carry the brand on the front and the full label on the back. The gusset base can carry a pattern or a short line of text.
+
+### Does a pouch need a tear notch below the zipper?
+
+It does, otherwise the customer cuts above the zipper and the reseal is useless. That notch is a small die detail with a large effect.
+
+### Can a pouch stand when it is half empty?
+
+Only with a gusset sized to the fill. A slumping pouch at the front of a shelf reads as old stock even when it is fresh.
+
+### What panel carries the required text best?
+
+The back, in one continuous block. Splitting mandated copy across a front and a side makes updates harder and the layout busier.
+
+### Does a carton add anything over a pouch alone?
+
+It adds shelf presence, flat panels and protection from light. For a shelf product that is usually worth it; online it often is not.
+
+### Can a pouch be printed with a matte finish?
+
+Yes, and matte photographs better under store lighting. Gloss film shows hot spots that make product images harder to read.

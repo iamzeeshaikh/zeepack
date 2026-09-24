@@ -105,3 +105,23 @@ For a single-tier cake carried by hand, white bux board is a common choice. Heav
 ### What stops the cake board sliding inside the box?
 
 A snug fit does most of the work. Size the box just over the board on each side. A dab of icing or a non-slip pad under the board helps on longer drives.
+
+### How quickly should a counter box fold up?
+
+In one movement. A box needing several folds slows a queue and gets assembled badly, so a lock corner is worth the small extra cost.
+
+### Can a standard box be upgraded with a window later?
+
+A window is a new dieline rather than an addition. The outside dimensions can stay the same, so the box still fits your existing storage.
+
+### Does a standard box suit a cheesecake?
+
+Only with a heavier base. Cheesecake is dense for its size, and a board rated for a sponge will flex under the same footprint.
+
+### What is the most common sizing mistake?
+
+Measuring the cake rather than the board and the decoration. Height is where most boxes fail, since toppers and drips are forgotten.
+
+### Is a plain box worth printing for a small bakery?
+
+A printed sticker on plain stock covers it at low volume. Printing the box directly becomes cheaper once the volume is steady.

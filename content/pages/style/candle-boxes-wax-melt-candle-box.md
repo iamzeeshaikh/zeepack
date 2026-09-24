@@ -107,3 +107,23 @@ Small, evenly shaped cubes can often share one snug cavity. Irregular or fragile
 ### Do melt boxes need to match my candle box exactly?
 
 No, but a shared color palette and finish help shoppers recognize both as one brand line, even with different box shapes.
+
+### Does a melt box need a deep base?
+
+No, and depth works against it. A shallow box holds the clamshell firmly, while extra depth lets it slide and the corners of the pack catch.
+
+### Can a melt box hang from a peg?
+
+Yes, with a euro slot and a reinforced strip behind it. Single board tears at the slot once the pack is handled a few times.
+
+### What suits a melt sold loose rather than in a clamshell?
+
+A divided tray inside a closed box. Loose cubes shed and pick up each other's fragrance, so separation matters more than the outer.
+
+### Does a window help a melt pack sell?
+
+It helps where the color is the appeal. Keep it small, since a large opening lets light dull the color over a long shelf stay.
+
+### Can melt and candle boxes share one design?
+
+The artwork can carry across easily. The structures differ, since one is flat and one is tall, so expect two dielines with one look.

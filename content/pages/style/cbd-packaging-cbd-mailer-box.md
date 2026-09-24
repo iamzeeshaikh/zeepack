@@ -110,3 +110,23 @@ For most single bottles, yes, especially with a snug-fit cavity. Heavier or mult
 ### How fast does a mailer order ship?
 
 Orders placed before 2:00 PM Central Time start processing the same day. Shipping within the USA is free.
+
+### Does a mailer need an insert for a glass bottle?
+
+Yes. Corrugated protects the outside, but a bottle loose inside will swing and the label scuffs before the glass is at risk.
+
+### Can a mailer carry a return path?
+
+With a second adhesive strip, yes. Where returns are common that saves the customer finding their own packaging.
+
+### What flute suits a single item mailer?
+
+A fine flute keeps print quality close to carton board while adding crush resistance. Heavier flutes suit multi item packs.
+
+### Does a plain mailer look unfinished?
+
+Not if it is well made. Many brands run a plain outer deliberately, then put the design inside where the customer sees it.
+
+### Can the inside be printed without raising cost much?
+
+It is a second pass rather than a second box, so the increase is modest. It lands where the customer actually looks.

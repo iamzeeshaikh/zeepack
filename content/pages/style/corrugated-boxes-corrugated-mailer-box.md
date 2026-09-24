@@ -110,3 +110,23 @@ A mailer works best sized to one product or a narrow size range. A looser fit br
 ### What is the smallest order for a custom mailer?
 
 Low minimums are available. The number depends on size and finish and is confirmed with your quote.
+
+### Does a mailer fold flat for storage?
+
+It does, and that is one of its main advantages. A stack of flat mailers takes a fraction of the room that assembled boxes would need.
+
+### Can a mailer take a shipping label over the print?
+
+Leave one flat area free of heavy artwork. A label stuck over a busy design looks poor, and adhesive grips an uncoated panel better.
+
+### What makes a mailer close without gapping?
+
+A front tuck cut to the right depth. Too shallow and the flap lifts; too deep and the customer has to force it, which creases the panel.
+
+### Does a mailer suit a product with sharp corners?
+
+Only with a liner or an insert. Hard corners press into the flute from inside and show as a bulge on the printed face.
+
+### Can a mailer be opened without tearing it?
+
+A tuck closure can be opened and reclosed, which matters where customers return items or reuse the box.

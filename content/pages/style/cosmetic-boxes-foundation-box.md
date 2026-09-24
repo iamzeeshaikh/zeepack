@@ -105,3 +105,23 @@ Most brands place it on the bottom panel or a side panel, away from the front ar
 ### Do you print online-exclusive shades differently from counter shades?
 
 The base carton design is usually the same. Some brands add a small online-exclusive mark, which is simple to add to a shared template.
+
+### Does each shade need its own dieline?
+
+No. One dieline serves the whole range, with shade carried by a printed panel or an applied label.
+
+### Can a swatch print accurately on carton board?
+
+Close, though never exactly. Board, ink and the product itself behave differently, so most brands treat the swatch as indicative rather than a match.
+
+### What keeps a glass bottle from chipping inside?
+
+A collar at the base and clearance at the neck. Bottles chip at the shoulder, so supporting the bottom keeps that area clear of the wall.
+
+### Does a foundation carton need a tamper seal?
+
+Anything applied to skin benefits from one. A sticker across the tuck is the simplest route and needs no structural change.
+
+### Can the shade number sit on the end panel?
+
+Yes, and it helps retail staff. The end is what shows when cartons are stored in a drawer, so the number there speeds up picking.

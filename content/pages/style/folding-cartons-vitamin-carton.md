@@ -98,3 +98,23 @@ Yes. A small window can show the bottle's cap color or fill level, though most v
 ### Can a full multivitamin range launch with low order quantities per color?
 
 Yes. Low minimum order quantities are available per color, which suits a launch with several age-line variants at once. Confirm counts per color in your quote request.
+
+### Does a color coded range need separate dielines?
+
+No. One dieline serves the range, with color carried by the print. Only a bottle size change needs new tooling.
+
+### Can a carton hold a bottle and a leaflet?
+
+Yes, with the leaflet folded flat against a wall. Plan the fold size alongside the dieline so the carton does not bulge.
+
+### Why does a loose bottle suggest a short fill?
+
+A close fit or a small collar. Rattle reads as a short fill, which generates complaints even when the count is right.
+
+### Should a daily supplement pack be sealed shut?
+
+Anything taken internally benefits from one. A sticker across the tuck is the simplest route and changes nothing structurally.
+
+### Can a carton be reused as storage?
+
+With a tuck lock, many are. Households keep vitamin cartons for the leaflet and the batch details as much as for the bottle.

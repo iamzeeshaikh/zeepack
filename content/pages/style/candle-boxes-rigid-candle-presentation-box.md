@@ -100,3 +100,19 @@ A taller or heavier jar usually calls for a deeper base and thicker board undern
 ### How much does the interior finish add to the cost?
 
 A soft-touch or foil-lined interior adds a modest amount over a plain board finish. The exact figure depends on the base size and the coverage chosen, so it is worth confirming both before a final quote.
+
+### Can the lid be hinged rather than lifted?
+
+Yes, and a hinge suits a box meant to stay open. A lift off lid has to be set down somewhere, which is awkward on a crowded counter.
+
+### Does a presentation box need a shipping outer?
+
+Yes. A wrapped rigid box sent bare arrives scuffed on the corners, and those corners are what the buyer looks at first.
+
+### What lining reads as most considered?
+
+A printed paper liner in a contrasting tone. Flocking suits a keepsake, while a printed liner suits a brand that wants its own color inside.
+
+### Is a deep base better than a shallow one?
+
+Only if the candle needs it. A deep base hides the product, so most presentation boxes use a shallow base and a deeper lid.

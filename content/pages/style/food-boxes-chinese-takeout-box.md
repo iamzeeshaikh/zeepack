@@ -106,3 +106,23 @@ Inside printing is possible on many boards. Tell us whether the printed surface 
 ### Do the pails arrive folded?
 
 They arrive flat and pre-scored. Staff fold each one at the counter in a few seconds, which also saves storage space.
+
+### Does a pail need a coated inner face?
+
+For anything with sauce, yes. Uncoated board wicks liquid at the seams within minutes of being filled.
+
+### Can a pail hold liquid without leaking?
+
+It resists for a short journey, but the folded base is not a sealed one. Anything genuinely liquid needs a sealed container.
+
+### What size pail suits a single portion?
+
+A small pail that fills to the top. A large pail half full spills as the flaps move and looks like short measure.
+
+### Does the wire handle come fitted?
+
+It depends on the build. Handled pails arrive with the wire attached, while plain pails fold flat and have none.
+
+### Can a pail be printed on all four panels?
+
+Yes, though the folded form means part of each panel is hidden. Keeping key artwork centered avoids losing it at the fold.

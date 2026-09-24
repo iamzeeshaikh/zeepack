@@ -109,3 +109,23 @@ No. Many run on sturdy folding cartons. Rigid boxes suit brands wanting a heavie
 ### Can the exterior stay the same while the interior print changes seasonally?
 
 Yes. Keeping the outer die and structure fixed while updating an interior card or liner is a common way to mark a season without a full redesign.
+
+### Does a subscription box need to fit a letter box?
+
+If it can, delivery gets far simpler. A box that fits through a door avoids missed deliveries, which are the main source of subscriber complaints.
+
+### Can the same shell carry a heavier month?
+
+Up to its rated load. Where one month is much heavier, most programs step the board up for that run rather than resizing the box.
+
+### What keeps a monthly cost stable?
+
+A fixed shell and a changing insert. Resizing the box each month loses the volume pricing that makes a subscription work.
+
+### Does a welcome box need a different structure?
+
+Not usually. Most programs keep the shell and add a printed card or a different tissue for the first shipment.
+
+### Can a subscriber return the same box?
+
+With a second adhesive strip, yes. That matters in categories where trials and returns are part of the model.

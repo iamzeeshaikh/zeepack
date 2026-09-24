@@ -98,3 +98,23 @@ It can work, but hand folding adds time to every order. High-volume brands often
 ### What is the smallest order for a wrap sheet run?
 
 Low minimum order quantities apply. The final number depends on sheet size and material, confirmed when you request a quote.
+
+### Does a heavier sheet hold a fold better?
+
+It does, which is the point of this format. A light tissue springs open while a heavier wrap stays where it is folded.
+
+### Can a wrap sheet carry a wax seal?
+
+Yes, and it suits the format. The heavier stock takes the seal without tearing, which a standard tissue sheet would not.
+
+### What size suits a single garment?
+
+Enough to fold twice around the item with a clean overlap. Sizing too close forces a tight wrap that creases the product.
+
+### Does a wrap sheet replace a box?
+
+For soft goods it can, inside a mailer. For anything rigid the wrap is presentation rather than protection.
+
+### Can a wrap sheet be printed on one side only?
+
+Yes, and it usually is. The inner face is rarely seen, so printing both sides doubles the cost for little gain.

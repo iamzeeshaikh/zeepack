@@ -122,3 +122,23 @@ A divided grid can hold mixed sizes if each cell fits the largest cookie. Stacks
 ### Do I need an inner bag?
 
 For same-day counter sales, usually not. For gifts, shipping or retail shelves, an inner bag or sleeve helps cookies stay fresh longer.
+
+### Does a decorated cookie need its own compartment?
+
+Iced cookies do. Royal icing chips against a neighbor even in a short journey, so each piece needs a cavity or a divider rather than a shared tray.
+
+### Can a cookie box be sealed for freshness?
+
+The box cannot seal on its own. A sealed inner bag holds freshness, while the box carries the brand and does the protecting.
+
+### What suits a cookie sold singly at a counter?
+
+A printed sleeve or a small folded carton. It keeps the cookie clean, carries the logo and costs a fraction of a lidded box.
+
+### Does a window help a plain cookie sell?
+
+It helps most where texture is the appeal, such as a rough edged or filled cookie. For an iced design a printed photograph often sells better than a small opening.
+
+### How deep should a single layer box be?
+
+Just deeper than the thickest cookie. Extra depth lets the layer shift, and a shifting layer is what produces broken edges by the time it arrives.

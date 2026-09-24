@@ -98,3 +98,23 @@ Yes, though at this size a window uses a large share of the front panel. Many br
 ### Do multi-flavor orders need a higher minimum?
 
 Sometimes. A combined minimum across several flavors is common, and it is usually lower per flavor than ordering each one on its own.
+
+### Does a very small carton need a heavier board?
+
+It needs a stiffer one for feel rather than strength. A flimsy small carton reads as cheap even when the product is not.
+
+### Can a small carton carry an ingredient list?
+
+With careful typesetting, usually yes. Where it will not fit, a folded leaflet or a wrap around label solves it.
+
+### What keeps a slim tube from sliding out?
+
+A close fit at the cap end. Tubes travel the length of a loose carton and the label scuffs against the board.
+
+### Does a lip balm carton need a tuck lock?
+
+For a carton reopened daily, yes. A plain tuck loosens quickly at this size and the tube works its way out.
+
+### Can several flavors share one printed carton?
+
+Yes, with the flavor on an applied label. That removes a print run per flavor, which matters on a small unit price.

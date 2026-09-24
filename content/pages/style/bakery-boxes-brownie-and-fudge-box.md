@@ -116,3 +116,19 @@ They can travel well inside a sturdy outer carton. Weight is the main factor, so
 ### Can I fit both brownies and fudge in one box?
 
 Yes, with a divider between them. Keep fudge on one side and brownies on the other, since their textures and grease levels differ enough to warrant separate cells and their own labels.
+
+### Should the box be filled to the top edge?
+
+Close to it. Dense squares slide in a box with headroom and arrive with chipped corners, so the lid sitting just clear of the surface is the right target.
+
+### Can a divider keep flavors from bleeding?
+
+A divider stops physical mixing but not aroma. Where flavors are strong, each piece needs its own wrapper rather than just a wall between them.
+
+### Does a thicker board matter for a heavy tray?
+
+Yes. Fudge is dense for its volume, so the base carries far more weight than a similar sized cookie box and fails first if it is underspecified.
+
+### What suits a single square sold at a counter?
+
+A small lined sleeve or a folded carton. At that size a full box costs more than the product, and a sleeve still carries the brand.

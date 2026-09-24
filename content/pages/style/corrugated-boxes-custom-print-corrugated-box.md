@@ -104,3 +104,23 @@ Layered, high-resolution files with a dieline template underneath give the clean
 ### How long does a proof take to come back?
 
 Most quote requests, including proof requests, get a reply within 24 hours of the artwork being sent.
+
+### Does heavy ink coverage affect recycling?
+
+It makes de-inking harder at the mill, though the board still recycles. Lighter coverage with a strong design is the compromise many brands choose.
+
+### Can a photograph print well on corrugated?
+
+On a fine flute with a coated liner, reasonably. On a heavier flute the flute lines show through, which softens photographic detail.
+
+### What causes washboarding on a printed box?
+
+Ink drying unevenly over the flutes, which leaves faint stripes. A finer flute and a lighter coverage both reduce it noticeably.
+
+### Does full coverage need a different board?
+
+It benefits from a coated white liner. Printing heavy coverage on kraft shifts every color warmer and mutes the lighter tones.
+
+### Can a design run across a fold?
+
+Yes, with bleed at the crease. Artwork that stops short of a fold shows a line of bare board once the box is assembled.

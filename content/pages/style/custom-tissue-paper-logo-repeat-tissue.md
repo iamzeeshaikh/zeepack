@@ -101,3 +101,23 @@ A single-ink repeat costs roughly the same as any single-color print. Cost rises
 ### What is the smallest order for a repeat print?
 
 Low minimum order quantities are available. The exact number depends on sheet size and ink count, and it gets confirmed as part of your quote.
+
+### Does a repeat need to align across sheets?
+
+Not sheet to sheet. Each sheet is cut from a printed web, so the pattern position varies, which is normal and rarely noticed.
+
+### What repeat spacing looks best in a box?
+
+Wide enough that a folded sheet shows several marks without crowding. Tight repeats read as a texture rather than a logo.
+
+### Can a repeat use two inks?
+
+Yes, though a second ink adds a pass. Many brands use one ink at two sizes instead, which gives variety at a single ink cost.
+
+### Does a repeat print use more ink than a border?
+
+Considerably, since coverage is spread across the sheet. That is the main reason a repeat costs more than a single mark.
+
+### Can a repeat pattern be rotated for a different look?
+
+Yes, and rotating an existing mark is a cheap way to refresh a design without commissioning new artwork.

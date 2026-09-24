@@ -112,3 +112,23 @@ They can leave loose crumbs. A kraft base or a printed interior hides this bette
 ### Do bagel boxes work for sandwiches too?
 
 They can, with extra depth for fillings. A sandwich needs more height than a plain sliced bagel, so mention that when you request a quote.
+
+### Should a bagel box be taller than the bagels?
+
+Barely. A finger width above the top row is plenty. Extra height lets the ring shift and the seeds scatter, so a snug lid does more for presentation than a roomy one.
+
+### Can a dozen box be divided into halves?
+
+Yes, with a single cross divider. Shops selling mixed half dozens use it to keep flavors apart without stocking a second box size.
+
+### Does a sliced bagel need a different box?
+
+It needs a flat base and less depth. Halves lie down rather than standing, so a shallower box holds the same count without letting them slide.
+
+### What keeps a warm bagel from sweating in the box?
+
+Vents and a short wait. Boxing straight from the oven traps steam and softens the crust, so let the batch cool before the lid goes on.
+
+### Is kraft or white board better for a bagel box?
+
+Kraft hides crumbs and flour better and suits a bakery identity. White gives a cleaner surface for full color print, which matters if the lid carries a photograph.

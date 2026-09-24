@@ -99,3 +99,23 @@ Slightly, because the box itself weighs more. A snug size often offsets that by 
 ### Do heavy duty boxes need special tape?
 
 Use a strong, wide tape and seal every seam in an H pattern. Reinforced water-activated tape is common for heavy loads, because it bonds into the board fibers.
+
+### Does a double wall box need double the tape?
+
+Not double, but a wider tape and a full seam. The extra thickness means a narrow tape only grips part of the flap edge.
+
+### Can a heavy duty box be hand carried?
+
+Up to a comfortable lift. Past that the box should be palletized, since a box that needs two people slows every handover.
+
+### What decides between double wall and triple?
+
+Stack height and load weight together. Triple wall earns its place under very heavy static loads rather than for a single heavy parcel.
+
+### Does a heavier box change dimensional weight?
+
+It adds actual weight rather than volume, so it matters most on lighter products where dimensional weight already governs the charge.
+
+### Can a heavy duty box be reused for returns?
+
+A few cycles, yes, though the flaps wear first. Where returns are routine, a reinforced flap or a separate return box lasts longer.

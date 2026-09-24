@@ -118,3 +118,19 @@ Most fold flat and are built at packing time, along with the insert. This keeps 
 ### Can I include a card or a message inside the box?
 
 Yes. A small printed card fits in most layouts, or the message can print directly on the inner lid instead of a loose insert.
+
+### Can a gift box hold a jar alongside baked goods?
+
+Yes, in its own well. A jar loose beside soft items will press into them, so the tray needs a wall between the two rather than a shared compartment.
+
+### Does a ribbon need a cut slot in the lid?
+
+It does if the ribbon runs under the tray. Without a slot the ribbon bunches beneath the contents and shows as a lump in the base.
+
+### What size suits a gift bought for one person?
+
+Small enough to look full. An assortment spread thinly across a large tray reads as poor value, while the same count in a tighter box looks generous.
+
+### Can a gift box travel by courier?
+
+With an outer carton, yes. A printed gift box sent bare arrives scuffed, and that undoes the presentation before the recipient opens it.

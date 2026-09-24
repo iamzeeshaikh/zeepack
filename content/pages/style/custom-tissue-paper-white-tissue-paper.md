@@ -105,3 +105,23 @@ Standard tissue is not rated for direct food contact. Ask about food-contact pap
 ### How small can a first white tissue order be?
 
 Low minimum order quantities apply to white tissue. The exact figure depends on sheet size and print, and it is confirmed in your quote.
+
+### Does white tissue show fingerprints?
+
+Less than dark stock, though it shows dirt more. Clean hands and a covered counter matter more with white than with any other color.
+
+### Can a white sheet be embossed rather than printed?
+
+Yes, and a blind emboss on white reads as quiet luxury. It costs more than a single ink but needs no color at all.
+
+### What weight suits a heavier product?
+
+A heavier sheet, since light tissue tears on a corner. The extra weight also drapes better around anything with edges.
+
+### Does white tissue need a printed logo to work?
+
+Not at all. A plain white sheet with a printed sticker seal gives the same brand presence at a lower cost.
+
+### Can white tissue be used as a box liner?
+
+Yes, and it is the most common liner there is. It gives a clean base for the product without competing with the box print.

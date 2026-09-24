@@ -110,3 +110,23 @@ A small window near the base can show the tube color without exposing much of th
 ### How long does a proof take?
 
 Most quote requests, including a digital proof, get a reply within 24 hours of sending your dimensions and label text.
+
+### Does a jar need a different carton than a tube?
+
+Yes. A jar is wide and short, a tube is narrow and long, so one carton sized for both leaves one product loose.
+
+### Can a cream carton carry a batch panel?
+
+It should, left free of varnish so a stamp or label holds. Coating resists ink and adhesive, and a code over it smears.
+
+### What finish suits a product used in a bathroom?
+
+A laminate. Uncoated board softens in a steamy room and the print dulls, which matters for a carton the customer keeps.
+
+### Does a tube need a support inside the carton?
+
+For a soft tube, yes. Without one the tube collapses under a light load and the carton looks half empty on a shelf.
+
+### Can a cream carton be printed inside?
+
+Yes, as a second pass. It lands well where the customer opens the carton fully, though most creams are used from the tube or jar.

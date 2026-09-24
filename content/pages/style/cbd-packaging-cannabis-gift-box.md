@@ -109,3 +109,23 @@ Most sets hold two to four items well. Beyond that, the box grows large enough t
 ### Is a magnetic flap sturdy enough for a heavier item?
 
 Yes, when the magnet pull is matched to the lid weight. Tell us the heaviest item's weight so the pull strength is sized correctly.
+
+### Does a gift set need each item labeled separately?
+
+Where each item is sold as a unit, yes. The outer box does not replace the labeling on what is inside it, so plan both together.
+
+### Can a set box hold a glass jar and a soft pouch?
+
+With two different wells, yes. A pouch packed against glass gets pressed out of shape, so a board wall between them is worth the small cost.
+
+### What keeps a set looking full when items differ in size?
+
+A tray with wells cut to each piece. A flat tray leaves the smaller items sunk out of sight, which reads as an incomplete set.
+
+### Is a ribbon practical on a regulated gift box?
+
+It is, provided it does not cover required text. Most sets put the ribbon across a plain band so nothing mandated sits underneath it.
+
+### Can a gift box be reordered with a different mix?
+
+Yes, if the items share dimensions. The tray holds positions rather than products, so only the labels and the printed panel change.

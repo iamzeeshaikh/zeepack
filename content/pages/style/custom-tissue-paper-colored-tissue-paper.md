@@ -103,3 +103,23 @@ Dye cost does not scale directly with darkness. Quantity, sheet size and any add
 ### What is the smallest colored tissue order?
 
 Low minimums apply to color-matched tissue. The exact quantity depends on sheet size and whether a print is added, confirmed in your quote.
+
+### Does a dyed sheet fade in storage?
+
+Strong colors soften over a long period in daylight. Stock kept boxed and out of a window holds its tone for years.
+
+### Can a color be matched to a printed carton?
+
+Close rather than exact. Tissue is dyed while board is printed, so the two take color differently and are best chosen side by side.
+
+### What color hides small product marks best?
+
+Mid tones. Very pale sheets show everything and very dark sheets show creases, so something in between is the forgiving choice.
+
+### Does a colored sheet need a printed logo too?
+
+Not necessarily. A distinctive color used consistently does much of the work a printed logo would, at a lower cost per sheet.
+
+### Can two colors be layered in one wrap?
+
+Yes, and it is a common way to add depth. One sheet shows at the fold while the other lines the product underneath.
