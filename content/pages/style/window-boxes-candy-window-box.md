@@ -106,3 +106,23 @@ Yes. Once a divider tray and window size are set for an assortment, the same die
 ### Is there a minimum for a custom chocolate assortment box?
 
 Low minimum order quantities are available. A tray with more cavities may need a slightly higher minimum than a simple single-window layout.
+
+### Does sugar dust settle on the inside of a window?
+
+It does with loose candy, and it dulls the view within days. A liner behind the film keeps the window clear.
+
+### Can a candy window follow a shaped die?
+
+Yes, and a shaped opening suits seasonal designs well. Keep the corners rounded so the film does not lift.
+
+### What size window flatters a mixed assortment?
+
+One showing part rather than all. A full view makes an assortment look sparse, while a partial view reads as generous.
+
+### Should loose pieces sit on a protective sheet?
+
+For unwrapped pieces, yes. It keeps sugar off the board and stops residue reaching the film.
+
+### Can the window be placed off center?
+
+Yes, and it often works better. An offset window leaves a clean panel for the brand on the same face.

@@ -108,3 +108,15 @@ Not necessarily. Reusing a strong layout with updated colors or a small icon swa
 ### Can a smaller brand run just one seasonal swap a year instead of several?
 
 Yes. One well-timed swap around the busiest selling window of the year is a common, low-risk starting point before adding more seasonal prints later.
+
+### Does a seasonal sleeve need a new dieline?
+
+No, provided the box stays the same. Only the print file changes, which is what makes seasonal swaps so cheap.
+
+### Can two seasons share one sleeve design?
+
+If the artwork avoids explicit motifs, yes. A wintry pattern without symbols can stretch across several months.
+
+### What quantity suits a single seasonal swap?
+
+Enough for the peak weeks. Sleeves store flat and take almost no room, so a modest overage is easy to hold.

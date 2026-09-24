@@ -110,3 +110,23 @@ Very small, often just a few millimeters across for a single flat charm. Send th
 ### Is a ribbon pull worth adding to a small charm box?
 
 It can be, especially on a seasonal or gift-driven release. On a very small box, keep the ribbon slim so it does not overwhelm the lid.
+
+### Does a tiny piece need a large box?
+
+A small box reads as a small gift, so many brands oversize slightly. The piece still needs to be held firmly rather than floating.
+
+### Can a charm be mounted on a printed card?
+
+Yes, and it presents well. The card carries the brand and holds the charm flat, which a loose cavity does not.
+
+### What stops a charm falling out of its slot?
+
+A slit rather than a hole, so the material grips. A punched hole releases a charm as soon as the box is turned over.
+
+### Does a charm box need a window?
+
+It can help, since the piece is small and hard to describe. Keep the opening small so the box still holds its shape.
+
+### Can one box serve charms of different shapes?
+
+With a slit mount, usually yes. A cut cavity fits one shape only, while a slit adapts across a range.

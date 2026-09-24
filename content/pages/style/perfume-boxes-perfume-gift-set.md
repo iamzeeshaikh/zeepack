@@ -99,3 +99,19 @@ Yes. Each bottle can carry its own label as usual, while the outer box carries o
 ### Should the set ship in one outer case for retail?
 
 Yes, for retail delivery a padded or fitted outer case protects the finished set through the last leg of shipping. Tell us the retail channel so the outer case can be sized correctly.
+
+### Does a set need bottles at one height?
+
+Not at all. A stepped tray handles different heights and usually presents better than a flat arrangement would.
+
+### Can a set box hold a sample alongside full sizes?
+
+Yes, with a small slot. Pairing a full size with a travel vial is a common launch format.
+
+### What keeps bottles from knocking in a set?
+
+A board wall between each one. Glass fails where it meets glass, so separation matters more than fill.
+
+### How is a multi bottle set scanned at a till?
+
+Where it sells as a unit, yes, while the individual bottles keep theirs for separate sale.

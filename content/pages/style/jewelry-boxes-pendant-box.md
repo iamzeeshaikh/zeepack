@@ -106,3 +106,23 @@ The pendant-only version can use a shallower mount, since there is no chain to r
 ### How much clearance does the bail need above the pendant?
 
 Enough that the lid never presses on it when closed. Measure the bail's height separately from the pendant body, since it often extends further than expected.
+
+### Does a pendant need to sit upright?
+
+Standing it presents better for a bold piece, while a flat layout suits a delicate one. The bail height decides which is practical.
+
+### Can a pendant box exclude the chain?
+
+Yes, and many sell that way. The box is then smaller and cheaper, though it has to be clear that no chain is included.
+
+### What holds an irregular pendant steady?
+
+A cut cavity following its outline rather than a generic recess. An irregular shape in a round cavity rotates and marks the lining.
+
+### Does a bail need clearance above it?
+
+It does. A bail pressed against the lid marks the lining and can bend on a fine piece over time.
+
+### Can one box hold a pendant and a spare chain?
+
+With a second channel, yes. Keeping them apart stops the chain wrapping around the pendant in transit.

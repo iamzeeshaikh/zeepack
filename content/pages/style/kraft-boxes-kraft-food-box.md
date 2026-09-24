@@ -113,3 +113,23 @@ Yes. Allergen copy prints like any other text. Many bakeries keep it as a fixed 
 ### What is the minimum order for a bakery box run?
 
 Low minimums are available for this style. The number depends on the size, tray complexity and coating, so it is confirmed in your quote.
+
+### Does a wrapped product still need a coated box?
+
+Not usually. Where the wrapper carries the barrier, the box is structure and branding, so plain kraft is fine.
+
+### Can a kraft food box hold a warm item?
+
+With venting, yes. A closed box traps steam and the board softens, which is a structural issue rather than a food one.
+
+### What keeps crumbs from escaping a kraft box?
+
+A close fold and a liner. Kraft boxes leak at the seams, which a liner sheet closes without adding much cost.
+
+### Does a kraft box show butter marks?
+
+Less visibly than white, though the fat still travels. A coated inner face is what prevents the stain rather than the color.
+
+### Can allergen text sit on a kraft panel?
+
+Yes, in a dark ink at a legible size. Confirm the wording with your own compliance source and we lay the panel out to it.

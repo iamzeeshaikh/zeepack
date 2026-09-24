@@ -111,3 +111,19 @@ Low minimum order quantities are available for this style. The exact number depe
 ### Can you size a box for a specific shelf depth?
 
 Yes. Sending the shelf depth along with your product dimensions lets us confirm the box fits without excess overhang at the front.
+
+### Does a shelf depth limit the box design?
+
+It does more than most brands expect. A box deeper than the shelf gets stocked at an angle, which hides the front panel.
+
+### Can a retail box be stacked face out?
+
+Only if the footprint allows. A box that will not stand on its own gets laid flat, which loses the designed face entirely.
+
+### What finish survives store lighting?
+
+A matte or satin laminate. Gloss reflects overhead lighting and makes text harder to read at shelf distance.
+
+### Does a retail box need a hang tab?
+
+Only for peg display. A tab adds a cut that weakens the top panel, so it is not worth adding speculatively.

@@ -114,3 +114,23 @@ A ribbon pull suits a taller tray and adds a decorative touch. A finger notch wo
 ### Is this style good for heavy products?
 
 Not usually. Weight strains the sliding tolerance over time, so heavier items are safer in a fixed lid-and-base or hinged structure.
+
+### Does a drawer need a stop at the back?
+
+It does, or the tray pulls fully out. A small tab keeps the drawer captive in its sleeve.
+
+### Can a drawer box be opened from either end?
+
+Usually only one, since the stop sits at one side. A two way drawer needs a different build for little benefit.
+
+### What pull suits a deep drawer?
+
+A ribbon rather than a cut finger hole. A ribbon gives the customer something to pull without cutting through the face.
+
+### Does humidity affect how a drawer slides?
+
+It can. Board swells slightly in damp conditions, which is why the clearance is set with a little tolerance.
+
+### Can a drawer box hold a heavy item?
+
+Up to a point. A heavy tray drags on the sleeve, which wears the interior and makes opening feel rough.

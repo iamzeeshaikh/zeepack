@@ -110,3 +110,23 @@ It can be, though the cost is higher than a folding carton. Brands often reserve
 ### What is the smallest quantity available for this style?
 
 Low minimums are available. The exact number depends on size, board weight and finishing, so it is confirmed as part of your quote.
+
+### What makes a box worth keeping?
+
+A clean interior, a lid that still closes after months and a size that suits something else. Boxes get kept when they are useful, not when they are told to be.
+
+### Does a reusable box need a stronger hinge?
+
+If it has one, yes. A hinge is the part that fails with repeated use, so a lift off lid often outlasts a hinged design.
+
+### Can the interior carry a second purpose?
+
+Some brands print a subtle grid or divider guide inside, which gives the empty box an obvious use. It costs one extra print pass.
+
+### Does a reusable box justify its cost?
+
+Where it stays visible in a home for months, it earns back in recognition what it costs in board. For a box discarded at once, it does not.
+
+### Can a reusable box be refilled by the customer?
+
+If the tray takes standard product sizes, yes, and that turns the box into a reason to buy again.

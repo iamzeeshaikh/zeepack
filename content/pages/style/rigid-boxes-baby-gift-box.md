@@ -103,3 +103,23 @@ A paperboard insert can be kept and reused for small items once the gift set is 
 ### Do you offer gender-neutral color options?
 
 We do not stock preset colors. Wrap paper and finish are chosen per order, so any palette, including neutral tones, can be specified.
+
+### Should the lining be safe for long fabric storage?
+
+For anything kept for years, yes. Ordinary paper can discolor fabric it touches over long storage.
+
+### Can a baby box hold a soft toy without flattening it?
+
+With a loose cavity, yes. Compressing a plush item for months leaves a dent that never fully recovers.
+
+### What finish survives long storage?
+
+An uncoated or lightly coated wrap. Heavy laminates can lift over years, particularly in a loft or a damp cupboard.
+
+### Does a baby gift box need rounded corners?
+
+It is a sensible detail on a box handled with one arm full. Rounded corners also survive knocks better on a shelf.
+
+### Can the tray be removed and kept separately?
+
+If it lifts out rather than being glued, yes. Many families keep the tray as a drawer organizer afterwards.

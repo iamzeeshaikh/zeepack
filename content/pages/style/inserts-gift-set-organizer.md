@@ -111,3 +111,23 @@ Often slightly, since a tiered layout takes more planning and cutting. The diffe
 ### Is a small test order possible for an organizer?
 
 Yes. Low minimums are available. The number depends on the tier layout and is confirmed once we see the full item list.
+
+### Should the hero item sit centered or off to one side?
+
+Off center usually reads better. A centered layout looks symmetrical rather than deliberate, while an offset hero draws the eye immediately.
+
+### Can a raised tier be added to an existing tray?
+
+Not without retooling. The tier changes the cut pattern, so a new layout means a new die even where the outer stays the same.
+
+### What depth difference makes a tier read clearly?
+
+Enough that the hero sits proud by a visible margin. A tier of a millimeter or two disappears once the products are in place.
+
+### Does an organizer need to hold items during transit?
+
+It does, and that is separate from presentation. A layout that looks good but lets pieces travel fails on the first delivery.
+
+### Can an organizer be printed to guide assembly?
+
+Yes, and printing positions on the tray speeds up packing considerably for a team filling sets by hand.

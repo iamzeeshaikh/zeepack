@@ -98,3 +98,19 @@ Yes. Some cafes keep the logo constant and swap a small seasonal line or icon, w
 ### Do sleeves ship flat or already curled to shape?
 
 They ship flat, or lightly pre-curled, ready to wrap around a cup by hand. That keeps a case of sleeves compact behind a busy counter, and easy to store next to the cup stack.
+
+### Does a sleeve need a corrugated layer?
+
+For hot drinks, yes. The flute is what creates the air gap that makes the cup comfortable to hold.
+
+### Can a sleeve be printed on the inside face?
+
+It can, though it is rarely seen. Print budget usually goes to the outer face, which is what the customer looks at.
+
+### What keeps a sleeve from slipping down?
+
+A taper matched to the cup. A straight sleeve on a tapered cup slides toward the base as soon as it is held.
+
+### Does a sleeve work on a cold cup?
+
+It helps with condensation rather than heat. The same structure works, though a coated surface handles the moisture better.

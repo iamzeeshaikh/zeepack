@@ -103,3 +103,23 @@ Low minimum order quantities are available for this style. The number depends on
 ### Can effervescent tube cartons ship flat like other cartons?
 
 Yes. Tube cartons ship flat and fold up at filling, the same as a standard bottle carton. That keeps freight costs down for brands filling their own tubes in-house.
+
+### Does a tube carton differ from a bottle carton?
+
+Considerably. A tube is narrow and tall with a wide cap, so the carton is drawn around the closure rather than the body.
+
+### Can seasonal artwork run on the same dieline?
+
+Yes, and it should. Only the print file changes, so a seasonal look costs a print setup rather than new tooling.
+
+### What keeps a narrow carton standing?
+
+A footprint wide enough for the height, or a shelf tray. Tall thin cartons fall over once neighbors are removed.
+
+### Does an immune carton need a storage note?
+
+Effervescent formats benefit from one, since moisture is the main risk. Keep it visible before the carton is opened.
+
+### Can leftover seasonal stock be used later?
+
+If the artwork carries no year, yes. That is the strongest argument for keeping the design undated.

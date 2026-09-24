@@ -102,3 +102,23 @@ A box without the word "Valentine" or the date printed on the wrap can often car
 ### Does a dark wrap cost more to print?
 
 Full, even coverage on a dark color can need more careful proofing than a pale wrap, though it does not change the starting price.
+
+### Does a red wrap show wear easily?
+
+Saturated red shows handling marks more than most colors. A matte laminate keeps it looking fresh through a display period.
+
+### Can a heart shaped box be made in a small run?
+
+Yes, though a shaped die costs more than a rectangle. A rectangular box with a heart detail achieves a similar effect for less.
+
+### What insert suits a two item gift?
+
+A tray with two wells of different depths. Valentine sets usually pair something soft with something rigid, which need separate positions.
+
+### Does an undated design sell after the holiday?
+
+It does, which is the argument for keeping explicit wording off the box. A romantic design without a date sells year round.
+
+### Can a dark wrap carry foil cleanly?
+
+Very well. Foil on a dark wrap is the strongest pairing in this category, and it needs only a small area to work.

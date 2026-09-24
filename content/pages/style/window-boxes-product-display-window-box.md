@@ -113,3 +113,23 @@ Measure the shelf depth first, then size the box with a small margin. This avoid
 ### What quantity suits a first retail test run?
 
 Low minimum order quantities are available for a first placement. The exact number depends on size and finishing, confirmed with your quote.
+
+### Does a display window box need a flat top?
+
+It helps for stacking in a stockroom. A shaped top looks distinctive but complicates storage for the retailer.
+
+### Can a display box have two windows?
+
+Yes, though each cut reduces rigidity. Two smaller openings on adjacent faces usually work better than one large one.
+
+### What keeps a display box square on a shelf?
+
+A caliper matched to the cut area. The more board removed, the heavier the stock needs to be to hold shape.
+
+### Does a window help or hurt at shelf distance?
+
+It helps where the product is recognizable at a glance. For a small or plain product a printed image often reads better.
+
+### Can a window box carry a hang tab?
+
+Yes, with a reinforced strip. The tab and the window both remove material, so the panel needs enough board left between them.

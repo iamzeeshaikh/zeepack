@@ -106,3 +106,23 @@ It typically runs higher, since more cavities and a more complex layout take mor
 ### Should the tray or the outer box be finalized first?
 
 Always the tray. Its layout decides the outer footprint, so any resizing after the outer box is set usually forces a rebuild of both.
+
+### Why settle the tray before the shell?
+
+Because the tray sets every internal dimension. Fixing the shell first forces the tray to compromise, which shows as a loose fit.
+
+### Can two materials share one tray?
+
+Yes. A flocked slit area for rings beside a smooth channel for a chain is common, and it suits each piece properly.
+
+### What happens when a set grows by one piece?
+
+The tray is retooled while the shell can often stay. That is the main argument for treating them as separate parts.
+
+### Does an insert led approach cost more upfront?
+
+Slightly, since the tray is designed first and the shell follows. It usually saves money later by avoiding a redraw.
+
+### Can the tray be reordered on its own?
+
+Yes, provided the shell dimensions are unchanged. Many brands reorder trays more often than boxes as their sets evolve.

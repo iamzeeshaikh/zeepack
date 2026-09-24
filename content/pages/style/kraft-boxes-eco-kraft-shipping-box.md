@@ -111,3 +111,23 @@ Yes. Print can go on any outside panel and on the inside flaps. Most shippers ke
 ### Do these cartons ship flat?
 
 Yes. Slotted cartons arrive flat and are folded and taped at your packing station. That keeps them compact in storage until you need them.
+
+### Does recycled content change the print result?
+
+It shifts colors warmer and softens fine detail. Judge a printed sample rather than a screen proof before signing off.
+
+### Can a recycled carton be used for a heavy load?
+
+Yes, with the grade chosen against the weight. Recycled liners take slightly less stacking load, so the board steps up accordingly.
+
+### What size range covers most orders?
+
+Two or three sizes usually cover the bulk. Beyond that the storage and buying complexity costs more than the void space saved.
+
+### Does a right sized carton save more than a lighter one?
+
+Usually. Cutting the dimensions removes board, fill and dimensional weight together, which a lighter grade alone does not.
+
+### Can these cartons carry a printed message inside?
+
+Yes, as a second pass. On a plain outer, an inner message is where the brand actually lands for the customer.

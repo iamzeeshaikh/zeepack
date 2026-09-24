@@ -105,3 +105,23 @@ A heavier rigid board handles a dense bottle better than a lighter one. Send the
 ### Can I order a small trial run before a full launch?
 
 Yes. Low minimum order quantities are available for this style, with the exact number confirmed once your bottle, insert and finish are set.
+
+### Does a dense bottle need a deeper cradle?
+
+It does. Weight concentrates at the base, so the cradle has to carry the mass rather than just locate the bottle.
+
+### Can the box include a small applicator?
+
+With its own slot, yes. An applicator loose beside a bottle scratches the glass and the printed insert.
+
+### What finish suits a traditional presentation?
+
+A textured wrap with a foil detail. That pairing reads as traditional where a coated gloss box reads as mass market.
+
+### Does a small heavy box need thicker board?
+
+It benefits from it. A small box takes the same handling as a large one, and the weight concentrates on a smaller base.
+
+### Can one box serve several bottle volumes?
+
+Only where the heights match closely. Otherwise the shorter bottle sits loose, which reads as a fault at this price point.

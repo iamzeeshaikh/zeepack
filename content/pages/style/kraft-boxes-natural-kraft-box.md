@@ -108,3 +108,23 @@ A tuck-end carton is not built for the mail on its own. For direct shipping, pai
 ### What is the smallest order for a minimal kraft run?
 
 Low minimums are available for this style. The number depends on size and board grade, and is confirmed in your quote.
+
+### Does a bare kraft box show every fold?
+
+It shows creases more than a coated board, since there is no surface layer to disguise them. Clean scoring matters more here.
+
+### Can a natural box carry a small printed mark?
+
+Yes, and a single dark ink on bare kraft is the classic pairing. It keeps the material as the design while identifying the brand.
+
+### What keeps a bare box from looking unfinished?
+
+Committing to it. A bare box with a deep emboss and a precise fit reads as deliberate, while a half printed one reads as unfinished.
+
+### Does a natural box scuff in transit?
+
+It marks more than a laminated box, though the brown disguises much of it. An outer carton protects it where appearance matters.
+
+### Can a barcode sit on a natural box?
+
+It needs a white panel behind it for reliable scanning. That small block can be placed on a base or side panel discreetly.

@@ -112,3 +112,23 @@ Yes. Interior print works on kraft the same way it does on other corrugated boar
 ### Does a kraft mailer need a minimum order?
 
 Low minimum order quantities are available for kraft mailers. The exact figure depends on size and finish, and it gets confirmed as part of your quote.
+
+### Does kraft suit a brand with a pale palette?
+
+Less naturally. Pale inks sink into brown, so those brands usually print a white panel or move to a white liner.
+
+### Can a kraft mailer carry a laminate?
+
+It can, though it works against the material. A matte varnish keeps the tone while adding a little resistance to marks.
+
+### What keeps a kraft mailer looking deliberate?
+
+A single dark ink used confidently. Half printed kraft reads as a compromise, while one bold mark reads as a choice.
+
+### Does kraft show courier handling more or less?
+
+Less. Scuffs that stand out on white blend into brown, which is part of why kraft suits parcels.
+
+### Can a kraft mailer carry a full bleed design?
+
+It can, though heavy coverage over brown costs a great deal in ink for a muted result.

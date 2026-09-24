@@ -98,3 +98,23 @@ Yes. Foil and embossing work well together on a plain area of the panel, since t
 ### Is solid black board worth the extra cost over printed black?
 
 It depends on handling. Solid black board hides scuffs at the edges better, which matters more for boxes shipped loose or handled often before sale.
+
+### Does black board suit a charcoal bar?
+
+It reinforces the product story immediately. A charcoal bar in a white box reads as a generic soap with a dark color.
+
+### Can a black box carry a deep emboss?
+
+Very well. The relief catches light where flat ink shows nothing, which suits a restrained dark design.
+
+### What lining suits a black soap box?
+
+A plain inner. A black interior makes the bar hard to see when the box opens, which works against the reveal.
+
+### Does a black box mark in a bathroom?
+
+Uncoated black does. A matte laminate keeps the depth of color while resisting the marks that handling leaves.
+
+### Can a black box be recycled?
+
+A dyed board goes into the paper stream in most programs. A plastic laminate is what complicates it, not the color.

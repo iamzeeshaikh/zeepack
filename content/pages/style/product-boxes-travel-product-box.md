@@ -104,3 +104,15 @@ Not necessarily. A smaller item may need a lighter insert material than its full
 ### Can a travel-size box include a small mirror or applicator?
 
 A small accessory can be included if the cavity is designed to hold it securely alongside the main item. That keeps it from shifting or scratching the product in transit.
+
+### Does a travel box need to be lighter?
+
+It helps, since these products are carried rather than shelved. A folding carton usually beats a rigid box for that reason.
+
+### Can a travel set hold a mix of formats?
+
+With a stepped tray, yes. Travel sets commonly mix a tube, a jar and a sachet, which share no common height.
+
+### What keeps a small set looking complete?
+
+Wells cut to each item. A small tray with gaps reads as a sample bag rather than a designed set.

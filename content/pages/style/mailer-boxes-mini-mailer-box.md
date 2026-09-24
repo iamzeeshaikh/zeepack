@@ -103,3 +103,23 @@ Very little. The goal is a snug fit with just enough room for tissue or a small 
 ### What details help get an accurate mini mailer quote?
 
 Send the product's exact measurements in every direction, along with the order quantity. Precise sizing avoids a second sample round for a box this size-sensitive.
+
+### Why does a flimsy small parcel feel cheap?
+
+It needs one for feel rather than strength. A flimsy small parcel undermines the impression before the box is even opened.
+
+### Can a mini mailer fit through a letterbox?
+
+If the depth is right, and it is worth designing for. A parcel that fits avoids a missed delivery entirely.
+
+### What keeps a small item centered in a mini box?
+
+A simple board insert. At this size any movement is obvious, since the product reaches the wall almost immediately.
+
+### Does a mini mailer need void fill?
+
+Not if it is cut to the product. Fill in a small box usually means the box is larger than it needs to be.
+
+### Is an inner design worth it at this scale?
+
+Yes, and proportionally it matters more. On a small box the inner lid is a large share of what the customer sees.

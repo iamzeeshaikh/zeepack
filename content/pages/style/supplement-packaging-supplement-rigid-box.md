@@ -95,3 +95,23 @@ The chipboard and wrap paper recycle in many curbside programs. Any foam insert 
 ### What is the smallest run I can order for a launch kit?
 
 Low minimum order quantities are available for rigid supplement sets. The exact number depends on box size and insert complexity, confirmed during your quote.
+
+### Does a rigid supplement box need a tray?
+
+It does. A plain rigid well lets bottles slide, and a bottle striking the wall chips the label or the glass.
+
+### Can a launch kit hold a booklet?
+
+Yes, in a shallow recess under the lid. A booklet resting on bottles curls and arrives looking handled.
+
+### What finish suits a supplement gift set?
+
+A matte or soft touch wrap. Gloss reads as retail, while a soft finish reads as a considered gift.
+
+### Does a rigid box ship flat?
+
+A standard rigid box arrives assembled. A collapsible version exists where storage space is limited.
+
+### Can a rigid set be reordered with new contents?
+
+Yes, if the bottles match. The tray holds positions rather than products, so only the insert layout changes.

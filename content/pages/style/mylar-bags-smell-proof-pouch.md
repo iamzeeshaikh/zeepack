@@ -110,3 +110,23 @@ The added film layer raises the base cost modestly. Most buyers find the odor pe
 ### What is the smallest order for this pouch?
 
 Low minimum order quantities are available. The exact number depends on size, film weight and zipper spec, confirmed with your quote.
+
+### Does barrier thickness alone stop odor?
+
+Not entirely. The seal quality matters as much as the film, since aroma escapes at a weak seal before it passes through film.
+
+### Can a smell resistant pouch carry a window?
+
+It can, though the window is usually the weakest point. An opaque pouch performs better where containment is the priority.
+
+### What closure suits repeated opening?
+
+A wide zipper with firm engagement. A light press seal loses its grip over many cycles, and containment drops with it.
+
+### Does a heavier film change the pack feel?
+
+It makes the pouch stiffer and quieter. Some brands prefer that, since it reads as a more substantial product.
+
+### Can one film serve several product lines?
+
+Yes, and it simplifies ordering considerably. Only the print changes between lines while the structure stays constant.

@@ -111,3 +111,23 @@ Some light passes through uncoated kraft over time. A foil or film liner blocks 
 ### What is the smallest order for a new tea blend?
 
 Low minimums are available for this style. The exact number depends on the carton size and any tray, and is confirmed in your quote.
+
+### Does a tea carton need an inner liner?
+
+For loose leaf, yes. Board passes aroma both ways, so the carton will flavor the tea and the tea will scent the box.
+
+### Can a kraft carton hold sachets loose?
+
+Foil wrapped sachets can sit loose. Naked sachets pick up board odor within days and need a sealed inner instead.
+
+### What keeps a kraft tea box closed after opening?
+
+A tuck lock. Tea is used over weeks, so a carton that will not reclose leaves the contents exposed.
+
+### Does light reach tea through a kraft box?
+
+Not through the board itself. The risk is a window, which is why most premium tea cartons stay closed.
+
+### Can a kraft carton carry a steeping table?
+
+Yes, on a side panel in a dark ink. Keep it as a short table, since long text at small sizes reads poorly on kraft.

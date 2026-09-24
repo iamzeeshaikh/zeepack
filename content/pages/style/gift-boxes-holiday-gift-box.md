@@ -121,3 +121,23 @@ Handling and transit follow the standard shipping policy year-round. Ordering ea
 ### Can I reorder last year's holiday box design?
 
 Yes. Send your previous specification and the new quantity. Reusing an approved dieline and artwork is faster than starting a new design.
+
+### Does a holiday box need a dated design?
+
+It should avoid one. A year printed on the box makes unsold stock worthless in January rather than carrying forward.
+
+### Can a band carry the season instead?
+
+Yes, and it is the cheapest route. The shell runs all year while a small printed band changes between occasions.
+
+### What insert suits a mixed holiday set?
+
+A stepped tray. Holiday sets usually combine items of different heights, and a flat tray leaves the smaller ones invisible.
+
+### Does a holiday box need heavier board?
+
+Where it ships direct, yes. Peak season handling is rougher, and a grade up costs less than replacing damaged orders.
+
+### Can last year's design be reprinted exactly?
+
+Yes, from the approved files, provided the board and finish are unchanged. Keep a printed sample as the color reference.

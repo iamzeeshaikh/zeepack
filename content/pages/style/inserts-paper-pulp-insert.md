@@ -105,3 +105,23 @@ No. Pulp recycles alongside other paper products, unlike foam, which typically n
 ### Can I order pulp inserts in a small batch?
 
 Yes. Low minimums are available. The number depends on the mold shape and is confirmed once we see your product.
+
+### Does pulp cushion better than folded board?
+
+For impact, generally yes. Pulp absorbs shock through its own structure, where board relies on the fold pattern.
+
+### Can pulp be molded to a complex shape?
+
+Within limits. Pulp takes gentle contours well but struggles with sharp undercuts, which board or foam handle more precisely.
+
+### What tolerance can a pulp insert hold?
+
+Looser than board. Pulp shrinks slightly as it dries, so the cavity is cut with that variation allowed for.
+
+### Does pulp mark a polished surface?
+
+It can, since the surface is textured. Anything highly polished usually sits on a smooth liner within the pulp cavity.
+
+### Can pulp carry printing?
+
+Only crudely. Most brands leave pulp plain and put any printed message on a card above it.

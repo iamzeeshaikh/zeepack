@@ -101,3 +101,23 @@ Yes. Keeping the film, size and closure the same across seasons lets you change 
 ### What is the smallest quantity for a candy run?
 
 Low minimums are available. The exact number depends on film, window size and print coverage, so it is confirmed with your quote.
+
+### Does sugar stick to the seal area?
+
+It can if the bag is overfilled. Keeping product out of the seal zone is what prevents the most common failure on candy bags.
+
+### Can a candy bag hold mixed pieces?
+
+Yes, though bulky mixes need more headspace. A bag sized by weight alone ends up too tight for an irregular mix.
+
+### What window size suits a colorful candy?
+
+A modest one. Color is the appeal, but a large window lets light dull it over a long shelf stay.
+
+### Does a candy bag need a hang hole?
+
+For impulse display near a till, yes, with a reinforced patch. Shelf sold bags do better with a flat base.
+
+### Can seasonal art run on the same film?
+
+Yes. The film specification stays constant while only the printed design changes between runs.

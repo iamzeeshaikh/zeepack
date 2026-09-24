@@ -105,3 +105,23 @@ Shipping within the USA is free regardless of weight, and that applies to Canada
 ### What is the smallest run for a flagship presentation box?
 
 Low minimum order quantities are available. The exact number depends on size, finish and insert choices, confirmed in your quote.
+
+### Does a flagship box need a magnetic lid?
+
+Not necessarily. A telescoping lid or a drawer both read as considered, and either can be better for a heavy product.
+
+### Can a presentation box be stored flat?
+
+A standard rigid box arrives assembled. A collapsible version ships and stores flat where warehouse space is limited.
+
+### What lining suits a flagship product?
+
+One chosen against the product rather than the brand palette. A lining that flatters the item reads more expensive than a branded one.
+
+### Does a heavier box protect better?
+
+Only up to the point where the insert is doing its job. Beyond that the weight is impression rather than protection.
+
+### Can a flagship box be reordered identically?
+
+Yes, from the same files, provided the wrap paper is still available. A retained sample is the reference for every reorder.

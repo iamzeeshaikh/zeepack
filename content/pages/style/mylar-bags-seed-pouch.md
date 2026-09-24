@@ -113,3 +113,23 @@ Yes, a resealable zipper build works well for bulk grain or cover crop seed sold
 ### How small can a seed pouch order run?
 
 Low minimum order quantities are available for seed pouches. The exact number depends on size and finish, confirmed once we review your quote request.
+
+### Does a seed pouch need a moisture barrier?
+
+It does. Seed viability drops with humidity, so the barrier matters more than any other property of the pack.
+
+### Can a base pouch serve several varieties?
+
+Yes, with the variety on an applied label. That avoids a print run for each, which small seed ranges cannot carry.
+
+### What size suits a home gardener pack?
+
+Something small enough to be used in one season. Larger packs leave unused seed that loses viability before the next year.
+
+### Does a seed pouch need to be opaque?
+
+It helps. Light contributes to viability loss, so an opaque or heavily printed pouch outperforms a clear one.
+
+### Can planting instructions fit on the back?
+
+Usually, as a short table. Long instructions belong on an insert or a linked page rather than crowded onto a small panel.

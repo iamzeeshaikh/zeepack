@@ -96,3 +96,23 @@ Ribbon can be matched closely to a supplied swatch or Pantone reference. Exact d
 ### How many slots does a large lid need?
 
 Most lids use one pair of slots and one bow. Very large or heavy lids sometimes use two ribbons for a steadier close, which can be discussed in your quote.
+
+### Does a ribbon slot weaken the lid?
+
+Slightly, so the slots sit away from the corners. Cutting near a corner is what causes lid failures on this style.
+
+### Can a ribbon be replaced by the customer?
+
+With through slots, yes, and that is part of the appeal. A glued ribbon cannot be changed once it frays.
+
+### What ribbon width suits a small lid?
+
+A narrow one. A wide ribbon on a small box overwhelms the lid and makes the bow sit proud of the surface.
+
+### Does a tied box travel well in the mail?
+
+Inside an outer, yes. A bow sent bare is crushed flat, and the box arrives looking untidy however well it was tied.
+
+### Can the ribbon carry printing?
+
+It can, though a printed ribbon is a separate sourced item. Many brands use a plain ribbon and a printed sticker instead.

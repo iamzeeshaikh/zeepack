@@ -111,3 +111,23 @@ Often more so. A bigger interior surface gives pattern or message print more roo
 ### What information speeds up a large mailer quote?
 
 Send a full list of items in the set, their approximate weights and the order quantity. That lets the quote account for the right board grade from the start.
+
+### Does a large box need a center support?
+
+For a wide span, yes. A long unsupported base flexes and the contents shift, which is what damages a large shipment.
+
+### Can a large mailer be carried by one person?
+
+Up to a comfortable lift. Past that a handle helps, though a hand hole needs a reinforced panel to avoid tearing.
+
+### What keeps a big box from collapsing when stacked?
+
+Corner strength rather than wall thickness. Load travels through the corners, so a square build matters more than caliper.
+
+### Does a large mailer need more void fill?
+
+Only if it is oversized for the contents. Right sizing removes both the fill and the dimensional weight it creates.
+
+### Can a large mailer fold flat for storage?
+
+Yes, like any mailer. The stack takes more shelf length, which is worth planning for if you hold several sizes.

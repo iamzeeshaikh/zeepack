@@ -106,3 +106,15 @@ Usually, yes. An open band covers less surface than a full wrap, which can make 
 ### Can the sleeve include a cut line for a bar sold by weight?
 
 That kind of detail is best confirmed at the quote stage. It changes how the layout and any required weight text sit on the band.
+
+### Does a sleeve need to grip a cured bar?
+
+It should be snug rather than tight. A tight sleeve scuffs the bar surface going on, which shows on a handmade soap.
+
+### Can a sleeve carry the full ingredient list?
+
+Usually, on the inner face or the back panel. Where it will not fit, a small back label handles the overflow.
+
+### What keeps a sleeve from staining?
+
+A fully cured bar. Oils migrate into board and leave a shadow, which is visible on an uncoated kraft sleeve.

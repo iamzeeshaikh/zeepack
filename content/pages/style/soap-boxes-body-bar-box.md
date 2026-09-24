@@ -101,3 +101,23 @@ Yes, with a divider or a fitted double cavity. Send both bars' measurements so t
 ### What is the lowest order quantity for this style?
 
 Low minimums are available for this style. The exact number depends on size, board weight and any liner, and is confirmed once we review your quote request.
+
+### Does a bar box need ventilation?
+
+A fully cured bar does not. What matters more is that the bar was cured properly before it was boxed.
+
+### Can a box hold two bars stacked?
+
+With a divider between them, yes. Bars pressed together sweat at the contact face and mark each other.
+
+### What keeps instructions readable on a small panel?
+
+Keeping them short. A three line method reads; a paragraph at small size goes unread on a shower shelf.
+
+### Should the inside face be treated against oils?
+
+For a cured bar, no. Where the bar is softer or freshly made, a wrapper is more reliable than a coating.
+
+### Can one box serve a shampoo and a body bar?
+
+If the dimensions match, yes, with the product on an applied label. Different bar sizes need their own dielines.

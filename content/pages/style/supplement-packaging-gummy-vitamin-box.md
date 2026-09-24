@@ -98,3 +98,23 @@ Low minimum order quantities are available for this format. The number depends o
 ### How soon can artwork for several flavors be finalized?
 
 There is no fixed limit on flavor count, but each variant needs its own approved artwork file before the full run goes to press. Sending all flavor files together speeds up proofing.
+
+### Does a wide jar need a shallow carton?
+
+It needs a carton matched to its proportions. A wide jar in a tall carton looks under filled and wastes shelf depth.
+
+### Can a gummy carton be reclosed?
+
+With a tuck lock, yes, and families use it. Gummies are taken daily, so a carton that will not close is discarded early.
+
+### What keeps a jar from rotating in the carton?
+
+A collar or a close fit. Rotation wears the jar label against the board and dulls a printed lid.
+
+### Does a gummy carton need a moisture note?
+
+Storage guidance helps in this category, since gummies fuse in heat. Put it where it is read before the carton is opened.
+
+### Do several gummy flavors run on one printed shell?
+
+Yes, with the flavor on an applied label. That avoids a print run per flavor across a range.

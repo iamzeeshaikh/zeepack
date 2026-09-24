@@ -115,3 +115,19 @@ The shipping policy estimates 6 to 10 business days in total. That covers 3 to 5
 ### Is a nested box good for a proposal ring?
 
 It is one of the classic uses. The last layer is usually a small ring box that the recipient keeps long after the proposal.
+
+### Does each layer need the same board weight?
+
+Not usually. The outer carries the load, so inner layers can run lighter, which reduces both cost and total weight.
+
+### Can a nested set be assembled by the customer?
+
+It can, and some brands deliberately ship it flat for that reason. The effect still works if the fold is simple.
+
+### What clearance do nested boxes need?
+
+Enough that each lifts out without binding. Too tight and the set feels stuck; too loose and the layers rattle.
+
+### Does a nested set cost much more than one box?
+
+It costs roughly what the separate boxes would, since each layer is made individually. The saving is in shared setup rather than material.

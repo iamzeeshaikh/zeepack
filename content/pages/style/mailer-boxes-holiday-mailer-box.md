@@ -115,3 +115,23 @@ Yes. Many brands plan an initial order plus a smaller reorder once early sales t
 ### What is the minimum order for a holiday run?
 
 Low minimum order quantities are available. The exact number depends on size and finish, confirmed with your quote.
+
+### Does a holiday mailer need a gift finish?
+
+A printed interior does most of the work. A laminate adds cost and makes the box harder to recycle after the season.
+
+### Can one mailer serve gifting and everyday orders?
+
+If the print stays neutral, yes. Carrying the season on a sticker keeps the shell useful through the rest of the year.
+
+### What quantity suits a first holiday run?
+
+Enough for the peak weeks rather than the whole quarter. A reorder placed mid season arrives after the demand has passed.
+
+### Should the grade step up for peak season volumes?
+
+Where volumes rise, yes. Peak handling is rougher, and a grade up costs less than replacing damaged deliveries.
+
+### Can leftover holiday mailers be used later?
+
+Undated ones go back into general stock. A box printed with a year or an explicit greeting has no use afterwards.

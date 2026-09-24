@@ -100,3 +100,23 @@ A shallow, fabric-lined foam dot gives the pearl a soft cradle. This differs fro
 ### Do pearl boxes need a looser fit than metal jewelry boxes?
 
 Generally yes. A slightly looser cavity avoids the friction that a snug metal-piece fit can create against a pearl's more delicate surface.
+
+### Does a pearl need a softer lining than metal?
+
+It does. Pearl surfaces are easily scuffed, so a fine soft lining matters more here than in any other jewelry category.
+
+### Can pearls be stored against a lacquered surface?
+
+Not ideally. Some finishes can affect the nacre over long periods, so a fabric lining between the two is the safer build.
+
+### What keeps a strand from kinking?
+
+A gentle curve rather than a tight coil. Coiling a strand into a small box stresses the thread at every bend.
+
+### Does a pearl box need ventilation?
+
+A completely sealed environment is not ideal for long storage, though that matters more for the owner's box than the retail one.
+
+### Can one tray hold pearls and gemstones?
+
+With a divider, yes. Direct contact between a hard stone and a pearl is what causes the damage, so separation is enough.

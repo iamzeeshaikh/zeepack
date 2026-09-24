@@ -107,3 +107,23 @@ Return options for new, unopened orders are outlined on our refund and returns p
 ### What insert materials work for a candle cavity?
 
 Paperboard, corrugated, foam and EVA are all used for candle cavities, chosen by jar weight and how snug the fit needs to be.
+
+### Does a candle cavity need to reach the box walls?
+
+It should, so the load transfers outward. A cavity floating in the middle passes shock straight into the jar.
+
+### Can one cavity hold a jar and a lid separately?
+
+With two wells, yes. A loose lid rattling against a jar is the most common cause of chipped glass in transit.
+
+### What insert material suits a heavy jar?
+
+Corrugated or a double board layer. A single paperboard cavity crushes under a heavy jar over the length of a journey.
+
+### Does a candle mailer need an outer carton?
+
+Not if the mailer itself is built for shipping. That is the point of the style, since it replaces a retail box plus a shipper.
+
+### Can the mailer be printed inside?
+
+Yes, and it is worth doing. The inside is what the customer sees when the lid lifts, before the candle is even out of the box.

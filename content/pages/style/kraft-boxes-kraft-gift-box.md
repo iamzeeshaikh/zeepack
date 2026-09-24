@@ -107,3 +107,23 @@ Low minimums are available, which suits a seasonal or limited run. The exact num
 ### Is ribbon included with the box?
 
 Ribbon slots are cut into the box, but ribbon itself is not supplied. Tell us the ribbon width you plan to use so the slots are sized correctly.
+
+### Is tissue worth adding inside a brown box?
+
+It benefits from one. Tissue against kraft adds contrast and stops the product picking up fiber from the uncoated surface.
+
+### Can kraft carry a foil monogram?
+
+Very well. Foil on brown is one of the strongest pairings available, and a small mark is enough to carry the whole box.
+
+### What keeps a kraft lid from scuffing?
+
+A matte laminate, which keeps the tone while adding resistance. A gloss film would work against the natural look.
+
+### Does a kraft gift box suit a formal occasion?
+
+With the right detail, yes. A plain kraft box with a foil mark and a ribbon reads as understated rather than casual.
+
+### Can a kraft box be printed in full color?
+
+It can, though every color shifts warmer over brown. Most brands use one or two inks and let the stock do the rest.

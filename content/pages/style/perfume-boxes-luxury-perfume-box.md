@@ -97,3 +97,23 @@ It varies by finish and placement, so the best way to know is a quote against yo
 ### What is the smallest order for a first luxury run?
 
 Low minimum order quantities are available. The number is confirmed once your board, insert and finish choices are set.
+
+### Does a rigid box protect better than a carton?
+
+For a glass bottle, yes, provided the insert does its job. The rigid shell resists crushing that a folded carton would not.
+
+### Can two finishes sit on one lid?
+
+Yes, and the contrast is where the effect comes from. Two similar finishes together read as an uneven coating.
+
+### What lining suits a luxury fragrance box?
+
+A printed or flocked liner. A bare board interior undermines an expensive exterior the moment the lid lifts.
+
+### Does a heavier box cost more to ship?
+
+It does, on every unit. That is worth weighing against the impression, particularly for a brand selling mainly online.
+
+### Can a luxury box be produced in a first run?
+
+Yes, at a higher unit price. The board and finishes are the same; only the setup spreads across fewer boxes.

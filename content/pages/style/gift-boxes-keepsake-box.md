@@ -107,3 +107,23 @@ Yes. A printed inner lid liner or a debossed mark on the base are both durable w
 ### Do keepsake boxes need a large order quantity?
 
 No. Low minimums are available for this style. The exact number depends on size, board weight and finishing, confirmed once we know your specification.
+
+### Does a keepsake box need an acid free liner?
+
+For anything stored long term, yes. Ordinary paper can discolor what it touches over years, which defeats the purpose.
+
+### Can a keepsake box be made to reopen easily?
+
+It should be. A lid that binds or a ribbon that frays stops the box being used, however well it was made.
+
+### What finish survives a decade of handling?
+
+An uncoated or lightly coated wrap. Heavy laminates can lift over long periods, particularly in a loft or a damp cupboard.
+
+### Does a hinge outlast a lift off lid?
+
+Not necessarily. A hinge is a wear point, while a lift off lid has none. For very long use the simpler structure often wins.
+
+### Can a keepsake box carry an engraved plate?
+
+A foil blocked or applied plate works well. Printing a name into the run would mean a separate setup for every box.

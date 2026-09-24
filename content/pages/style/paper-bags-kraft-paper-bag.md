@@ -107,3 +107,23 @@ Yes, though many kraft orders skip lamination to keep the raw material look. Mat
 ### Is a low minimum order available for kraft bags?
 
 Yes. Low minimums are available. The exact number depends on size and finishing, and it is confirmed in your quote.
+
+### Does kraft suit a premium retail bag?
+
+With restraint, yes. One dark ink on kraft with a rope handle reads considered, while heavy print reads as a compromise.
+
+### Can a kraft bag carry a white printed panel?
+
+Yes, and it is the practical solution for pale brand colors. The panel gives the ink a neutral base to sit on.
+
+### What keeps a kraft bag from tearing at the handle?
+
+A reinforced band folded into the top rim. Without it the handle pulls on a single sheet of paper.
+
+### Does a laminate change how kraft feels?
+
+A matte film keeps most of the texture while adding water resistance. A gloss film changes the character entirely.
+
+### Can kraft bags be recycled with paper?
+
+An uncoated bag goes straight into the paper stream. A plastic laminate complicates it, which is worth weighing.

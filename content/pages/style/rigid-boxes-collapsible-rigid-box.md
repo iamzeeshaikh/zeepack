@@ -111,3 +111,23 @@ No. Finishes and print are applied before the panels are hinged, so the fold doe
 ### Is this style suited to very heavy products?
 
 Not ideally. The joint strips flex more than a solid glued corner, so heavier items are safer in a standard rigid structure.
+
+### Does a collapsible box feel less substantial?
+
+Slightly, since the corners fold rather than being fixed. Most buyers notice the storage benefit more than the difference.
+
+### Can a collapsible box be reassembled repeatedly?
+
+For a reasonable number of cycles. The fold lines wear eventually, so it suits presentation rather than repeated shipping.
+
+### What keeps a collapsible box square when built?
+
+The corner locks and a base that seats fully. A box assembled in a hurry often has one corner not fully engaged.
+
+### Does folding reduce the print area?
+
+No, though the fold lines run through the panels. Keeping critical artwork away from those lines avoids any visible break.
+
+### Can a collapsible box carry a magnetic flap?
+
+Yes, and it is a common build. The magnets sit in the lid, which folds separately from the base.

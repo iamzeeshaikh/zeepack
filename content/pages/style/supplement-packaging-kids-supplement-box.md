@@ -97,3 +97,23 @@ Low minimum order quantities are available for this style. The exact number depe
 ### How fast can a kids supplement order ship once approved?
 
 Handling runs 3 to 5 business days and transit another 3 to 5, for a total of 6 to 10 business days from approval. Shipping is free across the USA.
+
+### Does a kids carton need a clear dose table?
+
+It does. Parents check dosing by age or weight before buying, so a simple table on the back panel matters more than decoration.
+
+### Can a carton carry a character illustration?
+
+Yes, with the usual caution about appeal. Most brands keep the character friendly rather than sweet looking.
+
+### What keeps a kids carton readable for a parent?
+
+A clear hierarchy. Age range and dose belong near the front, with the decorative element supporting rather than competing.
+
+### Should a children's pack show it has not been opened?
+
+Anything taken internally benefits from one. A sticker across the tuck is enough and changes nothing structurally.
+
+### Can one carton serve two age ranges?
+
+With an applied label, sometimes. Where the dose differs materially, separate printed versions reduce the risk of confusion.

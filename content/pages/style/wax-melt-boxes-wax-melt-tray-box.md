@@ -107,3 +107,23 @@ Cost depends on order size and finish choices. The savings usually show up over 
 ### What is the smallest order for a new sleeve design?
 
 Low minimum quantities apply to sleeve reprints, which suits testing a new scent without committing to a large first run.
+
+### Does a tray box need a lid?
+
+For retail, yes. An open tray lets the melts pick up dust and lose fragrance faster than a closed carton.
+
+### Can a tray hold different melt shapes?
+
+Within limits. A cavity cut for cubes will not hold a shaped melt securely, so the tray follows the product form.
+
+### What keeps melts from shedding into the tray?
+
+A wrapper around each. Wax sheds against board, and the residue shows on a printed tray within days.
+
+### Does a tray box stack well?
+
+It does, since the flat top gives a stable surface. That makes it a practical format for a busy shelf.
+
+### Can a tray be removed and reused?
+
+If it lifts out, yes. Some buyers keep the tray for storing melts after the original box is discarded.

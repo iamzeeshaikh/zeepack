@@ -102,3 +102,23 @@ Yes. A digital proof shows the layout before printing, and a physical sample can
 ### What files do you need to start a printed mailer quote?
 
 Send print-ready CMYK artwork, the product's size and weight, and your order quantity. Noting any interior print plans up front speeds up the quote.
+
+### Will heavy ink change how the corrugated performs?
+
+Not structurally. Heavy coverage can stiffen the surface slightly, but strength comes from the flute and the board grade.
+
+### Can two designs run in one order?
+
+Yes, though each is a separate print setup. Running them together shares the delivery rather than the plates.
+
+### What keeps print from scuffing in transit?
+
+A light varnish or a matte finish. Heavy solid areas show scuffs most, so lighter coverage in high contact zones helps.
+
+### Does a printed mailer need a plain outer?
+
+Not usually, since the printed box is the parcel. Where the design must arrive pristine, a plain outer is the safe route.
+
+### Can a printed mailer take a shipping label cleanly?
+
+Yes, with one flat area left free of heavy ink. Label adhesive grips an uncoated surface far better than a varnished one.

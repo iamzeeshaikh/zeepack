@@ -98,3 +98,19 @@ Since the carton and the sleeve are separate pieces, only a new sleeve run is us
 ### Does the sleeve need to be tested against actual store lighting before ordering?
 
 It helps. A design that looks fine under office lighting can wash out under a store's fluorescent fixtures. A printed sample checked under similar light before a full run ships catches that early.
+
+### Does a sleeve affect how a carton scans?
+
+Only if it covers the barcode. Most retail sleeves leave a window or carry the code themselves rather than obscuring it.
+
+### Can a sleeve be applied by the retailer?
+
+It can, though it adds work at their end. Most programs apply sleeves before dispatch so the pack arrives finished.
+
+### What keeps a sleeve aligned on a carton?
+
+A close fit and a squared carton. A carton that bows lets the sleeve sit crooked, which shows on a shelf.
+
+### Does a sleeve add much to the shelf footprint?
+
+Very little, though it is worth checking against a tight planogram. Two thicknesses of board can matter on a narrow shelf.

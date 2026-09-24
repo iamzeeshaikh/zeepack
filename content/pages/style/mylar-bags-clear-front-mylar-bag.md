@@ -106,3 +106,23 @@ Quality clear film resists fogging under normal handling. Heavy scuffing is poss
 ### Can I add a window to an existing bag design?
 
 Usually yes, as long as the dieline allows for it. Send your current design and we can confirm how a window would fit into it.
+
+### Does a clear front reduce shelf life?
+
+It can, since light reaches the product. A smaller or tinted window keeps most of the visibility with less exposure.
+
+### Can a clear front carry printing?
+
+Yes, as a partial print that leaves the window clear. Many brands print the top third and leave the lower panel open.
+
+### What keeps a window from scratching?
+
+A laminate over the clear layer. Bare film scratches in handling, and scratches read as an old pack.
+
+### Does the window affect the seal?
+
+Not if it stays clear of the seal zone. Ink free film actually seals more reliably than a heavily printed area.
+
+### Can a window be added to an existing design?
+
+Yes, since it is a print change rather than a structural one. The film and the bag size stay the same.

@@ -101,3 +101,23 @@ Yes. Low minimum order quantities are available, with the number confirmed once 
 ### Do you print different artwork per bottle size?
 
 Yes. Each size can carry its own print run, or share one design scaled to fit, whichever the line needs.
+
+### Does a spray head set the carton height?
+
+It does, measured with the overcap fitted. Bottles are quoted by fill volume, which says nothing about assembled height.
+
+### Can one artwork scale across three sizes?
+
+The design can, though each size needs its own dieline. Scaling artwork proportionally is what keeps the line coherent.
+
+### What keeps a bottle centered in the carton?
+
+A cradle or a close fit. A bottle that travels inside its carton scuffs the label before the glass is at risk.
+
+### Does a carton need an overwrap?
+
+Most retail fragrance carries one, as a tamper signal and to keep the carton clean on a counter.
+
+### Do buyers keep the carton with the bottle?
+
+Many buyers keep them for the bottle. A clean interior and a lid that still closes is what makes that happen.

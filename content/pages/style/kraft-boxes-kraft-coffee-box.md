@@ -108,3 +108,23 @@ Not reliably. A carton sized for one bag usually leaves gaps around a smaller on
 ### Is brown kraft or white kraft better for coffee branding?
 
 Brown kraft suits dark, simple marks and a rustic look. White kraft board shows full-color roast art and pale tones more accurately.
+
+### Does the carton hold freshness or the bag?
+
+The bag does all of it. The carton adds shelf presence, flat panels for the required text and protection from light.
+
+### Can a kraft carton show a roast date panel?
+
+Yes, left free of varnish so a stamp holds. Printing a date into the run locks the whole order to one batch.
+
+### What stops a valve bag bulging the carton?
+
+Sizing to the filled bag. Valve bags gain width at the base after roasting, so a flat measurement produces a tight carton.
+
+### Does brown kraft suit a light roast identity?
+
+It reads warm, which suits darker roasts more naturally. Light roast brands often print on a white panel within the kraft.
+
+### Can one carton carry several origins?
+
+Yes, with origin on an applied label. That avoids a print run for every lot, which rotating origins would otherwise need.

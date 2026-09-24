@@ -106,3 +106,23 @@ The base material costs about the same. Cost differences usually come from finis
 ### How low can the order quantity go for this style?
 
 Low minimums are available for this style. The number depends on size and finishing, confirmed in your quote.
+
+### Does recycled board hold a crisp fold?
+
+It creases slightly softer than virgin stock. Clean scoring matters more here, since a rough crease shows on an uncoated surface.
+
+### Can a recycled box carry a laminate?
+
+It can, though the film complicates recycling. An aqueous varnish keeps the pack in the paper stream while adding some protection.
+
+### What ink coverage suits a recycled stock?
+
+Lighter rather than heavier. Heavy coverage is harder to remove at the mill and reads muddier on a warm toned board.
+
+### Does recycled content vary between batches?
+
+Slightly in tone and speckle, which is normal. Where an exact appearance matters, we match to a retained sample.
+
+### Can a recycled box carry a deep emboss?
+
+Yes, though the relief softens a little. A bolder shape with fewer fine details holds up best on recycled stock.

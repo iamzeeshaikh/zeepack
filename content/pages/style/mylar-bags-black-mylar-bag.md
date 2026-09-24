@@ -101,3 +101,23 @@ Yes, though it removes the light-blocking benefit in that spot. A small window i
 ### Do smaller black mylar runs cost more per bag?
 
 Setup cost spreads across fewer bags on a short run, so the unit price is higher. Low minimums are still available, and the exact figure is confirmed with your quote.
+
+### Does black film hide the fill level?
+
+Completely, which some brands want and others do not. A window is the usual compromise where fill level matters to the buyer.
+
+### Can a matte black film be printed cleanly?
+
+Yes, and matte suits the stock. Gloss black shows fingerprints from the first handling, which matters on a display pack.
+
+### What ink reads best on black film?
+
+White or a metallic, laid down heavily. A single pass of any color over black reads muted rather than solid.
+
+### Does black film run hotter in storage?
+
+It absorbs more heat in direct sun, which matters for a product sensitive to temperature. Indoor storage removes the issue.
+
+### Can black film carry a foil detail?
+
+Yes, and foil on black is the strongest pairing available. A small area is enough to carry the whole pack.

@@ -109,3 +109,23 @@ Keeping a saved reference sample and reordering the exact same board and coating
 ### How low can the quantity go for a first white run?
 
 Low minimum order quantities are available for this style. The exact number depends on size and finishing, confirmed in your quote.
+
+### Does white board show scuffs in transit?
+
+More than kraft or a dark stock. A varnish helps considerably and keeps the surface looking clean after handling.
+
+### Can a white box carry a pale brand color?
+
+Better than any other base. White is the only stock where pale inks read at their intended value without a printed panel.
+
+### What finish suits an editorial look?
+
+An uncoated or lightly coated white. Heavy gloss works against the restraint that this style depends on.
+
+### Does white board vary between runs?
+
+Slightly, as any stock does. Where the tone matters we match to a retained sample rather than a screen value.
+
+### Can a white box hide a printing fault?
+
+No, which is the tradeoff. With nothing to distract the eye, registration and coating faults are immediately visible.

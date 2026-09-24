@@ -102,3 +102,23 @@ Low minimum order quantities are available for this style. The number depends on
 ### How is pricing different across bottle-count sizes?
 
 Larger bottle-count cartons cost more per piece, since they use more board and material. Ordering multiple sizes together can still lower the blended per-unit cost across a full order.
+
+### Does a repeat buyer notice a carton change?
+
+They do, more than brands expect. Regular purchasers navigate by color and shape, so changes cause hesitation at the shelf.
+
+### Can a range be color coded without new tooling?
+
+Yes. One dieline with different print files covers a whole range, since color is a print decision rather than a structural one.
+
+### What keeps color consistent across reorders?
+
+A spot ink and a retained printed sample. A four color build drifts between runs while a spot ink repeats faithfully.
+
+### Does a larger count need a taller carton?
+
+It needs one sized to the taller bottle. Scaling only the height often looks wrong, so proportions are usually adjusted together.
+
+### Can a multivitamin carton carry a serving count?
+
+Yes, on the front. Buyers compare cost per serving, so hiding the count on the back costs attention at the shelf.

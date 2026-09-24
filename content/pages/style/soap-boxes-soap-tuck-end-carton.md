@@ -99,3 +99,23 @@ More than a sleeve, since it fully encloses the bar with a top, bottom and both 
 ### What is the fastest way to get a first sample?
 
 Confirm your bar size, tuck style and board choice up front. Most quote requests get a reply within 24 hours, which speeds up how quickly a first sample can get started.
+
+### Does a tuck end carton hold a heavy bar?
+
+Comfortably, since soap is dense but not heavy for its size. A lock at one end helps where the bar is unusually large.
+
+### Can a tuck carton be reclosed by the customer?
+
+Yes, which is one reason it suits soap. Many buyers keep the carton while the bar is in use.
+
+### What keeps a tuck carton square on a shelf?
+
+A caliper matched to the size and a fit close to the bar. A loose carton bows and looks handled before it sells.
+
+### Is the inside face worth treating for a cured bar?
+
+For a cured bar, no. A wrapper around the soap is simpler and keeps the carton in one material.
+
+### Can a tuck carton be printed on the inner face?
+
+Yes, as a second pass. It lands well on a carton the customer opens fully rather than tears.

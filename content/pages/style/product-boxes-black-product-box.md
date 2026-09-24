@@ -103,3 +103,23 @@ Yes. Some brands print the interior black too for a fully dark reveal, while oth
 ### What is the smallest order I can place for a black box?
 
 Low minimums are available for this style. The number depends on size and finishing, and it is confirmed in your quote.
+
+### Does a black box need a lighter interior?
+
+It usually helps. A black interior makes the product hard to see at opening, which works against the reveal.
+
+### Can a black box carry a spot gloss detail?
+
+Yes, and gloss on matte black is one of the clearest effects available. Keep the shape small so it stays sharp.
+
+### What keeps black looking even across a run?
+
+A dyed board rather than printed black. Printed black over brown shows variation once the box is handled.
+
+### Does black board take an emboss well?
+
+Very well. The relief catches light where flat ink shows nothing, which suits a blind emboss on a dark surface.
+
+### Can a black box be shipped without an outer?
+
+Only if it is built for it. A printed retail box sent bare shows every scuff, and black shows them most.

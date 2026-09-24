@@ -115,3 +115,23 @@ Colors read slightly warmer and more muted on kraft than on white-lined corrugat
 ### What should I send with my quote request?
 
 Send your interior and exterior artwork, the product's size and weight, and your order quantity. Note which interior surfaces you want printed so the quote is accurate.
+
+### Does an interior design need to fill every panel?
+
+Rarely. The lid and the upper walls carry the moment, while the base is covered by the product for most of the opening.
+
+### Can an interior pattern use one ink?
+
+Yes, and a single ink repeat often reads better than full color. It also keeps the cost close to a plain box.
+
+### What keeps interior artwork from looking cramped?
+
+Leaving the fold lines clear. A design running through a crease breaks up when the box is open, which spoils the effect.
+
+### Does a printed interior change how the box recycles?
+
+Ink alone does not change how a mill handles the board. A laminate would, which is why most interiors stay uncoated.
+
+### Can the interior carry a message rather than a pattern?
+
+Yes, and a short line lands better than a paragraph. It is read in a second or two while the product is being lifted out.

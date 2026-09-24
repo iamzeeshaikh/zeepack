@@ -115,3 +115,19 @@ Rigid boxes weigh more than folding cartons, but most still ship easily. Place t
 ### Can dried flowers go straight into the box?
 
 They can, but dried petals shed. A tissue wrap or a shallow tray keeps loose petals contained. Mention it in your request so the insert can allow for it.
+
+### Does a floral design date the box?
+
+Not in the way a written occasion does. A floral pattern carries across spring and summer, where explicit wording does not.
+
+### Can a soft color hide handling marks?
+
+Mid tones do best. Very pale wraps show every mark, and very dark ones show creases, so something between the two survives longest.
+
+### What insert suits a mixed spring gift?
+
+A tray with wells of different depths. These sets usually combine a jar, a soft item and a card, which share no common height.
+
+### Does a spring box need a heavier board?
+
+Only if it ships direct. For a counter gift a standard caliper is fine, since handling is light.

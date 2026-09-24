@@ -103,3 +103,23 @@ Low minimum order quantities are available. Programs with predictable, recurring
 ### Can the exterior design change after the program launches?
 
 Yes, though a full redesign resets die and setup costs. Small seasonal accents within a fixed layout keep both cost and lead time lower.
+
+### Does a subscription box need a fixed size?
+
+It benefits enormously. A fixed footprint keeps freight, storage and packing predictable across every cycle.
+
+### Can an interior design change every month?
+
+Yes, and only the print file changes. The dieline stays fixed, so no new tooling is needed for a seasonal refresh.
+
+### What happens when a cycle runs heavier?
+
+Most programs step the board up for that run rather than resizing the box. The shell and the print stay the same.
+
+### Does a program need a welcome variant?
+
+Not structurally. A different card or tissue inside marks a first shipment without a second box design.
+
+### Can a subscriber reuse the box for returns?
+
+With a second adhesive strip, yes. That matters in categories where swaps and returns are part of the model.

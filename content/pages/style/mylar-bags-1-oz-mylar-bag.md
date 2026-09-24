@@ -103,3 +103,23 @@ It can be added at no extra design step. Tell us your retail hook style, since h
 ### What is the smallest print run for this size?
 
 Low minimums are available for 1 oz bags. The exact figure depends on film, finish, and print coverage, so it is confirmed with your quote.
+
+### Does a small bag limit the panel layout?
+
+It does. Required text has minimum sizes, so a small bag usually needs a back panel dedicated entirely to it.
+
+### Can a small bag stand unsupported?
+
+Only with a gusset, and even then it needs to be well filled. Most one ounce products sell better in a flat pouch.
+
+### What keeps a small bag from looking underfilled?
+
+Sizing the bag to the product rather than rounding up. A small pouch half full reads as short measure immediately.
+
+### Does a small bag need a zipper?
+
+For a single use quantity, rarely. The zipper takes panel height that the required text usually needs more.
+
+### Can a small bag carry a QR code?
+
+Yes, with a clear quiet zone. Test the scan on a printed sample, since a small code on a textured film can fail.

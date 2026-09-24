@@ -107,3 +107,23 @@ Often yes, though the size may need adjusting. A tissue seal and a sleeve seal d
 ### How many brand seals can I order to start?
 
 Low minimums are available for brand seals across every shape and finish. The exact number depends on your choice, and it is confirmed with your quote request.
+
+### Does a seal need to tear or lift cleanly?
+
+That is the main decision. A paper face tears when opened, which signals a first opening; a film face lifts cleanly and can be reused.
+
+### Can a seal hold a heavy fold closed?
+
+For tissue and light card, yes. A heavy sleeve or a thick fold needs a larger seal or a stronger adhesive to hold.
+
+### What size seal suits a tissue wrap?
+
+Small enough to look deliberate rather than functional. A large sticker on tissue reads as packing tape with a logo on it.
+
+### Does a seal work on a textured surface?
+
+Less reliably. Adhesive grips a smooth face best, so a heavily textured tissue or an uncoated kraft may need a stronger adhesive.
+
+### Can one seal design work across several products?
+
+Yes, and most brands use one. The seal carries the brand rather than the product, so a single design serves the whole range.

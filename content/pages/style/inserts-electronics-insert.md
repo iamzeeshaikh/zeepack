@@ -108,3 +108,23 @@ Not when the foam is cut close but not tight against the surface. A small buffer
 ### Does this insert have a low minimum quantity?
 
 Yes. Low minimums are available. The exact number depends on the layout and is confirmed once we see the full kit.
+
+### Does a cable need its own channel?
+
+It does. A loose cable wraps around the device and marks the finish, which is the most common transit damage in this category.
+
+### Can an insert bear on a screen face?
+
+It should not. The insert is cut to bear on the housing, leaving any display or lens clear of every surface.
+
+### What suits a device with protruding ports?
+
+A cavity with relief at the port positions. Bearing on a port bends it, and a bent port is a return rather than a scuff.
+
+### Does a tray need to hold parts in order?
+
+It helps the unboxing considerably. A tray that presents the device first and the accessories below reads as deliberate.
+
+### Can a paperboard insert replace foam here?
+
+For most accessories, yes. Foam earns its place where the item is heavy, fragile or has an awkward profile.

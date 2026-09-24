@@ -107,3 +107,23 @@ A full shoulder ring supports more weight than a partial one. Send the product w
 ### What is the smallest run I can order in this style?
 
 Low minimum quantities are available. The number depends on the ring diameter and sleeve length, confirmed with your quote.
+
+### Does the neck ring have to be visible?
+
+Not necessarily. A sleeve can cover it entirely, though many brands leave a band of the ring showing as a design detail.
+
+### Can the ring be a contrasting color?
+
+Yes, and it is a common detail. The ring is wrapped separately, so a different paper costs only the second material.
+
+### What makes this structure feel substantial?
+
+The three part build. The ring adds a layer at the opening, which gives the box a weight and precision a plain lid lacks.
+
+### Does the shoulder affect how the lid seats?
+
+It sets it. The lid rests on the ring rather than sliding over the base, which is what gives the clean gap around the lid.
+
+### Can the shoulder box be collapsible?
+
+Not in the usual sense. The ring construction needs a fixed base, so this style arrives assembled.

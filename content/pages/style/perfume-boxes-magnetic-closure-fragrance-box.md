@@ -95,3 +95,23 @@ Yes, using a divided tray inside the same hinged structure. Tell us the bottle c
 ### What is the smallest order for a first run of this style?
 
 Low minimum order quantities are available. The exact number depends on size and finish, confirmed at the quote stage.
+
+### Does a magnetic flap suit a heavy bottle?
+
+Up to a point. A heavy lid works against the magnets, so very heavy sets do better with a lift off lid.
+
+### Can the hinge withstand repeated opening?
+
+A well built wrap at the hinge outlasts the rest of the box. The hinge is the hardest working part, so the wrap choice matters.
+
+### What keeps the bottle from shifting under the flap?
+
+A cradle rather than a flat well. A bottle standing loose presses against the lid every time it closes.
+
+### Does a magnetic box need an outer for shipping?
+
+Yes. A wrapped box sent bare arrives scuffed at the corners, which is where the buyer looks first.
+
+### Is a curved front flap possible on this build?
+
+Yes, with a die cut. A curved or angled flap changes the opening moment noticeably for a small tooling cost.

@@ -102,3 +102,23 @@ Low minimums are available. The number depends on the cavity shape, and it is co
 ### Can the insert be printed on the visible face?
 
 Yes. A printed or wrapped top layer is common when the insert is meant to be seen as the lid opens.
+
+### Does a neck hold beat a base cradle?
+
+For a tall bottle, holding at the neck and shoulder controls the mass better. A base cradle alone lets the top swing.
+
+### Can an insert take a bottle with a tapered body?
+
+Yes, cut to the widest point with a shaped opening. A straight cavity on a tapered bottle only grips at one height.
+
+### What thickness of board suits a heavy bottle?
+
+Enough that the insert does not crush under the load. For glass above a certain weight, a double layer or a corrugated insert is used.
+
+### Should the cradle press against the outer carton?
+
+It should, so the load transfers outward. An insert floating in the middle offers far less protection than one bearing on the walls.
+
+### Can one insert hold two bottles in a row?
+
+Yes, with a wall between them. Bottles fail where they touch each other, so the divider matters more than the outer cavity.

@@ -114,3 +114,23 @@ Reorder as soon as you see a shortfall coming. Lead time still applies, so flag 
 ### Is there a minimum order per campaign?
 
 Low minimums are available per campaign run. The exact number depends on size and finish, and it is confirmed with your quote.
+
+### Does a campaign sticker need a date on it?
+
+It should avoid one. A dated sticker is waste the moment the campaign closes, while an undated design can run again.
+
+### Can a sticker change a box's whole look?
+
+On a plain shell, considerably. A large seasonal sticker across a kraft box shifts the whole impression for very little cost.
+
+### What size sticker works on a small mailer?
+
+One large enough to read but not so large it looks like a wrap. Roughly a third of the visible face is a useful guide.
+
+### Does a seasonal sticker need a special finish?
+
+Only if the season calls for it. A foil sticker for a winter campaign is a cheap way to add a finish the box itself lacks.
+
+### Can stickers be ordered for several campaigns at once?
+
+Yes, and it shares the setup across all of them. Storage is easy since stickers take almost no space.

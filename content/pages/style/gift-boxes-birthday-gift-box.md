@@ -106,3 +106,23 @@ Matte lamination shows fewer marks than gloss. Soft-touch feels good but can sho
 ### Can I use one size for birthdays and my other gifts?
 
 Yes. Many sellers keep one structure and switch the wrap design by occasion. The inserts and outer cartons then stay the same.
+
+### Does a bright color show wear quickly?
+
+Saturated colors show handling marks more than pale or very dark ones. A matte laminate keeps a bright box looking fresh on a shelf.
+
+### Can a name be added without printing every box?
+
+Yes, on an applied label or a printed card. Printing a name into the run means a separate setup for every recipient.
+
+### What insert suits a mixed birthday set?
+
+A tray with wells of different depths. Gift sets rarely share a height, and a flat tray leaves the smaller items sunk out of sight.
+
+### Does a birthday box need a card slot?
+
+It helps, since these are almost always handed over with a message. A card loose on top presses into the contents.
+
+### Can one shell cover birthdays and other occasions?
+
+Yes, if the print stays neutral. Carrying the occasion on a band or a sticker keeps the shell useful all year.

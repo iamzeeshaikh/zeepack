@@ -109,3 +109,19 @@ Most quote requests get a reply within 24 hours. Sending the fill weight, bag si
 ### Does the gusset width change with fill weight?
 
 Yes. A heavier fill needs a wider gusset so the bag can stand on its own once filled. We size the gusset around your product weight, not just the bag height.
+
+### Does the kraft layer sit inside or outside?
+
+Outside. The paper is the outer layer of a laminate, with the barrier film behind it doing the sealing work.
+
+### Can kraft mylar be printed in full color?
+
+Yes, though every color shifts warmer over the paper. Most brands use one or two inks and let the stock show.
+
+### What keeps a kraft bag from scuffing?
+
+A matte laminate over the paper. Bare kraft film marks in handling, which shows on a pale printed area.
+
+### Does a kraft face change the seal?
+
+No. Sealing happens on the inner layer, so the paper face has no effect on how reliably the bag closes.

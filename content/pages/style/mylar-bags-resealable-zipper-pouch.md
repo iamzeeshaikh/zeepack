@@ -113,3 +113,23 @@ It depends on the buyer. A slider is easier to open one-handed, but it adds cost
 ### What is the minimum order for a zippered pouch?
 
 Low minimum order quantities are available. The exact number depends on size, film and finish, confirmed once we review your quote request.
+
+### Does a zipper need a tear notch above it?
+
+Below it, so the customer opens above the track and the zipper still works. A notch in the wrong place defeats the feature.
+
+### Can a zipper be added after production?
+
+No. The track is built into the film during manufacture, so it has to be specified before the run.
+
+### What zipper suits a heavy product?
+
+A wider track with a firmer engagement. A light press seal opens under weight when the bag is lifted by its top.
+
+### Does a zipper affect how the bag stands?
+
+Slightly, since it stiffens the top. That usually helps a gusseted bag hold its shape when partly empty.
+
+### Can a slider be used instead of a press track?
+
+Yes, and it is easier for repeat use. It costs more and takes more panel height, so it suits larger packs.

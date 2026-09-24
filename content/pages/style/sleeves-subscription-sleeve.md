@@ -100,3 +100,19 @@ Only if the theme and any dated copy still apply. A sleeve tied to a specific mo
 ### Does switching fulfillment partners affect the sleeve program?
 
 It can. A new partner's pack schedule may shift the order deadline, so confirming their timeline early keeps the monthly cadence from slipping out of sync.
+
+### Do members keep the box once the band is off?
+
+It usually is, since members often keep the box. A sleeve that slides off leaves a clean box behind.
+
+### Can several months be printed in one run?
+
+Yes, and it usually prices better. Sleeves store flat, so printing a quarter at a time is easy to hold.
+
+### What keeps a monthly program on schedule?
+
+Ordering sleeves ahead of the cycle rather than against it. The box is constant, so only the sleeve has a deadline.
+
+### Does a sleeve slow down packing?
+
+Barely. Sliding a sleeve on takes a second, which is why programs prefer it to changing the box design.

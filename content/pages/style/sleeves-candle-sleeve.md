@@ -106,3 +106,19 @@ Low minimums are available for this style. The exact figure depends on jar size 
 ### Can the same sleeve design work across a few different jar sizes?
 
 Only if the jars share the same circumference. A wider or narrower jar in the same collection usually needs its own dieline, even with identical artwork.
+
+### Does a sleeve need to clear the jar lid?
+
+It should sit below it. A sleeve fouling the lid stops the jar closing properly, which customers notice immediately.
+
+### Can a sleeve be removed and reapplied?
+
+Only if it is not glued closed. Many brands supply sleeves open so the customer can slide them off and keep the jar.
+
+### What keeps a sleeve straight on a tapered jar?
+
+A shaped die rather than a straight band. A straight sleeve on a taper sits crooked however carefully it is applied.
+
+### Does a sleeve replace the need for a label?
+
+It can, where all the required text fits. Many brands keep a small base label for warnings and use the sleeve for the brand.

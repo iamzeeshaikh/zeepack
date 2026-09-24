@@ -108,3 +108,23 @@ A tinted or frosted film blocks some light, but a fully closed box protects a li
 ### Is a window box more fragile to ship than a closed box?
 
 It needs a bit more care in packing, since the window film can scuff if it presses against another surface. An outer mailer carton solves that.
+
+### Does a window limit where the design can go?
+
+It takes the largest panel, so most brands move the artwork to the sides and let the product fill the opening.
+
+### Can a window box hold something that must stay dark?
+
+Not well. If light is a problem, a closed box with a printed image of the product is the better answer.
+
+### What keeps film from lifting at the corners?
+
+A radius rather than a square corner, and a glue area free of varnish. Square corners are where peel almost always starts.
+
+### How does an opening affect stacking strength?
+
+Slightly less, since the cut removes rigidity. A heavier caliper compensates on larger sizes.
+
+### Can a window show a set rather than one item?
+
+Yes, and a wide shallow window works well for that. It shows the arrangement without exposing the whole contents.

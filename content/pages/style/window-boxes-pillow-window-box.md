@@ -108,3 +108,23 @@ No. It works best for a small, lightweight item, such as a favor or a single kee
 ### Is there a minimum for a pillow box favor run?
 
 Low minimum order quantities are available. The exact number depends on size and finishing, confirmed with your quote.
+
+### Does a curved face complicate a window?
+
+It does. Film has to seat on a curve, so openings on this style are kept small and away from the curve's tightest point.
+
+### Can a pillow box window show a full product?
+
+Partly. The curve limits how much can be cut before the box loses its shape, so a narrow opening is typical.
+
+### What holds film flat on a pillow box?
+
+A window placed on the flatter central area. Film across the tightest curve wrinkles however carefully it is applied.
+
+### Does a pillow window box stack?
+
+Not well, since the curved faces do not sit flat. These are usually displayed in a bowl or a tray.
+
+### Can the window be a simple cut with no film?
+
+For a dry product, yes, and it avoids the film seating problem entirely on a curved face.

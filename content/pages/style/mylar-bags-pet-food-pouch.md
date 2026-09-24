@@ -103,3 +103,23 @@ Yes. Full-color printing covers the whole pouch, front and back. Feeding guides,
 ### Is there a minimum order for pet food pouches?
 
 Low minimum order quantities are available for pet food pouches. The exact number depends on the size and the finish, confirmed once we see your quote request.
+
+### Does a fatty treat need a heavier barrier?
+
+It does. Oil migrates into a light film over weeks and shows as a dark patch, which buyers read as spoiled product.
+
+### Can a large pouch carry a handle?
+
+Yes, as a die cut or an applied handle. Larger fills need one, since a heavy pouch is awkward to lift by the seal.
+
+### What keeps kibble from splitting the base?
+
+A wider base seal and a film rated for the weight. Splits start at the bottom corners under a concentrated load.
+
+### Does a pet pouch need a feeding table?
+
+For anything consumed, it is expected and often required. Keep it as a simple table read at a glance.
+
+### Can one pouch size serve two recipes?
+
+Where the bulk density is similar, yes. A lighter recipe in the same bag looks underfilled on a shelf.

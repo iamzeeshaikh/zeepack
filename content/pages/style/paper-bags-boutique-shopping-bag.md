@@ -102,3 +102,23 @@ Yes. Low minimums are available on boutique bags. The exact number depends on si
 ### Can the inside of the bag carry a printed message?
 
 Yes. A printed interior panel is a simple way to add a thank-you note or a pattern without changing the outside design.
+
+### Will a stiffener stop the bottom seam splitting?
+
+For anything with weight or corners, yes. The insert spreads the load and stops the base seam splitting.
+
+### Can a bag be sized for a specific box?
+
+Yes, and it is worth doing. A bag cut around your box carries it flat rather than letting it tip inside.
+
+### What handle suits a long afternoon of carrying?
+
+A twisted paper or rope handle under a reinforced band. Die cut handles cut into the hand under sustained weight.
+
+### Does a boutique bag need a laminate?
+
+It helps it survive rain and repeated use. Many boutique customers reuse the bag, which is free brand presence.
+
+### Can the bag carry a printed message inside?
+
+Yes, and it lands at the moment the customer looks in. It is a second pass, so the cost is modest.

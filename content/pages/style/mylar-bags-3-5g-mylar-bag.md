@@ -103,3 +103,23 @@ Yes, though a clear window reduces light and odor protection. A small die-cut wi
 ### What is the smallest order for this size?
 
 Low minimums are available. The exact number depends on film, closure and print coverage, so it is confirmed with your quote.
+
+### Does a small pouch fit all required symbols?
+
+It has to, and they come first. Symbols carry minimum sizes, so the panel is blocked out before any design work starts.
+
+### Can this size stand on a shelf?
+
+With a gusset, yes, though many sell from a display rather than standing. A flat pouch is cheaper and often presents better.
+
+### What keeps a small pouch from creasing?
+
+A film with enough stiffness for the fill. A thin film on a light fill wrinkles, which reads as a damaged pack.
+
+### Does a window suit this size?
+
+It shows the product, which some buyers want. It also exposes the contents to light, so a small tinted window is a compromise.
+
+### Can the same pouch hold a different weight?
+
+Only if the bulk is similar. A denser product at the same weight leaves the pouch looking half empty.

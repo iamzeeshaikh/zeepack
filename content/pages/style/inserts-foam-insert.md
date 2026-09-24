@@ -104,3 +104,23 @@ It depends on the weight and the drop risk during shipping. Heavier items genera
 ### Is there a minimum quantity for foam inserts?
 
 Yes. Low minimums are available. The number depends on the cavity shape and is confirmed once we see the product.
+
+### Does foam suit a product that ships repeatedly?
+
+It does, since foam recovers its shape where board takes a set. For a product returned regularly that matters a great deal.
+
+### Can foam be cut for a very small item?
+
+Yes, though the cavity walls need enough material between them. Very fine webs tear during packing and lose their grip.
+
+### What thickness suits a fragile item?
+
+Enough that the product never reaches the box wall under compression. That is calculated from the weight rather than the size.
+
+### Does foam add much to shipping weight?
+
+Very little. Foam is light for its volume, so the cost impact is in dimensional weight rather than actual weight.
+
+### Can foam and board be used together?
+
+Yes, and it is a common compromise. A board tray with foam only where the fragile part sits keeps cost and material down.

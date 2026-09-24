@@ -105,3 +105,23 @@ It suits most natural and handmade lines well. A brighter or more colorful brand
 ### How much tolerance should the box allow?
 
 A small gap, often just a few millimeters past your largest bar, usually works. We can suggest an exact figure once we see your size range.
+
+### Does a cutout suit every artisan bar?
+
+Not for heavily scented soaps. An opening lets the fragrance escape faster, which shortens how long the bar sells well.
+
+### Can a box hold a bar with an uneven top?
+
+Yes, sized to the tallest point of a normal batch. A box cut to the average will not close over the larger bars.
+
+### What keeps a hand cut bar from sliding?
+
+A close fit at the width. Length variation matters less, since the bar cannot move far in a snug box.
+
+### Does an artisan box need a coated inner?
+
+For a fully cured bar, no. A wrapper around the soap is simpler and keeps the pack in one material.
+
+### Can one box cover a whole scent range?
+
+Yes, with the scent on an applied label. That avoids a print run for each variety in the line.

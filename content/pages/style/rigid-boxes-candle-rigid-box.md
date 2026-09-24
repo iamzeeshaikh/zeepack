@@ -109,3 +109,23 @@ It depends on price point. Premium and gift-tier candles usually justify it. A l
 ### Can you match the finish across different candle sizes?
 
 Yes. Keeping the same wrap paper and finish across a size range is common, and we can confirm consistency across a full family in one quote.
+
+### Does a rigid box need a base pad under the jar?
+
+It helps spread the load. Without one the jar rim works into the base over weeks of shelf storage.
+
+### Can a rigid box hold a lidded jar?
+
+Yes, sized to the closed height. Measuring the jar alone is the most common error on candle packaging.
+
+### What keeps a rigid box from scenting?
+
+A sealed jar. Board absorbs fragrance readily, and a loose lid will scent the box permanently.
+
+### Will a wrapped candle box arrive marked without a shipper?
+
+Yes. A wrapped box sent bare arrives scuffed, and the corners are what the buyer notices first.
+
+### Can one rigid shell serve two jar sizes?
+
+Only with two inserts. The shell can stay common while the tray changes, which is the cheapest way to run a range.

@@ -110,3 +110,19 @@ Low minimum order quantities are available per SKU. The exact number depends on 
 ### Can the same insert work across different SKU sizes?
 
 Sometimes, if the sizes are close enough to share a cavity depth. Larger gaps between sizes usually need a separate insert designed for each one.
+
+### Does a family need one board across every size?
+
+It helps the range read as one system. Where weights differ widely, the grade can change while the look stays constant.
+
+### Can a family share one print setup?
+
+Where the artwork scales, partly. Each size still needs its own dieline, so the saving sits in the run rather than the tooling.
+
+### What keeps a family looking coherent?
+
+A fixed panel structure. Holding the logo position, the type and one color constant is what makes different sizes read as a set.
+
+### Does adding a fourth size complicate reordering?
+
+It adds a dieline and a stock line. Most brands hold three sizes and group products into them rather than sizing each one.

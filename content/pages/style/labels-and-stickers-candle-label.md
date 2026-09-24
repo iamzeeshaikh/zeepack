@@ -108,3 +108,23 @@ It depends on the stock and the adhesive used underneath it. Tell us the jar is 
 ### What is the smallest order for candle labels?
 
 Low minimums are available for candle labels, including small scent-variant runs. The number depends on shape and finish, and it is confirmed with your quote request.
+
+### Does a label position affect heat exposure?
+
+It does. A label near the base stays cooler than one at the shoulder, which matters over many burn cycles.
+
+### Can a base label carry the warning text?
+
+That is the usual arrangement. Safety copy goes on the base while the body label carries the brand and the scent name.
+
+### What finish survives handling in a shop?
+
+A film face with a matte laminate. Paper labels pick up finger oils on a tester jar within days.
+
+### Does a wraparound label suit a tapered jar?
+
+Not without a shaped die. A straight label on a tapered vessel wrinkles at one edge however carefully it is applied.
+
+### Can a label be removed for jar reuse?
+
+With a removable adhesive, yes, and some brands offer it deliberately. Permanent adhesive will not come away cleanly after a few weeks.

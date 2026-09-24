@@ -114,3 +114,23 @@ Yes. Interior surfaces can carry print, though the folded panels mean less conti
 ### What details speed up a quote for this style?
 
 Share the product's size and weight, plus your order quantity. Noting the expected pack volume per day also helps confirm the right board grade.
+
+### Does the roll end add stiffness?
+
+It does. The rolled edges double the board at the sides, which is why this structure holds its shape without tape.
+
+### Can the front tuck be made deeper?
+
+Yes, and a deeper tuck holds better under weight. Too deep and the customer creases the panel while opening it.
+
+### What keeps the side walls from splaying?
+
+The roll itself, plus the dust flaps tucking behind it. Cutting either short is what lets a loaded box spread.
+
+### Does this structure suit a tall product?
+
+Less well. The style favors a wider, shallower footprint, since a tall roll end box is awkward to close.
+
+### Can a roll end box be resealed for returns?
+
+Yes, with a second adhesive strip. The tuck itself reseals well, which is one reason the style suits online retail.

@@ -116,3 +116,23 @@ A cut window is possible on some lid designs. Mention it early, since it changes
 ### Can I start with a small trial run before a full order?
 
 Low minimum quantities are available. The number depends on the compartment layout and finishing, confirmed with your quote.
+
+### Does a rigid box keep tea fresher?
+
+No. The sealed tin or pouch does that work, while the rigid box carries the presentation and the protection.
+
+### Can a sampler hold tins of different heights?
+
+With a stepped tray, yes. A flat tray leaves the shorter tins sunk and the taller ones proud of the lid.
+
+### What keeps tins from rotating in the tray?
+
+A cavity cut to the tin diameter. Rotation wears the tin label against the board and dulls a printed lid.
+
+### Where should a gift message sit in a sampler?
+
+For a gift, it helps. A card resting on the tins slides and often ends up under the contents.
+
+### Can a tea box be restocked by the customer?
+
+If the wells take standard tins, yes, and many buyers keep the box for exactly that.

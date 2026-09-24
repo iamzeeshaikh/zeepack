@@ -106,3 +106,23 @@ Yes. The cavity is cut with a clearance cutout for the pump head, confirmed agai
 ### Do single-item products need a rigid box?
 
 Not usually. A single tube or jar often suits a folding carton better, with rigid boxes reserved for sets and gift editions.
+
+### Does a cosmetic insert need a liner under the bottles?
+
+It helps where a cap may seep. A liner catches the small amount that escapes rather than letting it reach a printed tray.
+
+### Can a pump be held without being depressed?
+
+Yes, with a cavity that supports the bottle body and leaves the actuator clear. Pressure on the pump primes it in transit.
+
+### What finish survives a bathroom counter?
+
+A matte or soft touch laminate. Uncoated board softens in a steamy room and the print dulls within weeks.
+
+### Does a rigid box suit a single product?
+
+Only where the box is part of what is being bought. For everyday retail a folding carton reads the same for far less.
+
+### Can a rigid cosmetic box be reordered in stages?
+
+Yes, from approved files with no new setup. Many brands order in two runs to manage storage rather than cost.

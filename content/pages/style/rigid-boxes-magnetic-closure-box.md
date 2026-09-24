@@ -111,3 +111,23 @@ The board and paper are recyclable in many curbside programs once the magnets co
 ### What is the smallest order I can place?
 
 Low minimums are available for this style. The exact number depends on size and finishing, so it is confirmed in your quote.
+
+### Does the magnet position affect the flap hold?
+
+It does. Magnets set too far from the flap edge give a weak close, while magnets at the very edge strain the wrap.
+
+### Can a magnetic box be made collapsible?
+
+Yes. The magnets sit in the lid, which folds separately, so the box still ships and stores flat.
+
+### What keeps the flap from lifting in transit?
+
+A magnet pull matched to the lid weight. A heavier lid needs a stronger pair, or the flap works loose over a long journey.
+
+### Does the hinge wear before the magnets?
+
+Almost always. The magnets are sealed and passive, while the hinge flexes on every opening, so the wrap choice matters most.
+
+### Can a magnetic box hold a very heavy product?
+
+Up to the point where the lid weight fights the closure. Beyond that a telescoping lid holds better.

@@ -104,3 +104,23 @@ Yes, though ingredient or nutrition text needs its own clear zone. Plan that cop
 ### Can this carton be reordered with the exact same look each time?
 
 Yes. A low-ink design is easier to match consistently than a full-coverage print, since there is less color to hold steady across separate production runs.
+
+### Does bare board need a protective coating?
+
+A light varnish over the printed areas helps without covering the whole face. Full lamination undoes the point of the style.
+
+### Can a foil detail sit on an unprinted panel?
+
+Yes, and it is the classic pairing. Foil on bare board reads as considered where a large printed area would not.
+
+### What board suits a low ink design?
+
+A stock with a surface worth showing. On a plain white board the restraint reads as cheap rather than deliberate.
+
+### Does low coverage speed up production?
+
+Marginally, since less ink means faster drying. The real benefit is in recycling and in the appearance rather than the schedule.
+
+### Can required copy break the minimal look?
+
+Not if it is set cleanly in one block. Required text laid out well becomes part of the design rather than an intrusion.

@@ -105,3 +105,23 @@ Yes. A wrapped or printed top layer is common for kits meant to be photographed,
 ### Is there a minimum order for a multi-product tray?
 
 Low minimums are available. The exact number depends on the layout and is confirmed once we see the full item list.
+
+### Does a repeating layout speed up packing?
+
+Considerably. A tray with an obvious place for each item removes the decisions that slow a packing bench down.
+
+### Can a tray be printed with item names?
+
+Yes, and it helps a team filling sets by hand. It also tells the customer at opening what should be in each position.
+
+### What happens when one item is out of stock?
+
+The gap shows. Trays cut for a fixed set look incomplete with a position empty, so a substitution should match the footprint.
+
+### Does a wide tray need extra support?
+
+On larger footprints, yes. A long unsupported span bows under the load, so a central rib or a heavier board is added.
+
+### Can a tray be made in two halves?
+
+Yes, and it often ships better. Two smaller trays nest flatter and are easier to handle than one large piece.

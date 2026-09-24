@@ -108,3 +108,23 @@ A raised slot band can be sized to a specific ring, or cut slightly generous to 
 ### What is the most durable insert material for jewelry?
 
 Firm paperboard suits light pieces well. Foam suits heavier or more delicate pieces that need extra cushioning against drops.
+
+### Does each piece need a different cavity depth?
+
+Usually. A ring, a chain and a pair of earrings sit at different heights, and a uniform tray suits none of them.
+
+### Can a set tray be flocked selectively?
+
+Yes. Flocking only the areas that touch the pieces keeps the cost down while protecting the finishes that matter.
+
+### What keeps a chain from marking a polished piece?
+
+A wall between them. Chains are the hardest part of most sets and mark softer surfaces first.
+
+### Does a set box need a lifting ribbon?
+
+For a deep tray, yes. Without one the customer tips the box to reach the pieces, which risks dropping them.
+
+### Can a set be extended later?
+
+Only with a new tray. The shell can often stay the same, which is why the two are designed as separate parts.

@@ -109,3 +109,23 @@ Skipping film lamination removes the shine or soft-touch layer. Many brands pref
 ### Can recycled-content board and foam inserts be used together?
 
 Yes. The core board and the insert are chosen separately, so a recycled-content box can still hold a foam or EVA insert for a fragile product.
+
+### Does an uncoated finish mark more easily?
+
+It does, which is the tradeoff. A light aqueous varnish keeps the paper feel while adding some resistance to handling.
+
+### Can a paper insert replace a foam one?
+
+For most gift items, yes. Folded board holds position well, and it keeps the whole pack in a single material stream.
+
+### What recycled grade prints closest to virgin board?
+
+Recycled white. Recycled kraft shifts warmer and softens fine detail, so judge a printed sample rather than a screen proof.
+
+### Does a lighter board always mean less impact?
+
+Only if the box still protects. A pack that fails and needs replacing costs more in every sense than the board it saved.
+
+### Can the box carry a claim about the material?
+
+It can state what the board is, and we confirm the specification in writing. Anything naming a scheme needs that certification behind it.

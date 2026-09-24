@@ -104,3 +104,19 @@ Low minimums are available. The mechanism and any required testing can affect th
 ### Can the closure be swapped later without redesigning the bag?
 
 Usually not without changes to the dieline. Choosing the closure before finalizing dimensions avoids a full redesign if requirements change after launch.
+
+### Does the closure change the bag height?
+
+It does. The mechanism takes panel space, so a pouch with one needs more height than a plain zipper for the same fill.
+
+### Can a resistant closure be printed over?
+
+Not across the track itself. The area around it prints normally, but the mechanism must stay clear of ink.
+
+### What testing does a closure carry?
+
+Certification sits with the closure supplier rather than the bag. Ask for the documentation and keep it with your records.
+
+### Does the pouch still need a warning panel?
+
+Usually. The closure is one requirement and the printed warnings are another, so both are planned together.

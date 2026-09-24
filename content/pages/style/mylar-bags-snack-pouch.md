@@ -114,3 +114,23 @@ Low minimum order quantities are available, which supports a smaller trial run. 
 ### How fast can I get a sample?
 
 Sample timing depends on the finish and film selected. Sending complete specifications with your quote request is the fastest way to start the process.
+
+### Does a snack pouch need to stand on a shelf?
+
+For grocery display, yes. A flat pouch disappears between neighbors, while a standing bag holds its own face forward.
+
+### Can a pouch carry a resealable feature cheaply?
+
+A press track adds modestly to the film cost. For a pack eaten over several sittings it usually pays for itself in repeat purchase.
+
+### What size suits a shareable snack?
+
+Something that looks generous without slumping. A bag sized well above the fill reads as short measure however much is inside.
+
+### Does a matte pouch photograph better?
+
+It does under studio lighting, since gloss throws back hot spots. For a brand selling mainly online that matters.
+
+### Can one pouch size serve several flavors?
+
+Where bulk density is similar, yes. A denser flavor at the same weight leaves the bag looking underfilled.

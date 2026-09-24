@@ -104,3 +104,23 @@ Setup cost is shared across fewer pieces on a small run, so the per-piece cost i
 ### How much lead time does a press or launch kit need?
 
 Order as soon as the item list and quantity are set. Handling and transit together run 6 to 10 business days after artwork approval. Working backward from the send date matters more here than on a standard order.
+
+### Does a press kit need a fixed layout?
+
+It helps. Recipients photograph the kit, so a consistent arrangement means every image of it looks the same.
+
+### Can a launch kit ship flat and be filled locally?
+
+Yes, and it saves considerable freight. Most programs ship the shell flat with the tray and fill it at the destination.
+
+### What keeps a kit looking complete?
+
+Wells cut to each item with no spare space. A gap reads as a missing piece even when nothing is missing.
+
+### Does a launch box need a printed inner lid?
+
+It is the highest value surface in the box, seen at the exact moment attention is highest. A short line lands better than a paragraph.
+
+### Can a kit be produced without the final products?
+
+The structure can be built from dimensions and samples. Final fit needs real units, since a few millimeters change the cavity.

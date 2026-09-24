@@ -108,3 +108,23 @@ Yes. The structure can stay fixed while only the header graphic or a few compart
 ### What is the smallest display size available?
 
 A small counter tray with three or four compartments is the most compact option here. Low minimum order quantities apply, confirmed once your compartment count and size are set.
+
+### Does a display need a printed front lip?
+
+It does, since that is the panel seen from standing height. The tray floor is hidden by stock most of the time.
+
+### Can a display hold several scents at once?
+
+With dividers, yes, and it usually sells better. A single scent tray empties unevenly while a divided one stays full.
+
+### What keeps a display upright as it empties?
+
+A base wider than the top and stock kept toward the front. Tall narrow displays tip first when they run low.
+
+### Does a display ship flat?
+
+Yes, and it should. Flat packing cuts the freight considerably, and the fold is quick for store staff.
+
+### Can a display carry a price strip?
+
+Yes, usually on the front lip. Keeping the price on a separate strip means a change needs no new display.

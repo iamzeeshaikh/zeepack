@@ -110,3 +110,23 @@ Yes, once you confirm it applies to the exact stock ordered. Send the documentat
 ### Is a recycled-content box weaker than a standard one?
 
 Not meaningfully. Strength depends more on caliper and construction than on the exact fiber source, so most folding cartons perform the same either way.
+
+### Can you state the fiber source on the box?
+
+We can confirm the board specification in writing. Any claim naming a scheme needs that scheme's certification behind it before printing.
+
+### Does sourcing documentation come with an order?
+
+We supply the board specification with the quote. Scheme documentation depends on the certification held for that particular stock.
+
+### Can a recycled percentage be printed on the pack?
+
+Only a figure we can confirm for the stock supplied. We will not print a number we cannot support with a specification.
+
+### Does a sourcing claim need to be audited?
+
+Any claim naming a certification does. A factual statement about what the board is made from is a different matter.
+
+### Can one box carry both a claim and a design?
+
+Yes, with the claim in one fixed block. Scattering it across panels makes it look like decoration rather than information.

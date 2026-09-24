@@ -105,3 +105,23 @@ Yes. Many brands order a small size for order inserts and a larger size for even
 ### What is the smallest batch of logo stickers I can order?
 
 Low minimums are available for die-cut logo stickers. The exact number depends on size and finish, and it is confirmed with your quote.
+
+### Does a complex outline cost more to cut?
+
+A shaped die costs more than a standard shape, though it is a one time charge. Very fine points also weaken the sticker itself.
+
+### Can a die cut sticker have a white border?
+
+Yes, and a border makes an intricate logo far easier to cut and to peel. Cutting exactly to a thin outline produces fragile stickers.
+
+### What keeps a sticker from curling on a shelf?
+
+A face stock matched to the liner. Curl usually comes from a mismatch between the two rather than from the adhesive.
+
+### Does a die cut sticker work on a curved surface?
+
+Small ones do. A large flat shape on a tight curve lifts at the edges, so the size has to suit the radius.
+
+### Can several logo sizes share one order?
+
+Yes, though each size needs its own cut. Ordering them together shares the setup, which is where most of the saving sits.

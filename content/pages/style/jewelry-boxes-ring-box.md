@@ -111,3 +111,23 @@ Yes. A double-slot insert holds two bands side by side. The slots can differ whe
 ### Do ring boxes need an outer box for shipping?
 
 For mail orders, yes. The wrap can scuff in transit and the lid can open in a bag. A small mailer with tissue keeps the ring box clean.
+
+### Does a slit hold every band width?
+
+Across a normal range, yes, because the material gives. Very wide or very thin bands are better on a pad with a ribbon.
+
+### Can a ring box be shallow?
+
+Only for a flat band. A raised setting needs clearance, or the stone presses against the lid each time it closes.
+
+### What lining shows a stone best?
+
+A light neutral for a colorless stone and a darker one for colored gems. Contrast is what makes the stone read.
+
+### Does a proposal box need to open one handed?
+
+It helps considerably. A hinged lid that stays open is far easier in that moment than a lift off lid that must be set down.
+
+### Can two bands sit in one slit?
+
+A double slit is better. Two rings in one slit press together, which marks both where they touch.

@@ -98,3 +98,23 @@ No. A ribbon is an optional finishing touch. Tuck-end and pillow boxes close sec
 ### How far ahead should I order for an event?
 
 Order with enough lead time to cover the shipping policy's 6 to 10 business day estimate, plus any time you need to fill the boxes yourself.
+
+### Does a treat box need a liner?
+
+For anything unwrapped, yes. A small glassine sheet keeps sugar and butter off the board and makes the box reusable.
+
+### Can treat boxes be assembled by a group?
+
+They should fold in one move if they will be. Anything more complicated gets assembled unevenly when volunteers work through hundreds.
+
+### What size suits two or three small pieces?
+
+A shallow box just wider than the pieces laid flat. Deeper boxes let the contents tumble, which looks careless at opening.
+
+### Does a treat box need a window?
+
+It helps for colorful items. For anything plain a printed lid does more, and it keeps the box stronger.
+
+### Can one box cover a party and a retail sale?
+
+Often yes, if it is undated. The same box works as a favor and as a counter item, which keeps a single run useful.

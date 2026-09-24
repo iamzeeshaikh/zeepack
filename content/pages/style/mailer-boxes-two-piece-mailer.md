@@ -111,3 +111,23 @@ It can be, but the added assembly and packing time make it better suited to lowe
 ### What should I send to get an accurate quote?
 
 Share the product's dimensions and weight, your order quantity, and whether the box ships directly or inside an outer mailer.
+
+### Does a lift off lid need a retaining feature?
+
+For shipping, a deeper lid or a band helps. A shallow lid on a two piece box works loose over a long journey.
+
+### Can a two piece mailer fold flat?
+
+Both parts fold flat separately, so it stores well. Assembly takes two movements rather than one.
+
+### What clearance does the lid need?
+
+Enough that it slides without binding. A lid cut too close sticks, and one cut too loose lifts in transit.
+
+### Does a two piece box suit daily volume?
+
+Less than a single piece mailer, since assembly takes longer. It suits gifting and premium sends more than a busy line.
+
+### Can the lid carry a different finish from the base?
+
+Yes, and many brands do. A finished lid over a plain base concentrates the budget where the customer looks.

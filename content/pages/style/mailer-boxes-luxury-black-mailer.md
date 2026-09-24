@@ -110,3 +110,19 @@ It can be, but the added printing steps make it a better fit for premium or limi
 ### Does black board need a different insert or void fill color?
 
 Not structurally, though a light insert against black board creates a strong visual frame around the product. Some brands choose insert color deliberately for that reason.
+
+### Does black board take a deboss well?
+
+Very well. The relief catches light where flat ink shows nothing, which is why a blind deboss suits a black mailer.
+
+### Can a black mailer be recycled normally?
+
+A dyed board goes into the paper stream in most programs. A plastic laminate is what complicates it, not the color.
+
+### What keeps a black mailer from looking dusty?
+
+A light varnish. Uncoated black shows every fingerprint and dust mark, particularly under warm indoor lighting.
+
+### Does black board need a different adhesive?
+
+No, though a dyed liner can be slightly less absorbent. A standard tuck closure performs the same way as on brown.

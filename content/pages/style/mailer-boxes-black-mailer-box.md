@@ -101,3 +101,23 @@ Send your art and we can advise on ink build for dark-on-dark elements during yo
 ### Is there a minimum quantity for a black mailer run?
 
 Low minimum order quantities are available. The exact number depends on size and finish, confirmed once we review your quote request.
+
+### Does black corrugated fade in storage?
+
+Dyed board holds its color well indoors. Prolonged daylight softens any dark stock, so storage away from a window matters.
+
+### Can a black mailer take a shipping label cleanly?
+
+Yes, and the contrast actually helps. Leave the label area free of coating so the adhesive grips properly.
+
+### What keeps a black mailer from looking gray?
+
+A dyed through liner rather than printed black. Printed black over brown reads uneven once it is scuffed in transit.
+
+### Does black hide transit damage?
+
+It hides marks but shows creases, since a fold lightens on dark stock. Both matter less than the board grade underneath.
+
+### Can the interior be a contrasting color?
+
+Yes, and it is a common build. A black outer with a bright inner liner gives the opening moment its impact.

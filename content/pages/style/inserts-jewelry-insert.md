@@ -98,3 +98,23 @@ A properly sized post or hook keeps the chain extended rather than coiled, which
 ### How many jewelry inserts do I need to order?
 
 Low minimums are available. The number depends on the tray layout and is confirmed once we see the pieces it needs to hold.
+
+### Does a slit hold better than a cavity?
+
+For a ring or a stud, yes. A slit grips across a range of sizes, while a cavity fits one size and leaves others loose.
+
+### Can a tray be flocked and slitted together?
+
+Yes, and that is the standard build. The flocking gives the surface and the slits give the grip.
+
+### What lining suits a polished surface best?
+
+A soft flocked or suede finish. Paper linings can burnish a high polish over time, which shows as fine marks.
+
+### Does a tray need a lifting tab?
+
+It helps where the tray sits deep in a box. Without one the customer has to tip the box to reach beneath it.
+
+### Can a tray hold pieces at different depths?
+
+Yes, with a stepped build. A necklace lying flat and a ring standing in a slit need different depths to sit correctly.

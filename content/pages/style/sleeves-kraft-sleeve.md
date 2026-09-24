@@ -104,3 +104,19 @@ Not always, though the two often look similar. Recycled-content board is defined
 ### Can the sleeve carry a barcode or nutrition panel directly on kraft stock?
 
 Yes, as long as the contrast between the ink and the board is high enough for the code or the text to scan and read clearly.
+
+### Does a kraft sleeve suit a white box?
+
+The contrast works well. A brown band across a white box reads as deliberate, and it costs less than printing the box.
+
+### Can a kraft sleeve carry a foil mark?
+
+Yes, and foil on kraft is a strong pairing. A small mark carries further than a large printed area on brown.
+
+### What ink reads clearly on a kraft sleeve?
+
+A single dark ink. Pale colors sink into the brown and lose definition, particularly at small sizes.
+
+### Does a kraft sleeve need a coating?
+
+Only if it will be handled repeatedly. For a sleeve removed once, the uncoated surface is part of the appeal.

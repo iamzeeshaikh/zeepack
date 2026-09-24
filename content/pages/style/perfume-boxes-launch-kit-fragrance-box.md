@@ -100,3 +100,19 @@ Yes. Low minimum order quantities are available, confirmed once the kit contents
 ### Can the outer box double as a mailer for direct shipping?
 
 Yes, if it is built with an outer sleeve or a sturdy enough base. Tell us if the kit ships loose in the mail rather than inside a case, so the structure can handle that extra handling.
+
+### Does a kit need a fixed tray layout?
+
+It helps enormously. A defined position for each item keeps assembly consistent and stops the kit looking thrown together.
+
+### Can a kit box be shipped flat and built later?
+
+Yes, and it saves freight considerably. Most programs ship the shell flat with the tray fitted separately.
+
+### What keeps a card from curling in a kit?
+
+A shallow recess rather than resting it on the contents. A card lying on bottles bends within days.
+
+### Can a kit carry a sample vial safely?
+
+With a small slot, yes. A loose vial beside a full size bottle chips both, so it needs its own position.

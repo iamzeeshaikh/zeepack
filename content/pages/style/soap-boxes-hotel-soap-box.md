@@ -96,3 +96,23 @@ Confirm the exact specification on your first order, and future runs can referen
 ### How fast do quote requests come back for large orders?
 
 Most quote requests get a reply within 24 hours, including large hospitality volumes. Sharing your room count and bar size up front speeds up the response.
+
+### Does an amenity box need to open one handed?
+
+It should. Guests open these with wet hands in a bathroom, so a fiddly closure generates complaints rather than delight.
+
+### Can one box serve several properties?
+
+With an applied label, yes. The printed shell stays common while a property specific label carries the difference.
+
+### What keeps an amenity box tidy on a trolley?
+
+A coated surface and counted inner cartons. Loose amenities in a large case get scuffed and miscounted.
+
+### Does a suite tier need a different structure?
+
+Rarely. Most properties change the finish or the paper rather than the box, which keeps the program simple.
+
+### Can a hotel reorder the exact same box years later?
+
+Yes, from approved files. Keep a retained sample as the reference, since that is what a new run is checked against.

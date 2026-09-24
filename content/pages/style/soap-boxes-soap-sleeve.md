@@ -99,3 +99,23 @@ A sleeve typically uses noticeably less board than a full carton of the same bar
 ### How few sleeves can I order to start?
 
 Low minimums are available for this style. The exact number depends on size and print complexity, and is confirmed in your quote.
+
+### Does an open sleeve let a bar dry further?
+
+It does, which suits a fully cured bar and works against one boxed too early. Cure fully before sleeving.
+
+### Can a sleeve carry a barcode on kraft?
+
+It needs a white printed panel behind it. Scanners read contrast, and a code directly on brown fails often at a till.
+
+### What keeps a sleeve square on a rounded bar?
+
+Scored folds rather than a rolled band. Creases hold the corners where a plain wrap rounds off against the bar.
+
+### Does a sleeve suit a bar sold online?
+
+Only inside a mailer. A sleeved bar has no crush protection, so it needs an outer for any parcel journey.
+
+### Can a sleeve and a box share one artwork?
+
+The design can carry across, though the panel proportions differ. Most brands adapt the layout rather than scaling it.

@@ -104,3 +104,23 @@ No. The insert manages fit, weight support and impact, not liquid containment fr
 ### What is the smallest run for a candle insert?
 
 Low minimums are available. The number depends on the cavity shape and is confirmed once we see your jar and its filled weight.
+
+### Does a filled jar need a base pad as well?
+
+It helps. The pad spreads the weight over the box base rather than concentrating it under the jar rim.
+
+### Can an insert hold a jar with a lid on?
+
+Yes, provided the cavity is cut to the jar rather than the lid. The lid then sits above the insert with clearance.
+
+### What keeps a jar from rotating in the insert?
+
+A cavity cut close to the diameter. Rotation is what wears a label against board and dulls the print.
+
+### Does a corrugated insert suit a heavy candle better?
+
+For a large jar, yes. Corrugated carries more load than a single board layer and absorbs more shock.
+
+### Can one insert cover a scent range?
+
+If the jars are identical, yes. The insert holds a shape rather than a scent, so only the labels change.

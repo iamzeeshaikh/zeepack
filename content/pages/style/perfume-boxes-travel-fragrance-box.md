@@ -97,3 +97,15 @@ We can adjust artwork for language or regional requirements you specify. Confirm
 ### How far in advance should a seasonal travel program be ordered?
 
 Confirm your selling window as early as possible, since travel retail programs are often tied to a fixed calendar date. Earlier planning leaves more room for a sample round, especially for a multi-mini set with several cavities to fit.
+
+### Does a travel box need to fit hand luggage?
+
+It should. A set that will not fit a cabin bag is bought less often, since these products are chosen for travel.
+
+### Can a travel set hold different bottle sizes?
+
+With a stepped tray, yes. Mixed sizes are common in travel sets, and uniform wells leave the smaller ones loose.
+
+### What keeps a travel box light?
+
+A folding carton rather than a rigid shell. Weight matters for a product carried in a bag rather than kept at home.

@@ -99,3 +99,23 @@ Low minimum order quantities are available for this style. The exact number depe
 ### How soon can a sleep aid packaging order ship?
 
 Handling runs 3 to 5 business days and transit another 3 to 5, for a total of 6 to 10 business days from approval. Shipping is free across the USA.
+
+### Does a dark carton suit this category?
+
+It is a strong shorthand, and buyers scan for it. Dark stock scuffs, so a matte laminate is usually specified with it.
+
+### Can a timing instruction sit on the front?
+
+A short line works well here, since when to take it is the main question. Full directions stay in the required panel.
+
+### What keeps a nightstand carton tidy?
+
+A tuck lock and a compact footprint. These cartons stay out rather than being put away, so they are seen repeatedly.
+
+### Does a spray format need a different carton?
+
+It does. A spray bottle is taller and narrower than a capsule bottle, so the carton is drawn around the actuator.
+
+### Can a sleep range share one carton size?
+
+Where the bottles match, yes, with the format on a label. Different bottle types need their own dielines.

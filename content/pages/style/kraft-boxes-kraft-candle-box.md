@@ -109,3 +109,23 @@ Yes. Many brands print one shared kraft box and add a scent sticker or a printed
 ### How should kraft candle boxes be stored before use?
 
 Keep them flat, dry and away from direct sunlight. Humid rooms soften paperboard and weaken the folds. Store them off the floor and away from exterior walls.
+
+### Does a kraft box scent easily?
+
+Board absorbs fragrance readily, so a sealed jar matters. An open pour or a loose lid will scent the box permanently.
+
+### Can a warning panel read clearly on kraft?
+
+In a dark ink at a reasonable size, yes. Very small type on a textured brown stock loses legibility quickly.
+
+### What keeps a heavy jar from wearing the base?
+
+A base pad spreading the load. Without one the glass rim works into the board over weeks of shelf storage.
+
+### Does a kraft candle box need a coated inner?
+
+Only if the jar may seep. For a sealed jar the plain inner is fine and keeps the pack in one material.
+
+### Can kraft take a foil scent name?
+
+Yes, and foil on brown reads very well. It is also the most reliable way to make a pale brand color show on kraft.

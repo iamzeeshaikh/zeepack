@@ -109,3 +109,23 @@ For mail orders, place it inside a snug outer mailer with tissue. The rigid wrap
 ### Will a heavier cuff need thicker board?
 
 Heavier metal cuffs benefit from a firmer base and a deeper cavity wall. Mention the approximate weight in your quote request so the structure can be sized to hold it steady.
+
+### Does a bangle need a curved channel?
+
+It helps. A rigid circle sitting in a flat tray travels from side to side, while a shallow curved channel holds it in place.
+
+### Can a bracelet box be shallower than a ring box?
+
+It usually is. Bracelets lie flat, so depth is set by the thickest point rather than by a standing setting.
+
+### What keeps a clasp from marking the lining?
+
+A slot or a recess for the clasp. Clasps are the hardest part of the piece and mark a soft lining first.
+
+### Does a wide cuff need a wider lid clearance?
+
+It does. A cuff is stiff and does not compress, so the box has to clear its full width without any pressure.
+
+### Can a box hold a bracelet and a card?
+
+Yes, with the card under the pad. Keeping it beneath rather than on top stops it curling against the piece.

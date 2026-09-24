@@ -108,3 +108,23 @@ Yes. Low minimums are available. The exact number depends on size and reinforcem
 ### Can a large bag be printed on both sides?
 
 Yes. A large panel gives more room for full front-and-back print than a compact bag does, without crowding the design.
+
+### Does a large bag need a wider gusset?
+
+It does. A tall bag with a shallow gusset holds little more than a smaller one and tips over when loaded.
+
+### Can a large bag use a die cut handle?
+
+Only for light contents. At larger sizes the load concentrates on the cut, and the panel tears within a few uses.
+
+### What base suits a heavy large bag?
+
+A reinforced base with a board insert. Large bags fail at the bottom seam long before the sides give way.
+
+### Does a large bag need double sided print?
+
+Only if it is seen from both sides in use. Printing one side well often costs less than printing two sides adequately.
+
+### Can a large bag be stored flat easily?
+
+Yes, though the stack takes real shelf length. Most retailers hold fewer large bags for that reason.

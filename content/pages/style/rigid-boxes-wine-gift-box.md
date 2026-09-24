@@ -116,3 +116,23 @@ The structure reduces movement and impact risk significantly, but no packaging e
 ### Can I order a small run of wine gift boxes for a trial event?
 
 Low minimum quantities are available for this style. The number depends on bottle count and finishing, confirmed once you request a quote.
+
+### Does a wine box need a fitted cradle?
+
+It does. A bottle loose in a rigid box builds momentum and strikes the wall, which is how glass fails in transit.
+
+### Can the box hold a bottle and two glasses?
+
+With a stepped tray, yes. Glasses need their own wells with board between them, since glass touching glass breaks.
+
+### What protects the foil capsule?
+
+A cradle that holds lower down. Capsules mark easily against board, and the mark shows clearly on a shelf.
+
+### Does a wine box need an outer for posting?
+
+Yes, and a corrugated shipper is the standard. Presentation boxes are not built for a parcel network alone.
+
+### Can one box fit both a standard and a burgundy bottle?
+
+Only with two inserts. The shoulder shapes differ enough that one cradle will not hold both securely.

@@ -97,3 +97,23 @@ Recyclability depends on the film structure and the local program. Check with yo
 ### What is the minimum order for a custom protein pouch?
 
 Low minimum order quantities are available for this format. The number depends on pouch size and the number of flavor variants in the run.
+
+### Does a pouch hold shape as well as a tub?
+
+Not identically. A gusseted pouch stands well when full and slumps as it empties, which a rigid tub does not.
+
+### Can a pouch be scooped from easily?
+
+With a wide opening, yes. A narrow zipper makes scooping awkward, which is a common complaint on larger fills.
+
+### What keeps powder out of the zipper?
+
+A track wide enough to clear residue plus a little headspace. Fine powder in a narrow track stops it closing.
+
+### Does a pouch save on shipping cost?
+
+It does, since it weighs less and packs tighter than a tub. That saving compounds across every order.
+
+### Can one film serve several flavors?
+
+Yes, and it keeps ordering simple. Only the printed design changes between flavors, not the structure.

@@ -107,3 +107,23 @@ Trace the product's footprint on paper. Mostly straight lines and simple curves 
 ### Can I order the insert without the outer box?
 
 Yes, if you already have a box the insert needs to fit. Send the box's inner dimensions along with the product so the cavity is sized correctly on the first try.
+
+### Does a folded insert absorb shock?
+
+Some, through the folds and the flutes. For a genuinely fragile item a suspension design performs better than a simple tray.
+
+### Can a paper insert hold an irregular shape?
+
+Within limits. Folded board handles rectangular and cylindrical forms well but struggles with complex contours.
+
+### What thickness suits a heavier product?
+
+A corrugated insert rather than a single board layer. Weight crushes a light board cavity over the length of a journey.
+
+### Does a paper insert need to be glued?
+
+Not usually. Most fold into position and lock, which also means they ship flat and take less freight.
+
+### Can an insert be ordered separately from the box?
+
+Yes, and many brands do. It suits a lineup where the contents change more often than the outer does.

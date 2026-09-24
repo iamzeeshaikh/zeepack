@@ -103,3 +103,23 @@ Contrast usually reads stronger for photography and in-person presentation. A ma
 ### Is a physical sample worth requesting at this tier?
 
 Generally, yes. Layered finishes interact in ways that are hard to judge from a screen, so a sample confirms the combination before a full production run.
+
+### Does a heavier lid feel more expensive?
+
+Up to a point. Beyond it the lid becomes awkward, and a box that is hard to open reads as badly made rather than luxurious.
+
+### Can a wrap paper be matched across reorders?
+
+With a retained sample, closely. Wrap papers vary slightly between mill runs, so a physical reference is the only reliable check.
+
+### Should the lining be chosen against the metal?
+
+One chosen against the metal rather than the brand color. A warm lining under yellow gold and a cooler one under white reads intentionally.
+
+### Does a magnetic lid suit a heavy set?
+
+Less well than a lift off lid. A heavy lid works against the magnets and strains the hinge over repeated openings.
+
+### Can a luxury set box be produced in a short run?
+
+Yes, at a higher unit price. Materials and finishes are identical; only the setup is spread across fewer boxes.

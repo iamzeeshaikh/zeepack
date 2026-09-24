@@ -120,3 +120,23 @@ We can advise on board grade based on weight and handling. A physical sample is 
 ### What is the smallest order for a reinforced mailer?
 
 Low minimum order quantities are available. The exact number depends on board grade and size, confirmed with your quote.
+
+### Does a heavier board change the box dimensions?
+
+Slightly, since thicker walls reduce the internal space. Tell us the internal dimension you need rather than the external one.
+
+### Can a heavy duty mailer still tuck closed?
+
+Up to a point. Beyond a certain caliper the tuck becomes stiff, and a taped or glued closure is more practical.
+
+### What decides between a heavier flute and double wall?
+
+Load weight and stack height together. A heavier single wall often suits a dense parcel, while double wall suits stacking.
+
+### Does a reinforced mailer need a different insert?
+
+The insert follows the product rather than the box. What changes is the internal dimension, which the insert is cut to.
+
+### Can a heavy duty mailer be printed?
+
+Yes, though a coarse flute softens fine detail. A simple bold design reads better on a heavy board than a detailed one.

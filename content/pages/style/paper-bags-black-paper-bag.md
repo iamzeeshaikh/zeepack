@@ -104,3 +104,23 @@ Low minimums are available. The number depends on the method used to reach the b
 ### Does black show handling marks more than other colors?
 
 Yes, more than kraft or a printed light bag. A matte or soft-touch lamination reduces how visible fingerprints and light scuffs become.
+
+### Does black paper need a coating?
+
+It benefits from one. Uncoated black shows every fingerprint, and the color looks flatter without a surface finish.
+
+### Can a black bag carry a foil logo?
+
+Very well. Foil on black is the strongest pairing available for a paper bag, and a small mark is enough.
+
+### What handle color suits a black bag?
+
+A matching black or a contrasting metallic. A plain white handle on a black bag usually reads as an afterthought.
+
+### Does a black bag show creases?
+
+It shows folds as lighter lines, so careful storage matters. Bags kept flat and boxed hold their appearance far longer.
+
+### Can a black bag be printed in white ink?
+
+Yes, with a heavier lay down. A single white pass over black reads gray rather than white.

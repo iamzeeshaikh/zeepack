@@ -106,3 +106,23 @@ In a slot or shelf under the pillow tray, kept separate from the watch itself. T
 ### Can a watch box hold more than one piece?
 
 Yes, with multiple pillows spaced apart in one tray. Each pillow needs its own clearance, so a multi-watch layout takes more planning than a single-watch box.
+
+### Does the pillow set the box size?
+
+It does. The case sits on the pillow, so the box is drawn around the pillow rather than around the watch itself.
+
+### Can a box hold a watch and a strap change tool?
+
+With a compartment under the pillow, yes. Tools loose in the box scratch the case and the lining.
+
+### What keeps a bracelet from rattling?
+
+A firmer pillow that fills the bracelet. A soft pillow lets a metal bracelet slide and knock against the box walls.
+
+### Does a warranty booklet fit under the pillow?
+
+Usually, in a shallow recess. Keeping it beneath the pillow stops it curling against the crystal.
+
+### Can one box present two watches?
+
+With a double pillow, yes, though the box gets noticeably larger. Most brands prefer two boxes for two watches.

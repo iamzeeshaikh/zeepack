@@ -112,3 +112,23 @@ Yes, as long as the item mix stays similar. Only the outer artwork usually needs
 ### What is the lowest quantity for a gift run?
 
 Low minimum order quantities are available. A larger bundle with a custom insert may need a slightly higher minimum than a single-item box.
+
+### Does a window suit a gift box?
+
+It works where the product is the attraction. For a surprise gift a closed box preserves the reveal, which is often worth more.
+
+### Can a window be framed with foil?
+
+Yes, and a foil border around an opening is a strong detail. Keep the foil clear of the folds.
+
+### What keeps a gift window looking premium?
+
+A clean cut and a flat film. A wrinkled or slightly misaligned window undoes an otherwise expensive looking box.
+
+### Does a window box still need tissue?
+
+It does, arranged so the product shows through the opening. Tissue bunched against the film looks untidy.
+
+### Can a gift window box be shipped directly?
+
+Inside an outer, yes. The film scratches easily in a parcel network, which shows immediately on a gift.

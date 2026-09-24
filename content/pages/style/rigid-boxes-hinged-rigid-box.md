@@ -106,3 +106,23 @@ Usually, since it needs no magnet hardware or pockets. The exact difference depe
 ### Can the whole lid be foil stamped?
 
 Yes. Since there is no magnet to avoid, the full lid face is available for foil, embossing or a mix of both.
+
+### Does a hinged lid need a closure?
+
+Not for presentation, though a ribbon or a catch helps if the box travels. The hinge itself holds nothing closed.
+
+### Can the hinge be reinforced?
+
+Yes, with a cloth or a stronger wrap along the spine. That is where wear concentrates on this style.
+
+### What keeps a hinged lid from splaying open?
+
+The wrap tension at the hinge. A lid that springs open usually means the hinge wrap was cut too short.
+
+### Does a hinged box suit a heavy product?
+
+Less well than a lift off lid. Weight pulls on the hinge every time the box is lifted by the lid.
+
+### Can a hinged box be shipped assembled?
+
+Yes, and it usually is. It does not fold flat, so it takes shelf space from the day it arrives.

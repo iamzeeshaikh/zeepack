@@ -104,3 +104,23 @@ A well-matched fit holds up over normal use. Very frequent opening over a long p
 ### What is the smallest run available for a drawer box?
 
 Low minimum quantities apply, though drawer construction favors runs large enough to justify the two-piece tooling. The exact figure is confirmed with your quote.
+
+### Does a drawer suit a wax melt product?
+
+It does for a gift or a premium line. The slow reveal suits a product bought as a treat rather than a refill.
+
+### Can a drawer tray hold loose melts?
+
+With a divided tray, yes. Loose cubes in an open drawer shift every time it is opened and shed against each other.
+
+### What keeps a drawer sliding smoothly?
+
+A controlled clearance and a lined interior. Friction on bare board wears a visible track within a few dozen openings.
+
+### How does a deep tray get lifted out easily?
+
+For a deep tray, yes. A ribbon pull is the usual answer, since a cut finger hole weakens the face.
+
+### Can a drawer box be printed on the tray?
+
+It can, though the tray is hidden when closed. Most brands print the sleeve and keep the tray plain.

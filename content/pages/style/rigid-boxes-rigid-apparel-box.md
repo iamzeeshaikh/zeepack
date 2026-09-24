@@ -110,3 +110,23 @@ A lighter fabric can telegraph a fold line through thin board on close inspectio
 ### Is there a minimum order for an apparel box?
 
 Low minimum quantities are available. The exact number depends on lid width and finishing, and it is confirmed with your quote.
+
+### Does a wide lid need a center support?
+
+On larger sizes, yes. A long unsupported span bows, which shows immediately on a flat lid.
+
+### Can tissue be included inside the box?
+
+Yes, and it usually should be. Tissue keeps fabric off a printed base and stops any dye transferring.
+
+### What keeps a garment from creasing in the box?
+
+Sizing the box to the folded garment. A box that forces an extra fold puts a crease exactly where it will be seen.
+
+### Should a garment box travel inside a plain carton?
+
+Yes. A wrapped box sent bare arrives scuffed, and apparel boxes have large flat faces that show every mark.
+
+### Can one box hold a folded and a rolled item?
+
+With a divider, yes. Rolled items shift against folded ones, and a wall between them keeps both in shape.

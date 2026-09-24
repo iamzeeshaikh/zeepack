@@ -111,3 +111,23 @@ Yes. A single accent color and a clean rule line between sections usually keep a
 ### What is the smallest run for this style?
 
 Low minimums are available for organic soap boxes. The exact number depends on size and board, and is confirmed in your quote.
+
+### Does a certification mark need a clear zone?
+
+Most schemes specify one, along with a minimum size. Place it first and build the rest of the panel around it.
+
+### Can a long ingredient list run onto two panels?
+
+It can, though a single continuous block reads better. Splitting a list across a fold makes it harder to follow.
+
+### What board keeps small ingredient text legible?
+
+A smooth uncoated or lightly coated stock. Heavily textured boards break up fine strokes at the sizes these lists use.
+
+### Does a plain box undersell an organic bar?
+
+Not if the execution is precise. Restraint reads as confidence here, while a busy box reads as compensating.
+
+### Can the certifier be named on a label instead?
+
+Many schemes allow it, which suits a brand running one carton across certified and standard lines. Check the rules first.

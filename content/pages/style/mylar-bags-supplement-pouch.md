@@ -113,3 +113,23 @@ Most brands add the lot number and expiration date at filling, with a coder on t
 ### What is the minimum order for supplement pouches?
 
 Low minimum order quantities are available. The exact figure depends on size, film and finish, confirmed once we review your quote request.
+
+### Does a powder need more headspace than capsules?
+
+It does, since powder settles and needs clean film above it for the seal. Capsules sit more predictably in the pack.
+
+### Can a facts panel wrap onto the gusset?
+
+It should not. Gusset panels distort as the bag opens, which makes a required panel hard to read.
+
+### What keeps a supplement pouch airtight?
+
+The seal rather than the film. A sound seal on a modest barrier outperforms a heavy film sealed badly.
+
+### Does a lot code need a clear area?
+
+It does. Leave an unprinted strip so a stamp or inkjet code prints legibly, since ink over a printed panel smears.
+
+### Can a pouch carry a scoop inside?
+
+Yes, sitting in the headspace. A scoop buried at fill level looks missing and generates avoidable complaints.

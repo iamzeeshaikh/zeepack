@@ -107,3 +107,23 @@ Small and medium hoops can share one outer size with different inserts. Very lar
 ### Does an earring box work for a single ear cuff?
 
 Yes. A cuff or climber sits in a shaped cavity or a slit pad. Say whether you sell singles or pairs, since the insert layout changes.
+
+### Does a stud need a backing card?
+
+It does. Without one the pair separates in transit and the backs work loose, which is the most common complaint.
+
+### Can a box hold a drop earring flat?
+
+Only if it is deep enough for the drop to lie without bending. Forcing a long drop flat puts a kink in the wire.
+
+### What lining stops a post scratching a finish?
+
+A soft flocked pad. Posts are sharp and mark a paper lining, which then shows through on a pale interior.
+
+### Does a hoop need a channel rather than a slit?
+
+For a large hoop, yes. A slit holds the post but lets the hoop swing, which marks the lining and the piece.
+
+### Can one box fit studs and drops?
+
+With a deeper build, usually. A box cut for studs will not clear a drop, so most brands size to the taller piece.

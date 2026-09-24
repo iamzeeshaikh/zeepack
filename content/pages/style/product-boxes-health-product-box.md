@@ -104,3 +104,19 @@ Handling and transit together typically run 6 to 10 business days after artwork 
 ### Can you print in more than one language on the same panel?
 
 Yes. Each added language competes for the same panel space, though, so the box may need to be slightly larger to stay legible.
+
+### Does a required panel set the box size?
+
+Often it does. The panel has a minimum area, so the carton is drawn to accommodate it before the design begins.
+
+### Can two languages share one panel?
+
+With planning, yes. The longer language is laid out first, since a panel sized for English alone forces the type down.
+
+### What board reads best for small required type?
+
+A smooth coated stock. Textured or recycled boards break up fine strokes, which matters where legibility is regulated.
+
+### Does a health box need a lot code area?
+
+It does, left free of varnish. Coating resists ink and adhesive, so a code applied over it smears or peels.

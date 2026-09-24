@@ -105,3 +105,23 @@ A cavity cut too tight can crack a bomb's edge during assembly, since bath bombs
 ### Is a shipping mailer needed on top of this box?
 
 For direct-to-consumer shipping, an outer mailer is a good idea. The bath bomb box itself is built for retail presentation and short-distance handling.
+
+### Does a bomb need a wrapper inside the box?
+
+It helps considerably. The wrapper catches shed material and keeps humidity from starting the reaction at the surface.
+
+### Can a box hold two bombs safely?
+
+With a divider, yes. Bombs chip where they touch, and a chipped edge is the most common complaint in this category.
+
+### What keeps a sphere from rolling?
+
+A cradle or a cut recess. A plain box lets a sphere travel, and momentum is what causes the damage.
+
+### Is showing the surface worth cutting an opening?
+
+It sells the color and the surface, which are the appeal. Keep the film clear of the fold so it does not wrinkle.
+
+### Can one box fit bombs of different sizes?
+
+Only within a close range. A smaller bomb in a larger recess rolls, which defeats the point of the cradle.

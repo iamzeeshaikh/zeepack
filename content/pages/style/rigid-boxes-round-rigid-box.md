@@ -106,3 +106,23 @@ A cut window is possible on some lid styles. Mention it early, since it changes 
 ### How many round rigid boxes can I order at once?
 
 Low minimum quantities are available for this style. The number depends on diameter and finish, confirmed with your quote.
+
+### Does a round box need a separate base disc?
+
+It does. The wall is a wound strip, so the base is a cut disc joined to it rather than folded from the same piece.
+
+### Can a round box be made oval?
+
+Yes, with a shaped mandrel. It costs more to tool than a circle but uses the same construction method.
+
+### What determines the wall thickness?
+
+The height and the load. A tall round box needs a heavier wall, since there are no corners to carry the stacking force.
+
+### Does a round lid need a rim?
+
+A telescoping rim holds far better than a flat cap. Without one the lid lifts as soon as the box is moved.
+
+### Can a round box hold a square product?
+
+It can, with a shaped insert filling the corners. That wastes some space, so it suits presentation rather than efficiency.

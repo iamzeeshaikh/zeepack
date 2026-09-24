@@ -107,3 +107,23 @@ Kraft generally sits at a similar entry cost to SBS at the $5.00 start. Final pr
 ### What is the smallest kraft print run available?
 
 Low minimum quantities apply here, which suits a small-batch or seasonal scent test. The exact number is confirmed once your size and color count are set.
+
+### Does kraft suit a wax melt range?
+
+It does for natural and botanical scents. Bright fruity ranges often fight the brown and print on a white panel instead.
+
+### Can kraft carry a scent name in foil?
+
+Yes, and foil on kraft is a strong pairing. A small foil name carries further than a large printed block.
+
+### What keeps a kraft melt box from absorbing fragrance?
+
+A sealed clamshell or wrapper inside. Board takes on scent readily and will carry it to whatever is stored nearby.
+
+### Does kraft show wax residue?
+
+Less visibly than white board, though residue still marks it. A wrapper around the melts prevents it entirely.
+
+### Can one kraft carton serve a whole scent line?
+
+Yes, with the scent on an applied label. That avoids a print run for every fragrance in the range.

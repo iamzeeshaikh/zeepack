@@ -110,3 +110,23 @@ A cut window is possible on some lid designs. Mention it early, since it changes
 ### Can I order just a few watch boxes for a small collection?
 
 Low minimum quantities are available for this style. The number depends on pillow complexity and finishing, confirmed once you request a quote.
+
+### Does the pillow firmness matter more than the size?
+
+Both matter, but firmness decides whether the watch holds its position. A soft pillow lets a heavy case sink and lean.
+
+### Can a lid carry a window without weakening it?
+
+On a rigid lid, yes, since the board around the cut is thick. Keep the opening clear of the edges.
+
+### What keeps a strap from creasing?
+
+A pillow sized to the wrist circumference. A pillow too small leaves the strap bent at a sharp angle for months.
+
+### Does a watch box need a document compartment?
+
+It helps, since warranty papers travel with the watch. A shallow recess under the pillow keeps them flat.
+
+### Can a watch box hold the original links?
+
+With a small covered compartment, yes. Links in a paper pouch within it avoids scratching the case.

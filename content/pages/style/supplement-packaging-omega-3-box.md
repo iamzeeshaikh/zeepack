@@ -99,3 +99,23 @@ Low minimum order quantities are available for this style. The exact number depe
 ### How fast can an omega-3 packaging order ship?
 
 Orders placed before 2:00 PM Central Time begin processing that day. Handling and transit together usually run 6 to 10 business days, with free shipping across the USA.
+
+### Does a carton contain fish oil odor?
+
+Partly. The sealed bottle does the real work, and the carton adds a second layer plus protection from light.
+
+### Can an omega carton be printed inside?
+
+Yes, though it rarely earns its cost here. These cartons are opened once and discarded rather than kept.
+
+### What keeps a glass bottle safe in a plain carton?
+
+A close fit. Glass breaks when it gains momentum, so a snug carton often replaces an insert entirely.
+
+### Does an omega carton need a storage line?
+
+It helps, since heat and light both shorten the product's life. Put it on a face visible before opening.
+
+### Can one carton serve two bottle counts?
+
+Only where the heights match. A smaller bottle in a larger carton rattles and reads as short measure.

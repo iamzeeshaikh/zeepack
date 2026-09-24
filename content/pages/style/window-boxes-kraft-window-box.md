@@ -113,3 +113,23 @@ Yes. Gold and copper foil in particular read warm and rich against kraft's natur
 ### Do kraft window boxes have a different minimum order?
 
 No. The minimum order quantity is the same as other window box materials. It depends on size and finishing, confirmed with your quote.
+
+### Does a window contrast well with kraft?
+
+Very well. The brown frame makes the product the brightest element, which is why the pairing is so common.
+
+### Can film be applied to an uncoated kraft panel?
+
+Yes, and the adhesive grips an uncoated surface well. Leave the glue area free of any varnish.
+
+### What window size suits a kraft box?
+
+A modest one. Too large an opening leaves a thin brown frame, which loses the material character the stock provides.
+
+### Does a kraft window box recycle easily?
+
+The film has to be removed first. Where the product allows it, an open cut with no film keeps the pack single material.
+
+### Can a kraft window box carry a printed frame?
+
+Yes, and a single dark ink around the opening defines it cleanly without competing with the product inside.

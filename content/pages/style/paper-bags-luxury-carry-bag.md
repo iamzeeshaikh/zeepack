@@ -102,3 +102,23 @@ Board weight is matched to the product during the quote process, since a bottle 
 ### Can I mix a rope handle with a ribbon accent?
 
 Yes. A ribbon detail alongside a rope handle is a common way to add color without changing the bag's structure.
+
+### Does a heavier board change the handle choice?
+
+It does. A stiff board needs a handle anchored through a grommet or a reinforced patch rather than glued to the paper alone.
+
+### Can a luxury bag be stored flat?
+
+Yes, and it should be, with the base insert kept separate. Storing them formed crushes the corners over time.
+
+### What finish holds up to repeated use?
+
+A matte laminate. These bags are reused, so the surface has to survive handling rather than a single trip home.
+
+### Does a ribbon handle carry as much as rope?
+
+Less. Ribbon is chosen for appearance rather than strength, so it suits lighter contents or a shorter carry.
+
+### Can a luxury bag be ordered in a small run?
+
+Yes, at a higher unit price. Materials and finishes are identical; only the setup spreads across fewer bags.

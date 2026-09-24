@@ -106,3 +106,23 @@ Yes. A smartwatch usually needs a wider channel for its band, but the same raise
 ### Can I order a small batch of cushion inserts?
 
 Yes. Low minimums are available for a first order. The number depends on the cushion shape and is confirmed once we see your watch.
+
+### Does a cushion need to be removable?
+
+Most buyers prefer it, since the cushion is used for sizing and storage. A glued cushion also makes the box harder to reuse.
+
+### Can a cushion be firm rather than soft?
+
+Yes, and a firmer fill holds a heavy watch better. Soft cushions let a heavy case sink and the strap loses its shape.
+
+### What covering suits a leather strap?
+
+A smooth unbroken fabric. Textured coverings can print their weave into soft leather over months in a display case.
+
+### Does a cushion need clearance under the lid?
+
+It does. A cushion sitting too high presses the crystal against the lining every time the box closes.
+
+### Can one cushion serve a strap and a bracelet?
+
+Usually, if the circumference is close. A metal bracelet is less forgiving, so very different sizes need separate cushions.

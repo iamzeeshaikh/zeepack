@@ -113,3 +113,19 @@ Sometimes. If the structure and dieline have not changed at all, last year's art
 ### How small can a seasonal print run be?
 
 Low minimum order quantities are available for this style. The exact number depends on size and finishing, confirmed in your quote.
+
+### Does a sleeve cost less than a printed box?
+
+Considerably, since it is a small printed part on a plain shell. That is why it suits a short seasonal window.
+
+### Can a seasonal design be dated?
+
+It should not be. An undated design carries into the following year, while a dated one becomes waste in January.
+
+### What quantity suits a limited drop?
+
+Enough for the expected demand rather than an optimistic figure. Seasonal overordering is the most expensive error in this category.
+
+### Does a seasonal run need a new proof?
+
+A new design does. Reprinting an existing seasonal file needs no proof, which makes a repeat year much faster.

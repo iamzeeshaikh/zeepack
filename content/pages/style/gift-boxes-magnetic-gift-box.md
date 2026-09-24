@@ -103,3 +103,23 @@ It suits most gifts one hand can lift. Very heavy items press on the base and st
 ### Can each box carry a different message inside?
 
 A unique message per box is a variable printing job, and not every order suits it. A common alternative is one shared inner lid design plus a personal card in a slot.
+
+### Does a magnetic flap weaken over time?
+
+The magnets do not, but the wrap at the hinge wears. A well built hinge outlasts the rest of the box in normal use.
+
+### Can magnets affect what is inside?
+
+They are small and sealed in the board, though anything magnetically sensitive should be flagged. A ribbon closure is the alternative.
+
+### What lid weight suits a magnetic closure?
+
+One light enough that the magnets hold it without strain. A heavy lid fights the closure and stresses the hinge.
+
+### Does a magnetic box fold flat?
+
+Standard versions arrive assembled. A collapsible magnetic box exists and ships flat, which suits brands with limited storage.
+
+### Can the flap edge be shaped?
+
+Yes, with a die cut. A curved or angled flap changes the opening moment noticeably for a small tooling cost.

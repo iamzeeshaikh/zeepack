@@ -109,3 +109,23 @@ Small swaps within the same size range are usually manageable. A larger item add
 ### Is there a minimum order for a hamper box?
 
 Low minimum quantities are available. The number depends on the layout and finishing, confirmed when you request a quote.
+
+### Does a hamper tray carry the weight or the box?
+
+The tray should. A shaped tray spreads the load into the walls, while a plain base takes the whole weight at one point.
+
+### Can a hamper be presented with a clear wrap?
+
+Yes, and many are. The tray holds the arrangement while the wrap shows the contents, which is most of what sells a hamper.
+
+### What stops items settling during delivery?
+
+A tray sized so nothing has room to move. Settling is what turns a styled arrangement into a heap by the time it arrives.
+
+### Does a hamper need a false base?
+
+It often helps. Raising the contents brings them into view and uses less filling than a deep box would.
+
+### Will the box still be useful once it is emptied?
+
+Many are, which is why the interior finish matters. A clean lining and a working lid keep it in use.

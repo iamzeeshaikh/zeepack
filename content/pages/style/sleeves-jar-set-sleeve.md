@@ -100,3 +100,15 @@ Yes. The sleeve is not glued to the jars themselves, so it slides off cleanly if
 ### Does a three-jar set cost noticeably more than a two-jar sleeve?
 
 It usually costs somewhat more, since the sleeve is wider and uses more material. The jump is smaller than adding a whole extra unit of packaging.
+
+### Does a set sleeve hold jars together in transit?
+
+Only lightly. It keeps them aligned for presentation, but a shipping carton still does the protecting.
+
+### Can a sleeve wrap jars of two heights?
+
+It can, sized to the shorter one. A sleeve sized to the taller jar sits loose around the shorter and looks untidy.
+
+### What keeps a sleeve square around round jars?
+
+A creased sleeve rather than a rolled one. Scored folds hold the corners where a plain band would round off.

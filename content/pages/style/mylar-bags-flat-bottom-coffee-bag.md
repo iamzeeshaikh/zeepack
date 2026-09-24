@@ -104,3 +104,23 @@ It requires a slightly different fill process than a gusseted pouch, mainly arou
 ### What is the lowest quantity for a coffee bag run?
 
 Low minimums are available. Valve type, base style and print coverage can all affect the minimum needed to keep setup cost reasonable.
+
+### Does a flat bottom hold more than a gusset pouch?
+
+At the same face size, yes. The square base adds volume and lets the bag stand fully loaded without slumping.
+
+### Can the side panels carry brewing detail?
+
+Yes, and they suit it well. That leaves the front clear for the brand and the origin, which is what sells on a shelf.
+
+### What keeps the base square when filled?
+
+Creases set during forming plus a fill that reaches the shoulders. A half filled bag of this type loses its shape.
+
+### Does the valve position matter visually?
+
+It does. A valve on the front panel is visible, which some brands treat as a feature and others hide on a side.
+
+### Can a flat bottom bag be resealed?
+
+With a zipper or a tin tie, yes. Without one the bag has to be folded and clipped, which suits a short use period.

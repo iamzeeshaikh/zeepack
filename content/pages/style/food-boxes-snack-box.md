@@ -123,3 +123,7 @@ Sizing to the filled bars rather than the flat ones. Flow wrapped bars gain thic
 ### Does a snack carton need a coated inner?
 
 Only where the product touches board directly. Most bars carry their own wrapper, so the carton needs no food contact layer.
+
+### Can a gym shelf carton stand without support?
+
+A narrow carton needs a tray or a deeper footprint. Tall thin cartons topple once the stock around them has been picked over.

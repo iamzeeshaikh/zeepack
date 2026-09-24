@@ -112,3 +112,23 @@ Matte finish generally keeps fine text most legible, since gloss can catch glare
 ### Is there a minimum quantity for a first run?
 
 Low minimums are available for product labels. The number depends on size and finish, and it is confirmed with your quote request.
+
+### Does a small label need a smaller type size?
+
+It needs better typesetting rather than smaller type. Required text has minimum sizes, so the layout has to give way instead.
+
+### Can a label wrap onto two panels?
+
+On a flat pack, yes. On a bottle the label is one piece, so overflow goes to a back label or a folded leaflet label.
+
+### What finish suits dense ingredient text?
+
+A matte face. Gloss throws light back and makes small type harder to read, particularly under store lighting.
+
+### Does a label need a quiet zone around a barcode?
+
+It does, and it is the most common scanning failure. Crowding the code with artwork causes rejects at a till.
+
+### Can a folded leaflet label hold extra text?
+
+Yes, and it is the standard answer for a small pack with a long list. It opens out and reseals against the container.

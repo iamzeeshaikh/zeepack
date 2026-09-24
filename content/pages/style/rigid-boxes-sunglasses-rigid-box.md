@@ -110,3 +110,23 @@ No. A pouch protects against scuffs but not against impact. Most brands use both
 ### What is the minimum order for this style?
 
 Low minimum quantities are available. The exact number depends on insert complexity and finishing, confirmed with your quote.
+
+### Does the cradle hold the frame or the lens?
+
+The frame front and the bridge. Any pressure on the lens is what causes marks, so the cradle bears elsewhere.
+
+### Can a box hold folded and unfolded frames?
+
+It is sized for folded. Frames stored open take far more room, and no retail box is built for that.
+
+### What lining suits a coated lens?
+
+A smooth microfiber or a soft flocking. Textured linings can hold grit, which is what scratches an anti reflective coating.
+
+### Does a hinged lid suit sunglasses?
+
+It presents well and stays attached, which suits a box the customer keeps. A lift off lid costs less and stacks better.
+
+### Can the box carry a cleaning cloth?
+
+Yes, in a pocket under the cradle. A cloth lying on the lenses can trap grit against the coating.

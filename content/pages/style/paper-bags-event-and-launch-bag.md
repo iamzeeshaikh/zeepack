@@ -104,3 +104,23 @@ A one or two color logo print on kraft stock, with a flat glued handle, keeps th
 ### Can I split an order between two bag styles for one event?
 
 Yes. Many events use a simpler bag for general attendees and a heavier one for a smaller VIP or press group.
+
+### Does an event bag need a strong base?
+
+It does, since contents are usually mixed and unpredictable. A base insert costs little and prevents most failures.
+
+### Can bags be delivered flat to a venue?
+
+Yes, and they should be. Flat bags take a fraction of the space, which matters when venue storage is limited.
+
+### What suits a bag handed out at a door?
+
+Something light with a comfortable handle. Attendees carry it all day, so weight matters more than presentation.
+
+### Does an event bag need a date printed?
+
+It should avoid one. A dated bag is waste after the event, while an undated one carries into the next.
+
+### Can two bag styles share one print run?
+
+They can share a setup where the artwork matches, though each style needs its own tooling.

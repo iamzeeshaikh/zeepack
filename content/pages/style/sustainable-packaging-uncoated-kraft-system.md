@@ -109,3 +109,23 @@ Not structurally. Strength depends on caliper and construction, not the coating.
 ### What is the lowest order size for this system?
 
 Low minimums are available on both the carton and the case. The exact numbers depend on size and finishing, confirmed separately as part of your quote.
+
+### Does an uncoated system work across formats?
+
+It does, and that is the point of running it as a system. One stock across boxes, sleeves and inserts reads as deliberate.
+
+### Can uncoated kraft take a barcode reliably?
+
+It needs a white printed panel behind the code. Scanners read contrast, and a dark code on brown fails often at a till.
+
+### What keeps an uncoated pack from looking cheap?
+
+Precision. Clean scoring, tight fit and one well placed mark are what separate a deliberate bare pack from an unfinished one.
+
+### Does uncoated stock mark in transit?
+
+More than a laminated one, though brown disguises much of it. An outer carton protects it where appearance matters most.
+
+### Can one stock serve every product in a range?
+
+Usually, with different dielines. Sharing the stock is what makes the range read as a system rather than separate packs.

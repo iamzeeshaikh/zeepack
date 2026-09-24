@@ -102,3 +102,23 @@ A stop edge built into the sleeve or the tray itself. Without one, a firm pull c
 ### Is a drawer box harder to ship than a lid-and-base box?
 
 It travels a little more carefully, since the sliding parts can shift under rough handling. An outer mailer with a snug fit and some tissue padding keeps the drawer from working loose in transit.
+
+### Does a drawer box need a stop?
+
+It does, or the tray comes fully out and the piece falls. A small tab keeps the drawer captive in its sleeve.
+
+### Can a drawer be opened from either end?
+
+Usually only one, since the stop sits at one side. A double open drawer needs a different build and offers little benefit.
+
+### Which interior surface wears best over many openings?
+
+A smooth lined interior. Friction wears an uncoated surface within a few dozen openings, which shows as a dull track.
+
+### Does a drawer box suit a heavy piece?
+
+Up to a point. A heavy tray drags, which wears the sleeve and makes opening feel rough rather than smooth.
+
+### Can the sleeve carry the whole design?
+
+Yes, and most do. The drawer is hidden when closed, so print budget goes to the sleeve rather than the tray.

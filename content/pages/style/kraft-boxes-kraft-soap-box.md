@@ -104,3 +104,23 @@ That depends on the recipe and storage conditions, which are outside what packag
 ### What is the smallest run for a new scent?
 
 Low minimums are available for this style. The exact number depends on size and cutout complexity, and is confirmed in your quote.
+
+### Does a cutout help a cured bar?
+
+It lets the scent reach the customer, which sells a handmade bar. It also lets the bar dry further, so the cure has to be complete first.
+
+### Can a soap box hold two bars?
+
+With a divider, yes. Bars pressed together sweat at the contact face and the surfaces mark each other.
+
+### What keeps essential oils off the board?
+
+A wrap around the bar. Oils migrate into kraft and leave a shadow, which shows clearly on an uncoated brown surface.
+
+### Does a soap box need a coated inner?
+
+For a fully cured bar, no. A wrapper around the soap is simpler and keeps the box in a single material.
+
+### Can one box fit hand cut bars?
+
+Size it to the largest bar from a normal batch. Hand cutting varies by millimeters, and a box cut to the average will not close.

@@ -101,3 +101,19 @@ Yes. Low minimums are available for this style, and the exact number is confirme
 ### Can artwork be updated after a proof has already been approved?
 
 A small change is usually possible before the run starts. Once printing begins, further changes wait for the next campaign's order.
+
+### Does a sleeve need to cover the whole box?
+
+Not at all. A partial band shows the box at both ends, which many brands use to add a second color cheaply.
+
+### Can a sleeve carry required text alone?
+
+Where it sells as one unit, often yes. Keep the box beneath plain so the sleeve carries all the identity.
+
+### What keeps a sleeve from sliding off?
+
+A close fit with a little friction. Too loose and it slips; too tight and it scuffs the box going on.
+
+### Does a sleeve change how the box stacks?
+
+Slightly, since it adds thickness on two faces. On a tight shelf plan that difference is worth checking.

@@ -114,3 +114,23 @@ Yes. A common approach uses recycled-content board outside and a printed white-l
 ### Is this box accepted in curbside recycling?
 
 Most curbside programs accept flattened paperboard and corrugated. Remove any insert first, and check your local program's specific rules.
+
+### Does recycled board print differently?
+
+It shifts colors warmer and softens fine detail. Judge a printed sample rather than a screen proof before approving.
+
+### Can a recycled mailer take a heavy product?
+
+Yes, with the grade chosen against the weight. Recycled liners carry slightly less stacking load, so the board steps up.
+
+### What is the single biggest material saving?
+
+Cutting the box to the product. Right sizing removes board, fill and dimensional weight together, which no material swap matches.
+
+### Does the box need a plastic free insert?
+
+A folded board insert keeps the pack in one stream. Foam works well but asks the customer to separate materials.
+
+### Can the inside be printed without adding a coating?
+
+Yes. Ink alone does not change how the board is handled at a mill, while a laminate does.

@@ -109,3 +109,23 @@ It works at scale, but the spine adds cost per piece compared to a simple hinge.
 ### What if my kit includes a USB drive or media card?
 
 Tell us at the quote stage. A precise slot can be cut into the insert so the item sits securely without extra padding.
+
+### Does a book style box need a magnetic catch?
+
+Not always. A well fitted cover holds closed through friction, though a catch adds certainty for a box that travels.
+
+### Can the cover carry a foil title?
+
+Yes, and it is the natural pairing for this style. Keep the foil clear of the spine, where repeated flexing can crack it.
+
+### What keeps the spine from wearing?
+
+The wrap material choice. The spine flexes on every opening, so a wrap with some give outlasts a brittle coated paper.
+
+### Does the cover need to lie flat when open?
+
+For a kit used at a desk, yes. A cover that springs back closed makes the contents awkward to reach.
+
+### Can a book style box hold a heavy item?
+
+Within reason. Weight pulls on the spine when the box is lifted by the cover, so heavy items need a deeper tray and a stronger hinge.

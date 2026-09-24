@@ -110,3 +110,19 @@ Low minimum order quantities are available for a first cycle. The exact number d
 ### Can the box structure change once the subscription is already running?
 
 It can, though a structural change usually means new tooling and a proofing round. Most programs save that kind of update for a planned relaunch rather than a routine cycle.
+
+### Does a fixed structure limit creativity?
+
+Not really. The interior print and the insert can change every cycle while the shell, the freight and the cost stay predictable.
+
+### Can a program start small and grow?
+
+Yes. Low minimums let a program launch at modest volume, and the unit price falls as the run size rises.
+
+### What keeps a subscription pack cost stable?
+
+One shell reordered from approved files. Resizing the box between cycles loses the volume pricing the model depends on.
+
+### Does a heavier cycle need a different box?
+
+Most programs step the board up for that run rather than resizing. The shell and the print stay identical.

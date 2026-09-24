@@ -119,3 +119,23 @@ Most do. Features like a wider zipper, a heavier barrier film or a clear window 
 ### Is a plain stand-up pouch cheaper than a specialty build?
 
 Generally yes, since it skips added features like a zipper track or an odor-barrier film. The exact difference depends on the size and finish you choose.
+
+### Does the gusset depth affect stability?
+
+Directly. A deeper base gives a wider footprint, which is what keeps a filled pouch upright rather than leaning forward.
+
+### Can a stand up pouch be filled by machine?
+
+Yes, and most are. Tell us the filling line type, since machine filled pouches need slightly different tolerances.
+
+### What keeps a pouch standing when nearly empty?
+
+A base sized to the product rather than the maximum fill. An oversized bag slumps as soon as the contents drop.
+
+### Does printing affect how the gusset folds?
+
+Heavy ink across the fold can stiffen it slightly. Keeping critical artwork off the gusset avoids any visible distortion.
+
+### Can a stand up pouch hang as well as stand?
+
+With a reinforced hang hole, yes. Most brands choose one or the other, since a hole in the top seal needs careful placement.

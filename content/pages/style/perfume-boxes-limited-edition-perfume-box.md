@@ -102,3 +102,23 @@ Yes, though that adds tooling cost and time compared to reusing an existing stru
 ### What is the smallest run you can produce?
 
 Low minimum order quantities are available. The exact number depends on the structure and finish chosen for the drop.
+
+### Does a numbered edition need variable printing?
+
+Not usually. A numbered label or a foil plate achieves the same effect without a variable data print run.
+
+### Can a drop reuse a standard bottle?
+
+Yes, and most do. Changing the box and the label is far cheaper than commissioning new glass for a limited run.
+
+### What finish signals a special edition?
+
+A change of material rather than more decoration. A different wrap or a single new finish reads as distinct immediately.
+
+### Does a short run cost more per box?
+
+It does, since setup spreads across fewer pieces. That is normal for a drop and usually priced into the edition.
+
+### Can a drop box be reordered if it sells out?
+
+It can, though that undermines the edition. Most brands set the run size deliberately and let it sell through.

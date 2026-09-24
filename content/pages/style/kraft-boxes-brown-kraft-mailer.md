@@ -111,3 +111,23 @@ Yes. Each size is quoted on its own. Brands with several products often run two 
 ### Can the mailer go in household recycling?
 
 Corrugated board is accepted by many curbside programs. Remove plastic tape and any foam insert first. Local rules vary, so check your area's program.
+
+### Does kraft hide courier scuffs well?
+
+Considerably better than white. Marks that stand out on a bleached surface blend into brown, which is part of why it suits mailers.
+
+### Can a kraft mailer take a printed label?
+
+Yes, and the uncoated surface actually grips adhesive better than a laminated one. Leave that area free of heavy ink.
+
+### What keeps a kraft mailer closed without tape?
+
+A front tuck cut to the right depth. Too shallow and the flap lifts; too deep and forcing it creases the panel.
+
+### Does a kraft mailer need an insert?
+
+For anything that can move, yes. The mailer protects the outside while the insert stops the product reaching the walls.
+
+### Can a kraft mailer be printed in one ink?
+
+Yes, and a single dark ink suits the stock. Pale colors sink into the brown and lose their definition.

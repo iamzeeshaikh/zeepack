@@ -115,3 +115,23 @@ For direct shipping, an outer mailer is still recommended. The rigid box protect
 ### What is the smallest order for a rigid wax melt box?
 
 Low minimum quantities are available, though rigid setup cost favors slightly larger runs. The exact figure is confirmed once your size and finish are set.
+
+### Does a melt product justify a rigid box?
+
+For a gift or a premium line, sometimes. For everyday retail a well finished carton reads the same for much less.
+
+### Can a luxury melt box hold several bars?
+
+With a divided tray, yes. Bars pressed together in a shared space rub and lose their edges.
+
+### What finish suits a premium melt box?
+
+A soft touch laminate with one spot detail. Wax products are handled before purchase, so fingerprint resistance matters.
+
+### Should the melts be held so nothing rattles?
+
+It does if the product would otherwise move. A premium box with a rattling product undoes the impression immediately.
+
+### Can the inner lid carry the scent notes?
+
+Yes, and it is a good use of the panel. The notes are read at opening rather than needed on a shelf.

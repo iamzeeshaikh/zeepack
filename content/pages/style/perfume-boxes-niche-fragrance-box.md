@@ -101,3 +101,19 @@ Yes, if the bottle shape stays consistent. A shared box design with scent-specif
 ### Do you work with hand-blown or artisan glass makers directly?
 
 We work from whatever bottle you send us, whether it comes from a large supplier or an individual glassblower. Send dimensions and photos and we will confirm what the insert needs.
+
+### Does an unusual bottle need a physical sample?
+
+It does. A drawing cannot capture the way an irregular bottle sits, so the cradle is built from a real unit.
+
+### Can an uncoated wrap survive handling?
+
+It marks more than a laminated one, which some brands accept as part of the material. An outer carton protects it in transit.
+
+### What suits a very small production run?
+
+A simple structure with one strong finish. Short runs carry setup on every piece, so complexity costs disproportionately.
+
+### Does a niche box need a barcode?
+
+Only where it sells through retail. Direct sales need none, which frees the panel for the design.

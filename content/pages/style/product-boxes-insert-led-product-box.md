@@ -108,3 +108,23 @@ It depends on the shape, the number of cavities and the foam density. Complexity
 ### What is the lowest quantity for a foam-insert order?
 
 Low minimums are available, though tooling cost is fixed regardless of quantity. A larger first order often makes more sense once tooling is needed.
+
+### Does a foam cavity need draft on the walls?
+
+A slight taper helps the product lift out. A perfectly vertical cavity grips foam against the product and makes removal awkward.
+
+### Can an insert hold a product at an angle?
+
+Yes, and it often presents better. An angled cavity shows the face of the product rather than its top edge.
+
+### What tolerance does a foam cut hold?
+
+Tighter than board, since foam compresses. That is why foam suits fragile items where a precise grip matters.
+
+### Does an insert change how the box recycles?
+
+Foam has to be separated by the customer. A board insert keeps the whole pack in one stream, which many brands prefer.
+
+### Can the insert be swapped for a different product?
+
+Only with a new cut. The shell can stay, so a lineup change usually means a new insert rather than a new box.

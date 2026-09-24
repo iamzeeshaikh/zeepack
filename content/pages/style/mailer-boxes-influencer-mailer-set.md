@@ -116,3 +116,23 @@ Standard processing applies, with handling and transit totaling roughly 6 to 10 
 ### What is the minimum order for a creator send?
 
 Low minimum order quantities are available. The exact number depends on set complexity, confirmed with your quote.
+
+### Does a creator box need a plain outer?
+
+It helps. Couriers scuff every parcel, and a send filmed on arrival shows every mark on an unprotected printed box.
+
+### Can a note be added without printing each box?
+
+Yes, on a card or a sticker. Printing a name into the run would mean a separate setup for every recipient.
+
+### What face should carry the strongest element?
+
+The one seen first when the lid lifts. Boxes are designed flat and then filmed from an angle nobody planned for.
+
+### Does a PR send need a different insert?
+
+Often a simpler one. The contents change per recipient, so a flexible tray beats a cavity cut to one fixed set.
+
+### Can a creator box double as retail packaging?
+
+Rarely. A send is built for one opening on camera, while retail packaging has to survive a shelf and a stockroom.

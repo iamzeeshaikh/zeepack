@@ -109,3 +109,23 @@ Not automatically. Recycled-content board is often close in price to standard bo
 ### Can the whole box, including any window, be paper only?
 
 Yes, if you skip a plastic window. A solid paperboard panel with a printed image is one paper-only alternative to a true window.
+
+### Does removing the window keep the box in one stream?
+
+It does. A cut opening with no film leaves the pack entirely paper, which is the simplest way to avoid asking the customer to separate parts.
+
+### Can a grease resistant coating stay in the paper stream?
+
+An aqueous treatment does. A plastic laminate does not, and many programs reject a laminated food box for that reason.
+
+### What recycled grade suits direct food contact?
+
+Recycled outers are straightforward, but the face touching food usually needs a virgin or specified liner. The two are quoted separately.
+
+### Does a lighter board reduce impact meaningfully?
+
+Only if the box still does its job. A box that fails and gets replaced costs far more than the board it saved.
+
+### Can a box carry a recycling instruction?
+
+Yes, and a short line about what to do with each part is more useful than a symbol on its own.

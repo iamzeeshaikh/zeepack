@@ -109,3 +109,23 @@ Print and finish options are similar across both, so a shelf set can look consis
 ### How small can a first order be?
 
 Low minimums are available, though the minimum can vary by the specific substrate chosen for the run.
+
+### Does this film need different sealing settings?
+
+It does. Tell your packer it is a plant based structure so the machine runs at the right temperature and dwell.
+
+### Can the pouch carry a zipper?
+
+Yes, though the zipper material should match the film's end of life route. Mixing materials undermines the whole point.
+
+### How long will product stay good in this film?
+
+Shorter than a foil laminate gives. Barrier performance is good but not equal, so rotation and date coding matter more.
+
+### Does the film feel different in the hand?
+
+Slightly stiffer and quieter than standard mylar. Most buyers read that as a material difference rather than a fault.
+
+### Can it be printed in full color?
+
+Yes. These films take print well, and a matte finish suits the positioning better than a high gloss laminate.

@@ -105,3 +105,23 @@ It usually weighs close to the same, since the same board and pieces are involve
 ### Should the ring go in the center of the layout?
 
 Not usually. A ring is small next to a necklace, so it tends to get lost at center stage. A raised or offset cavity for the ring keeps it visible against the larger pieces.
+
+### Does a set box need every piece at one level?
+
+Not usually. Stepping the layout gives the set a focal point, while a flat arrangement reads as a stock tray.
+
+### Can a presentation box be restocked with singles?
+
+If the positions take standard pieces, yes, and that lets a retailer rebuild a set rather than ordering a new one.
+
+### Why does spare space read as a missing piece?
+
+Positions cut to each piece with no spare space. Gaps read as missing items even when the count is correct.
+
+### Does a presentation box need a lifting ribbon?
+
+For a deep tray, yes. Without one the customer tips the box to reach the pieces, which is exactly the wrong moment for that.
+
+### Can a set box double as long term storage?
+
+Many are kept for it, which is why the interior matters. A clean lining and a lid that still closes keeps the box in use.

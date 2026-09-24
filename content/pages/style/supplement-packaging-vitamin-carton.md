@@ -95,3 +95,23 @@ Low minimum order quantities are available for this style. The exact number depe
 ### Can the carton ship flat before it is filled?
 
 Yes. Folding cartons ship flat and fold up at the point of filling. That keeps freight cost down for brands filling bottles in-house or through a co-packer.
+
+### Does a carton need to match the bottle exactly?
+
+It needs to clear the closure and hold the body snugly. Measuring to the cap is what most first drawings miss.
+
+### Can a carton be drawn from a bottle drawing?
+
+Provisionally. Final sizing needs a real bottle, since stock containers vary slightly between suppliers.
+
+### What closure suits a daily vitamin carton?
+
+A tuck lock, since the carton is opened repeatedly. A plain straight tuck loosens within a week of daily use.
+
+### Does a carton protect against light?
+
+Completely, which is its main functional benefit. A clear bottle on an open shelf gets no such protection.
+
+### Can a carton be recycled with the bottle?
+
+They separate into different streams, so the customer puts each where it belongs. Keeping the carton uncoated makes that simpler.

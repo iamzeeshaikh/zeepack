@@ -98,3 +98,23 @@ We recommend keeping the cutout a short distance from every edge to preserve the
 ### How small can a first window soap box run be?
 
 Low minimums are available for window soap boxes. The number depends on size and window complexity, and is confirmed in your quote.
+
+### Does an open cut window suit soap?
+
+For a dry cured bar it can work, and it keeps the pack in one material. It also lets fragrance escape faster.
+
+### Can a window show the pattern in a swirled bar?
+
+That is usually the reason to cut one. A photograph cannot convey a marbled surface the way a window does.
+
+### What shape window flatters a rectangular bar?
+
+One smaller than the bar, offset rather than centered. A full view reads as a plain package with a hole in it.
+
+### Does a window weaken a soap carton?
+
+Slightly, since the cut removes rigidity from the face. A heavier caliper compensates on larger boxes.
+
+### Can film be added to a window on kraft?
+
+Yes, tipped in before folding. Leave the glue area free of varnish so the film adheres properly.

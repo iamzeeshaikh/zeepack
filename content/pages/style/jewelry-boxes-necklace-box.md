@@ -118,3 +118,23 @@ Deep enough to clear the thickest point, often the clasp or a pendant, plus the 
 ### Will a heavy pendant pull the chain off the card?
 
 It can if the card is thin. A stiffer card or a small cavity under the pendant keeps it in place. Tell us the pendant weight when you ask for a quote.
+
+### Does a chain need a hook or a slot?
+
+A slot holds the clasp and keeps the chain in a line. Without it the chain gathers at one end and knots.
+
+### Can a long chain be doubled in a short box?
+
+It can, though it looks compressed. Most brands size the box to the chain rather than folding it, since presentation is the point.
+
+### What keeps a pendant from swinging in transit?
+
+A recess for the pendant itself. Holding only the chain lets the pendant move, which marks both the piece and the lining.
+
+### Does a necklace box need a padded base?
+
+It helps. A firm pad keeps the chain lying flat, where a loose lining lets it shift and tangle.
+
+### Can one box hold a necklace and earrings?
+
+With a divided pad, yes. Keeping them in separate areas stops the earrings catching in the chain.

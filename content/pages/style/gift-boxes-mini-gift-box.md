@@ -114,3 +114,23 @@ Foil works well on small logos with clear, solid shapes. Very fine lines and tin
 ### Can I order mini boxes in more than one color?
 
 Yes. Two or three wrap colors in the same size is a common setup. Each color is its own version, so note the quantity of each in your request.
+
+### Does a small box need a stiffer board?
+
+It needs one for feel. A flimsy mini box reads as cheap regardless of what is inside it.
+
+### Can a mini box hold a chain without tangling?
+
+Only with a slotted pad. A chain laid loose in a small box knots by the time it is opened.
+
+### What keeps a small lid from falling off?
+
+A close fit rather than a closure. At this size friction alone holds well, provided the tolerance is controlled.
+
+### Does a mini box suit posting on its own?
+
+Inside a padded outer, yes. A small rigid box sent bare arrives with crushed corners, which is all anyone sees.
+
+### Can a mini box be printed inside?
+
+Yes, and on a box this small the inner lid is a large share of what the recipient sees at opening.

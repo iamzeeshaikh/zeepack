@@ -104,3 +104,23 @@ Yes, with a divider between bars so they do not knock against each other. Share 
 ### Is there a minimum order for a custom snap bar box?
 
 Low minimum quantities are available. The exact number depends on your grid size and finish choices, confirmed once those details are set.
+
+### Does a snap bar need a rigid carton?
+
+It needs a flat one. Snap bars break along their scoring, so a carton that lets the bar flex causes premature breaks.
+
+### Can a snap bar carton be slim?
+
+It should be. The bar is flat, so a shallow carton holds it firmly and stacks efficiently on a shelf.
+
+### What keeps a bar from breaking in transit?
+
+Support across its whole face. A carton sized to the bar prevents the flexing that snaps segments apart.
+
+### Does a snap bar carton need a window?
+
+It helps where the color or the inclusions are the appeal. A cut opening without film works for a wrapped bar.
+
+### Can two bars share one carton?
+
+With a divider, yes. Bars stacked directly on each other rub and the surfaces mark.

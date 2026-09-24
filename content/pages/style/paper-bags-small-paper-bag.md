@@ -106,3 +106,23 @@ Yes. Low minimums are available. The exact number depends on finish and handle c
 ### Can a small bag be printed on the inside too?
 
 Yes. A printed interior works well here, since the small scale means it is seen up close as soon as the bag opens.
+
+### Does a small bag need a gusset?
+
+For anything with depth, yes. A flat small bag holds almost nothing once the item has any thickness.
+
+### Can a small bag carry a rope handle?
+
+It can, though the proportions matter. A heavy rope on a small bag looks oversized and costs more than it adds.
+
+### What print detail reads at this size?
+
+A simple mark rather than fine detail. Small panels flatten intricate artwork, so a bold logo carries further.
+
+### Is a bottom stiffener necessary at this size?
+
+Rarely. The contents are light enough that the base seam holds without extra support.
+
+### Can a small bag be used as a gift bag?
+
+Yes, with tissue and a sticker seal. That combination turns an ordinary small bag into a finished presentation.

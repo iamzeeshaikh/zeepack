@@ -104,3 +104,23 @@ Usually a little more, due to the die-cut window and the film application step. 
 ### Can I add a colored border around the window?
 
 Yes. A printed border or frame around the window is a common way to draw the eye without covering the product itself.
+
+### Does the film sit inside or outside the panel?
+
+Inside, tipped onto the board before the box is folded. That keeps the outer face flush and stops the film catching in handling.
+
+### Can a window sit across two panels?
+
+Not across a fold. A window crossing a crease wrinkles the film and weakens the fold, so each opening stays within one panel.
+
+### What size window shows a product best?
+
+One smaller than the product itself. A partial view reads as a glimpse, which sells better than showing everything at once.
+
+### Does a window box need a heavier board?
+
+On larger sizes, yes. The cut removes rigidity from the panel, and a heavier caliper keeps the face from bowing.
+
+### Can the film be removed for recycling?
+
+It can be torn out by hand, though many people will not. Where the product allows it, leaving the film out entirely is simpler.

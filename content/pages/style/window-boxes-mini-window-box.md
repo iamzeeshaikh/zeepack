@@ -106,3 +106,23 @@ A thin foam or paperboard insert cut to the item's exact shape holds it still wi
 ### Can I order a short run of mini boxes for samples?
 
 Low minimum order quantities are available. The exact number depends on size and finishing, confirmed with your quote.
+
+### Does a small window still read on a shelf?
+
+It does if the product inside is colorful. On a small box the window is a large share of the face.
+
+### Can a mini window box hold its shape?
+
+With a heavier caliper, yes. Removing material from a small panel affects rigidity proportionally more.
+
+### What keeps film flat on a small opening?
+
+A clean cut and a rounded corner. Small square corners are where film lifts most readily.
+
+### Is a backing sheet worth adding behind the cut?
+
+For anything that sheds, yes. On a small window any residue is immediately obvious.
+
+### Can a mini window box be sold in a multipack?
+
+Yes, and they display well in a tray. The windows create a repeating pattern that draws attention at shelf.

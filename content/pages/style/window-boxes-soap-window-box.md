@@ -119,3 +119,23 @@ Bath bombs often carry more added oil, so a tightly sealed film on all sides mat
 ### Can I order a small batch to match one soap run?
 
 Low minimum order quantities are available. The exact number depends on size and finishing, confirmed with your quote.
+
+### Does a window let a soap keep its scent?
+
+It lets fragrance escape faster than a closed box. For a strongly scented bar that can shorten how long it sells well.
+
+### Can a window show a swirled bar properly?
+
+That is usually the reason to cut one. A marbled surface is very hard to convey in a printed photograph.
+
+### What window shape suits a rectangular bar?
+
+One offset and smaller than the bar. A full rectangle over a rectangle reads as a hole rather than a design.
+
+### Does a soap window need film at all?
+
+For a cured bar, an open cut works and keeps the pack single material. Film is used where the bar must stay clean.
+
+### Can a soap window box be reclosed?
+
+With a tuck lock, yes, and buyers keep the box while the bar is in use.

@@ -115,3 +115,23 @@ Not if it is included in the initial quote request. Asking after a proof has alr
 ### Is there a cost difference between ink types?
 
 Any difference is usually small compared with size, quantity and finish. Confirm it directly when you request a quote for your specific print run.
+
+### Does this ink change the printed color?
+
+Slightly on some tones. Colors are matched on the actual stock rather than assumed, so a printed sample is the reference.
+
+### Can it be used with a spot color?
+
+Yes. Spot inks are mixed in this base as readily as in a conventional one, and they hold across runs the same way.
+
+### Does the drying time differ?
+
+It can be marginally longer on uncoated stock. That affects the schedule rather than the result, and it is planned into the run.
+
+### Can this ink carry heavy coverage?
+
+It can, though heavy coverage works against the reason for choosing it. Lighter coverage suits both the ink and the recycling.
+
+### Does it change how the board is recycled?
+
+It makes de-inking a little easier at the mill. The larger factor is still how much coverage the design carries.

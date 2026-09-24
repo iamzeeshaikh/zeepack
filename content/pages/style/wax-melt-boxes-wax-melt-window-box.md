@@ -107,3 +107,23 @@ Film scratches less inside a protective outer case. Direct shipping without an o
 ### What is the smallest order for a windowed box?
 
 Low minimum quantities are available. The window adds one production step, so the exact minimum is confirmed once your size and quantity are set.
+
+### Does a window fade wax color?
+
+Over a long shelf stay it can. A smaller opening keeps most of the visibility with far less exposure.
+
+### Can the window follow the melt shape?
+
+Yes, with a shaped die. A window echoing the product outline reads better than a plain rectangle over it.
+
+### What keeps the film flat over a melt box?
+
+Tipping it in before folding, and keeping the opening clear of the creases. Film across a fold wrinkles.
+
+### Does a window affect how the box stacks?
+
+Slightly, since the cut removes rigidity. On a small melt box the difference rarely matters.
+
+### Can a window box be printed on the back?
+
+Yes, and the back panel is where the scent detail usually sits. The front is given over to the window.

@@ -102,3 +102,23 @@ Not exactly. Gloss tends to look brighter and more saturated, while matte reads 
 ### What is the smallest run for a full-color design?
 
 Low minimums are available. Coverage, finish and number of colors can all affect the minimum needed to keep setup cost reasonable.
+
+### Does a matte finish change how colors read?
+
+It softens them slightly. The same file printed matte and gloss looks like two different intensities, so choose before approving.
+
+### Can print run across the gusset?
+
+It can, though the pattern distorts as the gusset opens. Keeping key artwork on the flat panels avoids that.
+
+### What file format suits a printed bag?
+
+Vector artwork with fonts outlined, plus any photographs at high resolution. Film printing is unforgiving of low resolution images.
+
+### Does a rotogravure run need a larger quantity?
+
+It does, which is why shorter runs use digital printing. The cost per bag falls sharply once the quantity supports plates.
+
+### Can a design be adjusted between runs?
+
+Yes, though a plate change carries a cost. Digital runs allow changes freely, which suits brands still settling a design.

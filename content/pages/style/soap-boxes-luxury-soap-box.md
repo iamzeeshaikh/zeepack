@@ -99,3 +99,18 @@ Low minimums are available for this style. The number depends on size and finish
 
 Rigid tooling takes a little longer to set up than a folding carton, so building in extra time for a first sample is worth planning around. Once approved, reorders move on the standard shipping schedule, since only the first sample round adds extra lead time.
 
+### Does a rigid soap box justify its weight?
+
+For a bar sold as a gift, the weight is part of the message. For everyday retail it adds cost the shopper will not pay for.
+
+### Can a luxury soap box carry a deep deboss?
+
+Very well, and on a plain wrap it is often the whole design. The relief catches light where flat ink shows nothing.
+
+### What lining suits a scented bar?
+
+A plain uncoated liner. A heavily printed interior can transfer odor to a bar over a long shelf stay.
+
+### Should the bar be wrapped inside a rigid box?
+
+It should. Even a cured bar releases a little oil, and a wrapper keeps the lining clean for the life of the box.

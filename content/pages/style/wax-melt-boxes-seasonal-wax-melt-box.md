@@ -109,3 +109,23 @@ The base structure costs the same from $5.00. An added finish, such as foil or s
 ### Can I order a small seasonal test run first?
 
 Yes. Low minimum quantities let you test one seasonal design before committing a full production run to it, which is useful for a brand's first holiday release.
+
+### Does a seasonal melt box need new tooling?
+
+No, provided the shell stays the same. Only the print file changes, which is what makes seasonal ranges affordable.
+
+### Can a band carry the season instead of the box?
+
+Yes, and it is the cheapest route. The shell then runs all year and only a small printed part changes.
+
+### What quantity suits a seasonal melt run?
+
+Enough for the peak weeks. Melts sell hard in a short window, and a reorder arrives after the demand has passed.
+
+### Does a seasonal design date the stock?
+
+Only if it carries a year. Keeping the year off means unsold boxes carry into the following season as ordinary stock.
+
+### Can a seasonal scent share the standard carton?
+
+Yes, with the scent on a label. That keeps one shell working across the permanent and seasonal ranges.

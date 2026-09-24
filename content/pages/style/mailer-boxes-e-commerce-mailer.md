@@ -119,3 +119,23 @@ Low minimum order quantities are available. The exact number depends on size and
 ### How fast can I get a quote back?
 
 Most quote requests get a reply within 24 hours. Sending product size, weight and volume up front speeds it up.
+
+### Does a single product line need more than one size?
+
+Often two, one for a single item and one for a multi item order. A third size rarely pays for itself early on.
+
+### Will trimming an inch move a parcel into a cheaper rate?
+
+Yes, and it is worth doing. Sizing just inside a band lowers the cost on every parcel rather than on one shipment.
+
+### What keeps a mailer closed without tape?
+
+A front tuck cut to the right depth. Too shallow and it lifts; too deep and the customer creases the panel opening it.
+
+### Does interior print slow down fulfillment?
+
+Not at all. The box arrives the same way, and printing inside changes nothing about how quickly it is packed.
+
+### Can a mailer be reused for returns?
+
+With a second adhesive strip, yes. That matters in categories where a share of orders comes back.

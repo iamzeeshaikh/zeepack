@@ -108,3 +108,23 @@ The core structure is the same. Tea blends are often lighter in fill weight and 
 ### How small can a first tea pouch order be?
 
 Low minimum order quantities are available. The exact number depends on size, film and compartment count, confirmed once we review your quote request.
+
+### Does whole leaf need a wider fill opening?
+
+It helps. Large leaf bridges in a narrow opening, which slows filling and produces inconsistent weights.
+
+### Can a tea pouch avoid a foil layer?
+
+There are alternatives, though the barrier is usually weaker. For a fast moving blend that can be acceptable.
+
+### What keeps delicate aroma in the pack?
+
+A sound seal and a zipper with firm engagement. Aroma escapes at a partly closed zipper faster than through the film.
+
+### Does a tea pouch need a bottom gusset?
+
+For shelf display, yes. Tea is light and bulky, so the pouch needs a base wide enough to stay upright.
+
+### Can one pouch hold several sachets loose?
+
+Yes, though foil wrapped sachets are already protected. A naked sachet needs the pouch barrier to do the work.

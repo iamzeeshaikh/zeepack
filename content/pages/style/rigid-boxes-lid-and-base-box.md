@@ -102,3 +102,23 @@ There is no attached hinge to prevent it, so a lost lid is possible with repeat 
 ### Can this style handle heavy glass products?
 
 Yes, often better than a hinged box, since the telescoping wall supports weight along its full height rather than through a single hinge point.
+
+### Does a deeper lid hold more securely?
+
+It does. A telescoping lid covering most of the base stays put, while a shallow lid lifts as the box moves.
+
+### Can the lid be made easier to remove?
+
+Yes, by adjusting the clearance. A lid that binds feels like a fault even in a well made box.
+
+### What stops a lid scuffing the base?
+
+A smooth inner edge and a little clearance. A tight lid dragging over a laminated base marks it within a few openings.
+
+### Does this style suit warehouse stacking?
+
+Well, since the lid and base together form a square block. That is one of its practical advantages over a hinged box.
+
+### Can a lid and base box hold heavy glass?
+
+Yes, with a fitted insert. The base carries the weight independently, which a hinged lid would not.

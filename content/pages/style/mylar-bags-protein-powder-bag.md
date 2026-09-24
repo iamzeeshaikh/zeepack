@@ -111,3 +111,23 @@ Yes. The neck width is set per product. A smaller scoop for a concentrated formu
 ### What is the minimum order for this pouch size?
 
 Low minimum order quantities are available even for large-format pouches. The exact number depends on size and film gauge, confirmed once we review your quote request.
+
+### Does powder settle after filling?
+
+It does, and the pack looks less full on arrival than at the line. Filling by weight rather than volume is what keeps counts right.
+
+### Can a scoop sit at the top of the bag?
+
+Yes, and it should. A scoop buried at fill level looks missing and generates avoidable complaints.
+
+### What keeps a zipper working with fine powder?
+
+A track wide enough to clear residue. Fine powder in a narrow track is what makes a zipper stop closing properly.
+
+### Does a large bag need a gusseted base?
+
+For anything above a small fill, yes. A flat pouch of that weight slumps and is hard to scoop from.
+
+### Can flavors share one film specification?
+
+Yes, and it keeps ordering simple. Only the printed design changes between flavors, not the structure.

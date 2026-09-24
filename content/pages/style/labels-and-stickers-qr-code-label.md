@@ -113,3 +113,23 @@ It can, but a flatter panel scans more reliably than a tightly curved one. Send 
 ### What is the lowest quantity available for a first run?
 
 Low minimums are available for QR code labels. The exact number depends on size and finish, and it is confirmed with your quote.
+
+### Does a code need a minimum printed size?
+
+It does, and it depends on the data it carries. A dense code printed small fails to scan even on a clean surface.
+
+### Can a code be printed over a pattern?
+
+Not reliably. Contrast is what a scanner reads, so a code needs a clear background rather than a decorative one behind it.
+
+### What surface finish scans most reliably?
+
+A matte face. Gloss and laminate both throw back light, which can defeat a scanner at certain angles.
+
+### Does a code work on a dark background?
+
+Only with a light code on dark, and even then some scanners struggle. A dark code on a light patch is the safe build.
+
+### Can one code serve a whole product range?
+
+Yes, if it links to a page that branches. That avoids a separate code and a separate label for every item.

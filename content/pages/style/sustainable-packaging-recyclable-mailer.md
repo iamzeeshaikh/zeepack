@@ -98,3 +98,23 @@ Yes. A printed return panel or a separate return label area can be built into th
 ### Can a shipping label go directly on the printed panel?
 
 Yes. Leave a plain, light-colored area in the design for the label, or ask about a separate label panel. Low minimums are available, confirmed as part of your quote.
+
+### Does a single material pack simplify disposal?
+
+It does. The customer puts the whole box in one bin rather than separating a film window or a foam tray first.
+
+### Can a recyclable mailer carry heavy ink coverage?
+
+It can, though heavy coverage is harder to de-ink at the mill. Lighter coverage with a strong design is the usual compromise.
+
+### What closure keeps the pack single material?
+
+A tuck front or a paper tape. Plastic tape is the most common thing that breaks an otherwise recyclable box.
+
+### When is an inner bag unavoidable?
+
+Only where the contents demand a barrier. Where they do, a separate inner bag keeps the box itself clean and recyclable.
+
+### Can a returns option be built in?
+
+Yes, with a second adhesive strip specified in paper rather than film. That keeps the return path single material too.

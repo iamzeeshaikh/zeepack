@@ -113,3 +113,23 @@ Yes, within reason. A small color or text change between runs is usually simpler
 ### What is the lowest quantity you will print?
 
 Low minimums are available for closure stickers, even for a first test run before a larger order. The number depends on the shape and stock, and it is confirmed with your quote.
+
+### Does a closure sticker need to be removable?
+
+For a box the customer reopens, yes. A permanent adhesive tears the board when the sticker is lifted, which looks careless.
+
+### Can a closure sticker carry a barcode?
+
+It can, though a code on a flap that gets torn is unreliable. Keep the barcode on a flat face and the sticker as a seal.
+
+### What adhesive suits a laminated box?
+
+A stronger grade. Laminate resists adhesive, so a sticker specified for uncoated board will lift at the corners.
+
+### Does sticker shape affect how well it holds?
+
+A round or oval shape holds better than a square one, because corners are where peel begins.
+
+### Can a closure sticker be printed in one color?
+
+Yes, and on a high volume item one ink keeps the unit cost very low while still carrying the brand.

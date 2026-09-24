@@ -105,3 +105,23 @@ Often yes, with a shared structure and different labels or windows per product. 
 ### What is the smallest run for a new product launch?
 
 Low minimums are available, which suits a first small-batch launch. The number depends on the carton size and finishing, and is confirmed in your quote.
+
+### Does a long ingredient list read on kraft?
+
+In a dark ink at a reasonable size, yes. Very small reversed type is where kraft struggles, since the fiber breaks fine strokes.
+
+### Can kraft take a spot color accurately?
+
+It shifts every color warmer, because the ink sits over brown. A spot ink helps consistency but will not match a white board result.
+
+### What keeps oil from marking a kraft carton?
+
+A sealed primary container. The carton is not a barrier, so a leaking pump or a loose cap will stain the board.
+
+### Does a kraft cosmetic box suit a premium line?
+
+With restraint, very well. A single dark ink and a deep emboss reads considered, while heavy print on brown reads cheap.
+
+### Can one kraft carton serve several products?
+
+Where the containers match, yes, with the product name on a label. Different bottle shapes need their own dielines.

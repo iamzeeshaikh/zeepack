@@ -101,3 +101,23 @@ A single-color kraft carton with no laminate is usually the most affordable herb
 ### How fast does a first herbal carton order typically ship?
 
 Orders placed before 2:00 PM Central Time begin processing that day, with handling and transit together usually running 6 to 10 business days.
+
+### Does kraft read as more natural to buyers?
+
+In this category it does. Shoppers associate the unbleached surface with a less processed product, fairly or not.
+
+### Can botanical illustrations print on kraft?
+
+Line work prints well. Photographic detail softens noticeably, so most herbal brands use drawings rather than photographs.
+
+### What keeps required text legible on kraft?
+
+A dark ink at a generous size. Very small reversed type is where kraft struggles most.
+
+### Does an herbal carton need a coated inner?
+
+Only where the contents can leak. For a sealed bottle the plain inner is fine and keeps the pack in one material.
+
+### Can one carton serve a tincture and capsules?
+
+Rarely. A dropper bottle and a capsule bottle differ in height and diameter enough to need separate dielines.

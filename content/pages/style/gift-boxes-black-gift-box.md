@@ -98,3 +98,23 @@ Yes. The liner is a separate paper, so the inside can be white, a brand color or
 ### Can a black box use recycled-content board?
 
 Yes. The chipboard core can be recycled-content board, with the black wrap on top. Ask for it in your quote request.
+
+### Why do black box edges show a pale line?
+
+Because the board underneath is not black. A dyed through board or a wrapped edge removes the line, at a higher cost than printing.
+
+### Does black need a heavier ink coverage?
+
+Printed black needs a rich build rather than a single pass, otherwise it reads gray under store lighting.
+
+### What lining suits a black exterior?
+
+A contrasting liner. A black interior makes the contents hard to see, so most brands use a lighter or colored inner face.
+
+### Can black board be embossed cleanly?
+
+Yes, and a blind emboss on black reads very well. The relief catches light where flat ink would show nothing.
+
+### Does a black box need a protective finish?
+
+It benefits from one. Uncoated black scuffs visibly, and a matte laminate keeps the depth of color while resisting marks.

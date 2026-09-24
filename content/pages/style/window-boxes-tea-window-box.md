@@ -116,3 +116,23 @@ Kraft suits a natural or herbal blend, while white board suits a brighter, more 
 ### What is the smallest run for a tea gift box?
 
 Low minimum order quantities are available. The exact number depends on size and finishing, confirmed with your quote.
+
+### How much does light exposure matter for leaf?
+
+Light dulls leaf color over months, so a smaller window is the safer choice for a product on long display.
+
+### Can a window show sachets rather than loose leaf?
+
+Yes, and sachets photograph well through an opening. Loose leaf settles unevenly and can look less appealing.
+
+### What keeps a tea window clear?
+
+A sealed inner pouch. Loose leaf against film leaves dust on the inside of the window within days.
+
+### Does a tea window box need a liner behind the film?
+
+Where leaf touches it, yes. The liner keeps the window clean and stops the board absorbing aroma.
+
+### Can a window box hold a gift sampler?
+
+Yes, showing one compartment while the rest stay printed. That gives a hint without exposing the whole set to light.

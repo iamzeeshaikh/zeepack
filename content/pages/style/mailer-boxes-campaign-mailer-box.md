@@ -107,3 +107,19 @@ Tell us as soon as it changes. We can discuss timing on the specific order, thou
 ### Can a campaign box use the same insert as a standard mailer?
 
 Yes. Paperboard, corrugated, foam and EVA inserts all work the same way inside a campaign box as they do in any other mailer build.
+
+### Does a campaign box need its own dieline?
+
+Not if it reuses a standard size. Keeping the structure and changing only the print is what makes a campaign affordable.
+
+### Can a campaign box carry two logos?
+
+Yes, with a lockup agreed before artwork starts. Two logos placed independently usually read as an afterthought.
+
+### What happens to unsold campaign stock?
+
+Undated boxes go back into general use. Anything printed with a date or an event name has no life after the campaign.
+
+### Can a campaign run be split across two shipments?
+
+Yes. Tell us the split before packing, since cartons are made up per destination rather than sorted afterwards.

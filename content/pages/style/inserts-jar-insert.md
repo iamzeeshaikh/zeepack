@@ -96,3 +96,23 @@ No. The insert manages fit and impact, not liquid or wax containment. A properly
 ### Is a small test order possible for jar inserts?
 
 Yes. Low minimums are available for a first test run. The exact number depends on the cavity shape and is confirmed with your quote.
+
+### Does a jar insert need a full circle cut?
+
+Not always. Three or four contact points hold a jar as securely as a full circle and use less board.
+
+### Can an insert sit above the box base?
+
+Yes, and a raised insert lifts the jar for presentation. It also puts the load on the insert walls rather than the base.
+
+### What keeps a screw lid from loosening in transit?
+
+A snug cavity that stops the jar rotating. Rotation against a tight insert is what backs a lid off over a long journey.
+
+### Does a wide shallow jar need a different cut?
+
+It does. A wide jar rocks on a broader base, so the cavity grips lower and wider than one cut for a tall narrow jar.
+
+### Can one insert hold a jar and a scoop?
+
+With a small side slot, yes. A scoop loose beside a jar scratches the label and ends up under the product.

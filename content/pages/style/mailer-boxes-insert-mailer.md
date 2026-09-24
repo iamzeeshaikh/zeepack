@@ -123,3 +123,23 @@ It varies by material and complexity. Paperboard adds the least, while a multi-c
 ### What is the minimum order for an insert mailer?
 
 Low minimum order quantities are available. The exact number depends on insert complexity, confirmed with your quote.
+
+### Does the insert set the box size?
+
+It does, which is why it is drawn first. Fixing the shell first forces the insert to compromise and the fit suffers.
+
+### Can an insert be updated without a new shell?
+
+Yes, provided the internal dimensions stay the same. That is the main advantage of treating them as separate parts.
+
+### What insert suits a set that changes often?
+
+A flexible tray with generic positions rather than cut cavities. Cavities tooled to one set need retooling whenever it changes.
+
+### Does an insert always add to the shipping weight?
+
+Very little. Board and foam are both light for their volume, so the effect sits in dimensional weight rather than actual weight.
+
+### Can the insert be printed as part of the design?
+
+Yes, and where the tray is visible at opening it is worth doing. A printed tray reads as design rather than packing material.

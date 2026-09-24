@@ -100,3 +100,23 @@ Yes. Front and back panels are printed and cut together so the pair lines up in 
 ### What is the smallest bottle label order you can run?
 
 Low minimums are available for bottle labels. The number depends on the shape, stock and finish you choose, and it is confirmed with your quote request.
+
+### Does a label need a gap at the seam?
+
+A small overlap rather than a gap. A butt joint shows every misalignment, while a short overlap tolerates normal application variation.
+
+### Can a label sit across a bottle shoulder?
+
+Only with a shaped die. A straight label forced over a shoulder wrinkles, which no adhesive will prevent.
+
+### What finish resists a wet bottle?
+
+A film face with a suitable adhesive. Paper labels absorb condensation, and the edges lift within a few chilled cycles.
+
+### Does label height affect how a bottle reads?
+
+Considerably. A tall label makes a bottle look shorter and heavier, while a narrow band makes it look taller and more premium.
+
+### Can a back label be a different stock?
+
+It can, though matching both is simpler. Most brands use the same face and finish so the two read as one piece.

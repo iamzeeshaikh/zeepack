@@ -116,3 +116,23 @@ Yes. A tray built around fixed cavity sizes can often take a same-size substitut
 ### Is a printed card better than a booklet for instructions?
 
 A single card usually reads better in a gift set. A multi-page booklet takes more space and competes with the products for attention.
+
+### Does a premium set need every item visible?
+
+Not every one. Revealing the hero item and hinting at the rest often reads better than showing the whole contents at once.
+
+### Can a tray be changed between seasons?
+
+Yes, and it is the cheapest way to refresh a set. The shell stays fixed while only the tray and an inner card change.
+
+### What keeps a set from looking sparse?
+
+Wells cut to each item and a tray filling the footprint. Empty space reads as missing contents even when the count is right.
+
+### Does a premium set need a printed booklet?
+
+A card usually works better. Booklets get set aside, while a card in the lid is read at the moment of opening.
+
+### Can a set box be reused by the recipient?
+
+Many are, which is why the interior matters. A clean liner and a lid that still closes keeps the box on a shelf.

@@ -108,3 +108,23 @@ We do not currently offer antistatic-rated foam or inserts. If your product is s
 ### Can I order a small trial batch before committing to a full launch run?
 
 Low minimum quantities are available for this style. The exact number depends on insert complexity and finishing, confirmed with your quote.
+
+### Does a cable need to be coiled before packing?
+
+It does, with a tie or a channel. A loose cable fills the box and marks the finish of whatever it touches.
+
+### Can an insert hold a device at an angle?
+
+Yes, and it often presents better. An angled cavity shows the face rather than the top edge when the lid lifts.
+
+### What keeps a connector from bending?
+
+Relief at the connector position. Bearing on a port bends it, and a bent port is a return rather than a scuff.
+
+### Does a tech box need a plain outer?
+
+For direct shipping, yes. The printed box is part of the product experience, so it should arrive unmarked.
+
+### Can a tech box be reused as storage?
+
+Many are, especially where the tray holds accessories neatly. That keeps the brand visible long after the sale.

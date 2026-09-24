@@ -108,3 +108,23 @@ It usually needs one physical proof before the full run, since a digital mockup 
 ### How many pieces justify a custom die shape?
 
 There is no fixed minimum, but the tooling cost spreads better across a larger run. Share your quantity and we can confirm whether it makes sense.
+
+### Does a complex window shape cost more?
+
+The die does, as a one time charge. Very intricate outlines also make the film harder to apply cleanly.
+
+### Can a window shape echo a logo?
+
+Yes, and it is one of the strongest uses of a custom die. Keep the shape simple enough that the film seats flat.
+
+### What is the practical limit on a cut shape?
+
+Sharp internal corners. They are where the board tears and where film lifts, so radii are added wherever possible.
+
+### Does a shaped window need a different film?
+
+No, the film is the same. What changes is the application, which is slower and more exacting on a complex outline.
+
+### Can a die cut window be repositioned later?
+
+Not without a new die. The cut is tooled, so moving it means starting the tooling again.

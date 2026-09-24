@@ -103,3 +103,19 @@ Low minimum order quantities are available for this style. The exact number depe
 ### Can you help me choose between a ribbon and a magnet if I am not sure?
 
 Yes. Tell us the occasion and how the box will be handed over, and we can suggest a closure that fits the moment and the budget.
+
+### Does a ribbon need a slot in the base?
+
+It does if the ribbon runs underneath. A ribbon laid loose beneath the tray shows as a lump under the product.
+
+### Can a gift ready box arrive pre tied?
+
+It can, though it ships far better flat with the ribbon supplied separately. Tied bows are crushed in transit.
+
+### What makes a box feel gift ready without extra cost?
+
+A printed inner lid. It costs a second pass and lands exactly where attention is at the moment of opening.
+
+### Does a gift ready box need an outer for posting?
+
+Yes. A finished presentation box sent bare arrives scuffed, which removes the point of the finish.

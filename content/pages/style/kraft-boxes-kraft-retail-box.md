@@ -106,3 +106,23 @@ A sturdy tuck-end carton can work for light, padded mailing. For most online ord
 ### What is the minimum order for a retail box run?
 
 Low minimums are available for this style. The exact number depends on size, print coverage and finishing, and is confirmed in your quote.
+
+### Does bare kraft need a coating for shelf life?
+
+A light varnish helps where the pack sits for months. Uncoated kraft picks up dust and handling marks over a long display period.
+
+### Can a kraft retail box carry a hang tab?
+
+Yes, with a reinforced strip behind the slot. A single thickness of kraft tears at the tab within a week of handling.
+
+### What ink gives the strongest shelf presence on kraft?
+
+A single dark ink used boldly. Trying to compete with full color neighbors on brown board usually produces a muddy result.
+
+### Does a kraft box need a white panel for a barcode?
+
+It does for reliable scanning. Scanners read contrast, and a black code directly on brown fails often enough to matter at a till.
+
+### Can the same kraft box work online and in store?
+
+With a sturdier board and an outer mailer for online orders, yes. Asking one pack to do both alone usually compromises the shelf look.

@@ -104,3 +104,15 @@ Yes. A single word, a date or a short line often works better on a narrow sleeve
 ### Should the sleeve match a store's existing gift wrap program?
 
 It can. Sending the color and paper the store already uses for wrapping helps keep the sleeve consistent with the rest of the gifting counter.
+
+### Should the band slide off and leave a clean box?
+
+It usually should be. The recipient often keeps the box, so a sleeve that slides off leaves a clean presentation behind.
+
+### Can a sleeve carry a handwritten style message?
+
+Yes, from scanned lettering. It prints identically every time, which keeps a large order consistent.
+
+### What width suits a sleeve on a shallow box?
+
+Roughly a third of the box face. Much wider and it covers the box entirely, which defeats the layered effect.

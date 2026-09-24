@@ -101,3 +101,23 @@ Only if the new item's size differs a lot from the old one. Small substitutions 
 ### What is the smallest quantity for a cosmetic mailer run?
 
 Low minimum order quantities are available for this style. The number depends on set complexity, confirmed with your quote.
+
+### Does a stepped insert need more board?
+
+Slightly, since each level is a separate cut. The cost difference is small against the damage a flat tray would allow.
+
+### Can a dropper bottle sit beside a tall pump?
+
+With different well depths, yes. Uniform wells leave the shorter bottle loose and the taller one pressing on the lid.
+
+### What keeps bottles from scuffing each other?
+
+A wall between them rather than fill. Labels rub where bottles touch, and packing material does not prevent that.
+
+### Does a set change mean a new box?
+
+Only if the footprint changes. Most set updates need a new insert while the shell and the print stay the same.
+
+### Can this style ship without an outer?
+
+Yes, when the board is rated for it. The insert protects the contents while the corrugated shell takes the handling.

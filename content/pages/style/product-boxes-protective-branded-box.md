@@ -109,3 +109,23 @@ In most cases, yes. Matte resists visible scuffing from sorting equipment notice
 ### What is the smallest order I can start with?
 
 Low minimum order quantities are available for this style. The exact number depends on size and finishing, confirmed in your quote.
+
+### Does a protective box need an insert as well?
+
+For anything fragile, yes. The corrugated shell resists crushing while the insert stops the product reaching the walls.
+
+### Can a printed outer survive a parcel network?
+
+With a matte finish and a sensible design, largely. Heavy solid areas show scuffs most, so lighter coverage helps.
+
+### What flute suits a single item shipment?
+
+A fine flute keeps print quality close to carton board while adding crush resistance. Heavier flutes suit multi item packs.
+
+### Does this style remove the need for a retail box?
+
+For online only sales it usually does. One printed shell then carries the protection, the branding and the shipping surface.
+
+### Will the same box survive a second trip back?
+
+With a second adhesive strip, yes. That matters in categories where a share of orders comes back.

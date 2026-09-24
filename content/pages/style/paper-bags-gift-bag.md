@@ -106,3 +106,23 @@ Yes. Ordering ahead of a peak season gives more choice of stock and a more comfo
 ### Can a gift bag hold more than one item?
 
 Yes, with a wider gusset and tissue to keep items from shifting. Tell us the items and their sizes so the gusset can be sized correctly.
+
+### Should a board be dropped into the bottom?
+
+For anything with weight, yes. It also keeps the bag standing open at the counter, which speeds up packing.
+
+### Can a gift bag be reused by the recipient?
+
+Many are, which is why a laminate and a good handle matter. A bag that survives one trip has no second life.
+
+### What handle suits a gift bag best?
+
+A ribbon or a rope handle. Both read as considered where a die cut handle reads as functional.
+
+### Does a gift bag need tissue to look finished?
+
+It helps enormously. Tissue fills the space and hides the contents, which is most of what makes a bag feel like a gift.
+
+### Can a gift bag hold a bottle safely?
+
+With a base insert and a snug width, yes. A bottle loose in a wide bag tips and strikes the base seam.

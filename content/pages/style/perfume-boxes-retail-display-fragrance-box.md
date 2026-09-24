@@ -103,3 +103,15 @@ A well-specified board weight and a stable base handle normal store handling wel
 ### Can the same box work in both a boutique and a larger store?
 
 Often yes, if the base and facing design work at typical shelf depths for both settings. Send both store types and we will flag any conflict early.
+
+### Does a display box need a flat top?
+
+It helps for stacking in a stockroom. A shaped top looks distinctive but complicates storage for the retailer.
+
+### Can a display carton carry a tester mark?
+
+Yes, and it should be obvious. Testers marked plainly avoid being sold as new, which is a common retail problem.
+
+### What keeps a display carton square on a shelf?
+
+A caliper matched to the height and a tight fit around the bottle. A loose carton bows and looks handled.

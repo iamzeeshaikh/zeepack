@@ -96,3 +96,23 @@ A wider, flatter gusset usually solves this better than a taller, narrower one. 
 ### Is a resealable zipper standard on this size?
 
 Most 1 lb orders include one, since the bag is rarely used up in a single sitting. A plain heat seal is also available for single-use bulk fills.
+
+### Does a pound bag need a wider base?
+
+It does. The weight concentrates at the bottom, so a deeper gusset keeps the bag standing rather than slumping forward.
+
+### Can a pound bag be filled by hand?
+
+Yes, with enough headspace for the seal jaws. Overfilling puts product in the seal, and a contaminated seal fails.
+
+### What film thickness suits a heavier fill?
+
+Enough that the bag holds shape when full. Too thin and the pack bulges; too thick and it will not fold neatly at the seal.
+
+### Does a pound bag need a bottom seal reinforcement?
+
+A wider base seal rather than a separate reinforcement. Splits start at the bottom corners under a concentrated load.
+
+### Can one film run across several bag sizes?
+
+Yes, and it usually should. Sharing a film specification across sizes simplifies ordering and keeps the shelf look consistent.

@@ -114,3 +114,23 @@ Measure to the top of the closure, not the bottle body alone, so the overall car
 ### Do tall cartons need a larger first order?
 
 Low minimum order quantities are available. The exact number depends on size and finishing, confirmed with your quote.
+
+### Does a tall window weaken the panel?
+
+It does more than a short one, since the cut runs along the span that bows. A heavier caliper is usually specified.
+
+### Can a tall window show a whole bottle?
+
+It can, though a full height cut leaves little board. Most designs show the middle and leave the base and shoulder framed.
+
+### What keeps a tall carton standing with a window?
+
+A footprint wide enough for the height. Removing material from the face makes a narrow carton less stable.
+
+### Does a tall window need a wider frame?
+
+It benefits from one. A wider border either side of the cut keeps the panel rigid along its longest dimension.
+
+### How close can artwork run to the cut edge?
+
+Yes, around the opening. Keep the artwork clear of the cut edge so a small registration shift does not show.

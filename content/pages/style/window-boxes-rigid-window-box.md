@@ -109,3 +109,23 @@ Yes. A magnetic lid can close over a visible window panel, though a fully closed
 ### Do rigid window boxes need a larger minimum order?
 
 Low minimum order quantities are available, though the tooling and setup for rigid structures can favor a somewhat larger first run than a folding carton box.
+
+### Does a rigid lid handle a window well?
+
+Better than a folding carton, since the board around the cut is thick. Keep the opening clear of the edges.
+
+### Can a rigid window box hold a heavy product?
+
+Yes. The window affects the lid rather than the base, and the base carries the load independently.
+
+### What film suits a rigid presentation box?
+
+A thicker clear polyester. It resists scratching better than a thin film, which matters on a box handled in a store.
+
+### Does a rigid window need a frame?
+
+A printed or foil frame around the opening finishes it. Without one the cut edge of the wrap can look unresolved.
+
+### Can a rigid window box be reordered identically?
+
+Yes, from the same files, provided the wrap paper is still available. Keep a retained sample as the reference.

@@ -107,3 +107,23 @@ It closes just as easily, since it lifts straight up and sets straight back down
 ### What is the smallest order for this style?
 
 Low minimums are available. The exact number depends on size and finishing, confirmed once we know your specification.
+
+### Does a deeper lid hold better in transit?
+
+It does. A shallow lid lifts as the box moves, while a telescoping lid covering most of the base stays put without any closure.
+
+### Can a lift off lid be made easier to remove?
+
+Yes, by adjusting the clearance. Too tight and it binds, which feels like a fault even though the box is well made.
+
+### What keeps a lid from marking the base?
+
+A smooth inner edge and a little clearance. A tight lid dragging over a laminated base scuffs it within a few openings.
+
+### Does this style need a ribbon to stay shut?
+
+Not for protection, though many brands add one for presentation. The fit itself is what holds the lid in normal handling.
+
+### Can the base be taller than the lid?
+
+Yes, and that is the usual arrangement. A shallow lid on a deep base shows a band of the base, which many designs use deliberately.

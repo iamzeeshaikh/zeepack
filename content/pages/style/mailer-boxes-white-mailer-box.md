@@ -112,3 +112,23 @@ A soft matte lamination generally reduces glare and softens the visibility of mi
 ### What details help price a white mailer accurately?
 
 Share the product size, weight, order quantity and any coating preference. Noting your shipping method also helps assess handling risk.
+
+### Does a white mailer show courier marks?
+
+More than brown or black. A varnish helps considerably, and lighter print coverage reduces how obvious scuffs become.
+
+### Can a white box carry a pale design?
+
+Better than any other stock. White is the only base where pale inks read at their intended value without a printed panel.
+
+### What coating keeps white looking clean?
+
+A matte varnish. It resists marks without the glare of a gloss laminate, which also makes photographs harder to shoot.
+
+### Does white board cost more than kraft?
+
+A bleached liner costs more than an unbleached one, and the difference is larger on smaller quantities.
+
+### Does a colored interior read well against white?
+
+Yes, and the contrast is strong. A colored interior against a white exterior gives a clear moment when the lid lifts.

@@ -102,3 +102,23 @@ Low minimums are available. The right number depends on the box size and finishi
 ### Do you handle recurring quarterly or annual programs?
 
 Send us your previous specification and the new quantity. Reusing an approved dieline and artwork speeds up each repeat order.
+
+### Does a program box need to fold flat?
+
+It helps considerably with storage between rounds. Rigid boxes take real floor space, which matters when a program runs quarterly.
+
+### Can a box be reordered without a new proof?
+
+Yes, where nothing changes. Approved files carry forward, so a repeat round goes straight into the schedule.
+
+### What keeps a program cost stable across rounds?
+
+A fixed shell and insert footprint. Once those are settled, each round is a contents decision rather than a packaging project.
+
+### Does a corporate box need to be rigid?
+
+Not always. A well made folding carton with a good finish reads as considered for a gift that is opened and discarded.
+
+### Can one box serve clients and employees?
+
+Usually, with different inserts. The shell and the print stay common while the contents and an inner card differentiate the two.

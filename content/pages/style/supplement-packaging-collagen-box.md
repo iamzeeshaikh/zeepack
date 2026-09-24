@@ -99,3 +99,23 @@ Yes. Low minimum order quantities are available for this style. The exact number
 ### How long does a first collagen box order take to arrive?
 
 Handling runs 3 to 5 business days and transit another 3 to 5, for a total of 6 to 10 business days from an approved order.
+
+### Does a beauty positioning change the board choice?
+
+It often does. A smooth coated stock with a soft touch finish sits better beside skincare than a plain supplement carton.
+
+### Can a collagen carton carry a scoop note?
+
+Yes, on the back panel near the facts block. Keep it short, since the required panel must stay uncluttered.
+
+### What keeps a tall carton square?
+
+A caliper matched to the height. Tall panels bow under their own span, which shows badly on a beauty shelf.
+
+### Does a powder tub need a carton at all?
+
+Online, rarely. On a beauty shelf the carton gives flat panels and stops the tub label scuffing behind other stock.
+
+### Can one carton serve powder and capsules?
+
+Not usually. A tub and a bottle share no footprint, so most ranges run two dielines with one shared design.

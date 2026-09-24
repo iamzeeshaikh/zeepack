@@ -105,3 +105,23 @@ It works best inside an outer mailer for direct shipping. On its own, the tab cl
 ### Can I start with a very small first run of clamshells?
 
 Yes. Low minimum quantities are available for this style. That suits a brand testing a new scent or bar shape before a larger print run.
+
+### Does a clamshell need a snug carton?
+
+It does. The plastic flexes, so a loose carton lets it shift and the corners catch on the board edges.
+
+### Can the carton show the clamshell through a cut?
+
+Yes, and it works well since the wax color is the appeal. Keep the opening clear of the folds.
+
+### What keeps a clamshell from popping open?
+
+A carton that holds it closed. The carton is doing that job, which is one reason a loose fit causes problems.
+
+### Does a clamshell carton need to be deep?
+
+No, and depth works against it. A shallow carton sized to the clamshell holds it firmly with less board.
+
+### Can one carton fit two clamshell counts?
+
+Only where the footprints match. A six cavity and a nine cavity clamshell differ enough to need separate cartons.

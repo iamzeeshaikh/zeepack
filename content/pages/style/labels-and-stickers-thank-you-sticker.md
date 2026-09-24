@@ -113,3 +113,23 @@ We suggest keeping this sticker free of promotions. A separate insert card is a 
 ### What is the smallest batch you will print?
 
 Low minimums are available for thank you stickers. The exact number depends on shape and finish, and it is confirmed with your quote.
+
+### Does a thank you sticker belong inside or outside?
+
+Inside, in almost every case. On the outside it competes with the shipping label; inside it lands at the moment the box opens.
+
+### Can the sticker double as a seal?
+
+Yes, and many brands use it that way. Sealing the tissue with the thank you message combines two steps into one.
+
+### What tone works better than a generic message?
+
+Something specific to the brand. A line that could appear on any parcel reads as printed courtesy rather than a real note.
+
+### Does a handwritten look print well at small size?
+
+Yes, from a scanned original. Fine hand lettering needs a reasonable size, since very thin strokes break up on an uncoated face.
+
+### Can one sticker cover every order type?
+
+Usually. Where a first order deserves something different, a second sticker design costs little and shares the setup.

@@ -105,3 +105,23 @@ Yes, as long as cavity depth accounts for both product types. Share both item sh
 ### What is the smallest order for a custom gift set box?
 
 Low minimum quantities are available. The exact number depends on scent count, insert type and finish, confirmed once those details are set.
+
+### Does a gift set need melts and a burner?
+
+Not necessarily, though pairing them sells well. A burner needs its own deeper well, since it is heavy and rigid.
+
+### Can a gift box hold several scents?
+
+With a divided tray, yes, and it is the usual format. Each scent needs its own wrapper to stop them merging.
+
+### What keeps a melt gift box looking full?
+
+A tray cut to the items. Melts are small, so gaps in a large tray read as missing contents immediately.
+
+### Where does a written message sit in the set?
+
+For a gift, it helps. A card lying on the melts presses into them and often gets missed at opening.
+
+### Can a gift box be reordered with a new scent mix?
+
+Yes, if the formats match. The tray holds positions rather than scents, so only the labels change.

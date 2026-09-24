@@ -101,3 +101,23 @@ Low minimum order quantities are available for this style. The exact number depe
 ### How fast can a display-ready order ship?
 
 Orders placed before 2:00 PM Central Time begin processing that day. Handling and transit together typically run 6 to 10 business days, with free shipping across the USA.
+
+### Does a display case need a printed base?
+
+It does, since the tray that remains is what shoppers see. The upper section is removed and discarded at shelf.
+
+### Can a case hold bottles upright when opened?
+
+With a divider, yes. Bottles falling over as the case is opened is the most common complaint with this format.
+
+### What count suits a pharmacy shelf?
+
+Roughly a week of sales for that line. A deeper case leaves stock at the back that never rotates forward.
+
+### Does the tear line survive palletizing?
+
+It does if it is placed away from the corners. Corners carry the stack, so a perforation there fails in transit.
+
+### Can the same case suit two retailers?
+
+Only if both accept the footprint. Most chains publish a maximum, and a case over it is refused at the door.

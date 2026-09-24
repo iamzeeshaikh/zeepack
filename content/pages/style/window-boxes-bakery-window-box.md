@@ -108,3 +108,23 @@ Yes. Seasonal cookie boxes are one of the most common uses for this style, and t
 ### Can I order a small trial run of a mixed box?
 
 Low minimum order quantities are available for bakery window boxes. The exact number depends on size and finishing, and it is confirmed with your quote.
+
+### Does a bakery window need venting as well?
+
+For anything warm, yes. Film seals the opening, so a warm product fogs it unless the box is vented or the bake is cooled.
+
+### Can a window sit on the side of a bakery box?
+
+It can, and for a layered product a side view often sells better than looking down on the top.
+
+### What film suits a greasy bakery product?
+
+One resistant to oil migration. A standard film can cloud where butter touches it over a day on a counter.
+
+### Does a window weaken a bakery lid?
+
+It does on a wide lid, which already spans a long distance. A heavier caliper compensates.
+
+### Can a bakery window box be closed twice?
+
+With a tuck lock, yes. Customers reclose these boxes at home, which a glued end would prevent.

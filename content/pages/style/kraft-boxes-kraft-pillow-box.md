@@ -103,3 +103,23 @@ Not on its own. The curved shape and single-layer board offer little crush resis
 ### What is the lowest order quantity for pillow boxes?
 
 Low minimums are available for this style. The exact number depends on size and any ribbon or foil work, and is confirmed in your quote.
+
+### Does a pillow box lie flat before folding?
+
+It ships flat and curves as the ends are tucked. That curve is formed by the board rather than by a separate die, which is why it costs so little.
+
+### Can a pillow box carry a ribbon?
+
+Yes, wrapped around the middle rather than through slots. Cutting slots in a curved panel weakens the part that holds the shape.
+
+### What thickness of product suits this style?
+
+Something slim. A pillow box holds its curve around a thin item, while a bulky product flattens the shape and the ends gape.
+
+### Is a clear panel practical on a curved face?
+
+It can take one, though the curve makes film application harder. Most brands print a small motif instead of cutting an opening.
+
+### Can a pillow box be stacked on a shelf?
+
+Not well, since the curved faces do not sit flat against each other. A counter bowl or a tray is the usual display method.

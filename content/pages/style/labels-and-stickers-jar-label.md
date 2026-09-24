@@ -106,3 +106,23 @@ Yes. Matte, gloss, foil and embossed finishes are shared across our labels and f
 ### What is the smallest jar label order available?
 
 Low minimums are available for jar labels. The exact number depends on the shape, stock and finish you pick, and it is confirmed with your quote request.
+
+### Does a jar label need a shaped die?
+
+For a straight sided jar, no. A tapered or shouldered jar needs a shaped die, or the label wrinkles at the narrower edge.
+
+### Can a lid label sit on a textured surface?
+
+Less reliably. Many lids have a ribbed edge and a flat center, so the label is sized to the flat area only.
+
+### What keeps a label readable through condensation?
+
+A film face with a laminate. Paper goes translucent when wet, which makes ingredient text hard to read on a chilled jar.
+
+### Does a wraparound label leave room for a seam?
+
+It should. A small overlap hides application variation, while a butt joint shows every millimeter of misalignment.
+
+### Can a jar label carry a tamper function?
+
+A label across the lid and body acts as a tamper signal. It has to break when the jar is opened, so the face stock matters.

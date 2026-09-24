@@ -104,3 +104,23 @@ Yes, with the right interior. Tell us what the box will hold so the material and
 ### What happens if our guest count changes after we order?
 
 Order close to your RSVP deadline to avoid this. If the count grows meaningfully after ordering, a follow-up order may be needed.
+
+### Does a favor box need to ship assembled?
+
+Rarely. Flat packing cuts freight considerably, and a simple fold is quick for helpers working the night before.
+
+### Can a bridal box and a favor share a design?
+
+The artwork can carry across. The structures differ, since one is a keepsake and the other is opened once.
+
+### What overage should a guest count allow?
+
+A modest one. Boxes get damaged and numbers move, so ordering exactly to a count usually leaves the day short.
+
+### Should an edible favor sit on a protective sheet?
+
+For anything edible and unwrapped, yes. A small liner keeps the box clean and makes it reusable afterwards.
+
+### Can boxes be ordered in two batches?
+
+Yes, though one run prices better. Where the count is genuinely uncertain, a second batch from approved files runs quickly.

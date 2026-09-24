@@ -101,3 +101,19 @@ Low minimum order quantities are available. The exact number is confirmed once y
 ### Do roll-on boxes need a different board than spray perfume boxes?
 
 Not necessarily. The board choice depends more on the box's overall size and how it ships than on the applicator type alone.
+
+### Does a roll on bottle need a cradle?
+
+A simple collar usually suffices. Roll on bottles are short and stable, so a full cradle is rarely necessary.
+
+### Can a roll on box hang from a peg?
+
+With a reinforced tab, yes. A single thickness at the slot tears once the box is handled a few times.
+
+### What keeps the ball from leaking in transit?
+
+A sound cap rather than the box. The carton holds the bottle upright, which prevents the pressure that causes seepage.
+
+### Does a small carton limit the finish options?
+
+Not really, though proportions matter. A large foil area on a small carton overwhelms it, while a small mark reads well.

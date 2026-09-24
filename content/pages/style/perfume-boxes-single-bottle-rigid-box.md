@@ -106,3 +106,23 @@ It helps but is not required. Clear photos with a ruler in frame, plus the cap h
 ### Is a low minimum order available for this style?
 
 Yes. Low minimum order quantities are available, with the exact number confirmed once your bottle, insert and finish are set.
+
+### Does a rigid box need an outer for mailing?
+
+Yes. A wrapped rigid box sent bare arrives scuffed on every corner, which undoes the presentation entirely.
+
+### Can a rigid box be reordered years later?
+
+Yes, from the same files, provided the wrap paper is still available. Keep a retained sample as a reference.
+
+### What keeps the lid from binding?
+
+A controlled clearance between base and lid. Too tight and it sticks, which feels like a fault even in a well made box.
+
+### Does a rigid box store flat?
+
+A standard rigid box arrives assembled and takes space from day one. A collapsible version exists where storage matters.
+
+### Can the base and lid carry different wraps?
+
+Yes, and a contrasting base is a common detail. It costs a second wrap paper but no extra tooling.

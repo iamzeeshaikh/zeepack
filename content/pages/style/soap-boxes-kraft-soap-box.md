@@ -107,3 +107,23 @@ Not always. Many brands prefer the bare kraft look. A matte lamination is availa
 ### How small can a first kraft order run?
 
 Low minimums are available for this style. The exact number depends on size and finish, and is confirmed in your quote.
+
+### Does kraft suit a strongly scented bar?
+
+It does, provided the box is closed. Kraft absorbs fragrance, so a cutout lets the scent escape faster than a solid box.
+
+### Can a kraft box show oil marks?
+
+Less visibly than white, though the oil still travels. A fully cured bar is what prevents the shadow appearing.
+
+### What ink carries a soap brand on kraft?
+
+A single dark ink. It reads cleanly on brown, keeps the setup low and suits the handmade positioning.
+
+### Does kraft need a laminate for a bathroom?
+
+Only where the box is kept. For a box opened and discarded, an uncoated surface is fine and keeps the material honest.
+
+### Can a kraft soap box carry a window?
+
+Yes, and the contrast works well. The brown frame makes the bar itself the brightest thing in the pack.

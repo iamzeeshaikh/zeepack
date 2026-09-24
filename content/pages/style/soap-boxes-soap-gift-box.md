@@ -101,3 +101,23 @@ It varies by material and complexity. A flat divider costs the least, while a mu
 ### What is the smallest quantity for a gift set order?
 
 Low minimums are available for this style. The number depends on the insert design and item count, and is confirmed in your quote.
+
+### Does a mixed set need wells of different depths?
+
+It does. A bar, a bomb and a candle share no common height, and a flat tray leaves the smaller items hidden.
+
+### Can a gift set share aroma between items?
+
+It will unless each is wrapped. Soap and candles both release fragrance, and board does nothing to stop the transfer.
+
+### What keeps a set looking generous?
+
+A tray sized so nothing floats. Empty space around the items reads as a missing piece rather than a deliberate gap.
+
+### Should a set travel inside a plain shipping carton?
+
+Yes, and it is worth the small cost. A presentation box sent bare arrives with scuffed corners.
+
+### Can the set be reordered with different scents?
+
+Yes, if the item sizes match. The tray holds positions rather than products, so only the labels change.

@@ -104,3 +104,23 @@ Yes, with a heavier board grade on the base and possibly a reinforced corner. Se
 ### What is the smallest run available for this style?
 
 Low minimum quantities are available for this style. The number depends on wall height, board weight and finishing, confirmed once you request a quote.
+
+### Does a deeper lid change the look?
+
+It does. A telescoping lid covering most of the base reads as one solid block, while a shallow lid shows a band of base.
+
+### Can the base be made taller than the lid?
+
+Yes, and that is the usual arrangement. It puts the product depth in the base and keeps the lid light to lift.
+
+### What clearance keeps the lid easy to remove?
+
+A controlled gap of a fraction of a millimeter. Cut too close the lid binds, and cut loose it lifts in transit.
+
+### Does this style suit display on a shelf?
+
+It does, since the base can sit open with the lid alongside. That is the main reason retailers like it.
+
+### Can a two piece box hold a fitted tray?
+
+Yes, and most do. The tray sits in the base while the lid simply covers, which keeps the structure simple.

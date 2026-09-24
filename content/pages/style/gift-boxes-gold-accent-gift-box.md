@@ -103,3 +103,19 @@ Low minimums are available. The exact number depends on size and the number of f
 ### Can gold foil sit alongside printed color artwork?
 
 Yes. Foil and CMYK printing run as separate steps on the same lid. Keep the foil area distinct from busy printed patterns so it still reads clearly.
+
+### Does foil work better on matte or gloss?
+
+Matte, by a clear margin. The contrast between a flat surface and a reflective mark is what makes the foil read as deliberate.
+
+### Can foil be applied over a printed area?
+
+Yes, though the ink underneath affects adhesion. Keeping the foil area free of heavy ink gives the cleanest result.
+
+### What size foil detail reads best?
+
+A small one. Large foil areas show every handling mark, while a compact mark keeps its shine through a shelf life.
+
+### Does foil survive folding at a crease?
+
+Poorly. Foil cracks along a fold, so it is placed clear of creases and hinges wherever possible.

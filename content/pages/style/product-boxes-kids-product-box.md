@@ -101,3 +101,19 @@ Low minimums are available for this style. The number depends on size and finish
 ### Can artwork include licensed characters or brand tie-ins?
 
 Any licensed art needs its own rights cleared by the brand before it goes on the box. We print the finished artwork you provide once that clearance is confirmed in writing.
+
+### Does a bright design cost more to print?
+
+Not by color count alone. What adds cost is coverage and special inks, so a bold simple design can be cheaper than a busy one.
+
+### Will parents keep this box for storing pieces?
+
+With a tuck lock, yes, and families value it. Toys with many pieces are stored in the original box for years.
+
+### What keeps a toy box looking new on a shelf?
+
+A laminate and rounded corners. Wear here comes from repeated browsing rather than a single impact.
+
+### Does a window need reinforcement on a toy box?
+
+On a large opening, yes. The cut removes rigidity from the face, so the panel needs heavier board or a smaller window.
