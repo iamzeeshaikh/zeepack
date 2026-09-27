@@ -3,6 +3,7 @@ import {
   CircleGauge,
   Layers3,
   Mail,
+  MapPin,
   Palette,
   PhoneCall,
   ShieldCheck,
@@ -19,6 +20,12 @@ export const siteConfig = {
   email: "Info@zeepack.co",
   phone: "(503) 461-4788",
   phoneHref: "tel:+15034614788",
+  address: "3410 N 7th Ave Unit #529, Phoenix, AZ 85013, United States",
+  streetAddress: "3410 N 7th Ave Unit #529",
+  city: "Phoenix",
+  state: "AZ",
+  postalCode: "85013",
+  country: "US",
   parentCompany: "ZEE Custom Boxes",
   parentCompanyUrl: "https://zeecustomboxes.com",
   description:
@@ -274,5 +281,11 @@ export const contactCards = [
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
     icon: Mail,
+  },
+  {
+    title: "Address",
+    value: siteConfig.address,
+    href: "https://maps.google.com/?q=3410+N+7th+Ave+Unit+529+Phoenix+AZ+85013",
+    icon: MapPin,
   },
 ];

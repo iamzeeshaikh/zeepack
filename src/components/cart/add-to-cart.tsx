@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 
 import { useCart } from "@/lib/cart/cart-context";
-import { formatPrice } from "@/data/pricing";
+import { MIN_ORDER_QTY, formatPrice } from "@/data/pricing";
 
 type Props = {
   id: string;
@@ -16,7 +16,7 @@ type Props = {
   minQty?: number;
 };
 
-export function AddToCart({ id, name, slug, href, image, price, minQty = 100 }: Props) {
+export function AddToCart({ id, name, slug, href, image, price, minQty = MIN_ORDER_QTY }: Props) {
   const { addItem } = useCart();
   const router = useRouter();
   const [qty, setQty] = useState(minQty);
@@ -36,13 +36,19 @@ export function AddToCart({ id, name, slug, href, image, price, minQty = 100 }: 
     <div className="rounded-2xl border border-[rgba(17,17,17,0.1)] bg-white p-5 shadow-[0_10px_30px_rgba(17,17,17,0.06)]">
       <div className="flex items-baseline gap-2">
         <span className="text-3xl font-bold text-[var(--color-primary)]">
-          {formatPrice(price)}
+          {formatPrice(price * minQty)}
         </span>
-        <span className="text-sm text-[rgba(17,17,17,0.6)]">/ unit &middot; from</span>
+        <span className="text-sm text-[rgba(17,17,17,0.6)]">
+          {`for ${minQty} units \u00b7 from`}
+        </span>
       </div>
+      <p className="mt-1 text-sm text-[rgba(17,17,17,0.7)]">
+        That is {formatPrice(price)} per unit. {minQty} units is the smallest run
+        we make, so {formatPrice(price * minQty)} is the lowest order total.
+      </p>
       <p className="mt-1 text-xs text-[rgba(17,17,17,0.55)]">
-        Pay on delivery (COD). Final unit price depends on size, material, and
-        print &mdash; confirmed after artwork review.
+        Pay on delivery (COD). The per-unit rate falls on larger runs. Final
+        pricing is confirmed after artwork review.
       </p>
 
       <div className="mt-4 flex items-center gap-3">
@@ -60,7 +66,7 @@ export function AddToCart({ id, name, slug, href, image, price, minQty = 100 }: 
         />
       </div>
       <p className="mt-1 text-xs text-[rgba(17,17,17,0.5)]">
-        Minimum order {minQty} units.
+        Minimum order {minQty} units ({formatPrice(price * minQty)}).
       </p>
 
       <div className="mt-4 flex flex-col gap-3 sm:flex-row">

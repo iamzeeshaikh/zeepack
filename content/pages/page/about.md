@@ -14,7 +14,7 @@ You will find the contact details, the stages of a project and the points where 
 
 ## The business behind zeepack.co
 
-ZEEPACK is a brand of ZEE Custom Boxes. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
+ZEEPACK is a brand of ZEE Custom Boxes. The business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
 
 We ship custom packaging to all 50 states, Alaska and Hawaii included. Shipping is free to the USA, Canada, the UK and Australia.
 

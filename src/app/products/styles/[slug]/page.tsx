@@ -7,7 +7,7 @@ import { EditorialHero } from "@/components/sections/editorial-page-sections";
 import { Container } from "@/components/ui/container";
 import { CTASection } from "@/components/ui/cta-section";
 import { ProductTrustStrip } from "@/components/ui/product-trust-strip";
-import { formatPrice, getUnitPrice } from "@/data/pricing";
+import { MIN_ORDER_QTY, formatPrice, getUnitPrice } from "@/data/pricing";
 import {
   getCategoryForStyle,
   getProductStyleBySlug,
@@ -71,12 +71,13 @@ export default async function ProductStylePage({
     image: style.image,
     category: `${category.name} style`,
     offers: {
-      price: unitPrice.toFixed(2),
+      // Must equal the feed's g:price — the minimum order total, not the unit rate.
+      price: (unitPrice * MIN_ORDER_QTY).toFixed(2),
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
     },
     additionalProperty: [
-      { name: "Pricing Note", value: `Starting from $${unitPrice.toFixed(2)} per piece` },
+      { name: "Pricing Note", value: `From $${(unitPrice * MIN_ORDER_QTY).toFixed(2)} for the ${MIN_ORDER_QTY}-unit minimum run, i.e. $${unitPrice.toFixed(2)} per piece` },
       { name: "Use Cases", value: style.useCases.join(", ") },
       { name: "Materials", value: style.materialOptions.join(", ") },
       { name: "Finishes", value: style.finishOptions.join(", ") },

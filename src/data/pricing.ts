@@ -24,6 +24,20 @@ export function getUnitPrice(input: PriceInput): number {
   return 0.75;
 }
 
+/**
+ * Minimum run. Nothing on this site can be bought below it, so it is the number
+ * that decides what a shopper actually pays — and therefore the number the
+ * Merchant feed has to advertise. Google requires the advertised price to be
+ * payable for the item as listed; a $5.00 unit price on a 100-unit minimum is
+ * not payable, which is the "business model" half of the Misrepresentation
+ * suspension. Page and feed both read this, so they cannot drift apart.
+ */
+export const MIN_ORDER_QTY = 100;
+
+export function getMinOrderTotal(input: PriceInput): number {
+  return getUnitPrice(input) * MIN_ORDER_QTY;
+}
+
 export function formatPrice(value: number): string {
   return `$${value.toFixed(2)}`;
 }

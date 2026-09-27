@@ -1,6 +1,6 @@
 import { categories } from "@/data/categories";
 import { productStyles } from "@/data/product-styles";
-import { getUnitPrice } from "@/data/pricing";
+import { MIN_ORDER_QTY, getUnitPrice } from "@/data/pricing";
 import { siteConfig } from "@/data/site";
 
 function xmlEscape(str: string): string {
@@ -33,6 +33,12 @@ const NO_REAL_IMAGE = new Set(["mylar-bags"]);
 // and raise this once Google grows the account's capacity.
 const FEED_LIMIT = 100;
 
+// g:price must be what a shopper can actually pay. MIN_ORDER_QTY is the smallest
+// run the site will sell, so the advertised price is the minimum order total and
+// the per-unit rate goes in the unit-pricing fields. Quoting the unit price here
+// while the cart enforces a 100-unit minimum is the mismatch that fed the
+// Misrepresentation suspension. The unit-pricing fields also clear the
+// "Missing unit pricing measure" warning Google raised on the GB feed.
 function renderItem(opts: {
   id: string;
   title: string;
@@ -46,10 +52,12 @@ function renderItem(opts: {
     <item>
       <g:id>${feedId(opts.id)}</g:id>
       <g:title>${xmlEscape(opts.title)}</g:title>
-      <g:description>${xmlEscape(opts.description)}</g:description>
+      <g:description>${xmlEscape(`${opts.description} Sold in runs of ${MIN_ORDER_QTY} or more; the price shown is for ${MIN_ORDER_QTY} units.`)}</g:description>
       <g:link>${opts.link}</g:link>
       <g:image_link>${absUrl(opts.image)}</g:image_link>
-      <g:price>${opts.price.toFixed(2)} USD</g:price>
+      <g:price>${(opts.price * MIN_ORDER_QTY).toFixed(2)} USD</g:price>
+      <g:unit_pricing_measure>${MIN_ORDER_QTY} ct</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>1 ct</g:unit_pricing_base_measure>
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>ZEEPACK</g:brand>

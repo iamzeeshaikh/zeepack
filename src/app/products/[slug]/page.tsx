@@ -12,7 +12,7 @@ import { ProductReviews } from "@/components/ui/product-reviews";
 import { ProductTrustStrip } from "@/components/ui/product-trust-strip";
 import { categories, getCategoryBySlug } from "@/data/categories";
 import { getCategoryGallery, getCategorySeoKeywords, getCategorySupportImage } from "@/data/category-page-content";
-import { formatPrice, getUnitPrice } from "@/data/pricing";
+import { MIN_ORDER_QTY, formatPrice, getUnitPrice } from "@/data/pricing";
 import { getProductStylesByCategory } from "@/data/product-styles";
 import { getReviewsByProduct } from "@/data/reviews";
 import { getPageContent } from "@/lib/content/parse";
@@ -72,12 +72,13 @@ export default async function ProductCategoryPage({
     category: "Premium custom packaging",
     reviews: reviews.map((r) => ({ author: r.author, rating: r.rating, text: r.text, date: r.date })),
     offers: {
-      price: unitPrice.toFixed(2),
+      // Must equal the feed's g:price — the minimum order total, not the unit rate.
+      price: (unitPrice * MIN_ORDER_QTY).toFixed(2),
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
     },
     additionalProperty: [
-      { name: "Pricing Note", value: `Starting from $${unitPrice.toFixed(2)} per piece` },
+      { name: "Pricing Note", value: `From $${(unitPrice * MIN_ORDER_QTY).toFixed(2)} for the ${MIN_ORDER_QTY}-unit minimum run, i.e. $${unitPrice.toFixed(2)} per piece` },
       { name: "Material Options", value: category.materials.join(", ") },
       { name: "Finishing Options", value: category.finishes.join(", ") },
     ],

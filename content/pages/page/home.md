@@ -14,7 +14,7 @@ It explains who ZEEPACK is and what each box family costs to start. It also walk
 
 ## Who you reach when you search for ZEEPACK
 
-ZEEPACK is a brand of ZEE Custom Boxes. You can call (503) 461-4788 or write to Info@zeepack.co.
+ZEEPACK is a brand of ZEE Custom Boxes, at 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. You can call (503) 461-4788 or write to Info@zeepack.co.
 
 Some people search for us as Zee Pack or Zee Packaging. Both names lead to this site.
 

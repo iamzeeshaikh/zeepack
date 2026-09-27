@@ -155,7 +155,7 @@ Shipping is free to the USA, Canada, the UK and Australia. Orders to other count
 
 ### Who is behind the ZEEPACK name?
 
-ZEEPACK is a brand of ZEE Custom Boxes. The phone number is (503) 461-4788.
+ZEEPACK is a brand of ZEE Custom Boxes, at 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. The phone number is (503) 461-4788.
 
 ### Is free design support really free?
 
