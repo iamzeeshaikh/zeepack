@@ -100,7 +100,7 @@ Yes. Recycled-content board is available regardless of order size, along with th
 
 ### Is there a ZEEPACK location near ASU?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Tempe address, and shipping is free.
+No. Boxes ship to any Tempe address, and shipping is free.
 
 ### Should a summer shipment use a different adhesive?
 

@@ -84,7 +84,7 @@ Finance, healthcare and technology set Sioux Falls apart from South Dakota's ran
 
 ### Does ZEEPACK have an office in Sioux Falls?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Sioux Falls address, and shipping is free within the USA.
+No. Boxes ship to any Sioux Falls address, and shipping is free within the USA.
 
 ### Can corporate gift boxes be timed to a year-end schedule?
 

@@ -81,7 +81,7 @@ A coffee roaster near campus and a downtown brewery can share the same base mate
 
 ### Do you have a warehouse or storefront in Missoula?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Missoula address, with free shipping across the USA.
+No. Boxes ship to any Missoula address, with free shipping across the USA.
 
 ### Can a small brewery or coffee roaster order in modest quantities?
 

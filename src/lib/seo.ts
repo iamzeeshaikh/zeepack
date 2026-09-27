@@ -117,17 +117,6 @@ export function buildOrganizationSchema() {
       name: "Custom Packaging Products",
       url: `${siteConfig.siteUrl}/products`,
     },
-    parentOrganization: {
-      "@type": "Organization",
-      name: siteConfig.parentCompany,
-      url: siteConfig.parentCompanyUrl,
-      telephone: siteConfig.phone,
-      sameAs: [
-        "https://www.facebook.com/zeecustomboxes/",
-        "https://www.instagram.com/zeecustomboxes/",
-        "https://www.linkedin.com/company/85652701",
-      ],
-    },
   };
 }
 

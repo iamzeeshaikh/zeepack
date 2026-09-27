@@ -96,7 +96,7 @@ Yes. Folding cartons print in full color and suit brands scaling quickly across 
 
 ### Is there a facility in Arizona I can visit?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Arizona address, and shipping is free.
+No. Boxes ship to any Arizona address, and shipping is free.
 
 ### How fast do quotes come back for an Arizona order?
 

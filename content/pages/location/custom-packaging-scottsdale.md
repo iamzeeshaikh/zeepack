@@ -99,7 +99,7 @@ It can. Heat and handling can show more visibly on soft-touch lamination than on
 
 ### Is there a Scottsdale showroom to see samples in person?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Scottsdale address, and shipping is free.
+No. Boxes ship to any Scottsdale address, and shipping is free.
 
 ### What response time should a Scottsdale buyer expect?
 

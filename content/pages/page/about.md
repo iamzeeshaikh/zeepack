@@ -1,9 +1,9 @@
 ---
-title: About ZEEPACK | A Brand of ZEE Custom Boxes
-description: How ZEEPACK works: the custom packaging brand of ZEE Custom Boxes. What a project involves, what you decide and what to expect.
+title: About ZEEPACK | How We Make Custom Packaging
+description: How ZEEPACK works, end to end: what a custom packaging project involves, what you decide at each step, and what to expect on price and delivery.
 h1: How a ZEEPACK Packaging Project Actually Runs
 eyebrow: About ZEEPACK
-intro: ZEEPACK is the custom packaging brand of ZEE Custom Boxes. This page skips the brochure talk. It covers who you deal with, what you decide and what happens after you ask for a price.
+intro: ZEEPACK makes custom packaging for brands that care how a box opens. This page skips the brochure talk. It covers who you deal with, what you decide and what happens after you ask for a price.
 ctaTitle: Ask the question you would ask on a first call
 ctaText: Call (503) 461-4788 or email Info@zeepack.co. A quote request usually gets a reply within 24 hours.
 ---
@@ -14,7 +14,7 @@ You will find the contact details, the stages of a project and the points where 
 
 ## The business behind zeepack.co
 
-ZEEPACK is a brand of ZEE Custom Boxes. The business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
+ZEEPACK's business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. The phone number is (503) 461-4788, and email goes to Info@zeepack.co.
 
 We ship custom packaging to all 50 states, Alaska and Hawaii included. Shipping is free to the USA, Canada, the UK and Australia.
 
@@ -110,9 +110,9 @@ Keep the packing slip until the order is confirmed correct. It carries the refer
 
 ## What buyers ask about working with ZEEPACK {faq}
 
-### Where is ZEEPACK based?
+### Where is ZEEPACK based, and where are the boxes made?
 
-ZEEPACK is a brand of ZEE Custom Boxes. Orders ship to every US state, and shipping is free.
+The business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. Production is separate from that office: the boxes are made at partner factories in South Asia and China, and finished orders ship from there to you. Shipping within the USA is free.
 
 ### Does ZEEPACK pack my products into the boxes?
 
@@ -132,7 +132,7 @@ New, unopened orders can be returned within 15 days. Opened or used boxes do not
 
 ### Does ZEEPACK make the packaging or resell it?
 
-We take the brief, develop the structure and run the job through production, then ship it to you. You deal with one team from the first measurement to the delivery. The work sits under the parent company, ZEE Custom Boxes, which is named in the footer.
+We take the brief, develop the structure and run the job through our partner factories in South Asia and China, then ship it to you. You deal with one ZEEPACK team from the first measurement to the delivery.
 
 ### What happens between approval and dispatch?
 

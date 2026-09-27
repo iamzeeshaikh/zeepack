@@ -89,7 +89,7 @@ Yes. Tell us the type of space that receives the shipment. We can size the outer
 
 ### Do you have a showroom or office in New York City?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any New York City address, and shipping in the USA is free.
+No. We ship to any New York City address, and shipping in the USA is free.
 
 ### Can you send flat samples for buyer appointments?
 

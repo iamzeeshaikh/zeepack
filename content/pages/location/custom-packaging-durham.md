@@ -95,7 +95,7 @@ Yes. Send the exact primary container dimensions and any storage requirements. T
 
 ### Is ZEEPACK located in Durham or the Triangle?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Durham address, and shipping in the USA is free.
+No. We ship to any Durham address, and shipping in the USA is free.
 
 ### Can food packaging use recycled-content board?
 

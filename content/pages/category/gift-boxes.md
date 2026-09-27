@@ -12,7 +12,7 @@ formTitle: Request a gift box quote with your item sizes
 
 Almost every custom gift box on this page is a rigid box. It is made from thick chipboard, wrapped in printed or textured paper, and delivered fully built. That build is what gives it weight in the hand.
 
-Rigid gift boxes start at $5.00 per piece. ZEEPACK is a brand of ZEE Custom Boxes, and every box is sized to the product it holds.
+Rigid gift boxes start at $5.00 per piece, and every box is sized to the product it holds.
 
 The styles below fall into two groups. Some are defined by how they open, and others by an occasion or a look. Most good orders combine one of each.
 

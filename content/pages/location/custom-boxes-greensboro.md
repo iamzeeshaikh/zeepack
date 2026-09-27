@@ -93,7 +93,7 @@ Often yes. A compact case with minimal void space and well-sealed corners handle
 
 ### Is ZEEPACK located in Greensboro or the Triad?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Greensboro address, and shipping in the USA is free.
+No. We ship to any Greensboro address, and shipping in the USA is free.
 
 ### Can one order ship to more than one Piedmont Triad address?
 

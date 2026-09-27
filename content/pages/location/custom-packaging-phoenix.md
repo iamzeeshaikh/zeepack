@@ -90,7 +90,7 @@ Yes. Foil stamping, embossing and spot UV are available regardless of order size
 
 ### Is there a ZEEPACK office in Phoenix?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Phoenix address, and shipping is free.
+No. Boxes ship to any Phoenix address, and shipping is free.
 
 ### How fast do quote requests get answered?
 

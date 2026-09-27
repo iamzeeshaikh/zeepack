@@ -1,6 +1,6 @@
 ---
 title: Custom Packaging FAQ | Prices, Proofs and Shipping
-description: Answers on custom box minimums, starting prices, artwork, proofs, finishes, shipping times and returns at ZEEPACK, a brand of ZEE Custom Boxes.
+description: Answers on custom box minimums, starting prices, artwork, proofs, finishes, shipping times, where the boxes are made, and returns at ZEEPACK.
 h1: Custom Packaging Questions, Answered Plainly
 eyebrow: ZEEPACK FAQ
 intro: These are the questions buyers ask before, during and after a custom box order. Each answer sticks to what ZEEPACK can confirm. Anything that depends on your product gets settled in the quote.
@@ -155,7 +155,7 @@ Shipping is free to the USA, Canada, the UK and Australia. Orders to other count
 
 ### Who is behind the ZEEPACK name?
 
-ZEEPACK is a brand of ZEE Custom Boxes, at 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. The phone number is (503) 461-4788.
+ZEEPACK's business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013, and the phone number is (503) 461-4788. The boxes themselves are made at partner factories in South Asia and China, and orders ship from there to you.
 
 ### Is free design support really free?
 

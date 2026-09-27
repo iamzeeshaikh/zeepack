@@ -96,7 +96,7 @@ Yes. Send the exact primary container dimensions and any storage requirements. T
 
 ### Do you have an office in Raleigh?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Raleigh address, and shipping in the USA is free.
+No. We ship to any Raleigh address, and shipping in the USA is free.
 
 ### Can a supplement carton reserve space for the facts panel automatically?
 

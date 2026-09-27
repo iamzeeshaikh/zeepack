@@ -100,7 +100,7 @@ Yes. Corrugated shippers built for weight and rough handling suit supply and equ
 
 ### Is there a ZEEPACK office in Cheyenne?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Cheyenne address, and shipping is free.
+No. Boxes ship to any Cheyenne address, and shipping is free.
 
 ### Can a Frontier Days vendor place a one-time order?
 

@@ -17,6 +17,19 @@ export default function ShippingPolicyPage() {
         <div className="mt-8 grid gap-8 text-base leading-8 text-[var(--color-muted)]">
 
           <div>
+            <h2 className="text-xl font-semibold text-[var(--color-ink)]">Where Orders Ship From</h2>
+            <p className="mt-2">
+              ZEEPACK packaging is produced at{" "}
+              <strong className="text-[var(--color-ink)]">partner factories in South Asia and China</strong>,
+              and finished orders are shipped from there to your delivery address. Nothing is held in
+              stock at our business address in Phoenix, Arizona, which is an office rather than a
+              warehouse. <strong className="text-[var(--color-ink)]">Import duties and customs
+              clearance are paid by ZEEPACK</strong>, so the quoted price is the full amount you
+              pay and there is nothing to settle with the carrier on delivery.
+            </p>
+          </div>
+
+          <div>
             <h2 className="text-xl font-semibold text-[var(--color-ink)]">Free Shipping</h2>
             <p className="mt-2">
               ZEEPACK offers <strong className="text-[var(--color-ink)]">free shipping</strong> on

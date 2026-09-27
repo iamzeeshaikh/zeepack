@@ -83,7 +83,7 @@ Bilingual panels and labeling that suits more than one destination market both m
 
 ### Does ZEEPACK have a plant or warehouse in Florida?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. Boxes ship to any Florida address, and shipping within the USA is free.
+No. Boxes ship to any Florida address, and shipping within the USA is free.
 
 ### Can packaging survive a Florida warehouse during hurricane season?
 

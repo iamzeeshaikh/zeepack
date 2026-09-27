@@ -14,7 +14,7 @@ It explains who ZEEPACK is and what each box family costs to start. It also walk
 
 ## Who you reach when you search for ZEEPACK
 
-ZEEPACK is a brand of ZEE Custom Boxes, at 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. You can call (503) 461-4788 or write to Info@zeepack.co.
+ZEEPACK's business address is 3410 N 7th Ave Unit #529, Phoenix, AZ 85013. You can call (503) 461-4788 or write to Info@zeepack.co.
 
 Some people search for us as Zee Pack or Zee Packaging. Both names lead to this site.
 
@@ -100,9 +100,9 @@ New, unopened orders can be returned within 15 days. The [full shipping policy a
 
 ## Questions people ask before a first ZEEPACK order {faq}
 
-### Is ZEEPACK the same business as ZEE Custom Boxes?
+### Where is ZEEPACK packaging made?
 
-Yes. ZEEPACK is a brand of ZEE Custom Boxes. Orders placed on zeepack.co are handled by that business.
+Our boxes are produced at partner factories in South Asia and China. Finished orders ship from there to your delivery address. The Phoenix address on this site is the business office, not a warehouse, so nothing is held in stock there.
 
 ### What is the lowest starting price on the site?
 

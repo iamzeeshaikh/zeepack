@@ -26,8 +26,6 @@ export const siteConfig = {
   state: "AZ",
   postalCode: "85013",
   country: "US",
-  parentCompany: "ZEE Custom Boxes",
-  parentCompanyUrl: "https://zeecustomboxes.com",
   description:
     "ZEEPACK creates premium custom packaging for modern brands across retail, gifting, and e-commerce with a focus on structure, materials, finishing, and refined presentation.",
 };

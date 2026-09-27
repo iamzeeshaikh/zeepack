@@ -88,7 +88,7 @@ Yes. A foam or EVA cavity can be shaped to hold a lens or optical part without t
 
 ### Do you have a facility in Rochester?
 
-No. ZEEPACK is a brand of ZEE Custom Boxes. We ship to any Rochester address, and shipping in the USA is free.
+No. We ship to any Rochester address, and shipping in the USA is free.
 
 ### What is the most affordable box for a Rochester retailer?
 
