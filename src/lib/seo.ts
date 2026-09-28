@@ -274,17 +274,19 @@ export function buildProductSchema(input: {
               },
             },
           },
-          // Every field here is quoted from /refund-returns-policy. `returnFees` is
-          // deliberately absent: the page states there is no restocking fee, which is
-          // not the same as paying the customer's return shipping, and asserting
-          // FreeReturn was a claim the site never makes. Add it back only once the
-          // policy page says in words who pays return postage.
+          // Every field here is quoted from /refund-returns-policy AND matches what the
+          // Merchant Center account declares: 15-day window, by mail, label in the
+          // package, free return shipping, refunds processed in 15 days.
+          // If one of the three is edited, edit all three.
           hasMerchantReturnPolicy: {
             "@type": "MerchantReturnPolicy",
             applicableCountry: ["US", "CA", "GB", "AU"],
             returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
             merchantReturnDays: 15,
             returnMethod: "https://schema.org/ReturnByMail",
+            returnFees: "https://schema.org/FreeReturn",
+            returnLabelSource: "https://schema.org/ReturnLabelInBox",
+            refundType: "https://schema.org/FullRefund",
           },
         }
       : undefined,

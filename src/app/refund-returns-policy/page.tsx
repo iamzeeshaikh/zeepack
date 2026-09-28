@@ -59,8 +59,19 @@ export default function RefundReturnsPolicyPage() {
           <div>
             <h2 className="text-xl font-semibold text-[var(--color-ink)]">Return Method</h2>
             <p className="mt-2">
-              Approved returns are processed via <strong className="text-[var(--color-ink)]">drop-off at a designated carrier location</strong>.
-              Once your return is approved, we will provide the return address and carrier instructions.
+              Approved returns are sent back <strong className="text-[var(--color-ink)]">by mail</strong>.
+              A <strong className="text-[var(--color-ink)]">return label is included in the package</strong>,
+              so you can hand the parcel to the carrier without arranging anything yourself. If you
+              cannot find the label, contact us and we will send a replacement with the return address.
+            </p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-semibold text-[var(--color-ink)]">Return Shipping Cost</h2>
+            <p className="mt-2">
+              Return shipping is <strong className="text-[var(--color-ink)]">free</strong>. ZEEPACK
+              covers the cost of sending an eligible return back, so an approved return costs you
+              nothing to ship.
             </p>
           </div>
 
@@ -76,7 +87,9 @@ export default function RefundReturnsPolicyPage() {
             <p className="mt-2">
               Once the returned item is received and inspected, refunds are processed within
               <strong className="text-[var(--color-ink)]"> 15 days</strong>.
-              Refunds are issued in <strong className="text-[var(--color-ink)]">USD</strong> to the original payment method.
+              Refunds are issued in <strong className="text-[var(--color-ink)]">USD</strong>. Orders on
+              this site are paid on delivery, so once a return is approved we arrange the refund with
+              you directly and confirm the method in writing.
             </p>
           </div>
 
