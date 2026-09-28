@@ -84,8 +84,9 @@ export default function CheckoutPage() {
     <div className="mx-auto max-w-5xl px-4 py-16">
       <h1 className="text-3xl font-bold text-[var(--color-primary)]">Checkout</h1>
       <p className="mt-2 text-sm text-[rgba(17,17,17,0.6)]">
-        Cash on Delivery &mdash; no online payment required. We confirm your order
-        and final quote by phone before production.
+        No payment is taken on this page. We confirm your order and final quote by
+        phone first, then you pay on delivery, or by Visa, Mastercard, American
+        Express, Discover or PayPal on the invoice we send.
       </p>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_320px]">
@@ -117,7 +118,7 @@ export default function CheckoutPage() {
             disabled={submitting}
             className="w-full rounded-full bg-[var(--color-cta)] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_14px_28px_rgba(207,74,38,0.28)] disabled:opacity-60"
           >
-            {submitting ? "Placing order…" : "Place Order (Cash on Delivery)"}
+            {submitting ? "Placing order…" : "Place Order"}
           </button>
         </form>
 
@@ -134,7 +135,7 @@ export default function CheckoutPage() {
             ))}
           </ul>
           <div className="mt-4 flex items-center justify-between border-t border-[rgba(17,17,17,0.1)] pt-4 text-base font-bold text-[var(--color-primary)]">
-            <span>Total (COD)</span>
+            <span>Order total</span>
             <span>{formatPrice(subtotal)}</span>
           </div>
         </aside>

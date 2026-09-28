@@ -91,7 +91,7 @@ export default function CartPage() {
             </div>
             <div className="mt-2 flex items-center justify-between text-sm">
               <span>Payment</span>
-              <span className="font-semibold">Cash on Delivery</span>
+              <span className="font-semibold">On delivery, card or PayPal</span>
             </div>
             <div className="mt-4 flex items-center justify-between border-t border-[rgba(17,17,17,0.1)] pt-4 text-base font-bold text-[var(--color-primary)]">
               <span>Total</span>

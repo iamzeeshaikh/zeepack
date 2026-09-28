@@ -108,6 +108,11 @@ The checker also rejects filler ("elevate your", "seamless", "wide range of", "w
   state-level or city-level shipping origin, and never claim domestic manufacturing.
 - Do NOT mention ZEE Custom Boxes, zeecustomboxes.com or any parent/sister company anywhere.
   ZEEPACK is presented on its own.
+- Payment: cash on delivery, or Visa, Mastercard, American Express, Discover or PayPal on an
+  invoice sent after the order is confirmed. The site itself takes no card details and has no
+  payment gateway. Never show a Stripe mark or a certificate-authority seal (Comodo and the like) —
+  neither is true here.
+- Every order carries a 100% satisfaction guarantee; returns are free within 15 days.
 - Ships custom packaging to all 50 states, including Alaska and Hawaii. Shipping is free to the USA,
   Canada, the UK and Australia.
 - Orders placed before 2:00 PM Central Time start processing that day. Handling takes 3 to 5 business

@@ -3,6 +3,7 @@ import { ArrowRight, Mail, MapPin, PhoneCall } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { PaymentTrustStrip } from "@/components/ui/payment-trust-strip";
 import { Logo } from "@/components/ui/logo";
 import {
   footerProductLinks,
@@ -130,6 +131,8 @@ export function Footer() {
             </div>
           </div>
         </div>
+
+        <PaymentTrustStrip variant="dark" className="mt-12 border-t border-white/[0.06] pt-8" />
 
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 sm:flex-row">

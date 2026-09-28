@@ -12,9 +12,20 @@ export default function RefundReturnsPolicyPage() {
     <section className="section-space">
       <Container className="surface-card max-w-4xl p-7 sm:p-9">
         <h1 className="text-5xl text-[var(--color-ink)]">Refund &amp; Returns Policy</h1>
-        <p className="mt-4 text-sm text-[var(--color-muted)]">Last updated: May 2026</p>
+        <p className="mt-4 text-sm text-[var(--color-muted)]">Last updated: September 2026</p>
 
         <div className="mt-8 grid gap-8 text-base leading-8 text-[var(--color-muted)]">
+
+          <div>
+            <h2 className="text-xl font-semibold text-[var(--color-ink)]">Satisfaction Guarantee</h2>
+            <p className="mt-2">
+              ZEEPACK backs every order with a{" "}
+              <strong className="text-[var(--color-ink)]">100% satisfaction guarantee</strong>. If
+              the packaging you receive does not satisfy you, tell us within the return window below
+              and we will put it right or refund you in full. The terms on this page set out how that
+              works in practice.
+            </p>
+          </div>
 
           <div>
             <h2 className="text-xl font-semibold text-[var(--color-ink)]">Returns Accepted</h2>

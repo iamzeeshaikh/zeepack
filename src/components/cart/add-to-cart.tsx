@@ -47,8 +47,9 @@ export function AddToCart({ id, name, slug, href, image, price, minQty = MIN_ORD
         we make, so {formatPrice(price * minQty)} is the lowest order total.
       </p>
       <p className="mt-1 text-xs text-[rgba(17,17,17,0.55)]">
-        Pay on delivery (COD). The per-unit rate falls on larger runs. Final
-        pricing is confirmed after artwork review.
+        Pay on delivery, or by card or PayPal on an invoice we send once the order
+        is confirmed. The per-unit rate falls on larger runs, and final pricing is
+        confirmed after artwork review.
       </p>
 
       <div className="mt-4 flex items-center gap-3">
