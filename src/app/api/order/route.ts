@@ -1,6 +1,9 @@
 import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 
+import { getCategoryBySlug } from "@/data/categories";
+import { getUnitPrice } from "@/data/pricing";
+import { getProductStyleBySlug } from "@/data/product-styles";
 import { siteConfig } from "@/data/site";
 import { FORM_RECIPIENTS } from "@/lib/form-mail";
 
@@ -38,11 +41,32 @@ function createTransporter() {
   });
 }
 
-function esc(value: string): string {
-  return String(value)
+function esc(value: unknown): string {
+  return String(value ?? "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+const MAX_LINE_QTY = 100000;
+
+// The browser's price/subtotal are never trusted: every line is re-priced from
+// the same data the product pages and the Merchant feed render prices from.
+function priceLine(slug: unknown, qtyRaw: unknown) {
+  if (typeof slug !== "string") return null;
+  const category = getCategoryBySlug(slug);
+  const style = category ? undefined : getProductStyleBySlug(slug);
+  if (!category && !style) return null;
+
+  const price = category
+    ? getUnitPrice(category)
+    : getUnitPrice({ slug: style!.slug, title: style!.title, materials: style!.materialOptions });
+  const name = category ? category.name : style!.title;
+  const qty = Math.min(MAX_LINE_QTY, Math.max(1, Math.trunc(Number(qtyRaw)) || 1));
+
+  return { slug, name, price, qty, line: price * qty };
 }
 
 export async function POST(request: Request) {
@@ -53,7 +77,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   }
 
-  const { customer, items, subtotal } = body ?? {};
+  const { customer, items } = body ?? {};
   if (
     !customer?.name ||
     !customer?.phone ||
@@ -67,12 +91,22 @@ export async function POST(request: Request) {
     );
   }
 
+  const priced = items.slice(0, 50).map((it) => priceLine(it?.slug, it?.qty));
+  if (priced.some((line) => line === null)) {
+    return NextResponse.json(
+      { error: "One of the items in your cart is no longer available. Please remove it and try again." },
+      { status: 400 }
+    );
+  }
+  const lines = priced as NonNullable<(typeof priced)[number]>[];
+  const subtotal = lines.reduce((sum, line) => sum + line.line, 0);
+
   const orderRef = `ZP-${Date.now().toString(36).toUpperCase()}`;
 
-  const rows = items
+  const rows = lines
     .map(
       (it) =>
-        `<tr><td style="padding:6px 10px;border:1px solid #eee">${esc(it.name)}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:center">${it.qty}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:right">$${Number(it.price).toFixed(2)}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:right">$${(it.qty * it.price).toFixed(2)}</td></tr>`
+        `<tr><td style="padding:6px 10px;border:1px solid #eee">${esc(it.name)}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:center">${esc(it.qty)}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:right">$${it.price.toFixed(2)}</td><td style="padding:6px 10px;border:1px solid #eee;text-align:right">$${it.line.toFixed(2)}</td></tr>`
     )
     .join("");
 
@@ -98,7 +132,7 @@ export async function POST(request: Request) {
       </thead>
       <tbody>${rows}</tbody>
     </table>
-    <p style="font-size:16px"><strong>Estimated subtotal: $${Number(subtotal).toFixed(2)}</strong></p>
+    <p style="font-size:16px"><strong>Estimated subtotal: $${subtotal.toFixed(2)}</strong></p>
     <p style="color:#666;font-size:12px">Per-unit prices are starting estimates; final quote is confirmed after artwork review.</p>
   `;
 
@@ -107,11 +141,11 @@ export async function POST(request: Request) {
     await transporter.sendMail({
       from: process.env.SMTP_FROM || process.env.SMTP_USER,
       to: [...FORM_RECIPIENTS],
-      replyTo: customer.email || undefined,
-      subject: `New COD order ${orderRef} — ${customer.name}`,
+      replyTo: typeof customer.email === "string" ? customer.email.replace(/[\r\n]+/g, " ").trim() || undefined : undefined,
+      subject: `New COD order ${orderRef} — ${String(customer.name).replace(/[\r\n]+/g, " ").slice(0, 80)}`,
       html,
     });
-    return NextResponse.json({ ok: true, orderRef });
+    return NextResponse.json({ ok: true, orderRef, subtotal: Number(subtotal.toFixed(2)) });
   } catch (error) {
     console.error("Order email failed", error);
     return NextResponse.json(
