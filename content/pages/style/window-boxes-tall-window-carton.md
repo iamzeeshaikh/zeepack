@@ -91,7 +91,7 @@ A wider base or a heavier board grade, needed once the height-to-base ratio runs
 
 A brand selling several bottle sizes in one line often standardizes the base width across sizes, adjusting only the height. That keeps tooling costs down across the range.
 
-Start a request in the [online quote configurator](/customize) with the product's full height, including any cap or closure.
+Start a request in the [step-by-step quote form](/customize) with the product's full height, including any cap or closure.
 
 ## Questions about boxing a tall or narrow product {faq}
 

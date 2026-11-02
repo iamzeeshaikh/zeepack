@@ -75,7 +75,7 @@ A snug outer carton, or a partition between multiple boxes, solves most of this.
 
 Retail bulk shipments carry a second concern. A carton packed too tightly can press box corners against each other during transit. A thin layer of packing material between rows is worth the small added cost.
 
-For programs shipping directly to consumers, [the online configurator](/customize) can build both the box and the outer shipping plan into one quote request.
+For programs shipping directly to consumers, [the step-by-step order form](/customize) can build both the box and the outer shipping plan into one quote request.
 
 ## Cost of a Two Piece Rigid Box
 

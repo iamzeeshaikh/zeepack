@@ -97,7 +97,7 @@ Muffin boxes start at $0.75 per piece. An open tray costs less than a lidded box
 
 Print coverage, a window and any grease-resistant coating each add a small amount. Standardizing one box across several muffin flavors keeps setup costs lower.
 
-The [online configurator for bakery quotes](/customize) can price single servings alongside dozen counts in the same request.
+The [step-by-step order form for bakery quotes](/customize) can price single servings alongside dozen counts in the same request.
 
 ## Muffin box questions from cafes and bakeries {faq}
 

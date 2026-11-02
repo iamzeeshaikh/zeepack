@@ -36,7 +36,7 @@ Most campaign timing problems come from planning forward instead of backward. St
 5. Submit the order with enough buffer for a proof round.
 6. Approve the proof quickly, since a campaign date does not move.
 
-You can also start a rough quantity and finish estimate through [the online configurator](/customize) while the launch date is still being finalized internally.
+You can also start a rough quantity and finish estimate through [the step-by-step order form](/customize) while the launch date is still being finalized internally.
 
 ## Two ways a campaign mailer gets used
 

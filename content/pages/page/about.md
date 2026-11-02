@@ -31,7 +31,7 @@ Every project follows the same order, whatever the box. The list shows who acts 
 5. You approve a proof of the dieline and the artwork.
 6. The order moves into handling and then ships to your address.
 
-The configurator can stand in for the first stage. It collects box type, size, material, finish and quantity in one form. If you already know the format, [build a request in the box configurator](/customize) and skip the back and forth.
+The step-by-step order form can stand in for the first stage. It collects box type, size, material, finish and quantity in one form. If you already know the format, [build a request in the box order form](/customize) and skip the back and forth.
 
 ## Which decisions are yours and which are ours
 

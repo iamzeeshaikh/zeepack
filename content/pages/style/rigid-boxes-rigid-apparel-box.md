@@ -79,7 +79,7 @@ A flat lid has a lot of surface for a warehouse handler to press on. Loose boxes
 
 A snug outer carton solves most of this. So does stacking boxes lid-side up, since a lid usually resists a flat load better than a side impact.
 
-If your program ships direct to a customer, ask about a fitted mailer around the rigid box itself. [The online configurator](/customize) can build that combination into one quote request.
+If your program ships direct to a customer, ask about a fitted mailer around the rigid box itself. [The step-by-step order form](/customize) can build that combination into one quote request.
 
 ## Rigid Apparel Box Details That Belong on a Return Label
 

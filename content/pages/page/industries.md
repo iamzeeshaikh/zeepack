@@ -98,7 +98,7 @@ A page will also flag what that trade tends to get wrong. Skincare brands often 
 
 Gift and jewelry brands sometimes size the box before the insert, which leaves no room for padding. Working from the insert outward avoids that redo.
 
-Then turn those notes into a request. The [online quote configurator](/customize) takes box type, size, material, finish and quantity.
+Then turn those notes into a request. The [step-by-step quote form](/customize) takes box type, size, material, finish and quantity.
 
 ## Industry packaging questions buyers raise first {faq}
 

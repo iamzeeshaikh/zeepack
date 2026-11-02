@@ -47,7 +47,7 @@ Most drawer boxes use a ribbon loop or tab to draw the tray out, since a flush w
 
 A stop edge inside the sleeve keeps the tray from pulling all the way out by accident. That detail matters most when the piece inside is a ring.
 
-Once the pull and the stop edge are set, [enter your sizes in the configurator](/customize) to start a quote request.
+Once the pull and the stop edge are set, [enter your sizes in the step-by-step order form](/customize) to start a quote request.
 
 ## Sizing the drawer around the piece, not the other way around
 

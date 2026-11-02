@@ -5,6 +5,7 @@ import { ContentBody } from "@/components/content/content-body";
 import { ContentFaq, ContentFaqSchema, ContentGallery, RelatedCards } from "@/components/content/content-sections";
 import { EditorialHero } from "@/components/sections/editorial-page-sections";
 import { Container } from "@/components/ui/container";
+import { LazyConfigurator } from "@/components/ui/lazy-configurator";
 import { CTASection } from "@/components/ui/cta-section";
 import { ProductTrustStrip } from "@/components/ui/product-trust-strip";
 import { MIN_ORDER_QTY, formatPrice, getUnitPrice } from "@/data/pricing";
@@ -116,6 +117,18 @@ export default async function ProductStylePage({
       <ProductTrustStrip fromPrice={formatPrice(unitPrice)} />
 
       <ContentBody content={content} />
+
+      <section className="section-space pt-0" id="configurator">
+        <Container>
+          <div className="mx-auto mb-2 max-w-3xl text-center">
+            <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[var(--color-taupe)]">Build your order</p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-[var(--color-primary)] sm:text-4xl">
+              Design Your Custom {style.title}
+            </h2>
+          </div>
+          <LazyConfigurator initialType={style.categorySlug} />
+        </Container>
+      </section>
 
       <ContentGallery images={[style.image, style.fallbackImage, ...style.galleryImages]} name={style.title} />
 

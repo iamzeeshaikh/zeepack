@@ -71,7 +71,7 @@ Box sizes are written as length by width by depth, measured on the inside. Lengt
 3. Allow a small clearance so the item slides in without bowing the walls.
 4. Note the packed weight, since heavier loads may need a larger flute or double wall.
 5. Say how the boxes travel: by parcel carrier, on a pallet or both.
-6. Enter the numbers in [the online box configurator for quotes](/customize), or send them by email.
+6. Enter the numbers in [the step-by-step box order form for quotes](/customize), or send them by email.
 
 Outside dimensions grow with board thickness. Carriers bill many light parcels by dimensional weight, which is based on that outside size. A snug custom box can therefore cost less to ship than a loose stock one.
 

@@ -121,7 +121,7 @@ A rigid box order moves faster when these decisions happen in order, before artw
 2. Decide how it should sit inside the box: flat, upright or nested.
 3. Pick the closure style that matches how often the box will be opened.
 4. Choose the wrap paper and finish together, since some pairs suit each other better.
-5. Build the request in [our online quote configurator](/customize) or send the details directly.
+5. Build the request in [our step-by-step quote form](/customize) or send the details directly.
 
 ## Rigid box questions we hear before a first order {faq}
 

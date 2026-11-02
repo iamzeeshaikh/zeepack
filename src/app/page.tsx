@@ -1,3 +1,4 @@
+import { LazyConfigurator } from "@/components/ui/lazy-configurator";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -328,7 +329,7 @@ export default function HomePage() {
 
       <ContentBody content={content} className="pt-0" />
 
-      {/* ── Configurator Promo ── */}
+      {/* ── Design Your Custom Box (real order widget) ── */}
       <section className="section-space pt-0">
         <Container>
           <Reveal>
@@ -336,20 +337,20 @@ export default function HomePage() {
               {/* Background texture */}
               <div className="pointer-events-none absolute inset-0 opacity-[0.04]" style={{ backgroundImage: "radial-gradient(circle at 30% 50%, #C6A972 0%, transparent 60%), radial-gradient(circle at 75% 20%, #C6A972 0%, transparent 50%)" }} />
               <p className="text-[11px] font-bold uppercase tracking-[0.26em] text-[var(--color-taupe)]">
-                Interactive Configurator
+                Build your order
               </p>
               <h2 className="mx-auto mt-4 max-w-2xl font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl">
-                Build Your Custom Box in Minutes
+                Design Your Custom Box
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-[rgba(255,255,255,0.65)]">
-                Select your box type, size, material, finish, and quantity. Get a live summary and submit your quote — all without leaving the page.
+                Pick the box type from real photos, then size, material, finish and quantity. Your choices build a live summary right below, and one short form sends it to our team.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Link
                   href="/customize"
                   className="inline-flex items-center gap-2 rounded-full bg-[var(--color-cta)] px-8 py-3.5 text-sm font-bold text-white transition-opacity hover:opacity-90"
                 >
-                  Start Customizing
+                  Open the Full-Page Version
                   <ArrowRight className="size-4" />
                 </Link>
                 <Link
@@ -369,6 +370,9 @@ export default function HomePage() {
               </div>
             </div>
           </Reveal>
+          <div className="mt-10" id="design-your-box">
+            <LazyConfigurator />
+          </div>
         </Container>
       </section>
 

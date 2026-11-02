@@ -130,7 +130,7 @@ Most tissue orders follow the same short path. Sending the right details at the 
 
 Orders placed before 2:00 PM Central Time start processing that day. Handling takes 3 to 5 business days, and transit takes 3 to 5 more.
 
-If you are ordering boxes at the same time, [start a quote in the online configurator](/customize) and add the tissue to your request.
+If you are ordering boxes at the same time, [start a quote in the step-by-step order form](/customize) and add the tissue to your request.
 
 ## Tissue paper questions buyers ask before ordering {faq}
 

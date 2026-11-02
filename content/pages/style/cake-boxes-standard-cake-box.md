@@ -82,7 +82,7 @@ Standard cake boxes start at $1.00 per piece. Size, board, quantity and print mo
 
 A plain box in SBS or bux board sits at the low end. Kraft board, full print and a coating each add to it. Every size is custom, so the box matches your boards rather than a stock chart.
 
-To price a set of sizes at once, [build a quote in the box configurator](/customize). Shipping to US addresses is free.
+To price a set of sizes at once, [build a quote in the box order form](/customize). Shipping to US addresses is free.
 
 ## Standard cake box questions from the bakery counter {faq}
 

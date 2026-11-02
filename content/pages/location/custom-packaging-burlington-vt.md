@@ -75,7 +75,7 @@ Burlington's brands are mostly small businesses, not national chains. A shop wit
 
 CMYK and Pantone printing are both available regardless of order size. Finishes such as foil stamping, embossing and spot UV are not reserved for large accounts. Materials range from kraft board to rigid chipboard with a paper wrap, depending on how the product needs to present.
 
-Design support is free, so a first-time Burlington brand does not need a finished dieline to start. A rough sketch of the product and its size is enough to begin a quote. The [online quote configurator](/customize) also walks through box type, size and quantity step by step.
+Design support is free, so a first-time Burlington brand does not need a finished dieline to start. A rough sketch of the product and its size is enough to begin a quote. The [step-by-step quote form](/customize) also walks through box type, size and quantity step by step.
 
 ## Questions Burlington brands ask before ordering {faq}
 

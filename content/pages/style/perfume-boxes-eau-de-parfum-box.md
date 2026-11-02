@@ -78,7 +78,7 @@ A single-size run with one finish sits near the starting price. A three-size fam
 
 Larger quantities bring the per-piece cost down, since setup work spreads across more boxes in each run. That math works separately for every size in the family. A small travel size rarely reaches the hero bottle's low unit cost unless it orders in similar volume.
 
-[Building a quote in the configurator](/customize) is a fast way to compare sizes side by side before committing to a full family launch.
+[Building a quote in the step-by-step order form](/customize) is a fast way to compare sizes side by side before committing to a full family launch.
 
 ## What buyers ask before sizing an eau de parfum box {faq}
 

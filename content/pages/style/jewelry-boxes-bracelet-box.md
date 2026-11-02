@@ -42,7 +42,7 @@ A bangle that is too loose in its cavity shifts every time the box moves. Too ti
 
 A cushion covered in velvet-touch fabric usually beats a plain foam cut. It softens the metal-to-metal contact if two bangles ever ship in one box.
 
-Once those numbers are ready, [build the cavity in the configurator](/customize) to turn them into a quote request.
+Once those numbers are ready, [build the cavity in the step-by-step order form](/customize) to turn them into a quote request.
 
 ## The cuff's opening needs its own clearance
 

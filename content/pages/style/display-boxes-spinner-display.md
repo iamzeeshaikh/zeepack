@@ -86,7 +86,7 @@ Spinner displays start at $1.00 per piece, based on a simple tier and rotation b
 
 Larger runs bring the unit price down, since setup is shared across more units. A reinforced base or a metal rotation bearing both cost more than a simple paperboard pivot.
 
-When your SKU list is ready, [start a display quote in the online configurator](/customize).
+When your SKU list is ready, [start a display quote in the order form](/customize).
 
 ## Spinner display questions from retail buyers {faq}
 

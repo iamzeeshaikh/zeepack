@@ -44,8 +44,8 @@ const MATERIALS = [
 
 const PRINTING = [
   { id: "none", label: "No Printing", sub: "Plain / unprinted" },
-  { id: "cmyk", label: "Full Colour CMYK", sub: "Standard 4-colour" },
-  { id: "pms", label: "PMS Spot Colours", sub: "Pantone matched" },
+  { id: "cmyk", label: "Full Color CMYK", sub: "Standard 4-color" },
+  { id: "pms", label: "PMS Spot Colors", sub: "Pantone matched" },
   { id: "inside", label: "Inside Printing", sub: "Interior design" },
   { id: "outside", label: "Outside Printing", sub: "Exterior design" },
   { id: "both-sides", label: "Both Sides", sub: "In & out printed" },
@@ -224,11 +224,13 @@ function SummaryRow({ label, value }: { label: string; value?: string }) {
 
 // ── Main ──────────────────────────────────────────────────────────────────────
 
-export function PackagingConfigurator() {
+export function PackagingConfigurator({ initialType }: { initialType?: string } = {}) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const formRef = useRef<HTMLDivElement>(null);
-  const [sel, setSel] = useState<Sel>(INITIAL);
+  const [sel, setSel] = useState<Sel>(() =>
+    initialType && BOX_TYPES.some((b) => b.id === initialType) ? { ...INITIAL, boxType: initialType } : INITIAL,
+  );
   const sectionRef = useRef<HTMLDivElement>(null);
 
   // On phones the summary is a fixed bar; show it only while the tool is on screen.
@@ -628,7 +630,7 @@ export function PackagingConfigurator() {
               {/* Summary */}
               <div className="rounded-[20px] border border-[rgba(17,17,17,0.08)] bg-white p-5 shadow-[0_2px_16px_rgba(17,17,17,0.04)]">
                 <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.22em] text-[var(--color-taupe)]">
-                  Your Configuration
+                  Your Order Summary
                 </p>
                 <div className="divide-y divide-[rgba(17,17,17,0.05)]">
                   <SummaryRow label="Box Type" value={selectedBox?.label} />
@@ -677,7 +679,7 @@ export function PackagingConfigurator() {
                 {/* Progress bar */}
                 <div className="mt-4 border-t border-[rgba(17,17,17,0.06)] pt-4">
                   <div className="mb-1.5 flex items-center justify-between">
-                    <span className="text-[11px] text-[var(--color-muted)]">Configuration</span>
+                    <span className="text-[11px] text-[var(--color-muted)]">Progress</span>
                     <span className="text-[11px] font-bold text-[var(--color-taupe)]">
                       {completedSteps} / 6 steps
                     </span>
@@ -735,7 +737,7 @@ export function PackagingConfigurator() {
             className="flex w-full items-center justify-center gap-2 rounded-[16px] bg-[var(--color-cta)] px-6 py-4 text-sm font-bold text-white transition-opacity hover:opacity-90"
           >
             <Sparkles className="h-4 w-4" />
-            Get a Quote for This Configuration
+            Get a Quote for This Box
           </button>
           <a
             href="tel:+15034614788"

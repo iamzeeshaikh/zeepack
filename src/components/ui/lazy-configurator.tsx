@@ -12,7 +12,7 @@ const PackagingConfigurator = dynamic(
  * The configurator sits about halfway down the product page, so its bundle has
  * no business competing with first paint. It loads when the visitor gets close.
  */
-export function LazyConfigurator() {
+export function LazyConfigurator({ initialType }: { initialType?: string } = {}) {
   const anchor = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
 
@@ -35,5 +35,5 @@ export function LazyConfigurator() {
   }, []);
 
   // Reserve the height the tool will take so nothing shifts when it arrives.
-  return <div ref={anchor} className="min-h-[540px]">{show ? <PackagingConfigurator /> : null}</div>;
+  return <div ref={anchor} className="min-h-[540px]">{show ? <PackagingConfigurator initialType={initialType} /> : null}</div>;
 }

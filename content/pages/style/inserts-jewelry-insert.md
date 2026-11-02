@@ -49,7 +49,7 @@ A jewelry insert that looks finished can still fail once real pieces sit inside 
 - Earring backs come loose from the posts during normal handling.
 - The tray shows scuff marks from metal resting directly on bare board.
 
-Any of these usually means the cut needs a small size adjustment, not a different structure. You can rough out a starting layout in the [online quote configurator](/customize) before sending real pieces in for a sample.
+Any of these usually means the cut needs a small size adjustment, not a different structure. You can rough out a starting layout in the [step-by-step quote form](/customize) before sending real pieces in for a sample.
 
 ## Building a tray that holds several pieces
 

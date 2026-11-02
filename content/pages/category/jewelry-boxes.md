@@ -102,7 +102,7 @@ Small pieces are easy to measure badly. One millimeter matters far more in a rin
 
 Two mistakes come up again and again. Sizing a ring box to the band alone crushes the setting. Measuring a necklace stretched straight makes the box far too long.
 
-When the numbers are ready, you can [enter them in the box configurator](/customize). It turns size, material, finish and quantity into a quote request.
+When the numbers are ready, you can [enter them in the box order form](/customize). It turns size, material, finish and quantity into a quote request.
 
 ## Finishes that still read on a tiny lid
 

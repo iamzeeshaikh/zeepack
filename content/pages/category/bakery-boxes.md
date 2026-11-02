@@ -163,7 +163,7 @@ Bakery boxes start at $0.75 per piece. The final figure depends on a handful of 
 
 Standardize a few sizes across your range. One cookie box that also fits brownies cuts the number of setups you pay for.
 
-Low minimums let a new bakery test a style before a large run. The [online configurator for bakery quotes](/customize) builds a request by style, size, board and quantity.
+Low minimums let a new bakery test a style before a large run. The [step-by-step order form for bakery quotes](/customize) builds a request by style, size, board and quantity.
 
 ## Bakery box questions buyers raise first {faq}
 

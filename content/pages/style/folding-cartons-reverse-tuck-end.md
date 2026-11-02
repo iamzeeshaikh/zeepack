@@ -82,7 +82,7 @@ Keep barcodes and fine print away from the scores and the friction lock cuts. Br
 
 Every finish in the range works on this style. Matte or gloss lamination, foil details, embossed logos and aqueous coatings all sit well on the flat panels.
 
-Reverse tuck cartons start at $0.75 per piece. Quantity, size, board and finish decide the final price. You can build a quote request in the [online packaging configurator](/customize) in a few minutes.
+Reverse tuck cartons start at $0.75 per piece. Quantity, size, board and finish decide the final price. You can build a quote request in the [step-by-step packaging order form](/customize) in a few minutes.
 
 ## Reverse tuck end frequently asked details {faq}
 

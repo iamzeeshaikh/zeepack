@@ -86,7 +86,7 @@ Mascara cartons start at $0.75 per piece. They use little board, so size is rare
 
 Quantity matters most, because setup is spread across the run. Extra finishes come next, since foil, embossing and lamination each add a step. A hang tab or an insert adds board and die work.
 
-You can price a version yourself in the [online box configurator](/customize). Pick the style, enter the size and quantity, and send it as a quote request.
+You can price a version yourself in the [step-by-step box order form](/customize). Pick the style, enter the size and quantity, and send it as a quote request.
 
 ## Mascara carton questions from beauty brands {faq}
 

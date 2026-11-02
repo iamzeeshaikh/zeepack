@@ -69,7 +69,7 @@ These five details help size a foam insert correctly on the first sample.
 4. Say how many units ship per box, since foam layout differs for one item versus several.
 5. Choose the outer box style, since a rigid box and a shipping carton allow different depths.
 
-You can rough out a starting layout in the [online quote configurator](/customize) before sending the actual product in for a sample.
+You can rough out a starting layout in the [step-by-step quote form](/customize) before sending the actual product in for a sample.
 
 ## Foam and recycling, plainly
 

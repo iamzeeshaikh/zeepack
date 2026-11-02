@@ -121,7 +121,13 @@ export default async function ProductCategoryPage({
 
       <section className="section-space pt-0" id="configurator">
         <Container>
-          <LazyConfigurator />
+          <div className="mx-auto mb-2 max-w-3xl text-center">
+            <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[var(--color-taupe)]">Build your order</p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-[var(--color-primary)] sm:text-4xl">
+              Design Your Custom {category.name}
+            </h2>
+          </div>
+          <LazyConfigurator initialType={category.slug} />
         </Container>
       </section>
 

@@ -68,7 +68,7 @@ A single SKU is easy to size. A growing catalog is not, since every new product 
 5. Confirm the print art works across slight size variations, not just one SKU.
 6. Order a sample before committing your full catalog to one dieline.
 
-Recurring shippers can also start from [the online configurator](/customize), which walks through the same steps for a single product at a time.
+Recurring shippers can also start from [the step-by-step order form](/customize), which walks through the same steps for a single product at a time.
 
 ## What moves the price past the $1.00 floor
 

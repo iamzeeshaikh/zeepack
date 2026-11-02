@@ -154,7 +154,7 @@ A complete first message saves a round of questions. Include these details:
 - the material and finish you have in mind, or "not sure yet"
 - the quantity for each design
 
-You can send it by email or [build a quote in the box configurator](/customize). Orders placed before 2:00 PM Central Time start processing the same day.
+You can send it by email or [build a quote in the box order form](/customize). Orders placed before 2:00 PM Central Time start processing the same day.
 
 ## Questions CBD brands ask before ordering boxes {faq}
 

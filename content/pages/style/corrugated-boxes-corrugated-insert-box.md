@@ -77,7 +77,7 @@ Insert boxes start at $1.00 per piece for the outer box, with the insert priced 
 
 Foam and EVA cost more per piece but suit shapes a folded corrugated insert cannot hold. Multiple cavities for a set of products, rather than one item, also raise the cost of the insert itself.
 
-Build your full set, from outer box to insert, in [the online packaging configurator](/customize) to see how each choice moves the quote.
+Build your full set, from outer box to insert, in [the step-by-step packaging order form](/customize) to see how each choice moves the quote.
 
 ## Insert box questions from fragile-product sellers {faq}
 

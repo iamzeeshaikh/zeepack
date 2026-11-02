@@ -90,7 +90,7 @@ A box built for a multi-shelf case pack may cost a little more to size correctly
 
 A repeat order for the same product usually costs less per piece than the first run. The dieline and any case pack sizing are already confirmed by then.
 
-Start a request in the [online quote configurator](/customize) with your product category and shelf setting.
+Start a request in the [step-by-step quote form](/customize) with your product category and shelf setting.
 
 ## Questions retail buyers ask about display windows {faq}
 

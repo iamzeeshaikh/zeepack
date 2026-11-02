@@ -88,7 +88,7 @@ Men's grooming boxes start at $5.00 per piece. The final price follows size, qua
 
 Foam or EVA inserts cost more than paperboard. A rigid drawer box costs more than a folding carton. A kraft carton with a paperboard insert keeps a simple two-item set lean.
 
-Send a photo of the kit laid out, with each item's size and weight. You can also [start a quote in the box configurator](/customize) and add notes about the insert.
+Send a photo of the kit laid out, with each item's size and weight. You can also [start a quote in the box order form](/customize) and add notes about the insert.
 
 ## Grooming kit box questions from barbers and brands {faq}
 

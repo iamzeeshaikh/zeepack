@@ -123,7 +123,7 @@ Sending a few details up front keeps a quote accurate on the first pass, and des
 
 A first-time order usually costs a little more per piece than a repeat run of the same box. The dieline and any custom die only need approving once.
 
-Design support is free, shipping is free within the USA, and you can also start a request in the [online quote configurator](/customize).
+Design support is free, shipping is free within the USA, and you can also start a request in the [step-by-step quote form](/customize).
 
 Most quote requests get a reply within 24 hours once these details are in hand, whichever structure and shape end up being the right fit.
 

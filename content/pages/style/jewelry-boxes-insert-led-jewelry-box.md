@@ -57,7 +57,7 @@ Once the tray layout is settled, the outer box follows the same way it would on 
 
 This order matters because changing one cavity late almost always changes the outer footprint too. A tray finalized first avoids resizing the whole shell after the fact.
 
-Once the tray is confirmed, [start the request in the configurator](/customize) with the finished layout.
+Once the tray is confirmed, [start the request in the step-by-step order form](/customize) with the finished layout.
 
 ## A matching set versus a mixed grouping
 

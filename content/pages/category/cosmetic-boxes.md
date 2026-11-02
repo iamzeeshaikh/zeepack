@@ -139,7 +139,7 @@ Shipping is free within the USA, so it needs no line in the budget.
 
 1. Measure the container at its widest point, with the cap or pump in place.
 2. Note its filled weight and whether it is glass.
-3. Pick the structure and board, or [build the request in the online box configurator](/customize).
+3. Pick the structure and board, or [build the request in the box order form](/customize).
 4. Send label copy and artwork, or ask for the free design support.
 5. Approve the digital proof of the dieline and the artwork.
 6. Receive the boxes, with free shipping anywhere in the USA.

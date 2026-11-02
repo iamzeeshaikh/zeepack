@@ -14,7 +14,7 @@ export const metadata = createMetadata({
   description: content.meta.description,
   path: "/customize",
   keywords: [
-    "custom packaging configurator",
+    "custom packaging order form",
     "packaging quote tool",
     "design your box",
     "custom box builder",

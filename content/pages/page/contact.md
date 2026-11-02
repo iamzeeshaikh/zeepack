@@ -5,7 +5,7 @@ h1: Let's Talk About Your Packaging Project
 eyebrow: Contact ZEEPACK
 intro: Call, email or use the form below. Most messages get a reply within 24 hours. The more you tell us about the product, the more useful that first reply will be.
 ctaTitle: Already know the box you want?
-ctaText: Skip the back-and-forth. Build it in the configurator, or send the full brief through the quote form.
+ctaText: Skip the back-and-forth. Build it in the step-by-step order form, or send the full brief through the quote form.
 ---
 
 This page is for any question about custom packaging. Sizing, materials, pricing, shipping, returns and existing orders all belong here. You do not need a finished spec to get in touch.
@@ -116,7 +116,7 @@ Email is the easiest route for files. Attach artwork, a dieline or clear photos 
 
 Photos from two or three angles tell us more than a long description. A picture of packaging you admire, from any brand, helps too.
 
-No artwork yet? Design support is free, so a rough idea is enough to start. You can also build a spec yourself in the [online box configurator tool](/customize).
+No artwork yet? Design support is free, so a rough idea is enough to start. You can also build a spec yourself in the [step-by-step box order form](/customize).
 
 ## How to reach ZEEPACK
 

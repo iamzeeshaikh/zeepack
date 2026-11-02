@@ -89,7 +89,7 @@ Gift window boxes start at $1.00 per piece. A ribbon, a printed band, a divider 
 
 A larger bundle with more items usually needs a bigger box and a more detailed insert. Both of those move the price above a single-item gift box.
 
-Start a request in the [online quote configurator](/customize) to see pricing against your item count and occasion.
+Start a request in the [step-by-step quote form](/customize) to see pricing against your item count and occasion.
 
 ## Questions about gifting through a window {faq}
 

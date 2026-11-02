@@ -81,7 +81,7 @@ A pillow that fits perfectly on a bench can still shift after a long transit run
 
 A snug outer shipping carton, sized close to the finished box, removes most of that movement. For higher-value pieces, a second layer of protection around the whole rigid box is worth the extra step at shipping time.
 
-[The online configurator](/customize) can include both the box and its outer shipping needs in a single quote request, so both get sized together from the start.
+[The order form](/customize) can include both the box and its outer shipping needs in a single quote request, so both get sized together from the start.
 
 ## Pricing a Watch Box
 

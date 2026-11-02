@@ -86,7 +86,7 @@ CBD display boxes start at $1.00 per piece. Divided cells for glass tinctures an
 
 Larger runs bring the unit price down, since setup is shared across more units. Printing the inside of the tray, not just the header, adds a pass and a small cost.
 
-When your artwork and label copy are set, [start a display quote in the online configurator](/customize).
+When your artwork and label copy are set, [start a display quote in the order form](/customize).
 
 ## CBD display questions from retail buyers {faq}
 

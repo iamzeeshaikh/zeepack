@@ -86,7 +86,7 @@ Header card display boxes start at $1.00 per piece for the full unit. Ordering r
 
 That is the main saving this format offers. Larger card print runs bring the unit price down, the same way they do for a full tray.
 
-When your card copy is ready, [start a display quote in the online configurator](/customize) with the tray size and card mount you need.
+When your card copy is ready, [start a display quote in the order form](/customize) with the tray size and card mount you need.
 
 ## Header card display questions from retail brands {faq}
 

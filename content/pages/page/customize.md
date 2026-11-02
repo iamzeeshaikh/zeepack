@@ -1,16 +1,16 @@
 ---
-title: Packaging Configurator: Build Your Box Online | ZEEPACK
-description: Pick box type, size, material, printing, finishes, quantity and add-ons in the ZEEPACK configurator, then send one quote request with every choice.
+title: Design Your Custom Box Online in Nine Steps | ZEEPACK
+description: Pick box type, size, material, printing, finishes, quantity and add-ons in the ZEEPACK step-by-step order form, then send one quote request with every choice.
 h1: Customize Your Packaging in Nine Short Steps
-eyebrow: Interactive Configurator
+eyebrow: Design Your Custom Box
 intro: Pick a box type, size, material and finish below. Your choices collect in a live summary, and one short form sends them to our team.
 ctaTitle: Rather talk the box through first?
 ctaText: Call (503) 461-4788 or email Info@zeepack.co. Send photos or a sketch, and we will help you fill in the choices.
 ---
 
-The tool above turns a packaging idea into a written spec. Each click adds a line to the summary panel. When you submit, that summary reaches our team as one message.
+The form above turns a packaging idea into a written spec. Each click adds a line to the summary panel. When you submit, that summary reaches our team as one message.
 
-Nothing is charged at this stage. The configurator sends a quote request, not an order. You get a price back, usually within 24 hours, and decide from there.
+Nothing is charged at this stage. Submitting sends a quote request, not an order. You get a price back, usually within 24 hours, and decide from there.
 
 ## What each of the nine steps asks you to decide
 
@@ -93,7 +93,7 @@ Magnetic lids need rigid board to work. The [magnetic closure rigid box](/produc
 
 ## When several products need boxes
 
-The configurator handles one box per request. For a range of sizes, send one request per size.
+Each pass through the nine steps covers one box. For a range of sizes, send one request per size.
 
 Matching board and finishes across a range keeps a shelf set consistent. It also lets us price the whole family side by side.
 
@@ -106,7 +106,7 @@ Most delays come from a few gaps. Check these before you press submit.
 - Choosing quantity before you know how many designs share the run
 - Forgetting that an insert must hold glass, liquid or a heavy jar
 
-The configurator has no free-text box. For anything unusual, use the [detailed quote form with file upload](/quote) instead. It takes sketches, dielines and artwork.
+The nine steps have no free-text box. For anything unusual, use the [detailed quote form with file upload](/quote) instead. It takes sketches, dielines and artwork.
 
 ## What happens after you press submit
 
@@ -118,9 +118,9 @@ You get a quote, usually within 24 hours. Artwork and production start only afte
 
 Once an order is placed, handling takes 3 to 5 business days. Transit takes another 3 to 5 business days. Our [full shipping policy and timelines](/shipping-policy) cover the rest, including free delivery to the USA, Canada, the UK and Australia.
 
-## Configurator questions we hear most {faq}
+## Order form questions we hear most {faq}
 
-### Does submitting the configurator place an order?
+### Does finishing the nine steps place an order?
 
 No. It sends a quote request with your choices. Nothing is charged, and you can change any detail after we reply.
 
@@ -140,7 +140,7 @@ No. Tick design support in step eight, and our designers prepare the artwork for
 
 It is optional. Some buyers prefer a quick call to settle size or material questions. Leave it blank if email suits you better.
 
-### Is there a minimum order in the configurator?
+### Is there a minimum order in the step-by-step order form?
 
 Low minimums are available. The quantity presets are only suggestions, so type a smaller or larger number if it fits your plan.
 
@@ -152,7 +152,7 @@ Submit it and you have a record, because the summary is sent with your request. 
 
 The summary reaches our team with every choice you clicked. Someone reads it, checks whether the combination suits your product and comes back with either a price or one question. You are not dropped into an automated sequence.
 
-### Does the configurator show a price as I go?
+### Does the step-by-step order form show a price as I go?
 
 No. It collects a specification rather than pricing it, because quantity, size and finishing interact in ways a slider hides. A number produced that way would need correcting later, which helps nobody.
 

@@ -93,7 +93,7 @@ A multi-piece gift set with a divider costs more than a single-format retail box
 
 A tea brand running several blends often standardizes the box size and window across the line. Only the color and the tag change from one blend to the next.
 
-Start a request in the [online quote configurator](/customize) with your tea format and quantity.
+Start a request in the [step-by-step quote form](/customize) with your tea format and quantity.
 
 ## Questions about window boxes for tea {faq}
 

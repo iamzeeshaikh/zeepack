@@ -139,7 +139,7 @@ Most sample changes come from details missing at the start. Send the product's s
 
 Say which kraft stock you prefer, or describe the look you want and let us suggest one. Design support is free.
 
-The [online configurator for kraft box quotes](/customize) builds a request by box type, size, material, finish and quantity. Orders placed before 2:00 PM Central Time start processing the same day.
+The [step-by-step order form for kraft box quotes](/customize) builds a request by box type, size, material, finish and quantity. Orders placed before 2:00 PM Central Time start processing the same day.
 
 Shipping is free across the USA. The shipping policy estimates 6 to 10 business days from order to delivery.
 

@@ -90,7 +90,7 @@ A repeat order using the same kraft dieline and film specification usually costs
 
 That saving applies whether the reorder keeps the exact same design or only refreshes the print while the dieline itself stays untouched.
 
-Start a request in the [online quote configurator](/customize) to compare kraft and coated pricing for your exact size.
+Start a request in the [step-by-step quote form](/customize) to compare kraft and coated pricing for your exact size.
 
 ## Questions about the natural kraft look {faq}
 

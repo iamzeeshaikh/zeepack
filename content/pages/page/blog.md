@@ -109,7 +109,7 @@ Reading in that order usually answers the question in a few minutes.
 
 A guide can narrow a choice to one or two structures. It cannot size a box for your exact product.
 
-That last step still needs your measurements, weight and quantity. The [online quote configurator](/customize) turns those into a request in one form.
+That last step still needs your measurements, weight and quantity. The [step-by-step quote form](/customize) turns those into a request in one form.
 
 If a guide leaves you between two options, say so in the request. We can point to the one that fits your budget and timeline.
 

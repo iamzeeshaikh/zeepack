@@ -25,7 +25,7 @@ A quote is only as good as the details behind it. These six facts remove most fo
 - Any finish you already know you want.
 - The ship-to address, including the state or country.
 
-You can send them in an email or [enter them in the quote configurator](/customize). Both reach the same place.
+You can send them in an email or [enter them in the step-by-step quote form](/customize). Both reach the same place.
 
 ### Do I need my own dieline or a sample box first?
 

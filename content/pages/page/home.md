@@ -5,7 +5,7 @@ h1: Custom Packaging Boxes, Built Around What You Sell
 eyebrow: ZEEPACK custom packaging
 intro: ZEEPACK makes custom boxes, cartons, mailers and bags sized to each product. Tell us what you sell and how it reaches the buyer. A quote usually comes back within 24 hours.
 ctaTitle: Send one product and one quantity, and get a price back
-ctaText: Use the configurator or the quote form. Most requests get a reply within 24 hours, and shipping inside the USA is free.
+ctaText: Use the step-by-step order form or the quote form. Most requests get a reply within 24 hours, and shipping inside the USA is free.
 ---
 
 Most buyers land here with a product in hand and only a rough idea of the box. This part of the page fills in the rest.
@@ -42,7 +42,7 @@ The steps are short. Most delays come from missing measurements, so the first st
 
 1. Measure the product at its widest points, including any cap, pump, handle or clasp.
 2. Pick a board family from the table above, or describe the product and ask which one fits.
-3. [Build a quote in the online configurator](/customize) by box type, size, material, finish and quantity.
+3. [Build a quote in the step-by-step order form](/customize) by box type, size, material, finish and quantity.
 4. Read the quote, which usually arrives within 24 hours.
 5. Send finished artwork, or use the free design support to create it.
 6. Approve the proof of the dieline and the artwork.

@@ -90,7 +90,7 @@ Work through these steps before you request a quote:
 5. Weigh a fully packed box, since weight sets the board grade and the closure.
 6. Note whether the box is filled warm, chilled or at room temperature.
 
-If the layout is still open, the [online configurator for box quotes](/customize) records the type, size, material, finish and quantity in one request. Design support is free, so a rough sketch is enough to start.
+If the layout is still open, the [step-by-step order form for box quotes](/customize) records the type, size, material, finish and quantity in one request. Design support is free, so a rough sketch is enough to start.
 
 ## Finishes that survive fingers, fridges and frosting
 

@@ -71,7 +71,7 @@ A watch box is often larger and heavier in the hand than most other jewelry form
 
 Soft-touch matte lamination suits a watch box well, giving it a substantial, quiet feel. Gold or silver foil on a logo reads clearly at this larger size, with more room than a ring or earring lid allows.
 
-A hinged lid that stands open on display suits a watch sold at a counter. A lift-off lid works well for a boxed gift or an online order. Once the pillow and tray are sized, [enter the details in the box configurator](/customize).
+A hinged lid that stands open on display suits a watch sold at a counter. A lift-off lid works well for a boxed gift or an online order. Once the pillow and tray are sized, [enter the details in the box order form](/customize).
 
 ## Cost drivers behind a custom watch box
 

@@ -85,7 +85,7 @@ Window boxes here start at $1.00 per piece. A custom die-cut shape adds a toolin
 
 Simple shapes with one or two curves cost less to tool than a detailed logo with several islands. A heavier board, needed to keep a fine shape stable, adds a little further.
 
-Once the die exists, reordering the same shape costs less than the first run, since the tooling investment is already made. Start a request in the [online quote configurator](/customize) to see it priced against your quantity.
+Once the die exists, reordering the same shape costs less than the first run, since the tooling investment is already made. Start a request in the [step-by-step quote form](/customize) to see it priced against your quantity.
 
 ## Questions about cutting a window into a custom shape {faq}
 

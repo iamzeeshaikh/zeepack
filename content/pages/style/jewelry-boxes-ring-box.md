@@ -70,7 +70,7 @@ For a display case, a hinged box that stands open shows the ring without handlin
 4. Lid and base, hinged lid or magnetic flap.
 5. The wrap color, the lining color and where the logo sits.
 
-Send those five points with your quantity. That is enough to draw the box and price it. You can also [build the ring box in the configurator](/customize) and send it from there.
+Send those five points with your quantity. That is enough to draw the box and price it. You can also [build the ring box in the order form](/customize) and send it from there.
 
 ## Finishes for a lid smaller than a business card
 

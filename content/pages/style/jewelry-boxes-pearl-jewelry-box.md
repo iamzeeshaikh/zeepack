@@ -51,7 +51,7 @@ Pearl studs are small and the pearl itself sits proud of the post, unlike a flat
 
 A shallow foam dot, lined in soft fabric, gives a pearl stud a cradle rather than a pinch point. This differs from a metal stud, which can sit flatter against a firmer card without the same risk.
 
-Once the strand or stud sizes are confirmed, [start the request in the configurator](/customize).
+Once the strand or stud sizes are confirmed, [start the request in the step-by-step order form](/customize).
 
 ## Pearls in a matching set with metal pieces
 

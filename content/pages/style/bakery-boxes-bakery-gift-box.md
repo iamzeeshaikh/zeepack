@@ -91,7 +91,7 @@ Bakery gift boxes start at $0.75 per piece. A multi-cell insert costs more than 
 
 Ribbon, a printed inner lid and a coated interior each add a step. Standardizing the box size across seasonal mixes keeps the setup cost down over time.
 
-The [online configurator for bakery quotes](/customize) can price a divided assortment box by size, insert and finish.
+The [step-by-step order form for bakery quotes](/customize) can price a divided assortment box by size, insert and finish.
 
 ## Bakery gift box questions from sellers {faq}
 

@@ -88,7 +88,7 @@ The counter display box starts at $1.00 per piece. Size, board, quantity, print 
 
 A tuck lid adds board, and printing the inside adds a pass. Dividers add parts. Larger runs bring the unit price down, because setup is shared across more trays.
 
-For an accurate figure, send the unit size, unit weight, units per tray and your artwork. You can also [build a display quote in the configurator](/customize) by picking size, material and finish.
+For an accurate figure, send the unit size, unit weight, units per tray and your artwork. You can also [build a display quote in the order form](/customize) by picking size, material and finish.
 
 ## Counter tray questions from store and brand buyers {faq}
 

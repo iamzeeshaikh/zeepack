@@ -91,7 +91,7 @@ For a broader beverage gifting range, [a wine gift box](/products/styles/rigid-b
 
 Tea rigid gift boxes start at $5.00 per piece. Compartment count, insert material, box size and finish all move the price from that point.
 
-A sampler set with more compartments costs more to tool than a single-item box. Design support is free, and layouts are always sized to the exact items you send. [The online configurator](/customize) can start a quote once you have your item list ready.
+A sampler set with more compartments costs more to tool than a single-item box. Design support is free, and layouts are always sized to the exact items you send. [The step-by-step order form](/customize) can start a quote once you have your item list ready.
 
 A rough sketch of the layout you have in mind, even a hand-drawn one, also helps speed up the first proof.
 

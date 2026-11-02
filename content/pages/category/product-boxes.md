@@ -137,7 +137,7 @@ These factors rarely move alone. A larger box with a foam insert and two finishe
 
 Most delays come from missing details at the start, not from the box itself.
 
-Send the product's dimensions, the quantity and how it will ship. Pick a structure from this guide, or [build a quote in the online configurator](/customize). A digital proof follows for the dieline and artwork before anything is produced.
+Send the product's dimensions, the quantity and how it will ship. Pick a structure from this guide, or [build a quote in the step-by-step order form](/customize). A digital proof follows for the dieline and artwork before anything is produced.
 
 ## Product box questions we hear most {faq}
 

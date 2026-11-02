@@ -81,7 +81,7 @@ A short checklist keeps the reveal looking clean once the lid opens.
 
 A candle insert is usually paired with a dedicated candle box, sized to the same jar and filled weight from the start.
 
-Brands shipping direct to customers often ship in a mailer rather than a rigid box, since most candle mailers travel without a separate presentation layer. You can rough out either combination in the [online quote configurator](/customize) before sending the jar's real measurements across.
+Brands shipping direct to customers often ship in a mailer rather than a rigid box, since most candle mailers travel without a separate presentation layer. You can rough out either combination in the [step-by-step quote form](/customize) before sending the jar's real measurements across.
 
 ## Weight and depth questions from candle brands {faq}
 

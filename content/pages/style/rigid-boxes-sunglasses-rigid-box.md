@@ -81,7 +81,7 @@ Some brands want the rigid box to work as the retail presentation piece, seen on
 
 A retail-first box can lean on a lighter cradle and a more decorative finish, since it only has to survive one trip. A box built for repeat shipping needs a firmer cradle and a sturdier board, since the same insert may hold a frame through several journeys.
 
-Tell us which job the box needs to do before the insert is finalized. [The online configurator](/customize) can start a quote request with either goal in mind, and the layout follows from there.
+Tell us which job the box needs to do before the insert is finalized. [The step-by-step order form](/customize) can start a quote request with either goal in mind, and the layout follows from there.
 
 ## Ordering a Sunglasses Rigid Box
 

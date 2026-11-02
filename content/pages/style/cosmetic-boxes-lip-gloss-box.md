@@ -91,7 +91,7 @@ Lip gloss boxes start at $5.00 per piece. Quantity, size, board, the number of s
 
 A window, a foil swatch or a rigid set box each add cost. Keeping one dieline across many shades helps hold it down.
 
-To get an accurate quote, send the tube height, the body and cap widths, your shade count and the quantity per shade. You can also [build a quote in the configurator](/customize) and attach your artwork there.
+To get an accurate quote, send the tube height, the body and cap widths, your shade count and the quantity per shade. You can also [build a quote in the step-by-step order form](/customize) and attach your artwork there.
 
 ## Questions indie gloss brands ask about their cartons {faq}
 

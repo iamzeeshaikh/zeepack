@@ -125,7 +125,7 @@ Small changes, such as a new color or an updated label panel, can go in the same
 
 ## Prefer to click through options instead?
 
-If you already know the box type, the [step-by-step packaging configurator](/customize) may be quicker. It builds the same request from a series of choices.
+If you already know the box type, the [step-by-step step-by-step packaging order form](/customize) may be quicker. It builds the same request from a series of choices.
 
 ## Quote details people ask about before sending {faq}
 

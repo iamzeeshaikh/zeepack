@@ -82,7 +82,7 @@ A quote moves faster when a few basics arrive together, regardless of which indu
 1. The product's size, weight and any fragile points.
 2. The quantity needed for this run.
 3. Whether the case ships by truck, rail or a mix of both.
-4. A structure preference, or you can [price the job through the configurator](/customize) instead.
+4. A structure preference, or you can [price the job through the step-by-step order form](/customize) instead.
 5. Any print or finish already decided for the artwork.
 
 An order confirmed before 2:00 PM Central Time on a business day starts processing right away. Handling and transit then follow the standard schedule to any Syracuse address.

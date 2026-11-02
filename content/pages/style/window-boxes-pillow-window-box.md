@@ -83,7 +83,7 @@ Pillow window boxes start at $1.00 per piece, the same base as other folding car
 
 A window that wraps onto the curved side costs more to tool than one on the flat top. The film has to be shaped to match the bow rather than cut flat.
 
-Print coverage and any ribbon or tag added for a favor run move the price further from there. Start a request in the [online quote configurator](/customize) with your item size and quantity.
+Print coverage and any ribbon or tag added for a favor run move the price further from there. Start a request in the [step-by-step quote form](/customize) with your item size and quantity.
 
 Orders for event favors often run in bulk, one box per guest. Volume brings the unit price down the same way it does on any other style here.
 

@@ -83,7 +83,7 @@ A quote moves fastest once a few details are settled, regardless of which part o
 
 Product size, weight and quantity come first. Ship-to address matters almost as much, since a coastal warehouse and a Piedmont distribution center handle inbound freight differently in practice.
 
-A structure preference helps too, or you can [start pricing it in the configurator](/customize) directly. Orders placed before 2:00 PM Central Time begin processing that same day.
+A structure preference helps too, or you can [start pricing it in the step-by-step order form](/customize) directly. Orders placed before 2:00 PM Central Time begin processing that same day.
 
 ## Common questions from Piedmont, Triangle and coastal buyers {faq}
 

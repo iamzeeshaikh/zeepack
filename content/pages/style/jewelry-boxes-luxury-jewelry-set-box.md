@@ -48,7 +48,7 @@ A luxury lid rarely uses just one finish. Foil and embossing are often paired, w
 
 Restraint matters here. A lid with three finish types competing for attention often reads as busy rather than premium.
 
-Once the lid direction is set, [start the request in the configurator](/customize) with the finish list attached.
+Once the lid direction is set, [start the request in the step-by-step order form](/customize) with the finish list attached.
 
 ## The lining is the frame the pieces sit inside
 

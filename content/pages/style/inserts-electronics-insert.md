@@ -65,7 +65,7 @@ These details cover most of what we need for a first accurate sample.
 4. Decide the layout order, since the first item seen usually sits at the top.
 5. Confirm the outer box style, since a mailer box and a rigid box allow different cavity depths.
 
-You can also rough this out ahead of time in the [online quote configurator](/customize) before sending the actual items in.
+You can also rough this out ahead of time in the [step-by-step quote form](/customize) before sending the actual items in.
 
 ## Building a kit with several accessories
 

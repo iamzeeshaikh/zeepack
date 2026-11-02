@@ -91,7 +91,7 @@ Most sample delays trace back to missing details at the start of a quote. Work t
 5. Choose exterior and interior print together, since they read as one story.
 6. Confirm the ship-to method, since parcel networks handle boxes roughly.
 
-You can also start from [the online configurator](/customize), which walks through the same order box by box.
+You can also start from [the step-by-step order form](/customize), which walks through the same order box by box.
 
 The most common sizing mistake is measuring the product and stopping there. A box sized to the item alone leaves no room for tissue, a card or an insert, so the lid strains to close.
 

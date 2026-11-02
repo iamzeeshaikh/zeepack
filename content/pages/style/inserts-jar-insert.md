@@ -57,7 +57,7 @@ These five details cover almost every jar insert request we receive.
 4. Say how many jars ship per box, so cavities can be spaced correctly.
 5. Confirm whether the jar is glass or a lighter material such as tin.
 
-Most of this can be roughed out ahead of time in the [online quote configurator](/customize), then refined once we see the jar itself.
+Most of this can be roughed out ahead of time in the [step-by-step quote form](/customize), then refined once we see the jar itself.
 
 ## Matching material to how the jar will be handled
 

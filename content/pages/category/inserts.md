@@ -120,7 +120,7 @@ The fastest quotes come from requests with the product already measured. Include
 
 Also note whether the insert should hide inside a closed box or show when the lid opens. That single detail often decides the material and finish before anything else does.
 
-For fragile or high-value products, mention that up front too. It usually points the quote toward foam or molded pulp instead of plain board. You can also rough out a starting point in the [online packaging quote configurator](/customize) before you send the details across.
+For fragile or high-value products, mention that up front too. It usually points the quote toward foam or molded pulp instead of plain board. You can also rough out a starting point in the [step-by-step packaging order form](/customize) before you send the details across.
 
 ## Common questions about custom inserts {faq}
 

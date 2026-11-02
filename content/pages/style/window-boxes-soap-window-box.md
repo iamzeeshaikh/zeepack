@@ -96,7 +96,7 @@ A bath bomb box with a fully sealed window may cost slightly more than a standar
 
 A soap maker running several scents at once often uses the same box size and window across the whole line. Only the wrap color changes per scent.
 
-Start a request in the [online quote configurator](/customize) with your bar size and typical batch quantity.
+Start a request in the [step-by-step quote form](/customize) with your bar size and typical batch quantity.
 
 ## Questions soap makers ask about a window box {faq}
 

@@ -86,7 +86,7 @@ A larger window, a second finish or an added insert each move the price further 
 
 A repeat order at the same size and finish usually costs less per piece than the first run, once the dieline is already approved.
 
-Start a request in the [online quote configurator](/customize) with your product size to see accurate pricing.
+Start a request in the [step-by-step quote form](/customize) with your product size to see accurate pricing.
 
 ## Questions about rigid window boxes for luxury goods {faq}
 

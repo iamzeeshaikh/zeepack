@@ -63,7 +63,7 @@ A quote moves fastest when the basics arrive together. Whether the ship-to is a 
 1. The product's size, weight and any fragile points.
 2. The quantity needed for this run.
 3. The ship-to address, since a Manhattan walk-up and a suburban dock load differently.
-4. A structure preference, or you can [price the job in the configurator](/customize) directly.
+4. A structure preference, or you can [price the job in the step-by-step order form](/customize) directly.
 5. Any print or finish already chosen for the artwork.
 
 Orders placed before 2:00 PM Central Time begin processing the same day.

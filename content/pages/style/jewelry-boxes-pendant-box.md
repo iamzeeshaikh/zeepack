@@ -71,7 +71,7 @@ A pendant box lid is one of the smallest canvases in the whole range. A design t
 
 Gold foil holds up well on a simple mark, while a long tagline is usually too fine to survive at this size. Blind embossing gives a quiet alternative with no ink at all.
 
-A printed inner lid, seen the instant the lid opens, is worth considering here. It sits directly above the pendant, so it becomes part of the same first glance. Once the mount and finish are settled, [enter the details in the box configurator](/customize).
+A printed inner lid, seen the instant the lid opens, is worth considering here. It sits directly above the pendant, so it becomes part of the same first glance. Once the mount and finish are settled, [enter the details in the box order form](/customize).
 
 ## What changes the price of a pendant box
 

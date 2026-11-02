@@ -51,7 +51,7 @@ A set with a chain-heavy necklace can borrow its drape logic from [a flat neckla
 
 Each piece in a set may need its own type of support. A necklace card, a slotted ring pad and a flat earring card can all live in the same tray. The base under them stays one continuous piece.
 
-Once the piece list and layout are ready, [start the request in the configurator](/customize) to turn them into a quote.
+Once the piece list and layout are ready, [start the request in the step-by-step order form](/customize) to turn them into a quote.
 
 - Keep the lining color consistent across the whole tray, even where the holder type changes.
 - Use the same fabric or paper wrap on every cavity edge, so the tray reads as one surface.

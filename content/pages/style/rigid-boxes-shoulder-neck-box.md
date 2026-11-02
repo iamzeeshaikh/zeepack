@@ -74,7 +74,7 @@ Shoulder neck boxes start at $5.00 per piece. The added ring and the extra assem
 
 Sleeve length, ring diameter, wrap paper and finish all affect the final number. Design support is free, and the shoulder height is always sized to your product.
 
-A sample assembly adds time before production begins, but it removes most of the guesswork around fit. [The online configurator](/customize) can start a quote request with the measurements you already have on hand.
+A sample assembly adds time before production begins, but it removes most of the guesswork around fit. [The step-by-step order form](/customize) can start a quote request with the measurements you already have on hand.
 
 ## What to Send Before Your First Sample Request
 

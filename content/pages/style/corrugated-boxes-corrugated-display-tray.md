@@ -66,7 +66,7 @@ Mixed pallets make this worse, since a light tray can sit under a much heavier o
 3. Confirm whether the tray ships filled, stacks empty, or both.
 4. Choose flexo print, a litho label or plain board for the finish.
 5. Note the flute grade needed to carry the expected weight.
-6. Send the numbers through [the online packaging configurator](/customize) for a quote.
+6. Send the numbers through [the step-by-step packaging order form](/customize) for a quote.
 
 ## When the product needs a lid, not an open top
 

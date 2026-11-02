@@ -88,7 +88,7 @@ If you sell through retailers, their order deadlines come first. Ask your buyers
 
 Mother's Day boxes start at $5.00 per piece. The price depends on quantity, size, wrap paper, insert and finish. A removable sleeve or sticker is a small extra next to reprinting a whole box.
 
-That is the financial case for a date-free design. One run covers May, and leftovers carry into summer gifting. You can also [build a quote in the online configurator](/customize) to test sizes and finishes.
+That is the financial case for a date-free design. One run covers May, and leftovers carry into summer gifting. You can also [build a quote in the step-by-step order form](/customize) to test sizes and finishes.
 
 ## Mother's Day box questions from spring gift brands {faq}
 

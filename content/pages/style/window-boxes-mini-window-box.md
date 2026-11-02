@@ -83,7 +83,7 @@ A small box does use less board per piece. The setup and die work stay roughly t
 
 A brand ordering several small SKUs at once, such as a full jewelry line, often benefits from sharing one box size across items with similar dimensions. That keeps setup and dies to a minimum.
 
-Start a request in the [online quote configurator](/customize) with your exact item measurements to get an accurate first quote.
+Start a request in the [step-by-step quote form](/customize) with your exact item measurements to get an accurate first quote.
 
 ## Questions about sizing a window for small items {faq}
 

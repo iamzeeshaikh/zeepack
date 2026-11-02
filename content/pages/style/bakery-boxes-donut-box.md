@@ -97,7 +97,7 @@ Donut boxes start at $0.75 per piece. A handled dozen box costs more than a simp
 
 Grease-resistant coating, a window lid and full-color print each move the price further. Kraft with a one-color logo stays closest to the starting price.
 
-The [online configurator for bakery quotes](/customize) can price handled dozen boxes alongside singles and half dozens in one request.
+The [step-by-step order form for bakery quotes](/customize) can price handled dozen boxes alongside singles and half dozens in one request.
 
 ## Donut box questions from shop owners {faq}
 

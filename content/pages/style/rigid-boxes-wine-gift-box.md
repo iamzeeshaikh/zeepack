@@ -87,7 +87,7 @@ A shallow slot along the top of the divider wall can hold a flat card without to
 
 Programs that send the same gift box every quarter or every season benefit from keeping the dieline on file. Only the outer print typically needs to change between runs, which keeps setup time short.
 
-[The online configurator](/customize) can start a repeat quote from a known set of dimensions, which saves time compared with resending full specifications each time.
+[The step-by-step order form](/customize) can start a repeat quote from a known set of dimensions, which saves time compared with resending full specifications each time.
 
 ## Cost of a Wine Gift Box
 

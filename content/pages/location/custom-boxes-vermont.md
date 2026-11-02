@@ -71,7 +71,7 @@ That habit carries over to boxes. A craft beverage brand selling in Vermont ofte
 
 Most Vermont producers are not choosing between packaging vendors on volume discounts. They are choosing based on whether a small order is even possible.
 
-Folding cartons and kraft boxes start at $0.75 per piece, and corrugated shippers start at $1.00. Final price still depends on size, material and print, but neither starting point requires a factory-sized order. The [online quote configurator](/customize) builds a request from box type, size and quantity in a few steps.
+Folding cartons and kraft boxes start at $0.75 per piece, and corrugated shippers start at $1.00. Final price still depends on size, material and print, but neither starting point requires a factory-sized order. The [step-by-step quote form](/customize) builds a request from box type, size and quantity in a few steps.
 
 Design support is free, which matters for a producer who has never worked with a packaging vendor before. A first-time brand can send a rough idea rather than a finished dieline.
 

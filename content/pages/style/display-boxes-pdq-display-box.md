@@ -84,7 +84,7 @@ PDQ display boxes start at $1.00 per piece. The final price depends on size, qua
 
 Printing two surfaces costs more than a single pass. Inserts or dividers add parts. Larger runs lower the unit price, since setup is spread across more cases.
 
-When you are ready, [start a PDQ quote in the configurator](/customize) with your size, board and quantity.
+When you are ready, [start a PDQ quote in the order form](/customize) with your size, board and quantity.
 
 ## PDQ questions from brands selling into chains {faq}
 

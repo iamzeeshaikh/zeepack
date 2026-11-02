@@ -102,7 +102,7 @@ Yes. Design support is free on every order, including a first-time buyer's initi
 
 ### Is there an online tool for building a quote?
 
-Yes. The online quote configurator builds a request from box type, size, material, finish and quantity in a few short steps. No phone call is needed to start one.
+Yes. The step-by-step quote form builds a request from box type, size, material, finish and quantity in a few short steps. No phone call is needed to start one.
 
 ### Can an office order boxes sized for file storage?
 

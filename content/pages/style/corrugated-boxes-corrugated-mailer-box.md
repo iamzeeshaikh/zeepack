@@ -67,7 +67,7 @@ Either flute can carry a printed exterior. The choice between them comes down to
 3. Decide between E flute and B flute based on the item's weight.
 4. Choose plain kraft, a one-color logo or full exterior print.
 5. Confirm whether any thin void fill is needed for movement control.
-6. Submit the sizes through [the online packaging configurator](/customize) for a quote.
+6. Submit the sizes through [the step-by-step packaging order form](/customize) for a quote.
 
 ## When a mailer runs out of strength
 

@@ -70,7 +70,7 @@ Strapping or shrink film keeps a pallet of double wall cases together for the tr
 4. Estimate how many boxes will sit on top of it in storage.
 5. Mention humidity, cold storage or outdoor staging if any of them apply.
 6. Decide on print, since a one-color logo and handling marks often suffice.
-7. Build a quote request in [the online packaging configurator](/customize) or send the list by email.
+7. Build a quote request in [the step-by-step packaging order form](/customize) or send the list by email.
 
 ## When double wall is more box than you need
 

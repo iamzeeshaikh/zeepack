@@ -81,7 +81,7 @@ CMYK and Pantone printing both hold color well across a large batch. That matter
 
 A quote comes together fastest when the shipping method is clear from the start, since that changes which box specification makes sense. Truck freight and air cargo call for different priorities entirely.
 
-Send the item's size and weight, the quantity, and whether the shipment moves by truck, air or a mix of both. A structure preference helps too, or [start pricing it in the configurator](/customize) directly.
+Send the item's size and weight, the quantity, and whether the shipment moves by truck, air or a mix of both. A structure preference helps too, or [start pricing it in the step-by-step order form](/customize) directly.
 
 Once approved, an order begins processing the same day when it is placed before 2:00 PM Central Time on a business day.
 

@@ -78,7 +78,7 @@ Most Ohio orders follow the same short path. The details you send at the start d
 
 1. Send the product size, weight and the quantity you need.
 2. Tell us where the boxes will ship, such as your plant, a 3PL or a retailer's warehouse.
-3. Pick a structure yourself, or [price your box in the ZEEPACK configurator](/customize).
+3. Pick a structure yourself, or [price your box in the ZEEPACK order form](/customize).
 4. Sign off on a digital proof that shows the flat layout and your art.
 5. Receive the boxes at your dock, with free shipping anywhere in Ohio.
 ## Mailers for central Ohio's online sellers

@@ -58,7 +58,7 @@ Getting the collar depth right on the first try saves a sample round. Work throu
 4. Decide if the front panel needs a window or stays fully printed.
 5. Confirm the quantity, since larger runs lower the price per piece.
 
-Send those numbers with your quote request. You can also [build a quote in the configurator](/customize) using the same size, board and finish choices.
+Send those numbers with your quote request. You can also [build a quote in the step-by-step order form](/customize) using the same size, board and finish choices.
 
 A second sample round is rarely about the box itself. It is almost always a missed lid height or a label edge nobody measured.
 

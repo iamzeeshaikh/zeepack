@@ -35,7 +35,7 @@ export const hubPages: Array<{ slug: string; path: string; name: string }> = [
   { slug: "products", path: "/products", name: "Packaging products" },
   { slug: "industries", path: "/industries", name: "Industries" },
   { slug: "blog", path: "/blog", name: "Packaging blog" },
-  { slug: "customize", path: "/customize", name: "Packaging configurator" },
+  { slug: "customize", path: "/customize", name: "Design Your Custom Box" },
   { slug: "contact", path: "/contact", name: "Contact ZEEPACK" },
   { slug: "quote", path: "/quote", name: "Packaging quote" },
 ];

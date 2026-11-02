@@ -64,7 +64,7 @@ Most New York orders move faster once the shipping details are settled up front.
 1. Measure the product and note anything fragile or awkward to nest.
 2. Say whether the ship-to is a store, a mailroom or an apartment building.
 3. Confirm the quantity for this run.
-4. Choose a structure, or [start a quote in the online configurator](/customize).
+4. Choose a structure, or [start a quote in the step-by-step order form](/customize).
 5. Approve the digital proof before the run goes into production.
 
 Orders placed before 2:00 PM Central Time begin processing that same day. Handling then runs 3 to 5 business days before the order ships from Pennsylvania to New York City.

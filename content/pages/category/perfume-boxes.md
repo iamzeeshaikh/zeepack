@@ -115,7 +115,7 @@ Perfume boxes start at $5.00 per piece. Size, quantity, insert material, board w
 
 A single bottle box with one finish sits closer to the starting price. A multi-bottle set with foam inserts and two finishes costs more, because it uses more board and more labor.
 
-Larger quantities lower the per-piece cost, since setup work is spread across more boxes. Design support is free either way, and it makes sense to [build a quote in the configurator](/customize) once you know your bottle.
+Larger quantities lower the per-piece cost, since setup work is spread across more boxes. Design support is free either way, and it makes sense to [build a quote in the step-by-step order form](/customize) once you know your bottle.
 
 A second finish or a printed inner lid each add a little to the piece price. So does a deeper insert cavity, since it uses more foam or paperboard per box.
 

@@ -52,7 +52,7 @@ None of these settings call for a taller case. A shorter, wider footprint reads 
 3. Choose whether the interior face needs its own printed panel.
 4. Pick SBS, kraft or rigid board based on where the case will sit.
 5. Send front panel artwork sized to the shorter, opened height, not the closed case.
-6. Confirm through [the online configurator](/customize) whether a shelf or a counter is the target.
+6. Confirm through [the step-by-step order form](/customize) whether a shelf or a counter is the target.
 
 Sending only the closed case height is the most common gap in a first quote. Both the closed and opened heights matter, since the artwork has to read correctly at each stage.
 
