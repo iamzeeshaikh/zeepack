@@ -23,8 +23,6 @@ import { ContentBody } from "@/components/content/content-body";
 import { requirePageContent } from "@/lib/content/parse";
 import {
   buildFaqSchema,
-  buildOrganizationSchema,
-  buildWebsiteSchema,
   createMetadata,
 } from "@/lib/seo";
 
@@ -207,8 +205,6 @@ const offerCards = [
 export default function HomePage() {
   const faqs = content.faq?.items ?? [];
   const faqSchema = buildFaqSchema(faqs);
-  const organizationSchema = buildOrganizationSchema();
-  const websiteSchema = buildWebsiteSchema();
 
   return (
     <>
@@ -551,14 +547,6 @@ export default function HomePage() {
         secondaryHref="/customize"
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

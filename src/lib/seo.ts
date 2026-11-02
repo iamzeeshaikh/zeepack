@@ -80,11 +80,12 @@ export function buildOrganizationSchema() {
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.siteUrl,
-    logo: `${siteConfig.siteUrl}/og-default.jpg`,
+    logo: `${siteConfig.siteUrl}/logo.png`,
     email: siteConfig.email,
     telephone: siteConfig.phone,
     foundingDate: "2020",
     legalName: "ZEE Pack",
+    alternateName: ["Zee Pack", "ZEE Pack"],
     description: siteConfig.description,
     address: {
       "@type": "PostalAddress",
@@ -125,6 +126,7 @@ export function buildWebsiteSchema() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteConfig.name,
+    alternateName: ["Zee Pack", "ZEE Pack"],
     url: siteConfig.siteUrl,
     inLanguage: "en-US",
   };
