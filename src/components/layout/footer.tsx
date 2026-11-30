@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Mail, MapPin, PhoneCall } from "lucide-react";
+import { ArrowRight, Mail, MapPin, PhoneCall, Star } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -122,6 +122,15 @@ export function Footer() {
                 <MapPin className="mt-0.5 size-4 shrink-0 text-[var(--color-gold)]" />
                 <span>{siteConfig.address}</span>
               </div>
+              <a
+                href="https://www.trustpilot.com/review/zeepack.co"
+                target="_blank"
+                rel="noopener"
+                className="flex items-start gap-3 text-[0.88rem] text-white/60 transition hover:text-[var(--color-gold-strong)]"
+              >
+                <Star className="mt-0.5 size-4 shrink-0 text-[var(--color-gold)]" />
+                <span>Review us on Trustpilot</span>
+              </a>
             </div>
 
             {/* Response time badge */}
