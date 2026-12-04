@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Boulder Wellness Brands | ZEEPACK
 description: Custom kraft, supplement and sustainable boxes for Boulder's natural food and wellness brands. Packaging built for a market that reads the label first.
-h1: Custom Boxes for a Town That Reads the Label First
+h1: Custom Boxes for Boulder, a Town That Reads the Label First
 eyebrow: Boulder packaging
 intro: Boulder shoppers check ingredients before price. That habit, built around a dense cluster of natural food, supplement and outdoor brands, shapes what a package here has to say and prove.
 ctaTitle: Tell us what your Boulder product needs to say on the box

@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Ogden Brands | ZEEPACK
 description: Custom boxes for Ogden outdoor gear makers, manufacturers and retailers. Corrugated, mailer and rigid boxes built for a railroad town turned gear hub.
-h1: Custom Packaging for a City Built by a Railroad Junction
+h1: Custom Packaging for Ogden, a City Built by a Railroad Junction
 eyebrow: Ogden packaging
 intro: Ogden grew up around a railroad meeting point long before it became an outdoor gear hub. Both histories still shape how packaging moves through the city today. This page covers both.
 ctaTitle: Tell us if your Ogden shipment moves by rail or by parcel

@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Madison, Wisconsin | ZEEPACK
 description: Custom packaging for Madison's farmers market, biotech and university economy, built for a city squeezed onto a narrow isthmus.
-h1: Custom Boxes for a Capital City on an Isthmus
+h1: Custom Boxes for Madison, a Capital City on an Isthmus
 eyebrow: Madison packaging
 intro: Madison sits on a narrow strip of land between two lakes, and that geography shapes a city built around a university, state government and a famous market.
 ctaTitle: Tell us what your Madison brand is packaging

@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Eugene, Oregon Brands | ZEEPACK
 description: Custom kraft, sustainable and cannabis-friendly packaging for Eugene's university, running culture and timber-region businesses.
-h1: Custom Packaging for Track Town's Campus and Timber Economy
+h1: Custom Packaging for Eugene's Campus and Timber Economy
 eyebrow: Eugene packaging
 intro: Eugene mixes a major university, a running culture that draws international events, and a timber-region economy. This page covers what each one needs from packaging.
 ctaTitle: Tell us about your Eugene packaging project

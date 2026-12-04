@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Seattle Brands | ZEEPACK
 description: Custom boxes for Seattle sellers, built around e-commerce return habits, coffee roast freshness and nine months of rain a year.
-h1: Custom Packaging for a City That Shaped Online Shopping
+h1: Custom Packaging for Seattle, Where Online Shopping Took Shape
 eyebrow: Seattle packaging
 intro: Seattle is where a lot of modern e-commerce packaging habits started. It is also where nine months of rain test every box that leaves a warehouse.
 ctaTitle: Tell us what your Seattle warehouse ships out

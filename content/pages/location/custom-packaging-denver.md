@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Denver Brands | ZEEPACK
 description: Custom cannabis, mailer and rigid boxes for Denver dispensaries, beverage brands and startups. Packaging built around the mile-high pillow effect.
-h1: Custom Packaging for the Mile-High City's Regulated Brands
+h1: Custom Packaging for Denver's Regulated Brands
 eyebrow: Denver packaging
 intro: Denver sits a mile above sea level, which is a real packaging variable here and almost nowhere else. Add a mature cannabis market, and the city asks more of a box than most.
 ctaTitle: Tell us what your Denver product is and how it is sealed

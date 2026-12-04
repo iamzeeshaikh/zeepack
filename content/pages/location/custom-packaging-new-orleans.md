@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for New Orleans Food Brands | ZEEPACK
 description: Custom boxes for New Orleans hot sauce, praline, coffee and gift brands. Food boxes, gift boxes and display boxes sized to your product and its season.
-h1: Packaging for a City That Ships Its Food Culture Everywhere
+h1: Packaging for New Orleans, a City That Ships Its Food Culture Everywhere
 eyebrow: New Orleans packaging
 intro: New Orleans sells its cooking, its music and its festivals to visitors, then ships the same flavors to customers who cannot visit. That trip needs a box built for it.
 ctaTitle: Tell us about your New Orleans product and its shipping season

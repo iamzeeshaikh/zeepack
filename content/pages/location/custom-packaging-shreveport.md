@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Shreveport, Louisiana | ZEEPACK
 description: Custom boxes for Shreveport healthcare, gaming and retail brands. Folding cartons, product boxes and gift boxes sized to order, with free USA shipping.
-h1: Packaging for Northwest Louisiana's Crossroads City
+h1: Packaging for Shreveport, Northwest Louisiana's Crossroads City
 eyebrow: Shreveport packaging
 intro: Shreveport sits far from the rest of Louisiana, closer to Dallas than to New Orleans. Its healthcare, gaming and manufacturing mix looks more like a Texas border city than a Gulf Coast one.
 ctaTitle: Tell us about your Shreveport order and where it ships

@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Albuquerque Brands | ZEEPACK
 description: Custom cannabis, mailer and rigid box packaging for Albuquerque brands, sized for the city's tech, government, film and dispensary retail base.
-h1: Custom Packaging for New Mexico's Largest City
+h1: Custom Packaging for Albuquerque, New Mexico's Largest City
 eyebrow: Albuquerque packaging
 intro: Albuquerque sits where two major interstates cross, anchoring a mix of national labs, film production, cannabis retail and everyday consumer goods.
 ctaTitle: Tell us about your Albuquerque product and channel

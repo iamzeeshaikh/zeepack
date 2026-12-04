@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Bangor, Maine | ZEEPACK
 description: Custom packaging for Bangor healthcare, retail and manufacturing brands. Product boxes, folding cartons and corrugated shippers sized to your order.
-h1: Packaging for Northern Maine's Gateway City
+h1: Packaging for Bangor, Northern Maine's Gateway City
 eyebrow: Bangor packaging
 intro: Bangor sits where Interstate 95 meets the road north to Maine's forests and coastline. It is smaller than Portland, but it works harder as a supply point for everything past it.
 ctaTitle: Tell us about your Bangor order and where it ships next

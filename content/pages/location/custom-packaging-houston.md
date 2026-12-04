@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Houston Brands | ZEEPACK
 description: Custom boxes for Houston companies shipping through the port or a Gulf Coast warehouse. Corrugated, rigid and mailer boxes sized to your product and climate.
-h1: Custom Packaging for a City Built Around a Ship Channel
+h1: Custom Packaging for Houston, a City Built Around a Ship Channel
 eyebrow: Houston packaging
 intro: Houston ships bulk chemicals by water and medical devices by air, often from the same metro area. Humidity affects both differently. This page walks through what changes when your warehouse sits on the Gulf Coast.
 ctaTitle: Tell us about your Houston shipment and its storage conditions

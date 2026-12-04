@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Baton Rouge, Louisiana | ZEEPACK
 description: Custom packaging for Baton Rouge institutions, food processors and retailers. Corrugated shippers, product boxes and folding cartons sized to your order.
-h1: Packaging for a Capital City Built Around a River Bend
+h1: Packaging for Baton Rouge, a Capital Built Around a River Bend
 eyebrow: Baton Rouge packaging
 intro: Baton Rouge sits where a refining complex, a state capitol and a major university all draw on the same stretch of the Mississippi River. Each one buys packaging on its own terms.
 ctaTitle: Tell us about your Baton Rouge order and its destination

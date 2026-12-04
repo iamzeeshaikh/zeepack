@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Santa Fe Artisan Brands | ZEEPACK
 description: Custom gift, candle and rigid box packaging for Santa Fe artisan and gallery brands, sized for the country's oldest state capital and its arts market.
-h1: Custom Boxes for the Country's Oldest Capital
+h1: Custom Boxes for Santa Fe, the Country's Oldest Capital
 eyebrow: Santa Fe packaging
 intro: Santa Fe is the oldest state capital in the country and sits at one of the highest elevations of any American city. Both facts shape what its packaging needs to do.
 ctaTitle: Tell us about your Santa Fe gallery or studio brand

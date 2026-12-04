@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Henderson, Nevada Brands | ZEEPACK
 description: Custom supplement, rigid and cannabis packaging for Henderson, Nevada brands, sized for the city's healthcare, wellness and suburban retail base.
-h1: Custom Packaging for a City Built Twice Over
+h1: Custom Packaging for Henderson, a City Built Twice Over
 eyebrow: Henderson packaging
 intro: Henderson began as a wartime industrial town and grew into one of Nevada's largest suburbs. Its packaging demand now leans toward healthcare, wellness and retail rather than industry.
 ctaTitle: Tell us about your Henderson product line

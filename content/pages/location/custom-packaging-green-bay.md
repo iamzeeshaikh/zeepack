@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Green Bay, Wisconsin | ZEEPACK
 description: Custom boxes for Green Bay's food processing, port and game-day retail economy, built around a real Lake Michigan winter.
-h1: Custom Packaging for a Food, Port and Game-Day Economy
+h1: Custom Packaging for Green Bay's Food, Port and Game-Day Economy
 eyebrow: Green Bay packaging
 intro: Green Bay runs on food processing and shipping most weeks, then swings hard toward retail and tourism on a home football weekend. Both sides need different boxes.
 ctaTitle: Share what your Green Bay company is packaging

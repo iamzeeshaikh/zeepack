@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Augusta, Maine | ZEEPACK
 description: Custom boxes for Augusta state offices, food processors and retailers. Folding cartons, product boxes and food boxes sized to order, shipped free in the USA.
-h1: Packaging for Maine's Small, Steady Capital City
+h1: Packaging for Augusta, Maine's Small, Steady Capital
 eyebrow: Augusta packaging
 intro: Augusta is Maine's capital, but it is smaller than either Portland or Bangor. State offices, food processors and local retailers set a quieter, steadier packaging pattern here.
 ctaTitle: Tell us about your Augusta order and what it needs to survive

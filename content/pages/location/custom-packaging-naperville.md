@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Naperville, Illinois | ZEEPACK
 description: Custom rigid, gift and folding carton boxes for Naperville, Illinois, built around downtown retail, corporate campuses and school-tied buying seasons.
-h1: Custom Packaging for a Suburb That Buys Like a Small City
+h1: Custom Packaging for Naperville, a Suburb That Buys Like a Small City
 eyebrow: Naperville packaging
 intro: Naperville is a suburb by name, but its downtown, corporate campuses and school calendar create packaging demand closer to a small city's.
 ctaTitle: Tell us where your Naperville order fits

@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Biloxi, Mississippi | ZEEPACK
 description: Custom boxes for Biloxi casino resorts, seafood brands and gift shops. Gift boxes, rigid boxes and food boxes sized to order, with free USA shipping.
-h1: Packaging Built for a Resort Coast and a Fishing Town
+h1: Biloxi Packaging Built for a Resort Coast and a Fishing Town
 eyebrow: Biloxi packaging
 intro: Biloxi built a resort skyline over an older fishing and seafood town. Both economies still shape what a Biloxi business needs from a box.
 ctaTitle: Send us your Biloxi order and its target date

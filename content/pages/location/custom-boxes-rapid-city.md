@@ -1,7 +1,7 @@
 ---
 title: Custom Boxes for Rapid City, SD Brands | ZEEPACK
 description: Custom packaging for Rapid City businesses near Mount Rushmore and the Black Hills. Gift, display, food and kraft boxes sized for a tourism-driven economy.
-h1: Custom Boxes for the Black Hills' Gateway City
+h1: Custom Boxes for Rapid City, the Black Hills' Gateway
 eyebrow: Rapid City packaging
 intro: Rapid City sells to millions of one-time visitors a year, not to repeat local customers. That single fact shapes almost every packaging decision a shop here makes.
 ctaTitle: Tell us about your Rapid City product and its season

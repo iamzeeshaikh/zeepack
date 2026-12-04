@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging in Baltimore, Maryland | ZEEPACK
 description: Custom boxes for Baltimore port, biotech, food and retail businesses. Rigid boxes, folding cartons, food boxes and supplement cartons sized to your product.
-h1: Custom Packaging for a Port City and a Research Hub
+h1: Custom Packaging for Baltimore's Port and Research Hub
 eyebrow: Baltimore packaging
 intro: Baltimore runs two economies that rarely overlap. A working container port sits a few miles from one of the densest biotech clusters on the East Coast.
 ctaTitle: Describe the Baltimore shipment you need packaged

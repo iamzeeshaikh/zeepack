@@ -1,7 +1,7 @@
 ---
 title: Custom Packaging for Norman, Oklahoma Brands | ZEEPACK
 description: Custom mailer, folding carton and food-grade packaging for Norman's university-driven retail, restaurant and small business economy.
-h1: Custom Packaging for a University Town That Ships Online
+h1: Custom Packaging for Norman, a University Town That Ships Online
 eyebrow: Norman packaging
 intro: Norman runs on a large university calendar, a growing tech sector and a steady restaurant scene. This page looks at what each one needs from a box.
 ctaTitle: Get a quote for your Norman order
