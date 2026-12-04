@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Menu, PhoneCall, X } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
 import { CartLink } from "@/components/cart/cart-link";
@@ -298,6 +298,40 @@ function DesktopMenuTrigger({
   dropdownAlign?: "center" | "left";
   children: ReactNode;
 }) {
+  // Keep the dropdown panel inside the viewport. The panel is centred (or
+  // left-aligned) on its trigger, which pushes wide menus past the left edge
+  // when the trigger sits near the logo (Products at 1024-1440px). Measure the
+  // panel's natural position and nudge it back in with a 16px gutter.
+  const panelRef = useRef<HTMLDivElement>(null);
+  const shiftRef = useRef(0);
+
+  const fitToViewport = useCallback(() => {
+    const el = panelRef.current;
+    if (!el) return;
+    const gutter = 16;
+    const rect = el.getBoundingClientRect();
+    const left = rect.left - shiftRef.current;
+    const right = rect.right - shiftRef.current;
+    const viewport = document.documentElement.clientWidth;
+    let next = 0;
+    if (left < gutter) next = gutter - left;
+    else if (right > viewport - gutter) next = Math.max(gutter - left, viewport - gutter - right);
+    next = Math.round(next);
+    if (next !== shiftRef.current) {
+      shiftRef.current = next;
+      el.style.marginLeft = next ? `${next}px` : "";
+    }
+  }, []);
+
+  useLayoutEffect(() => {
+    fitToViewport();
+  }, [fitToViewport, isOpen]);
+
+  useEffect(() => {
+    window.addEventListener("resize", fitToViewport);
+    return () => window.removeEventListener("resize", fitToViewport);
+  }, [fitToViewport]);
+
   return (
     <div
       className="relative inline-flex shrink-0"
@@ -319,6 +353,7 @@ function DesktopMenuTrigger({
       </button>
 
       <div
+        ref={panelRef}
         className={cn(
           "absolute top-full z-50 w-max",
           dropdownAlign === "center" ? "left-1/2 -translate-x-1/2" : "left-0",
