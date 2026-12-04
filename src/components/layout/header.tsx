@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { CartLink } from "@/components/cart/cart-link";
 import { Container } from "@/components/ui/container";
 import { Logo } from "@/components/ui/logo";
-import { navigation, productMenuGroups, siteConfig } from "@/data/site";
+import { industryGroups, navigation, productMenuGroups, siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 type MenuKey = "products" | "industries" | "locations" | null;
@@ -425,33 +425,6 @@ function ProductsMenu() {
     </div>
   );
 }
-
-const industryGroups = [
-  {
-    label: "Beauty & Personal Care",
-    slugs: ["cosmetics", "skincare", "hair-care", "soap-bath", "perfume", "mens-grooming"],
-  },
-  {
-    label: "Health & Wellness",
-    slugs: ["health-wellness", "supplements", "cbd", "fitness", "pharmacy", "natural-organic"],
-  },
-  {
-    label: "Food & Beverage",
-    slugs: ["food", "bakery", "coffee-tea", "chocolate", "wine-spirits", "restaurant"],
-  },
-  {
-    label: "Fashion & Lifestyle",
-    slugs: ["fashion", "jewelry", "luxury-fashion", "home-decor", "accessories", "footwear"],
-  },
-  {
-    label: "Gifts & Occasions",
-    slugs: ["luxury-gifts", "corporate-gifts", "gift-baskets", "wedding-events", "holiday-seasonal", "corporate-events"],
-  },
-  {
-    label: "Retail & Commerce",
-    slugs: ["ecommerce", "subscription-boxes", "pet-products", "electronics", "baby-products", "boutique-retail"],
-  },
-];
 
 function IndustriesMenu({ industryNames }: { industryNames: Record<string, string> }) {
 

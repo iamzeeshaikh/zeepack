@@ -54,6 +54,7 @@ export const productMenuGroups = [
       { label: "Window Boxes", href: "/products/window-boxes" },
       { label: "Kraft Boxes", href: "/products/kraft-boxes" },
       { label: "Corrugated Boxes", href: "/products/corrugated-boxes" },
+      { label: "Sustainable Packaging", href: "/products/sustainable-packaging" },
     ],
   },
   {
@@ -67,19 +68,51 @@ export const productMenuGroups = [
       { label: "Wax Melt Boxes", href: "/products/wax-melt-boxes" },
       { label: "CBD Packaging", href: "/products/cbd-packaging" },
       { label: "Supplement Packaging", href: "/products/supplement-packaging" },
-      { label: "Food & Bakery Boxes", href: "/products/food-boxes" },
+      { label: "Mylar Bags & Pouches", href: "/products/mylar-bags" },
     ],
   },
   {
-    title: "Supporting Layers",
+    title: "Food & Accessories",
     items: [
+      { label: "Food Packaging Boxes", href: "/products/food-boxes" },
+      { label: "Bakery Boxes", href: "/products/bakery-boxes" },
+      { label: "Cake Boxes", href: "/products/cake-boxes" },
+      { label: "Candy Boxes", href: "/products/candy-boxes" },
+      { label: "Coffee & Tea Packaging", href: "/products/coffee-tea-boxes" },
       { label: "Tissue Paper", href: "/products/custom-tissue-paper" },
       { label: "Paper Bags", href: "/products/paper-bags" },
       { label: "Sleeves", href: "/products/sleeves" },
       { label: "Inserts", href: "/products/inserts" },
       { label: "Labels & Stickers", href: "/products/labels-and-stickers" },
-      { label: "Sustainable Packaging", href: "/products/sustainable-packaging" },
     ],
+  },
+];
+
+/** Industries shown in the header menu, so every page links to them. */
+export const industryGroups = [
+  {
+    label: "Beauty & Personal Care",
+    slugs: ["cosmetics", "skincare", "hair-care", "soap-bath", "perfume", "mens-grooming"],
+  },
+  {
+    label: "Health & Wellness",
+    slugs: ["health-wellness", "supplements", "cbd", "fitness", "pharmacy", "natural-organic"],
+  },
+  {
+    label: "Food & Beverage",
+    slugs: ["food", "bakery", "coffee-tea", "chocolate", "wine-spirits", "restaurant"],
+  },
+  {
+    label: "Fashion & Lifestyle",
+    slugs: ["fashion", "jewelry", "luxury-fashion", "home-decor", "accessories", "footwear"],
+  },
+  {
+    label: "Gifts & Occasions",
+    slugs: ["luxury-gifts", "corporate-gifts", "gift-baskets", "wedding-events", "holiday-seasonal", "corporate-events"],
+  },
+  {
+    label: "Retail & Commerce",
+    slugs: ["ecommerce", "subscription-boxes", "pet-products", "electronics", "baby-products", "boutique-retail"],
   },
 ];
 

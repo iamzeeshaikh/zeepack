@@ -2643,11 +2643,15 @@ function buildStyleRecords() {
       return style;
     });
 
-    styles.forEach((style) => {
-      style.relatedProducts = styles
-        .filter((item) => item.slug !== style.slug)
-        .slice(0, 3)
-        .map((item) => item.slug);
+    // Each style links to the next three in its category, wrapping round.
+    // Taking the first three for every page sent all sibling links to the
+    // same three styles and left the rest with only the category page.
+    styles.forEach((style, index) => {
+      const count = Math.min(3, styles.length - 1);
+      style.relatedProducts = Array.from(
+        { length: count },
+        (_, offset) => styles[(index + offset + 1) % styles.length].slug,
+      );
     });
   });
 

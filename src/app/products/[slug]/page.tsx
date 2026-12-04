@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 
 import { AddToCart } from "@/components/cart/add-to-cart";
 import { ContentBody } from "@/components/content/content-body";
-import { ContentFaq, ContentFaqSchema, ContentGallery, RelatedCards } from "@/components/content/content-sections";
+import { ContentFaq, ContentFaqSchema, ContentGallery, RelatedCards, RelatedChips } from "@/components/content/content-sections";
 import { PageLeadForm } from "@/components/forms/page-lead-form";
 import { EditorialHero } from "@/components/sections/editorial-page-sections";
 import { Container } from "@/components/ui/container";
@@ -11,6 +11,7 @@ import { LazyConfigurator } from "@/components/ui/lazy-configurator";
 import { ProductReviews } from "@/components/ui/product-reviews";
 import { ProductTrustStrip } from "@/components/ui/product-trust-strip";
 import { categories, getCategoryBySlug } from "@/data/categories";
+import { getIndustriesForCategory } from "@/data/category-industries";
 import { getCategoryGallery, getCategorySeoKeywords, getCategorySupportImage } from "@/data/category-page-content";
 import { MIN_ORDER_QTY, formatPrice, getUnitPrice } from "@/data/pricing";
 import { getProductStylesByCategory } from "@/data/product-styles";
@@ -139,6 +140,14 @@ export default async function ProductCategoryPage({
       <RelatedCards
         title={meta.relatedTitle}
         items={styles.map((style) => ({ name: style.title, href: `/products/styles/${style.slug}`, image: style.image }))}
+      />
+
+      <RelatedChips
+        title={`Industries that order ${category.name}`}
+        items={getIndustriesForCategory(category.slug).map((industry) => ({
+          name: industry.name,
+          href: `/industries/${industry.slug}`,
+        }))}
       />
 
       <PageLeadForm context={category.name} title={meta.formTitle} description={meta.formText || undefined} />
