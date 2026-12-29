@@ -75,6 +75,19 @@ Board thickness is measured in points. One point is a thousandth of an inch. Sma
 
 We suggest a caliper once we know the product's weight. Our notes on [choosing lower-impact packaging materials](/sustainability) cover the recycled options in more depth.
 
+## Heavy duty folding cartons, and where paperboard stops
+
+Heavy duty folding cartons are still a single sheet of paperboard. The extra strength comes from a thicker caliper, a locked base and panels that brace each other. No flute is involved.
+
+Think about which part fails first. On a dense product it is almost always the bottom. Side walls come next, and the top flap rarely gives trouble.
+
+1. Move from a tuck bottom to a glued auto-lock base.
+2. Raise the caliper until the front panel stays flat with the product inside.
+3. Fit a paperboard insert that touches two facing walls, so the walls support each other.
+4. Ask for the grain to run around the body of a tall carton, which resists bulging.
+
+Past that point, more paperboard stops helping. If a filled carton will be stacked deep or shipped alone, use E flute corrugated instead. It prints almost as cleanly and takes a knock far better.
+
 ## Getting the size right the first time
 
 A carton is sized by its inside dimensions, written as length by width by depth. Length and width describe the opening. Depth runs from the opening to the far end.
@@ -95,6 +108,18 @@ Multipack cartons hold two or more units in one box. Think of a trio of lip balm
 A multipack needs dividers or an insert, so the units cannot knock together. Paperboard dividers are the lightest option. Die-cut cavities hold odd shapes more firmly.
 
 The outer print works harder too. It has to name every unit inside and still read from the aisle. A window, or a [sleeve carton that slides over a tray](/products/styles/folding-cartons-sleeve-carton), lets shoppers see the set without opening it.
+
+## Cartons that have to work on a retail shelf
+
+A shopper sees one panel, from a few feet away, with a rival on each side. Plan that face first and fit everything else around it.
+
+- **Peg or shelf.** A hang tab needs its own board above the top flap, and the filled weight has to suit the hook.
+- **Facing width.** Ask the store how wide one facing can be before you fix the front panel.
+- **Barcode.** Keep it on a flat side or back panel, clear of folds, with quiet space on both ends.
+- **Tamper evidence.** A perforated strip or a seal label shows whether the carton was opened.
+- **Case pack.** Choose how many cartons fill one shipping case, since stores order by the case.
+
+Food needs one more check. Decide whether the carton touches the food or only holds an inner bag. Direct contact calls for a food grade board and suitable inks, so say so in the first message.
 
 ## Making a paperboard carton feel premium
 

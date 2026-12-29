@@ -77,6 +77,21 @@ Outside dimensions grow with board thickness. Carriers bill many light parcels b
 
 If you sell several products, list them all in one request. It is often possible to cover a catalog with a few shared sizes instead of one box per item.
 
+## Large corrugated boxes need more than a bigger blank
+
+A large corrugated box is not a small one scaled up. Long panels bow, wide flaps sag and the bottom seam carries more of the load. The board has to change along with the size.
+
+| Panel or load | What tends to go wrong | What to ask for |
+| --- | --- | --- |
+| Long, light goods such as bedding or lampshades | Side walls bow outward | C flute instead of B, with a close fit |
+| Wide base with a heavy item | Bottom flaps drop at the center | Double wall, plus a pad across the floor |
+| Tall, narrow product | The case tips and lands on a corner | Corner posts or a full-height insert |
+| Flat items such as frames or panels | Bending across the middle | A folder style that wraps the item in extra layers |
+
+Freight cost climbs quickly too. Carriers price large, light parcels on volume and add charges past set length and girth limits. Check your carrier's current limits before you lock the size, because one inch can move a box into a dearer band.
+
+Print also behaves differently at this scale. A one-color logo on two panels looks deliberate on a big case. Full coverage uses far more ink and shows every rub mark.
+
 ## Price drivers above the $1.00 starting point
 
 Custom corrugated boxes start at $1.00 per piece. From there, the quote moves with a handful of choices. Setup is spread across the run, so larger quantities lower the unit price.
@@ -112,7 +127,16 @@ Cold has its own effect. Packing tape grips poorly on very cold board, so seal c
 
 ## Corrugated plastic, fanfold and other near neighbors
 
-Some searches for custom corrugated plastic boxes mean a different material. Corrugated plastic is a polypropylene sheet with a fluted core. It suits reusable totes and signs rather than paper packaging.
+Custom corrugated plastic boxes share a name with these boxes but not a material. Corrugated plastic is a polypropylene sheet with a fluted core. The two are bought for different reasons.
+
+| Question | Corrugated paperboard | Corrugated plastic |
+| --- | --- | --- |
+| How many trips? | Usually one, sometimes a return | Many, as a reusable tote |
+| What about water? | Weakens when wet | Sheds water |
+| How does it print? | Flexo, litho label or digital | Usually screen or flatbed print |
+| Where does it go afterward? | Most curbside paper bins | Rarely accepted at the curb |
+
+Boxes on this page are the paper kind. Choose plastic for a closed loop, such as parts moving between two of your own buildings. Choose paper when the box goes to a customer and stays there.
 
 Z-fold, or fanfold, corrugated is a long continuous sheet folded back and forth. Large warehouses feed it into box-making machines on demand. This category covers finished, printed boxes instead.
 
@@ -155,6 +179,10 @@ Yes. Measure your current box on the inside and send those three numbers. The ne
 ### Is there help with corrugated artwork?
 
 Yes, design support is free. Send your logo and brand colors. You will see a proof on the dieline before printing starts.
+
+### Are corrugated cartons, containers and boxes different things?
+
+Not in practice. Carton, container and case are trade words for the same fluted board box. Folding carton is the exception, since that means thin paperboard with no flute. State the flute or the packed weight and the wording stops mattering.
 
 ### Does a double wall box always need a pallet?
 

@@ -93,6 +93,18 @@ Most sample delays trace back to missing details at the start of a quote. Work t
 
 You can also start from [the step-by-step order form](/customize), which walks through the same order box by box.
 
+Every mailer is cut to your numbers, so there is no stock chart to pick from. These footprints are only a place to start the conversation. All are inside measurements in inches.
+
+| Rough inside size | Often holds | Watch for |
+| --- | --- | --- |
+| 6 x 4 x 2 | Jewelry, lip products, small accessories | Room for a shipping label on top |
+| 9 x 6 x 2 | One folded tee, a paperback, a skincare duo | Bottle caps that stand taller than 2 inches |
+| 10 x 8 x 4 | Mugs, candles, a small gift set | Space for an insert around glass |
+| 12 x 9 x 4 | Hoodies, shoes without their box, monthly kits | Empty corners once the kit is packed |
+| 14 x 10 x 5 | Outerwear, larger sets, several items together | Lid bowing, which a heavier flute reduces |
+
+Pack a real order into a plain box close to one of these before you commit. Ten minutes at the packing bench settles more than a drawing does.
+
 The most common sizing mistake is measuring the product and stopping there. A box sized to the item alone leaves no room for tissue, a card or an insert, so the lid strains to close.
 
 The second common mistake is picking a finish before the print art exists. A soft-touch coating and a heavy black background behave differently together than either does alone, so it helps to test them as a pair.
@@ -112,6 +124,17 @@ Larger quantities lower the per-piece cost, because the same setup work is share
 Quantity has the biggest single effect on the final number. A brand testing a new product often orders a smaller batch first, accepts a higher unit price, and reorders larger once the packaging is proven.
 
 It helps to separate one-time costs from per-piece costs before comparing quotes. A new dieline or a first print setup is a one-time cost, while board, print passes and finishing scale with every unit you order.
+
+## Two artwork details that catch out first-time mailer buyers
+
+A mailer is printed flat, and some panels turn over when it folds. The front flap and the dust flaps can end up upside down if the art ignores that. Print the dieline on office paper, fold it by hand and read every panel.
+
+The second trap is the shipping label. It lands on the largest flat face, which is usually the lid with your logo on it. Leave a clear zone there, or move the logo toward one edge.
+
+- Mark the label zone on the dieline before design starts.
+- Keep small text away from the locking tabs, where board overlaps.
+- Extend background color past every cut edge, so a slight shift shows no bare board.
+- Send logos as vector files, since a web image turns soft at box size.
 
 ## When a different category serves the product better
 

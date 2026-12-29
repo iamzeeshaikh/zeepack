@@ -40,7 +40,7 @@ That difference is why sizing starts from different numbers depending on the sty
 
 ## Sizing a sleeve so it slides on without jamming
 
-Getting a sleeve to size right the first time saves a second sample round. Three measurements matter more than the rest.
+Getting a sleeve to size right the first time saves a second sample round. Four details matter more than the rest.
 
 1. The widest point of the container, including any lip, cap or handle it has to clear.
 2. The height the sleeve needs to cover, since most sleeves leave the base and rim exposed.
@@ -48,6 +48,21 @@ Getting a sleeve to size right the first time saves a second sample round. Three
 4. How many units ship together, if the sleeve wraps a set rather than a single item.
 
 Sending these four numbers with a rough sketch is usually enough for a first proof. A [retail carton sleeve quote](/products/styles/sleeves-retail-carton-sleeve) also needs the carton's flap style, since some flaps sit proud of the panel.
+
+## Sleeves for glass bottles and printed cartons
+
+Two containers bring most of the fitting questions. One is a round bottle with a shoulder. The other is a printed carton that already has its own artwork.
+
+| Point to settle | Sleeve on a glass bottle | Sleeve on a carton |
+| --- | --- | --- |
+| What stops it moving | The shoulder above and the base below | Friction along four flat panels |
+| What to measure | Diameter at three heights, plus the straight wall | Outer length, width and depth when filled |
+| Main risk | Condensation softening the board | Corners scuffing as the sleeve slides |
+| Useful extra | A cutout that shows the liquid level | A thumb notch at one open end |
+
+Glass varies slightly from bottle to bottle. Measure several from the same case and give us the largest. For chilled drinks, mention the fridge or ice bucket, because plain board weakens when it sweats.
+
+On a carton, decide what the shopper sees before and after the slide. A window cut in the sleeve can frame a logo printed on the box beneath. That only lines up if both pieces are drawn on one template.
 
 ## Paperboard, textured stock or recycled board
 

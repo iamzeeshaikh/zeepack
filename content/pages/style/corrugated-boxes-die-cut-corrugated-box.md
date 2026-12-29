@@ -13,6 +13,12 @@ A slotted carton is a rectangle with flaps. A die-cut box can be almost anything
 
 That freedom solves problems a standard shape cannot. An oddly shaped product, a built-in handle or a window that shows the contents all start with a custom cutting die.
 
+## What counts as a die-cut box
+
+A die-cut box is any box whose outline, slots and creases are stamped in one press stroke by a shaped tool. The slotted shipping carton is the usual alternative. It is made with straight cuts from slitting and slotting wheels.
+
+Several familiar boxes are die-cut without being called that. Mailers with locking ears, bakery-style trays, wine carriers and shelf cases with a tear-away front all need a die.
+
 ## Features only a cutting die can add
 
 - **Handles** cut directly into the side panels, with no separate hardware.
@@ -58,6 +64,20 @@ Small appliances, tools with an odd handle grip and stacked product sets all fal
 3. Confirm the flute grade based on the product's weight and fragility.
 4. Choose a print method, since some finishes suit die-cut edges better than others.
 5. Approve a sample cut before the full production die is finalized.
+
+## Drawing a die line that cuts cleanly
+
+Corrugated has a direction. Flutes run one way, and board folds more neatly across them than along them. A good die line respects that before any artwork goes on.
+
+| Part of the drawing | Safer choice | Why |
+| --- | --- | --- |
+| Inside corners | Rounded, not sharp | A sharp corner starts a tear |
+| Handle holes | Rounded ends, set well below the top edge | Lifting load spreads into more board |
+| Narrow tabs | As wide as the panel allows | Thin tabs crush or snap at the crease |
+| Windows | Clear of folds and corners | The frame keeps its stiffness |
+| Fine shapes | E flute rather than C | Thinner board holds small detail |
+
+Ask for an unprinted sample first. Fold it, load it and carry it across the room. Problems with fit are far cheaper to fix at that stage.
 
 ## Weighing the tooling cost against the run size
 
