@@ -53,7 +53,7 @@ A pillow box cannot stand upright on its own, since it has no flat base built fo
 
 It also does not stack well. The curved ends leave gaps between boxes, which wastes space in a shipping carton compared to a flat-sided structure. Pack pillow boxes in trays or dividers rather than loose, so the shape holds during transit.
 
-For anything that needs to stand on a shelf and hold more weight, [a kraft retail box built for counter display](/products/styles/kraft-boxes-kraft-retail-box) is the steadier choice.
+For anything that needs to stand on a shelf and hold more weight, [an auto-lock bottom carton](/products/styles/folding-cartons-auto-lock-bottom) is the steadier choice.
 
 ## Closing the box: tuck, ribbon or sticker
 

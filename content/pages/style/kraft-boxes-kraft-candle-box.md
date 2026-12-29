@@ -46,7 +46,7 @@ A jar that moves inside its box scuffs the label, chips the rim and loosens the 
 
 Paperboard rings hold the jar at the shoulder and keep it centered. A cradle with a round cutout holds it at the base. Both keep the whole pack in paper, which suits a natural brand.
 
-Foam or EVA grips tighter, and it helps for luxury jars or gift sets. See the [custom candle insert options](/products/styles/inserts-candle-insert) for shapes and materials.
+Foam or EVA grips tighter, and it helps for luxury jars or gift sets. See the range of [custom inserts and product trays](/products/inserts) for shapes and materials.
 
 ## Leaving room for the warning label
 

@@ -6,7 +6,7 @@ eyebrow: Jewelry packaging
 intro: A ring, a pearl strand and a watch each need a different box. This guide walks through the styles, inserts, sizes and finishes, and what each choice does to the price.
 ctaTitle: Tell us the piece and we will draw the box around it
 ctaText: Send the item's measurements, the quantity and a photo if you have one. Most quote requests get a reply within 24 hours.
-relatedTitle: Every jewelry box style, one structure at a time
+relatedTitle: Jewelry box styles, one structure at a time
 formTitle: Request pricing on custom jewelry boxes
 ---
 
@@ -47,7 +47,7 @@ Once the footprint is clear, choose how the box opens. The opening shapes the mo
 
 A lid and base is the fastest to fill on a busy packing table. A hinged lid works better at a retail counter, where staff open the box for a shopper.
 
-A drawer slows the reveal down on purpose. That suits engagement gifts and keepsakes. See how [a sliding drawer jewelry box](/products/styles/jewelry-boxes-drawer-jewelry-box) balances the sleeve against the tray.
+A drawer slows the reveal down on purpose. That suits engagement gifts and keepsakes. A sliding drawer jewelry box works well when the sleeve grips the tray lightly.
 
 ## Counter, gift or doorstep: who opens it first
 
@@ -73,7 +73,7 @@ The insert keeps each piece where the buyer expects to find it. Settle it before
 | Paperboard card | Earrings, charms and light pieces | Low cost and recyclable, with the least cushioning |
 | Removable pillow | Watches and bracelets | Shows a strap or band in the round |
 
-Mixed sets need the most planning. When a necklace, two earrings and a bracelet share one tray, each cavity must hold its piece without crowding the next. A [jewelry box designed around its insert](/products/styles/jewelry-boxes-insert-led-jewelry-box) starts from that layout and builds outward.
+Mixed sets need the most planning. When a necklace, two earrings and a bracelet share one tray, each cavity must hold its piece without crowding the next. Building the box around its insert starts from that layout and works outward.
 
 ## Rigid board or paperboard for jewelry
 

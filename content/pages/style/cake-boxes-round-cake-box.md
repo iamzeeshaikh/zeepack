@@ -59,7 +59,7 @@ A single round box takes up the same shelf footprint as a square one sized to th
 
 Round boxes leave gaps between each other on a shelf or in a case, the way any circle does when packed next to another circle. Square boxes nest edge to edge with no wasted space at all.
 
-For a bakery shipping many boxes in one carton, that gap matters. A [square cake box](/products/styles/cake-boxes-square-cake-box) uses carton space more efficiently for the same reason a square tile beats a round one on a floor.
+For a bakery shipping many boxes in one carton, that gap matters. A square cake box uses carton space more efficiently, and [a mini box for single-serve cakes](/products/styles/cake-boxes-mini-cake-box) packs tighter still.
 
 ## When round is worth the extra construction step
 

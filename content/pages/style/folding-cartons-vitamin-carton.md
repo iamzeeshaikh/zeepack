@@ -75,7 +75,7 @@ Send these details with your quote request so the cavity and panels fit the firs
 4. Note whether the pack is a single bottle or a multi-bottle set.
 5. Choose SBS or kraft board and one finish for the run.
 
-Vitamin cartons start at $0.75 per piece. A multi-bottle interior or a divider adds a small amount of board and die work beyond a single-bottle cavity. A [supplement carton built for capsules or blister packs](/products/styles/folding-cartons-supplement-carton) suits fill formats other than a bottle.
+Vitamin cartons start at $0.75 per piece. A multi-bottle interior or a divider adds a small amount of board and die work beyond a single-bottle cavity. Capsules and blister packs sit better in [a health product box](/products/styles/product-boxes-health-product-box) sized for fill formats other than a bottle.
 
 ## Vitamin carton questions from health brands {faq}
 

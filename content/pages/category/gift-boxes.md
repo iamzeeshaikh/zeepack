@@ -6,7 +6,7 @@ eyebrow: Gift packaging
 intro: A gift box has a job a plain product box never had. It has to make someone want to open it. This guide helps you pick the structure, paper and finish that do that for your product.
 ctaTitle: Tell us what goes inside and who will receive it
 ctaText: Send the item sizes, the quantity and the occasion. Most quote requests get a reply within 24 hours.
-relatedTitle: Every gift box style, from ribbon ties to nested sets
+relatedTitle: Gift box styles, from ribbon ties to nested sets
 formTitle: Request a gift box quote with your item sizes
 ---
 

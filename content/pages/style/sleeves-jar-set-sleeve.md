@@ -67,7 +67,7 @@ Matte lamination is a safe default for a bundled sleeve. It reads consistently a
 
 Not every multi-jar order needs a set sleeve. If the jars ship or sell separately, even as part of the same collection, a wrap sized to one container fits better than a shared band.
 
-[The candle sleeve build](/products/styles/sleeves-candle-sleeve) covers exactly that single-container case, with its own sizing and finish notes.
+A single candle needs only a band, and [a sleeve made for one box](/products/styles/sleeves-box-sleeve) follows the same single-container logic.
 
 A set sleeve earns its place when the jars are meant to be seen, and sold, together. It is the sleeve for a pairing that should never be split at the shelf.
 

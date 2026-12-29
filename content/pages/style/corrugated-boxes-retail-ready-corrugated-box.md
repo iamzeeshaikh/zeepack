@@ -19,7 +19,7 @@ Grocery and mass retail rely on this format most. Store labor is limited, and ev
 
 A retail-ready case relies on a perforated tear line built into the board. Store staff pull along that line, and the top and part of the sides come away in one piece.
 
-What is left behind is a low-front tray, close to the shape covered on [the corrugated display tray page](/products/styles/corrugated-boxes-corrugated-display-tray). The product sits inside it, already facing the shopper.
+What is left behind is a low-front tray, close to the shape of [a PDQ display box](/products/styles/display-boxes-pdq-display-box). The product sits inside it, already facing the shopper.
 
 No box cutter, no separate unpacking and no leftover carton to break down. The case that arrived is the display, with one piece removed.
 

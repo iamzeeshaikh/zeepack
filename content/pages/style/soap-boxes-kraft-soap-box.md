@@ -50,7 +50,7 @@ Buyers comparing boards side by side can review [the wider soap box lineup](/pro
 
 Kraft sits between two other natural-leaning styles in the soap collection, and it is worth knowing where it differs from each.
 
-A [minimal soap sleeve wrap](/products/styles/soap-boxes-soap-sleeve) uses less material and costs less, but it wraps around the bar rather than fully enclosing it. A kraft tuck-end carton gives more coverage and a sturdier structure for the same natural look.
+A minimal wrap from [our packaging sleeve range](/products/sleeves) uses less material and costs less, but it goes around the bar rather than fully enclosing it. A kraft tuck-end carton gives more coverage and a sturdier structure for the same natural look.
 
 An organic soap box often uses the same uncoated approach, but it leans further into an unprinted or minimally printed panel. Kraft here allows more branding while keeping the same raw material feel.
 

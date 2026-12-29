@@ -64,7 +64,7 @@ For a bag meant to be reused, [a heavyweight luxury carry bag](/products/styles/
 
 Kraft paper is unbleached and shows its natural brown fiber, which reads as artisan or organic before a single word is printed on it. Ink sits slightly darker on kraft than it does on white stock, so pale colors need care.
 
-Art paper gives a clean white base for full-color print and photography-style graphics. [A natural kraft paper bag](/products/styles/paper-bags-kraft-paper-bag) suits brands that want the material itself to say something.
+Art paper gives a clean white base for full-color print and photography-style graphics. A natural kraft paper bag suits brands that want the material itself to say something.
 
 Black stock needs heavier ink coverage or a black-dyed base sheet to look truly matte and even. It also shows fingerprints and scuffs faster than lighter stock, which changes the finish you should choose.
 

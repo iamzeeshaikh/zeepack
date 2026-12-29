@@ -29,7 +29,7 @@ A box cannot fix a recipe. It can slow down the damage and hide nothing from the
 
 ## Eleven confectionery formats at a glance
 
-Use this table to narrow the field. Each style has its own page with sizing and finish detail.
+Use this table to narrow the field. Most styles have their own page with sizing and finish detail.
 
 | Style | How it is built | Best for | Think twice if |
 | --- | --- | --- | --- |

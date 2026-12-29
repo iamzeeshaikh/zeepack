@@ -53,7 +53,7 @@ Jewelry is the most common keepsake product, but far from the only one. Watches,
 
 The common thread is size. Keepsake boxes are usually made for small, valuable or sentimental items rather than bulky products. That keeps the box itself small enough to store easily for years.
 
-A [luxury jewelry set box](/products/styles/jewelry-boxes-luxury-jewelry-set-box) is a common companion piece, built specifically around ring, earring and necklace cavities rather than a single item.
+A set box from [the jewelry packaging collection](/products/jewelry-boxes) is a common companion piece, with ring, earring and necklace cavities rather than a single one.
 
 Wedding mementos bring their own layout needs, since a program, a pressed flower or a small photo rarely share one cavity shape with jewelry. Each item usually gets its own fitted space rather than a generic slot.
 

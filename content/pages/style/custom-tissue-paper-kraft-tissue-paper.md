@@ -70,7 +70,7 @@ Brands weighing recycled content across a full order can read our [practical not
 
 Kraft is not the right fit for every brand. A beauty or fashion line built around a bold, saturated palette usually loses that impact on a natural brown base.
 
-A brand chasing a formal, dramatic unboxing may prefer [black tissue paper for a bolder reveal](/products/styles/custom-tissue-paper-black-tissue-paper) instead. One that wants a specific brand color to show through should look at a dyed, color-matched sheet. Neither option offers the variation that makes kraft feel handmade.
+A brand chasing a formal, dramatic unboxing may prefer [tissue printed with a repeating logo](/products/styles/custom-tissue-paper-logo-repeat-tissue) instead. One that wants a specific brand color to show through should look at a dyed, color-matched sheet. Neither option offers the variation that makes kraft feel handmade.
 
 ## What Moves the Price on a Kraft Order
 

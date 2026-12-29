@@ -68,7 +68,7 @@ Soft-touch lamination is a common choice for skincare, since it reads as gentle 
 
 Spot UV can highlight a single ingredient icon, such as a leaf or a drop, without covering the whole panel in gloss. Keep foil and spot UV to one accent each, since a small panel gets busy fast with more than that.
 
-A carton built around a similar sizing problem is our [tall bottle format for liquid foundation](/products/styles/folding-cartons-foundation-box), sized instead for a pump and a taller body.
+A carton built around a similar sizing problem is [the reverse tuck end carton](/products/styles/folding-cartons-reverse-tuck-end) for liquid foundation, sized instead for a pump and a taller body.
 
 ## What changes the price on a short, wide carton
 

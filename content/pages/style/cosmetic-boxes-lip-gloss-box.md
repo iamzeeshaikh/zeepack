@@ -59,7 +59,7 @@ Set the range up in this order:
 4. Give each shade its own barcode, because retailers track shades as separate items.
 5. Approve a proof for every shade, not just the master.
 
-A brand that also sells lipstick or liner can carry the same layout across [lipstick and makeup cartons](/products/styles/cosmetic-boxes-lipstick-and-makeup-carton). The whole lip line then reads as one family.
+A brand that also sells lipstick or liner can carry the same layout across those cartons. The whole lip line then reads as one family.
 
 ## Stopping the rattle without scuffing the tube
 

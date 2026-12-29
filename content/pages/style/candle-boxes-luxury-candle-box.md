@@ -28,7 +28,7 @@ Skipping straight to finishes before the board and structure are set is the most
 
 Locking the structure and board before touching finishes keeps every later decision grounded in something physical, not a mood board.
 
-A two-piece build, [covered on its own page](/products/styles/candle-boxes-two-piece-candle-box), is a common starting structure for this style before any finish is chosen.
+A two-piece build is a common starting structure for this style, chosen from [our full candle box range](/products/candle-boxes) before any finish.
 
 ## Signs a finish stack has gone too far
 

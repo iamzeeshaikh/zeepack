@@ -112,7 +112,7 @@ The styles in this range share the same boards and finishes. What changes is the
 - Cables and chargers need a grid sorted by connector type.
 - Snacks and candy need a tray that is easy to restock from the front.
 
-Beauty brands usually start with a [cosmetic display box with shade slots](/products/styles/display-boxes-cosmetic-display-box). Every other style has its own page, linked below this guide.
+Beauty brands usually start with a [cosmetic display box with shade slots](/products/styles/display-boxes-cosmetic-display-box). Several other styles have their own page, linked below this guide.
 
 ## Three mistakes that get a display moved off the counter
 

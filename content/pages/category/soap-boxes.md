@@ -6,7 +6,7 @@ eyebrow: Soap packaging guide
 intro: Soap comes in more shapes than almost any other retail product. A bar, a bomb and a bottled shampoo bar each need a different box. This guide compares the structures, materials and finishes in the soap collection, so you can match one to your product.
 ctaTitle: Tell us what you are packaging and we will match a style
 ctaText: Share the bar or bottle size, your quantity and any airflow needs. Most quote requests get a reply within 24 hours.
-relatedTitle: A closer look at four soap formats
+relatedTitle: A closer look at our soap formats
 formTitle: Request a soap box quote
 ---
 

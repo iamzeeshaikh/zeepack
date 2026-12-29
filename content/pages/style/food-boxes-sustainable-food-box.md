@@ -37,7 +37,7 @@ Plastic lamination adds shine and durability, but it makes the board harder for 
 4. Avoid gluing in non-paper elements, such as plastic windows, if recyclability is the priority.
 5. Ask about a paperboard insert instead of a foam one, if the product allows it.
 
-A window food box usually needs a look at this tradeoff directly, since the window film itself is rarely paper. The [window food box for visible product](/products/styles/food-boxes-window-food-box) covers that specific choice.
+A window food box usually needs a look at this tradeoff directly, since the window film itself is rarely paper. The range of [custom window boxes for retail](/products/window-boxes) covers that specific choice.
 
 ## What recycled-content board actually is
 

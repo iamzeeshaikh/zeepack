@@ -19,7 +19,7 @@ A one-time print can lean hard into a single idea, since it never has to age. A 
 
 That usually means a simpler motif, a base pattern that flexes, and colors tied to the season rather than to one product batch. Small yearly tweaks, such as a new accent color, keep the design current.
 
-Some brands run a single launch tied to one release, not a returning date. A [collection wrap built around one drop](/products/styles/custom-tissue-paper-seasonal-collection-wrap) usually fits that case better.
+Some brands run a single launch tied to one release, not a returning date. A wrap built around one drop, carried in [a printed boutique shopping bag](/products/styles/paper-bags-boutique-shopping-bag), usually fits that case better.
 
 ## Two-Color Printing for a Holiday Motif
 

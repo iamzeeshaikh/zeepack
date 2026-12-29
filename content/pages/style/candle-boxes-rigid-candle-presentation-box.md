@@ -61,7 +61,7 @@ A plain, unfinished lid underside is common when the lid is meant to be set behi
 
 The base interior carries more visual weight here than in almost any other candle format, since it stays on show. A soft-touch or foil-lined interior reads as a deliberate choice, not an afterthought.
 
-A plain kraft or white interior can work too, especially for a brand built around a simple, uncluttered look. [The kraft candle box](/products/styles/candle-boxes-kraft-candle-box) uses that same restraint for a different reason.
+A plain kraft or white interior can work too, especially for a brand built around a simple, uncluttered look. Plain kraft builds among [custom boxes for candle brands](/products/candle-boxes) use that same restraint for a different reason.
 
 Avoid stacking heavy texture on both the interior and the lid exterior at once. One surface carrying the detail usually reads cleaner than both competing for attention.
 

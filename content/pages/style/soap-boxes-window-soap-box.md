@@ -59,7 +59,7 @@ Artwork has to work around the window, not just alongside it. A busy pattern tha
 
 Designing with the window's position locked in from the start avoids this problem entirely. Many brands treat the panel as two zones instead: a printed border, and the open window itself.
 
-If your design leans heavily on a full-panel illustration, a plain [soap tuck-end carton](/products/styles/soap-boxes-soap-tuck-end-carton) may suit that artwork better. It skips the window entirely.
+If your design leans heavily on a full-panel illustration, a plain [reverse tuck end carton](/products/styles/folding-cartons-reverse-tuck-end) may suit that artwork better. It skips the window entirely.
 
 ## Lighting and shelf position change what a window shows
 

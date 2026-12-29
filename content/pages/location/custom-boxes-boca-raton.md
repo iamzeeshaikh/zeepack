@@ -17,7 +17,7 @@ Beauty, supplement and healthcare companies make up a large share of the local b
 
 Boca Raton also carries a notable technology and corporate sector alongside its healthcare and beauty base. A tech product launch or a client gift often needs to look sharp in a photo. It has to hold up in person too.
 
-A [tech-focused gift box](/products/styles/rigid-boxes-tech-gift-box) suits a product launch well. Its clean, minimal exterior and fitted interior do not compete with the device for attention the way a heavily printed box would.
+A tech-focused gift box suits a product launch well. Its clean, minimal exterior and fitted interior do not compete with the device for attention the way a heavily printed box would.
 
 A single accent finish, such as a foil edge or a debossed logo, usually reads better in a product photo than several finishes stacked together.
 

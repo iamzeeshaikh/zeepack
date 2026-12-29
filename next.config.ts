@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import retiredUrls from "./src/data/retired-urls.json";
+
 const nextConfig: NextConfig = {
   turbopack: {
     root: process.cwd(),
@@ -23,6 +25,12 @@ const nextConfig: NextConfig = {
       { source: "/industries/fashion-packaging", destination: "/industries/fashion", permanent: true },
       { source: "/industries/food-packaging", destination: "/industries/food", permanent: true },
       { source: "/industries/ecommerce-packaging", destination: "/industries/ecommerce", permanent: true },
+      // Pages merged into their closest kept parent (see content/retired/README.md).
+      ...Object.entries(retiredUrls).map(([source, destination]) => ({
+        source,
+        destination,
+        statusCode: 301 as const,
+      })),
     ];
   },
 };

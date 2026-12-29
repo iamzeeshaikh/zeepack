@@ -56,7 +56,7 @@ Foil alone reads as flat shine. Combined with another finish, it can read as dim
 
 Combination finishes cost more than foil alone, since each is a separate production pass. Most brands reserve the combination for a hero product rather than a full line.
 
-Jewelry and watch gifts are where this pairing shows up most. A [luxury jewelry set box](/products/styles/jewelry-boxes-luxury-jewelry-set-box) often carries foil on an embossed crest for exactly this reason.
+Jewelry and watch gifts are where this pairing shows up most. A set box from [our custom jewelry box range](/products/jewelry-boxes) often carries foil on an embossed crest for exactly this reason.
 
 ## What drives the price of a foil accent
 
@@ -74,7 +74,7 @@ Keeping the foil area small and simple is the most reliable way to control cost 
 
 Gold suits celebration, anniversary and luxury gifting well. It reads as warm and traditional, which is not always the goal.
 
-Modern tech products and minimalist skincare lines sometimes suit a cooler metallic or a plain deboss better than gold. A [clean, modern black gift box](/products/styles/gift-boxes-black-gift-box) shows how the same restraint can work without any metallic finish at all.
+Modern tech products and minimalist skincare lines sometimes suit a cooler metallic or a plain deboss better than gold. A clean black box shows how the same restraint can work without foil, as does [a two-color Valentine gift box](/products/styles/gift-boxes-valentine-gift-box).
 
 Everyday or frequent gifting also rarely needs foil. Save it for the boxes meant to mark an occasion, where the extra cost matches the moment.
 

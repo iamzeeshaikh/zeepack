@@ -67,7 +67,7 @@ Staff turnover makes this harder to enforce without a clear written system. A pr
 
 Chocolate, candy and specialty snacks see sharp seasonal spikes around major holidays. A display built for a normal week can look thin during a holiday rush.
 
-Brands expecting a seasonal spike should plan the display order well ahead of the season. The [seasonal display box for holiday campaigns](/products/styles/display-boxes-seasonal-display-box) covers timing in more detail.
+Brands expecting a seasonal spike should plan the display order well ahead of the season. Holiday campaigns need that timing settled earlier than any other display.
 
 Running out mid-season costs more than the lost sale. An empty display looks abandoned, and shoppers tend to skip a bare counter spot for the rest of the week, even after restock.
 

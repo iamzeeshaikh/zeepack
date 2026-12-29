@@ -73,7 +73,7 @@ For that art, [a custom print corrugated box](/products/styles/corrugated-boxes-
 
 A black exterior does not require the heavier double wall board used for freight and pallets. Most fashion parcels travel fine on single wall E or B flute.
 
-For a smaller, lighter item that still wants a branded look, [a printed corrugated mailer box](/products/styles/corrugated-boxes-corrugated-mailer-box) folds from one piece and skips a taped seam entirely.
+For a smaller, lighter item that still wants a branded look, a printed corrugated mailer folds from one piece and skips a taped seam entirely.
 
 Either structure can carry the same black liner or flood print described above. The choice comes down to weight, not color.
 

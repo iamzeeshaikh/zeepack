@@ -76,7 +76,7 @@ Brands running an omega-3 line alongside a [probiotic capsule carton](/products/
 
 Many omega-3 products benefit from cool, dark storage to slow oxidation, and some brands recommend refrigeration after opening. That guidance belongs on the label, printed clearly enough for a buyer to actually notice it.
 
-A carton with a callout line for storage instructions helps that guidance get read before the bottle goes straight into a bathroom cabinet. A [sleep aid carton](/products/styles/supplement-packaging-sleep-aid-box) is another format where storage guidance matters just as much.
+A carton with a callout line for storage instructions helps that guidance get read before the bottle goes straight into a bathroom cabinet. Sleep aids are another format where storage guidance matters just as much, as [packaging for pharmacy products](/industries/pharmacy) shows.
 
 ## Fish and algae oil questions worth asking early {faq}
 

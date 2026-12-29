@@ -47,7 +47,7 @@ The same low-coverage approach reads differently depending on the board undernea
 
 A natural, uncoated stock gives the same mark a warmer, handmade feel instead. Neither approach is wrong, and the choice usually follows the brand's existing color palette more than the product itself.
 
-Brands leaning toward the natural end often pair this carton with an [uncoated kraft system](/products/styles/sustainable-packaging-uncoated-kraft-system). It keeps the shipping case in the same restrained tone as the retail carton.
+Brands leaning toward the natural end often pair this carton with [a plain brown kraft mailer](/products/styles/kraft-boxes-brown-kraft-mailer). It keeps the shipping case in the same restrained tone as the retail carton.
 
 ## Finishes worth the extra step here
 

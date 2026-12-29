@@ -71,7 +71,7 @@ Spot UV on a matte dark wrap adds shine only where it is placed. That suits a sm
 
 A Valentine's box sold at a counter is judged in seconds, often picked up on impulse near a register. A box shipped direct is judged once, opened at home.
 
-The counter box needs to sell itself from the outside, so the wrap and any window carry more weight. For that route, [a gift box with a clear window](/products/styles/gift-boxes-window-gift-box) lets the product help make the sale.
+The counter box needs to sell itself from the outside, so the wrap and any window carry more weight. For that route, [a gift box with a clear window](/products/styles/window-boxes-gift-window-box) lets the product help make the sale.
 
 A box shipped direct can hold more of its impact inside, since the buyer already committed before it arrived.
 

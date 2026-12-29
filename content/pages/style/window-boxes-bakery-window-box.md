@@ -34,7 +34,7 @@ Getting the inner height right matters more here than on a single-item box, sinc
 
 ### When One Pastry Tells the Whole Story
 
-Not every counter box needs to hold a mix. For a single croissant or danish, a [pastry window box for laminated dough](/products/styles/bakery-boxes-pastry-window-box) is built around one product only.
+Not every counter box needs to hold a mix. For a single croissant or danish, [a box from our bakery range](/products/bakery-boxes) is built around one product only.
 
 That single-item version sizes to one height, not a range, so the window can sit closer to the product without the buffer a mixed tray needs.
 

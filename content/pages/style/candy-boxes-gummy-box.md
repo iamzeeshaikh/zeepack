@@ -72,7 +72,7 @@ Color-forward candy gummies benefit most from a window. Single-flavor or regulat
 
 Some gummy brands skip the carton altogether and sell straight from a printed stand-up pouch. That works when shelf space is limited to a hook or a small display, not a box footprint.
 
-The [candy mylar bag built for that format](/products/styles/mylar-bags-candy-mylar-bag) covers a pouch-first approach, with its own sealing and printing details.
+A candy mylar bag is the pouch-first approach, with its own sealing and printing details.
 
 ## Shelf life and how the box supports it
 

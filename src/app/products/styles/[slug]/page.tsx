@@ -13,13 +13,13 @@ import {
   getCategoryForStyle,
   getProductStyleBySlug,
   getRelatedProductStyles,
-  productStyles,
+  liveProductStyles,
 } from "@/data/product-styles";
 import { getPageContent } from "@/lib/content/parse";
 import { buildBreadcrumbSchema, buildProductSchema, buildServiceSchema, createMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
-  return productStyles.map((style) => ({ slug: style.slug }));
+  return liveProductStyles.map((style) => ({ slug: style.slug }));
 }
 
 export async function generateMetadata({

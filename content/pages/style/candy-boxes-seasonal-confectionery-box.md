@@ -73,7 +73,7 @@ Valentine's runs sit in between the two. A single foil accent, such as a heart o
 
 ## Gift-forward seasons and a bag as the outer layer
 
-Some seasonal buyers wrap several boxed items into one gift for the holiday. A [candy gift bag for that hand-carried gift](/products/styles/candy-boxes-candy-gift-bag) can carry a seasonal chocolate box alongside a card or a small extra.
+Some seasonal buyers wrap several boxed items into one gift for the holiday. A paper gift bag can carry a seasonal chocolate box alongside a card or a small extra.
 
 ## Structures worth pairing with a holiday theme
 

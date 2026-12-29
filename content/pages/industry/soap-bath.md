@@ -48,7 +48,7 @@ Board color says almost as much about a bath brand as its scent does. Kraft, whi
 - White board suits a bright citrus or floral line where color has to read cleanly.
 - A mixed pairing, kraft board with a stamped white label, suits a line split between both looks.
 
-[Kraft soap boxes](/products/styles/kraft-boxes-kraft-soap-box) come in a natural finish that many artisan brands use as their base look before adding foil or a printed label.
+Kraft soap boxes come in a natural finish that many artisan brands use as their base look before adding foil or a printed label.
 
 ## Specifying a window for a swirled or embossed bar
 

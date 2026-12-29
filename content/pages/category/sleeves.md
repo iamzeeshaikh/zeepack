@@ -36,7 +36,7 @@ A jar or a cup is round, so its sleeve is cut to a curve and glued to close that
 
 A carton or a tray is square, so its sleeve is a flat tube with two open ends. The fit only has to clear the box corners, which gives more room for error than a curved seam does.
 
-That difference is why sizing starts from different numbers depending on the style. A [candle sleeve build guide](/products/styles/sleeves-candle-sleeve) is specified by jar diameter first, while a carton sleeve is specified by the carton's outer dimensions first.
+That difference is why sizing starts from different numbers depending on the style. A candle sleeve is specified by jar diameter first, while a carton sleeve is specified by the carton's outer dimensions first.
 
 ## Sizing a sleeve so it slides on without jamming
 

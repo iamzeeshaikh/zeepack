@@ -81,7 +81,7 @@ Candy favor boxes start at $5.00 per piece. The final figure depends on size, bo
 
 Rigid favor boxes sit at the top of the range. Small cartons with one foil detail sit much closer to the starting price. A larger order lowers the unit price, because setup is shared across every box.
 
-Some hosts skip individual boxes at the welcome table and hand out a [paper candy gift bag for guests](/products/styles/candy-boxes-candy-gift-bag) instead. It holds more and suits hotel welcome drops.
+Some hosts skip individual boxes at the welcome table and hand out a paper candy gift bag instead. It holds more and suits hotel welcome drops.
 
 ## Favor box questions from couples and planners {faq}
 

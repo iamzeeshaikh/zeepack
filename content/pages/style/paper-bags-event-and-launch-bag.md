@@ -55,7 +55,7 @@ Most event bags print in one run large enough to cover the whole guest list, plu
 
 A single bold logo in one or two colors reads clearly at a handout table, even printed small on a compact bag. Full-color photography-style art costs more at volume and rarely reads better from a few feet away.
 
-Kraft or art paper both take a simple logo print well. [A natural kraft paper bag](/products/styles/paper-bags-kraft-paper-bag) is a common budget choice for a one-day activation, since the color needs no ink coverage of its own.
+Kraft or art paper both take a simple logo print well. Natural kraft from [our custom paper bag range](/products/paper-bags) is a common budget choice for a one-day activation. The color needs no ink coverage of its own.
 
 ## Handles built for a fast handout
 

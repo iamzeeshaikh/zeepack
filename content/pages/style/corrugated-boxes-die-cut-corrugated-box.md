@@ -95,7 +95,7 @@ For that case, [a standard corrugated shipping box](/products/styles/corrugated-
 
 ## A simpler option for open display
 
-Some retailers just want an open, low-tooling shape rather than a fully custom cavity. [A corrugated display tray](/products/styles/corrugated-boxes-corrugated-display-tray) uses a simpler cutting pattern than a bespoke die-cut structure.
+Some retailers just want an open, low-tooling shape rather than a fully custom cavity. An open tray uses a simpler cutting pattern, and [a small PDQ counter display](/products/styles/display-boxes-pdq-display-box) is the ready-to-sell version.
 
 Both routes start from the same board and print options. The difference is how much of the shape is custom to your product.
 

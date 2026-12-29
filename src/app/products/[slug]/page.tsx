@@ -14,7 +14,7 @@ import { categories, getCategoryBySlug } from "@/data/categories";
 import { getIndustriesForCategory } from "@/data/category-industries";
 import { getCategoryGallery, getCategorySeoKeywords, getCategorySupportImage } from "@/data/category-page-content";
 import { MIN_ORDER_QTY, formatPrice, getUnitPrice } from "@/data/pricing";
-import { getProductStylesByCategory } from "@/data/product-styles";
+import { getLiveStylesByCategory } from "@/data/product-styles";
 import { getReviewsByProduct } from "@/data/reviews";
 import { getPageContent } from "@/lib/content/parse";
 import { buildBreadcrumbSchema, buildProductSchema, buildServiceSchema, createMetadata } from "@/lib/seo";
@@ -57,7 +57,7 @@ export default async function ProductCategoryPage({
   const path = `/products/${category.slug}`;
   const unitPrice = getUnitPrice(category);
   const reviews = getReviewsByProduct(category.slug);
-  const styles = getProductStylesByCategory(category.slug);
+  const styles = getLiveStylesByCategory(category.slug);
 
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", path: "/" },

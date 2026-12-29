@@ -47,7 +47,7 @@ The moment the lid comes off decides how the whole set feels, more than any sing
 
 A hinged lid on a rigid box lifts to show everything at once, which suits a set meant as a gift rather than a self-purchase. A separate lid-and-base box gives the same reveal at a lower cost, though the lid has to be lined up and lifted off by hand.
 
-A window in the lid works less well here than on a single-item box. A window over a mixed set usually only shows the top layer. For food shown through a window, a [window food box built for one product](/products/styles/food-boxes-window-food-box) does that job better.
+A window in the lid works less well here than on a single-item box. A window over a mixed set usually only shows the top layer. For food shown through a window, [a gift box with a window](/products/styles/window-boxes-gift-window-box) does that job better.
 
 ## Packing for the trip, not just the shelf
 
@@ -66,7 +66,7 @@ Some gourmet gift boxes run once a year, built around a holiday theme. Others si
 
 A seasonal set can use richer print, foil and a tighter color story since it prints once. A year-round set needs a design that still looks fresh after months on a shelf, usually a simpler print run with a lower per-piece cost.
 
-Brands building a holiday version should look at the [holiday food box for seasonal collections](/products/styles/food-boxes-holiday-food-box). It covers timing and seasonal print runs in more depth.
+Brands building a holiday version should look at [gift boxes for seasonal collections](/products/styles/gift-boxes-holiday-gift-box). It covers timing and seasonal print runs in more depth.
 
 ## Board, finish and the $1.00 starting point
 

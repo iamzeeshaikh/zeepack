@@ -61,7 +61,7 @@ Suppliers describe film in layers and mil thickness, which means little until yo
 3. An inner sealant layer melts under heat to close the bag without leaking at the corners.
 4. An optional paper or kraft layer sits on the outside for a different surface texture than plain film.
 
-A [kraft-backed pouch built for a paper-first look](/products/styles/mylar-bags-kraft-mylar-bag) still keeps this same layer order underneath the visible face. Knowing the order helps when a printer asks which side the film prints on.
+A kraft-backed pouch keeps this same layer order underneath the visible face, and so does [a matte black mylar bag](/products/styles/mylar-bags-black-mylar-bag). Knowing the order helps when a printer asks which side the film prints on.
 
 ## Finishes that survive folding and handling
 

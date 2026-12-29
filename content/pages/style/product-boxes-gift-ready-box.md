@@ -58,7 +58,7 @@ A wedding favor and a corporate holiday gift are both "gift-ready," yet they cal
 
 Personal, ceremonial gifts tend to reward a slower reveal: a ribbon, a wrap, a bit of resistance before the lid gives. Corporate and campaign gifts usually favor speed and consistency across many recipients, since the box gets opened quickly and often on camera.
 
-Short-run seasonal gifting has its own pressures too. The [seasonal product box for limited drops](/products/styles/product-boxes-seasonal-product-box) covers timing and print runs for that case specifically.
+Short-run seasonal gifting has its own pressures too. Our [holiday gift box planning notes](/products/styles/gift-boxes-holiday-gift-box) cover timing and print runs for that case specifically.
 
 ## What finish choices do for a gift box specifically
 

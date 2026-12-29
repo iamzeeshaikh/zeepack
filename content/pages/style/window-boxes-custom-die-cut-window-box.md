@@ -41,7 +41,7 @@ Some outlines enclose a separate piece of board inside them, the way the center 
 
 An island has nothing holding it in place unless the die leaves a small bridge of uncut board. Skipping that bridge lets the center drop out during cutting or shipping.
 
-A detailed brand mark with several islands needs more bridges, and more bridges mean a little less of the shape is fully open. A [rigid window box built on a thicker wall](/products/styles/window-boxes-rigid-window-box) handles a busy island shape better than a thin folding carton.
+A detailed brand mark with several islands needs more bridges, and more bridges mean a little less of the shape is fully open. A thicker wall from [our custom rigid box range](/products/rigid-boxes) handles a busy island shape better than a thin folding carton.
 
 ## Which Board Grades Hold a Detailed Cut
 

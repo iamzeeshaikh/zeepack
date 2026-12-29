@@ -52,7 +52,7 @@ The same discipline applies across [the full soap box lineup](/products/soap-box
 4. Confirm your reorder cycle in advance, so future runs use the same specification.
 5. Ask about kraft or SBS board, since both suit high-volume runs well and keep unit cost predictable.
 
-Skipping step one is the most common reason a hotel group ends up managing several near-identical box specifications at once. A basic [soap tuck-end carton](/products/styles/soap-boxes-soap-tuck-end-carton) is often the simplest starting point for a first amenity program.
+Skipping step one is the most common reason a hotel group ends up managing several near-identical box specifications at once. A basic [reverse tuck end paperboard carton](/products/styles/folding-cartons-reverse-tuck-end) is often the simplest starting point for a first amenity program.
 
 ## Branding that survives a plain amenity format
 

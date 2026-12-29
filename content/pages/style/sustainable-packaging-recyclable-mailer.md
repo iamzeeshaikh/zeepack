@@ -53,7 +53,7 @@ A mailer does not need to look bare to stay recyclable. The finish just has to s
 
 Full-coverage gloss lamination is the one finish that works against the goal here. It bonds a thin plastic film across the whole panel, which some paper mills cannot process.
 
-Brands avoiding plastic coatings altogether often pair this mailer with an [uncoated kraft system](/products/styles/sustainable-packaging-uncoated-kraft-system) for the retail carton that ships inside it.
+Brands avoiding plastic coatings altogether often pair this mailer with an uncoated kraft carton for the retail item that ships inside it.
 
 ## Specifying a mailer that actually gets recycled at the other end
 

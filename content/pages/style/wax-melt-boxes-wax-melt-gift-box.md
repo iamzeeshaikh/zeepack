@@ -50,7 +50,7 @@ Locking the scent count early avoids a costly resize later. A set that grows fro
 
 Retail and online sellers both see bundle demand rise during the same seasonal windows that drive single-item sales. A bundle often carries a higher average order value too.
 
-A holiday bundle pairs naturally with [a seasonal wax melt box](/products/styles/wax-melt-boxes-seasonal-wax-melt-box) built around the same event, since both formats share the same short launch window.
+A holiday bundle pairs naturally with [a gift set candle box](/products/styles/candle-boxes-gift-set-candle-box) built around the same event, since both formats share the same short launch window.
 
 ## Finishes that support the giving moment
 

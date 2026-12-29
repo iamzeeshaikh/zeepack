@@ -78,7 +78,7 @@ Soap gift boxes start at $5.00 per piece, the same base as the rest of the soap 
 
 A ribbon, wrap band or tissue fill each add a small amount on top. Larger orders bring the unit price down, since setup cost spreads across more units.
 
-If your set is a single scent sold in bulk rather than a mixed bundle, a [soap tuck-end carton](/products/styles/soap-boxes-soap-tuck-end-carton) for each bar may cost less overall.
+If your set is one scent sold in bulk, [a simple reverse tuck carton](/products/styles/folding-cartons-reverse-tuck-end) for each bar may cost less overall.
 
 ## Soap gift box questions we hear before the holidays {faq}
 

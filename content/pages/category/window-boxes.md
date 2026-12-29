@@ -45,7 +45,7 @@ The window does not have to sit in the same place on every box. Placement change
 - Front panel: shows the product while the box stands upright on a shelf.
 - Lid: shows the product from above, suited to a box opened at a counter.
 - Both faces: shows more of the product but removes more support from the panels.
-- Wraparound edge: follows a tall or curved product, such as a bottle on a [tall window carton style](/products/styles/window-boxes-tall-window-carton).
+- Wraparound edge: follows a tall or curved product, such as a bottle in a tall window carton.
 
 A box that will be shipped, not just displayed, usually does better with one window rather than two. Every cutout is a place the carton can flex in transit.
 

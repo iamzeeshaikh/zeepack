@@ -63,7 +63,7 @@ Gummy vitamin cartons start at $5.00 per piece within the category, moving up wi
 
 A die-cut window adds a tooling step, and it needs to be planned before the dieline is finalized rather than added afterward. Multiple flavor variants sharing one carton size keep tooling cost lower than several completely different sizes across a single product line.
 
-Brands running a chewable line for children as well as adults often compare this format against a [kids' chewable carton](/products/styles/supplement-packaging-kids-supplement-box) built with its own closure needs.
+Brands with chewables for children and adults often compare this format against [the health product box format](/products/styles/product-boxes-health-product-box), which has its own closure needs.
 
 ## Keeping a multi-flavor gummy line consistent
 

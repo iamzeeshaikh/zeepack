@@ -76,7 +76,7 @@ The insert should be designed before the outer box, since the insert sets the mi
 
 Baby gift boxes start at $5.00 per piece, the standard starting price for the rigid box category. A multi-cavity insert adds more to the price than the outer box does, since each cavity is cut and fitted by hand.
 
-Quantity still matters most. A shower planner ordering a handful of boxes pays a higher unit price than a retailer ordering for a full baby line. Brands short on storage between orders sometimes prefer [a collapsible rigid box](/products/styles/rigid-boxes-collapsible-rigid-box) that folds flat until it is needed.
+Quantity still matters most. A shower planner ordering a handful of boxes pays a higher unit price than a retailer ordering for a full baby line. Brands short on storage between orders sometimes prefer [flat-shipping printed folding cartons](/products/folding-cartons) until volume grows.
 
 A second finish, such as foil plus embossing, adds a modest amount. Low minimums are available, so small personal orders are not turned away.
 

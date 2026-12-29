@@ -73,7 +73,7 @@ Subscription and gifting brands see a similar payoff. A box that photographs wel
 
 Not every shipment needs full coverage. Wholesale cases, back-of-house stock and B2B shipments rarely get photographed, so a one-color logo does the branding job for less.
 
-Subscription brands sometimes split the difference. Keeping the outside simple while carrying full art on the inside, as covered in [interior print corrugated boxes](/products/styles/corrugated-boxes-interior-print-corrugated), saves cost while still delivering a reveal.
+Subscription brands sometimes split the difference. Keeping the outside simple while carrying full art on the inside saves cost, and [a die-cut corrugated shape](/products/styles/corrugated-boxes-die-cut-corrugated-box) adds its own reveal.
 
 ## What moves the price past $1.00
 

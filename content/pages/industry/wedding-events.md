@@ -85,7 +85,7 @@ Two very different budgets often sit inside one wedding order, and it helps to p
 
 A rigid box reads as a keepsake. Couples often choose it for a small number of special gifts, such as parent or attendant thank-you items. The box itself is meant to be kept.
 
-[A keepsake box built for one couple](/products/styles/gift-boxes-wedding-gift-box) suits that smaller, higher-touch list. A simple printed carton suits the larger reception favor count, where cost per piece matters more than keepsake value.
+A keepsake box built for one couple suits that smaller, higher-touch list. A simple printed carton suits the larger reception favor count, where cost per piece matters more than keepsake value.
 
 ## Pricing a Wedding or Event Order
 

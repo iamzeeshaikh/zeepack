@@ -68,7 +68,7 @@ Many candle brands sell the same scent in two or three jar sizes. Planning the b
 
 ## When a lighter structure fits better
 
-Not every candle needs a rigid box. A retail tin candle sold at a lower price point often does better in a [printed candle carton](/products/styles/folding-cartons-candle-carton). It costs less and still protects a lighter jar.
+Not every candle needs a rigid box. A retail tin candle sold at a lower price point often does better in [a printed paperboard folding carton](/products/folding-cartons). It costs less and still protects a lighter jar.
 
 Rigid boxes earn their cost on gift sets, launch editions and multi-candle collections, where the unboxing itself is part of the sale. A single travel-size candle rarely needs one.
 

@@ -6,7 +6,7 @@ eyebrow: Coffee and tea packaging
 intro: Roasted coffee and dried tea both fight the same enemies. Oxygen, moisture and light dull flavor fast. This guide sorts the formats, materials and finishes that keep a cup tasting like the bag promised.
 ctaTitle: Tell us the format, the weight and the finish you want
 ctaText: Send your bag or box size, fill weight and quantity. Most quote requests get a reply within 24 hours.
-relatedTitle: Ten coffee and tea formats side by side
+relatedTitle: Coffee and tea formats side by side
 formTitle: Describe your coffee or tea product and your quantity
 ---
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { categories } from "@/data/categories";
 import { industries } from "@/data/industries";
-import { productStyles } from "@/data/product-styles";
+import { liveProductStyles } from "@/data/product-styles";
 import { footerLegalLinks, footerQuickLinks } from "@/data/site";
 import { createMetadata } from "@/lib/seo";
 
@@ -16,7 +16,7 @@ export const metadata = createMetadata({
 export default function HtmlSitemapPage() {
   const stylesByCategory = categories.map((category) => ({
     category,
-    styles: productStyles.filter((s) => s.categorySlug === category.slug),
+    styles: liveProductStyles.filter((s) => s.categorySlug === category.slug),
   }));
 
   return (
@@ -24,7 +24,7 @@ export default function HtmlSitemapPage() {
       <Container className="surface-card p-7 sm:p-9">
         <h1 className="text-5xl text-[var(--color-ink)]">HTML Sitemap</h1>
         <p className="mt-3 text-sm text-[var(--color-muted)]">
-          {productStyles.length + categories.length + industries.length + footerQuickLinks.length + footerLegalLinks.length} total pages indexed
+          {liveProductStyles.length + categories.length + industries.length + footerQuickLinks.length + footerLegalLinks.length} total pages indexed
         </p>
 
         {/* Top columns */}
@@ -52,7 +52,7 @@ export default function HtmlSitemapPage() {
         {/* Product Styles — grouped by category */}
         <div className="mt-12">
           <h2 className="text-2xl text-[var(--color-ink)]">
-            Product Styles <span className="text-base font-normal text-[var(--color-muted)]">({productStyles.length} pages)</span>
+            Product Styles <span className="text-base font-normal text-[var(--color-muted)]">({liveProductStyles.length} pages)</span>
           </h2>
           <div className="mt-6 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
             {stylesByCategory.map(({ category, styles }) =>

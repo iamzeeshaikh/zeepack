@@ -71,7 +71,7 @@ Avoid stacking too many finishes at once. Kraft's appeal comes from restraint, a
 
 A brand rarely commits to kraft in isolation. It usually gets compared against a louder, more printed option first.
 
-At the opposite end of the spectrum sits a [printed mailer built for full coverage art](/products/styles/mailer-boxes-printed-mailer). That style lets ink carry the brand instead of the board tone.
+At the opposite end of the spectrum sit fully printed styles from [our custom mailer box range](/products/mailer-boxes). That style lets ink carry the brand instead of the board tone.
 
 Comparing the two side by side, on the same product, is often faster than debating the choice in the abstract.
 

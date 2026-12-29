@@ -49,7 +49,7 @@ Skipping the proof step is the most common reason a kraft print looks duller in 
 - Gift add-ons bundled with soap, candles or other artisan goods
 - Wholesale orders to shops that want a rustic display look
 
-A boutique chasing a glossy, high-shine shelf presence usually looks elsewhere first, often toward [the wax melt window box](/products/styles/wax-melt-boxes-wax-melt-window-box) for its brighter, more polished panel. Kraft works best for brands that want the material itself to do some of the talking.
+A boutique chasing a glossy, high-shine shelf presence usually looks elsewhere first, often toward [a gift box with a window](/products/styles/window-boxes-gift-window-box) and its brighter panel. Kraft works best for brands that want the material itself to do some of the talking.
 
 ## Finishes that suit, and finishes that fight, kraft
 

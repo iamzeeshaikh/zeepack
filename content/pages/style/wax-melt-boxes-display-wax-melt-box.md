@@ -21,7 +21,7 @@ That means it carries load in a direction most cartons never face. Several fille
 
 It also stays out longer than a shipping box ever does. A display can sit on a counter for weeks. Its graphics and structure both have to hold up under daily handling.
 
-Some brands pair a display with [a tray and sleeve format](/products/styles/wax-melt-boxes-wax-melt-tray-box) inside each compartment. The tray slides out for a closer look, then slides back without leaving the fixture.
+Some brands pair a display with a tray and sleeve inside each compartment, or order [sleeves that wrap retail cartons](/products/styles/sleeves-retail-carton-sleeve) for each scent. The tray slides out for a closer look, then slides back without leaving the fixture.
 
 ## Sizing a display around the counter it will sit on
 

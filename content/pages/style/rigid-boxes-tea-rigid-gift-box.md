@@ -75,7 +75,7 @@ One product, presented well. The layout is simpler here, closer to a standard ri
 
 ### A sampler collection
 
-Several small quantities of different varieties, often four to six items. [A rigid hamper box](/products/styles/rigid-boxes-rigid-hamper-box) uses a similar layout logic for a wider range of products at a larger scale.
+Several small quantities of different varieties, often four to six items. A hamper for [corporate gift box orders](/products/styles/gift-boxes-corporate-gift-box) uses a similar layout logic for a wider range of products at a larger scale.
 
 Sampler layouts benefit most from a physical sample fill, since the interplay between several small cavities is harder to judge from a drawing alone.
 

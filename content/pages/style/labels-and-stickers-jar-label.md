@@ -77,7 +77,7 @@ Send these details with your first request so the die line matches your actual j
 
 ## When the jar in question is a candle
 
-Candle jars share a lot with cream and food jars, but heat from the wick adds a factor the others do not face. If a wick sits under the label, the [dedicated candle label page](/products/styles/labels-and-stickers-candle-label) covers what changes.
+Candle jars share a lot with cream and food jars, but heat from the wick adds a factor the others do not face. If a wick sits under the label, [the full label and sticker range](/products/labels-and-stickers) includes stocks made for warm jars.
 
 ## Pairing a jar label with a gift-ready box
 

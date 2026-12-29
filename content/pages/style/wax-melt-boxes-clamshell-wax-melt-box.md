@@ -61,7 +61,7 @@ A clamshell earns its place at retail because it does several jobs without extra
 
 Retail fragrance counters often prefer this format for exactly that reason. It reads as a finished product on a shelf, not a shipping container.
 
-A brand carrying several bar shapes in one line can compare that footprint against [the snap bar box style](/products/styles/wax-melt-boxes-snap-bar-box). It is cut around one bar shape rather than a general tray.
+A brand carrying several bar shapes in one line can compare that footprint against [a candle gift set box](/products/styles/candle-boxes-gift-set-candle-box). It is cut around one bar shape rather than a general tray.
 
 ## Materials and finishes that hold the crease
 

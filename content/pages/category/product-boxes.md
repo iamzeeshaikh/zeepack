@@ -117,7 +117,7 @@ Holiday and campaign boxes carry more design work than an everyday box, and they
 
 Order early. Handling and transit together run 6 to 10 business days, and artwork approval happens before that clock starts.
 
-A common shortcut is one evergreen box shape with a seasonal wrap, sleeve or sticker. The [seasonal product box for limited runs](/products/styles/product-boxes-seasonal-product-box) uses that same approach.
+A common shortcut is one evergreen box shape with a seasonal wrap, sleeve or sticker. A seasonal product box for a limited run uses that same approach.
 
 ## What moves the price on a product box order
 

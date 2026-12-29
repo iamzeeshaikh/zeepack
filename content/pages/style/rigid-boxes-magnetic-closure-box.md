@@ -57,7 +57,7 @@ A magnetic lid is not always the right answer. Very heavy products make the lid 
 
 Storage space is another limit. A magnetic box ships and stores fully built, so it takes up room from day one.
 
-Brands with tight warehouses often pick [a collapsible rigid box that ships flat](/products/styles/rigid-boxes-collapsible-rigid-box) instead. It folds down with the same magnetic flap.
+Brands with tight warehouses often pick a collapsible build, or [folding cartons that ship flat](/products/folding-cartons), instead. It folds down with the same magnetic flap.
 
 If you want the product to slide out rather than lift out, a drawer box gives that sliding reveal. It also frees the lid for a full wrap design.
 

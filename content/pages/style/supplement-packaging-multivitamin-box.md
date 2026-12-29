@@ -79,7 +79,7 @@ Unlike a seasonal format, multivitamin demand tends to stay fairly steady across
 
 Even steady demand benefits from planning ahead. Handling and transit together usually run 6 to 10 business days, so timing a reorder against actual shelf velocity avoids either a stockout or excess inventory.
 
-An [immune support carton](/products/styles/supplement-packaging-immune-support-box) is the clearest example of a far less predictable demand curve, where this planning approach matters even more.
+Immune support, one of many [supplement brand packaging needs](/industries/supplements) with uneven demand, is where this planning approach matters even more.
 
 ## Multivitamin carton questions from repeat-format brands {faq}
 

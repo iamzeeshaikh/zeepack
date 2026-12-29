@@ -58,7 +58,7 @@ Corrugated board gives the stacking strength most shippers need. Kraft stocks ke
 
 White-lined corrugated adds a bright print surface over corrugated's strength, which matters once art gets bold or dark. Recycled content lowers the amount of virgin fiber in the box without changing how it folds or holds.
 
-A brand leaning into a lower-impact story can go further with [the eco mailer box](/products/styles/mailer-boxes-eco-mailer-box), which is built around that recycled-content option specifically.
+A brand leaning into a lower-impact story can go further with [a plain brown kraft mailer](/products/styles/kraft-boxes-brown-kraft-mailer).
 
 ## Print and finish decisions that shape the unboxing
 
@@ -74,7 +74,7 @@ Not every mailer order looks the same on the calendar. A subscription brand ship
 
 A seasonal or launch brand ships in short, heavy bursts around a date. Both patterns use the same folding structure, but they plan differently around it.
 
-A recurring shipper can lock artwork once and reorder against it for months. A launch or drop shipper needs the [campaign mailer box](/products/styles/mailer-boxes-campaign-mailer-box) approach instead, planning print and quantity around one event.
+A recurring shipper can lock artwork once and reorder against it for months. A launch or drop shipper plans print and quantity around one event instead.
 
 Holiday volume sits between the two patterns. Order counts climb fast for a few weeks, then drop back to normal. The box needs to survive rougher, faster carrier handling during that stretch without a design change.
 

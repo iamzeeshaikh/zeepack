@@ -6,7 +6,7 @@ eyebrow: Kraft packaging guide
 intro: Kraft is a board, not a box shape. The same brown sheet can become a tuck carton, a mailer, a pillow or a gift box. This guide helps you pick the shape, the stock and the print.
 ctaTitle: Send the product and we will match it to a kraft structure
 ctaText: Share the item's size, weight and quantity. Most quote requests get a reply within 24 hours, and design support is free.
-relatedTitle: Twelve kraft styles to compare before you order
+relatedTitle: Kraft styles to compare before you order
 formTitle: Ask for a kraft box quote
 ---
 
@@ -102,7 +102,7 @@ Candles are heavy for their size, and fragrance oil can creep into bare board. A
 
 Handmade soap needs some air. Many soap boxes use a cutout that also lets shoppers smell the bar.
 
-Tea and coffee need an inner barrier, because kraft board does not block air or moisture. The outer box handles branding and stacking. A [kraft tea box sized around pouches](/products/styles/kraft-boxes-kraft-tea-box) shows how the carton and the inner pack share that work.
+Tea and coffee need an inner barrier, because kraft board does not block air or moisture. The outer box handles branding and stacking. A kraft tea box sized around pouches lets the carton and the inner pack share that work.
 
 Cosmetics carry required label copy. Brown board lowers type contrast, so small ingredient text needs dark ink and a readable size.
 

@@ -61,7 +61,7 @@ Foil stamping in a small, precise mark looks intentional rather than lost, the w
 
 Matte lamination adds a soft feel that suits a bag meant to be held and studied rather than swung around. A textured paper face gives an extra tactile layer here.
 
-A jewelry brand chasing a bolder look has another option. [A bold black paper bag](/products/styles/paper-bags-black-paper-bag) works at this same compact size, with the same close-up attention to finish.
+A jewelry brand chasing a bolder look has another option. Solid black works at this same compact size, and [a logo repeat tissue sheet](/products/styles/custom-tissue-paper-logo-repeat-tissue) inside gets the same close-up attention.
 
 ## When a bigger format actually fits better
 

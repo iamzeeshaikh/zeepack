@@ -65,7 +65,7 @@ This is the simpler and more common brief. One cavity, one frame, sized tightly 
 
 ### A small multi-pair set
 
-A launch kit or a gifting set can hold two or three frames side by side. [A rigid hamper box](/products/styles/rigid-boxes-rigid-hamper-box) uses the same multi-cavity thinking at a larger scale for mixed product sets.
+A launch kit or a gifting set can hold two or three frames side by side. A corporate hamper uses the same multi-cavity thinking at a larger scale, as [a corporate gift box program](/products/styles/gift-boxes-corporate-gift-box) shows.
 
 ## Finishes That Suit an Eyewear Launch
 

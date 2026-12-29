@@ -6,7 +6,7 @@ eyebrow: Candle packaging
 intro: A candle box has two jobs. It gets glass, tin and wax to the buyer in one piece, and it sells the scent before anyone can smell it. This guide helps you choose the structure, board and finish.
 ctaTitle: Pick a candle box style and we will size it to your vessel
 ctaText: Send the vessel size, the fill weight and your quantity. Most quote requests get an answer within 24 hours.
-relatedTitle: Fifteen candle box styles side by side
+relatedTitle: Candle box styles side by side
 formTitle: Describe your candle, its vessel and your quantity
 ---
 

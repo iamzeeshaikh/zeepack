@@ -6,7 +6,7 @@ eyebrow: Bakery packaging guide
 intro: A croissant, a layer cake and a sourdough boule need three different boxes. This guide matches each bake to a structure, a board and a finish, then shows what moves the price.
 ctaTitle: Tell us what comes out of your oven and how it leaves the shop
 ctaText: Send the bake, its size and the quantity you need. Most quote requests get an answer within 24 hours.
-relatedTitle: Every bakery box style, one bake at a time
+relatedTitle: Bakery box styles, one bake at a time
 formTitle: Price out boxes for your bakery range
 ---
 
@@ -70,7 +70,7 @@ Windows bring trade-offs. The cutout removes board, so a large window weakens th
 
 Placement matters as much as size. A lid window shows the top of a cake. A window that wraps from the lid onto the front shows the layers of a croissant from across the counter.
 
-For flaky pastry, [pastry window boxes on coated board](/products/styles/bakery-boxes-pastry-window-box) show the lamination and keep butter off the print.
+For flaky pastry, a window box on coated board shows the lamination and keeps butter off the print.
 
 ## Sizing so nothing shifts or gets squashed
 

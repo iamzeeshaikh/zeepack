@@ -48,7 +48,7 @@ A shallow internal tray or a row of light dividers helps here. It keeps a full b
 
 Buyers of probiotic supplements tend to read labels more carefully than buyers of a general multivitamin. That makes legible, uncluttered panel space worth more here than a heavy finish.
 
-Brands wanting a wider comparison can weigh a plainer [immune support carton](/products/styles/supplement-packaging-immune-support-box) against this style. Both compete for the same shelf and the same careful-reading buyer.
+Brands wanting a wider comparison can weigh a plainer [carton made for health products](/products/styles/product-boxes-health-product-box) against this style. Both compete for the same shelf and the same careful-reading buyer.
 
 ## Giving the strain and CFU count room to breathe
 
@@ -64,7 +64,7 @@ Probiotic cartons start at $5.00 per piece within the supplement and vitamin cat
 
 Stick pack cartons and blister cartons often cost less per piece than a bottle carton, since they use less board for the same shelf footprint. Adding a second finish or a wider color range raises the price on any of these formats, and larger orders lower the per-unit cost.
 
-Brands running both a capsule line and a powder stick pack line often ask about a matching [herbal supplement carton](/products/styles/supplement-packaging-herbal-supplement-box) for a botanical-leaning strain blend. Keeping the print palette shared across formats holds the shelf set together visually.
+Brands selling both capsules and powder stick packs often ask about a matching [powder bag with a zipper](/products/styles/mylar-bags-protein-powder-bag) for a second strain blend. Keeping the print palette shared across formats holds the shelf set together visually.
 
 ## Building a broader gut health line
 

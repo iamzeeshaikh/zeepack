@@ -58,7 +58,7 @@ Start with how the product gets used, not just what it contains. A nightly tinct
 | Aromatherapy or candle add-on | Used as part of a wind-down ritual | Rigid or kraft gift box |
 | Multi-item self-care set | Given as a gift or a routine starter | Rigid box with a fitted insert |
 
-Once the ritual is clear, [a box built for sleep support](/products/styles/supplement-packaging-sleep-aid-box) or a similar single-item format is easy to size correctly the first time.
+Once the ritual is clear, a box built for sleep support or a similar single-item format is easy to size correctly the first time.
 
 ## Subscription Boxes and the Monthly Unboxing Moment
 

@@ -70,7 +70,7 @@ A drop is sometimes a small bundle, not one jar. [A gift set candle box](/produc
 
 Some releases are broader than a single date, and some are not. A capsule built around a general season fits this style well.
 
-A box built only for one fixed holiday, printed with that holiday's colors and nothing else, is a narrower case. [A Christmas candle box](/products/styles/candle-boxes-christmas-candle-box) covers that single-date version in more depth.
+A box built only for one fixed holiday, printed with that holiday's colors and nothing else, is a narrower case. A Christmas candle box is the single-date version, and [a holiday gift box for collections](/products/styles/gift-boxes-holiday-gift-box) covers planning for that window.
 
 The difference matters for reuse. A general seasonal wrap without a named holiday can often carry over into a similar release the following year.
 

@@ -82,7 +82,7 @@ Bakery items vary in size more than most product categories, so measure the actu
 
 Measure a cookie or pastry at its widest point, then add clearance so items are not squeezed against the lid. For layered items like cake slices, measure the stacked height with any topping included.
 
-If the box holds a mixed assortment, tell us the largest and smallest pieces. A [kraft tea box with a similar tray-and-lid build](/products/styles/kraft-boxes-kraft-tea-box) shows how a divided tray can hold several small items at once.
+If the box holds a mixed assortment, tell us the largest and smallest pieces. A kraft tea box, or [a box divided for coffee pods](/products/styles/coffee-tea-boxes-coffee-pod-box), shows how one tray can hold several small items at once.
 
 ## What a bakery box run costs to print
 

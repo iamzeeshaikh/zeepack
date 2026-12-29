@@ -6,7 +6,7 @@ eyebrow: Corrugated buyer's guide
 intro: Corrugated board is two flat paper liners with a wavy layer glued between them. Choose the right flute, wall and print method, and one box can protect, stack and sell. This guide walks through each choice.
 ctaTitle: Send the product, its weight and the route it travels
 ctaText: We will suggest a flute, a wall and a print method, then price it. Design support is free.
-relatedTitle: Eleven corrugated structures, each built for a different job
+relatedTitle: Corrugated structures, each built for a different job
 formTitle: Request a quote for corrugated boxes
 ---
 
@@ -113,7 +113,7 @@ Four sectors lean on corrugated harder than most: e-commerce, food and beverage,
 
 **Food and beverage** cases travel to grocers and often stack high in cold rooms. Jars and bottles need partitions so glass never touches glass. Bare corrugated is rarely the food-contact layer, because the food sits in its own jar, bag or carton.
 
-**Subscription brands** send the same box to the same people every month. The outside can stay constant while the inside carries the season's message. That is the idea behind [corrugated boxes printed on the inside](/products/styles/corrugated-boxes-interior-print-corrugated).
+**Subscription brands** send the same box to the same people every month. The outside can stay constant while the inside carries the season's message. That is the idea behind printing the inside of a corrugated box.
 
 **Online stores** in general ship a wide spread of sizes. A small family of three or four box sizes often covers most orders. It cuts void fill and keeps the packing bench simple.
 

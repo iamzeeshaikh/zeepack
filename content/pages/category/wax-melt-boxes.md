@@ -35,7 +35,7 @@ Each answer points to a different structure. Mixing them up costs more in sample
 | Register counter, multiple scents | Easy browsing in one spot | Display box |
 | Repeat online orders | A tray that survives handling | Drawer box or snap bar box |
 
-Many brands need two or three of these at once. A shop line often pairs a shelf-ready [wax melt window box](/products/styles/wax-melt-boxes-wax-melt-window-box) with a plainer box for wholesale cases.
+Many brands need two or three of these at once. A shop line often pairs a shelf-ready window box with a plainer box for wholesale cases.
 
 ## Materials that hold up next to a wax product
 
@@ -60,7 +60,7 @@ Wax melt products come in odd shapes. A snap bar is one flat sheet scored into c
 4. Add extra inner depth when pieces stack two deep.
 5. Choose a window or a solid panel before locking the final size.
 
-A loose tray of cubes rattles inside a box that is only sized on paper. A [tray and sleeve format](/products/styles/wax-melt-boxes-wax-melt-tray-box) solves that by fitting a divided cavity around each piece.
+A loose tray of cubes rattles inside a box that is only sized on paper. A tray and sleeve box solves that by fitting a divided cavity around each piece.
 
 ## Finishes that read well on a small flat panel
 

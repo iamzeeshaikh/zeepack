@@ -6,7 +6,7 @@ eyebrow: Food packaging guide
 intro: A brownie, a catering spread and a jar of honey need very different boxes. This guide helps you pick the structure, the board and the finish before you ask for a quote.
 ctaTitle: Tell us what the food is and how it reaches the customer
 ctaText: Send the product, its size and your quantity. Most quote requests get a reply within 24 hours.
-relatedTitle: Every food box style in the range
+relatedTitle: Food box styles worth a closer look
 formTitle: Request pricing for your food boxes
 ---
 

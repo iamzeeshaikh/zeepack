@@ -44,7 +44,7 @@ Black works well for some categories and less well for others, mainly based on h
 | Bold snack or candy brands | Stands out against lighter shelf sets | Bright colors pop but need testing |
 | Coffee for dark roast lines | Matches the product's own tone | Confirm roast date print stays legible |
 
-Products that rely on the buyer seeing color or texture through a window are the weakest fit for a fully black bag. A [candy mylar bag built for bright colors](/products/styles/mylar-bags-candy-mylar-bag) usually serves that need better.
+Products that rely on the buyer seeing color or texture through a window are the weakest fit for a fully black bag. A pouch with [a clear front mylar panel](/products/styles/mylar-bags-clear-front-mylar-bag) usually serves that need better.
 
 ## Print Techniques That Show Up Clearly on a Dark Ground
 

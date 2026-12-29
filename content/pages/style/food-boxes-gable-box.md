@@ -49,7 +49,7 @@ The gable box hides its contents until the roof opens. That small surprise suits
 
 It also stands upright on a car seat and in a neat line on a buffet table. The closed roof keeps dust and curious fingers off the food.
 
-For takeaway, one gable box can carry a sandwich, a cookie and a napkin without any bag. For smaller favors, a [compact treat box for party favors](/products/styles/food-boxes-treat-box) uses less board per piece.
+For takeaway, one gable box can carry a sandwich, a cookie and a napkin without any bag. For smaller favors, [a mini cake and treat box](/products/styles/cake-boxes-mini-cake-box) uses less board per piece.
 
 A gable also works as a menu item on its own. Some cafes sell a "lunch box" gable filled ahead of time and stacked near the register. The handle means a customer can grab one and pay without needing a bag at all.
 
@@ -61,7 +61,7 @@ First, it wastes height. The roof takes up volume that the food cannot use. Wide
 
 Second, it will not stack. The pointed roof means filled gables stand side by side, never on top of each other.
 
-Third, it is not a shipping box. The handle and roof crush easily in a parcel network. For large trays headed to an event, a [flat catering box built for platters](/products/styles/food-boxes-catering-box) is the stronger choice.
+Third, it is not a shipping box. The handle and roof crush easily in a parcel network. For large trays headed to an event, a flat box built from [strong die-cut corrugated board](/products/styles/corrugated-boxes-die-cut-corrugated-box) is the stronger choice.
 
 ## Specifying a gable box, step by step
 

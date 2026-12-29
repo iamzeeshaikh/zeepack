@@ -57,7 +57,7 @@ A short specification process avoids most of the damage claims we hear about wit
 
 Wine gift boxes see heavy use in corporate gifting programs, especially around the winter holidays and client appreciation events in the fall. Planning ahead of that season leaves more room for a proper sample test.
 
-A reusable base layout can carry a company's branding across several years, with only the outer print changing between seasons. [A rigid hamper box](/products/styles/rigid-boxes-rigid-hamper-box) is worth a look if the gift includes more than a bottle and a card.
+A reusable base layout can carry a company's branding across several years, with only the outer print changing between seasons. A hamper is worth a look if the gift includes more than a bottle and a card, especially for [corporate gift boxes for clients](/products/styles/gift-boxes-corporate-gift-box).
 
 ## Spirits Deserve the Same Attention as Wine
 

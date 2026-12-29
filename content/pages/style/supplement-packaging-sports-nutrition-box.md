@@ -58,7 +58,7 @@ Some brands solve this by moving less critical marketing copy off the panel enti
 
 Many sports nutrition brands sell through gyms that have no dedicated retail counter, just a small table or a shelf near the front desk. That space rewards a compact, stable carton over a tall, tippy one.
 
-A [supplement display box](/products/styles/supplement-packaging-supplement-display-box) built to hold several units at once often suits this exact selling environment better than loose bottles stacked on a table.
+[A PDQ counter display box](/products/styles/display-boxes-pdq-display-box) built to hold several units at once often suits this exact selling environment better than loose bottles stacked on a table.
 
 A few things make that small-footprint selling environment work well:
 
@@ -72,7 +72,7 @@ Sports nutrition cartons carry the same $5.00 entry price as the rest of the cat
 
 Taller cartons for high-count creatine bottles use more board and cost more per piece than a compact carton. Running several SKUs on one shared carton footprint keeps that cost difference manageable across a full product line and future reorders.
 
-Brands adding a powder format to a capsule-based line often compare pricing against a [protein powder pouch](/products/styles/supplement-packaging-protein-powder-bag). The two structures price differently despite serving a similar buyer.
+Brands adding a powder format to a capsule-based line often compare pricing against [a protein powder mylar bag](/products/styles/mylar-bags-protein-powder-bag). The two structures price differently despite serving a similar buyer.
 
 ## Keeping claims realistic on a performance label
 

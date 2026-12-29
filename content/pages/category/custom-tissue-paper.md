@@ -46,7 +46,7 @@ The base sheet sets the mood more than the print does. White feels clean and qui
 
 Kraft reads natural and handmade. A brand color makes the whole box feel planned, because the tissue matches the logo, the sticker and the card.
 
-The sheet also limits the ink. Dark ink disappears on black, and pale ink fades into white. The notes on [printing light ink on black tissue](/products/styles/custom-tissue-paper-black-tissue-paper) cover the hardest pairing.
+The sheet also limits the ink. Dark ink disappears on black, and pale ink fades into white. Light ink on black tissue is the hardest pairing, so ask for a printed sample.
 
 ## Virgin fiber, recycled fiber or a heavier wrapping paper
 

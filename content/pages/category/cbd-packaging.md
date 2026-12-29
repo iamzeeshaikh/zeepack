@@ -69,7 +69,7 @@ The opening sets the tone of the product. It also decides how many parts the box
 
 A tuck-end carton folds from one flat sheet. Flaps at each end tuck in to close it. It is the lightest way to box a single bottle, jar or tube.
 
-A tray and sleeve works like a drawer. The tray slides out of a printed sleeve, which suits sampler sets and pre-roll collections. The [sleeve and tray format for dispensaries](/products/styles/cbd-packaging-cannabis-tray-box) explains how the two parts fit.
+A tray and sleeve works like a drawer. The tray slides out of a printed sleeve, which suits sampler sets and pre-roll collections. With a sleeve and tray, the tray holds the product and the printed sleeve slides over it.
 
 A rigid lift-off lid or magnetic flap box costs the most. Brands keep it for gift sets, launches and 4/20 promotions, where the box is part of the present.
 

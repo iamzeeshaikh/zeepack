@@ -58,7 +58,7 @@ A box built too close to the product can be as much of a problem as one built to
 
 Brands selling a flagship product alongside smaller accessories often need more than one mailer size. Consistency between them still matters to a returning customer.
 
-Matching the mini mailer's board and finish to a brand's [full-size printed mailer box](/products/styles/mailer-boxes-printed-mailer) keeps the smaller item from feeling like a lesser experience. The two sizes should read as one family.
+Matching the mini mailer's board and finish to a brand's [full-size custom mailer boxes](/products/mailer-boxes) keeps the smaller item from feeling like a lesser experience. The two sizes should read as one family.
 
 Subscription and sample programs that send a single small item also lean on this style. The box is often the only physical touchpoint for that shipment, so it carries extra weight.
 

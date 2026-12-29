@@ -43,7 +43,7 @@ Tech accessory brands lean on the same effect. A dark, minimal box suggests prec
 
 The color also puts more weight on typography and a single accent, since there is no pattern to hide behind. A clean logo, foil line or single interior color often does more work here than a busy design would.
 
-Brands planning one bold event rather than an ongoing look can compare the [campaign mailer box](/products/styles/mailer-boxes-campaign-mailer-box). It pairs strong color with one coordinated interior story.
+Brands planning one bold event rather than an ongoing look can compare [a reusable rigid box concept](/products/styles/sustainable-packaging-reusable-rigid-box-concept). It pairs strong color with one coordinated interior story.
 
 ## Getting the interior print to hold its own
 

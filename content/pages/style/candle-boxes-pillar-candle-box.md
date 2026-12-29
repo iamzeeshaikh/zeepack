@@ -38,7 +38,7 @@ A snug-fitting collar at the base holds the candle away from the side walls. Tha
 
 The top rim is harder to protect without covering the wax entirely. Extra board height above the candle's top surface, even a small amount, keeps the rim from touching the lid directly.
 
-Kraft board handles corner knocks a little better than a thin white carton board, since it flexes rather than creases sharply. [The kraft candle box](/products/styles/candle-boxes-kraft-candle-box) uses that same board for a different reason: a natural look.
+Kraft board handles corner knocks a little better than a thin white carton board, since it flexes rather than creases sharply. Kraft versions in [the wider candle packaging collection](/products/candle-boxes) use that same board for a different reason: a natural look.
 
 ## Box height against candle height, compared
 

@@ -2,7 +2,7 @@ import { blogPosts } from "@/data/blog-posts";
 import { categories } from "@/data/categories";
 import { industries } from "@/data/industries";
 import { allLocations } from "@/data/locations";
-import { getCategoryForStyle, productStyles } from "@/data/product-styles";
+import { getCategoryForStyle, liveProductStyles } from "@/data/product-styles";
 
 /**
  * Every URL that carries written copy, derived from the data files so a new
@@ -80,7 +80,7 @@ export function contentRoutes(): ContentRoute[] {
       subject: words(category.name, category.slug),
     });
   }
-  for (const style of productStyles) {
+  for (const style of liveProductStyles) {
     const category = getCategoryForStyle(style);
     routes.push({
       type: "style",

@@ -1,5 +1,6 @@
 import type { Category } from "@/data/categories";
 import { categories, getCategoryBySlug } from "@/data/categories";
+import retiredUrls from "@/data/retired-urls.json";
 
 export type ProductStyle = {
   title: string;
@@ -2566,7 +2567,13 @@ const assetPoolByCategory: Record<string, string[]> = {
 
 const styleRecords = buildStyleRecords();
 
+/** Every style, retired ones included. The Merchant feed and the cart read this. */
 export const productStyles = Object.values(styleRecords);
+
+const retiredPaths = new Set(Object.keys(retiredUrls));
+
+/** Styles that still have their own page. Anything that prints a link uses this. */
+export const liveProductStyles = productStyles.filter((style) => !retiredPaths.has(`/products/styles/${style.slug}`));
 
 export function getProductStyleBySlug(slug: string) {
   return styleRecords[slug];
@@ -2574,6 +2581,10 @@ export function getProductStyleBySlug(slug: string) {
 
 export function getProductStylesByCategory(categorySlug: string) {
   return productStyles.filter((style) => style.categorySlug === categorySlug);
+}
+
+export function getLiveStylesByCategory(categorySlug: string) {
+  return liveProductStyles.filter((style) => style.categorySlug === categorySlug);
 }
 
 export function getImagePoolByCategory(categorySlug: string) {
@@ -2593,9 +2604,12 @@ export function getImagePoolByCategory(categorySlug: string) {
 }
 
 export function getRelatedProductStyles(style: ProductStyle) {
-  return style.relatedProducts
-    .map((slug) => getProductStyleBySlug(slug))
-    .filter((item): item is ProductStyle => Boolean(item));
+  // The next three styles in the category that still have a page, wrapping round.
+  const siblings = productStyles.filter((item) => item.categorySlug === style.categorySlug);
+  const index = siblings.findIndex((item) => item.slug === style.slug);
+  return [...siblings.slice(index + 1), ...siblings.slice(0, index)]
+    .filter((item) => !retiredPaths.has(`/products/styles/${item.slug}`))
+    .slice(0, 3);
 }
 
 function buildStyleRecords() {

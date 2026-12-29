@@ -75,7 +75,7 @@ Neither approach is better in general. It depends on what the moment should feel
 
 A fast, single motion suits daily fulfillment. A slower, two-step reveal suits a gift or a launch.
 
-Brands chasing that slower reveal are usually better served by [a two-piece lid and base mailer](/products/styles/mailer-boxes-two-piece-mailer). The RETF fold keeps everything as one connected piece, which suits speed over ceremony.
+Brands chasing that slower reveal are usually better served by [our rigid box collection](/products/rigid-boxes), where a separate lid lifts off. The RETF fold keeps everything as one connected piece, which suits speed over ceremony.
 
 ## Print and finish on a folded, self-locking structure
 
@@ -83,7 +83,7 @@ Every fold on this style crosses through part of the printable area, so layout p
 
 Full CMYK print still works well across the main front and side walls. Keep any small text away from the tuck and roll creases, where repeated folding can soften fine detail over time.
 
-A [fully printed mailer approach](/products/styles/mailer-boxes-printed-mailer) can be applied to this structure directly, since the fold pattern does not limit color coverage on the main panels.
+Full coverage art from [the printed mailer box collection](/products/mailer-boxes) can be applied to this structure directly, since the fold pattern leaves the main panels clear.
 
 ## What the fold-lock construction costs
 
